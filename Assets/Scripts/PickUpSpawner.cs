@@ -8,23 +8,23 @@ public class PickUpSpawner : MonoBehaviour
 
     public void DropItems()
     {
-        // Always drop the Gem
-        Instantiate(Gem, transform.position, Quaternion.identity);
-        Instantiate(staminaGlobe, transform.position, Quaternion.identity);
+        // Drop configured pickups (guard optional/unassigned slots per prefab)
+        if (Gem != null) Instantiate(Gem, transform.position, Quaternion.identity);
+        if (staminaGlobe != null) Instantiate(staminaGlobe, transform.position, Quaternion.identity);
 
         int randomNum = Random.Range(1, 4);
 
-        if (randomNum == 1)
+        if (randomNum == 1 && healthGlobe != null)
         {
             Instantiate(healthGlobe, transform.position, Quaternion.identity);
         }
 
-        if (randomNum == 2)
+        if (randomNum == 2 && staminaGlobe != null)
         {
             Instantiate(staminaGlobe, transform.position, Quaternion.identity);
         }
 
-        if (randomNum == 3)
+        if (randomNum == 3 && goldCoin != null)
         {
             int randomAmountOfGold = Random.Range(1, 4);
 

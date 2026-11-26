@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Staff
   m_EditorClassIdentifier: 
   weaponPrefab: {fileID: 7982404405280388119, guid: 5392994f6aa55d449b1b330b03f9c035, type: 3}
-  weaponCooldown: 2
-  weaponDamage: 5
-  weaponRange: 5
+  weaponCooldown: 0.6
+  weaponDamage: 10
+  weaponRange: 6

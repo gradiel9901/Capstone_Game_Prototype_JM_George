@@ -1,0 +1,374 @@
+fileFormatVersion: 2
+guid: db75838f190cb984d8a7e1c2cdb92a0e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2279419284836077472
+    second: spr_player_epic_blackflame_1_0
+  - first:
+      213: -7847257101037481274
+    second: spr_player_epic_blackflame_1_1
+  - first:
+      213: -4656223584624841490
+    second: spr_player_epic_blackflame_1_2
+  - first:
+      213: -7156113719970672187
+    second: spr_player_epic_blackflame_1_3
+  - first:
+      213: -2166771091998400304
+    second: spr_player_epic_blackflame_1_4
+  - first:
+      213: 7725113579957309366
+    second: spr_player_epic_blackflame_1_5
+  - first:
+      213: -2983981941314494403
+    second: spr_player_epic_blackflame_1_6
+  - first:
+      213: -6492513198381689562
+    second: spr_player_epic_blackflame_1_7
+  - first:
+      213: -8852261763100644427
+    second: spr_player_epic_blackflame_1_8
+  - first:
+      213: 6360863279514587582
+    second: spr_player_epic_blackflame_1_9
+  - first:
+      213: 5007299262071214598
+    second: spr_player_epic_blackflame_1_10
+  - first:
+      213: -6213679840389276912
+    second: spr_player_epic_blackflame_1_11
+  - first:
+      213: 5375782749463794668
+    second: spr_player_epic_blackflame_1_12
+  - first:
+      213: 8937970612462018563
+    second: spr_player_epic_blackflame_1_13
+  - first:
+      213: -8546743698708028237
+    second: spr_player_epic_blackflame_1_14
+  - first:
+      213: 8170502629372929129
+    second: spr_player_epic_blackflame_1_15
+  - first:
+      213: -3099744231486735391
+    second: spr_player_epic_blackflame_1_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: epic_bf1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c123f9e8ed8f2614dafb178f8d33b316
+      internalID: -1558216036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: epic_bf1_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d7df1ae65fba7f41aef1f1c3160497d
+      internalID: -296347227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: epic_bf1_2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86d51f1ae0c0b7c409b8eabcd5b3704f
+      internalID: 1629355395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: epic_bf1_3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb35f445aa9bc064eafa5743dafc9e03
+      internalID: -666907856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: epic_bf1_4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7259724381ec9a4fa0cf1f941108f12
+      internalID: 1491133363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: epic_bf1_5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86df7ec24fa7de74eb8ae4d1c3bdba1d
+      internalID: 908086633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: epic_bf1_6
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.45}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2606660666e566845aa8c967326fc41c
+      internalID: 950359042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: daa1eb19d412cda4bbfc2f11a5e4ef62
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      epic_bf1_0: -1558216036
+      epic_bf1_1: -296347227
+      epic_bf1_2: 1629355395
+      epic_bf1_3: -666907856
+      epic_bf1_4: 1491133363
+      epic_bf1_5: 908086633
+      epic_bf1_6: 950359042
+      spr_player_epic_blackflame_1_0: 2279419284836077472
+      spr_player_epic_blackflame_1_1: -7847257101037481274
+      spr_player_epic_blackflame_1_10: 5007299262071214598
+      spr_player_epic_blackflame_1_11: -6213679840389276912
+      spr_player_epic_blackflame_1_12: 5375782749463794668
+      spr_player_epic_blackflame_1_13: 8937970612462018563
+      spr_player_epic_blackflame_1_14: -8546743698708028237
+      spr_player_epic_blackflame_1_15: 8170502629372929129
+      spr_player_epic_blackflame_1_16: -3099744231486735391
+      spr_player_epic_blackflame_1_2: -4656223584624841490
+      spr_player_epic_blackflame_1_3: -7156113719970672187
+      spr_player_epic_blackflame_1_4: -2166771091998400304
+      spr_player_epic_blackflame_1_5: 7725113579957309366
+      spr_player_epic_blackflame_1_6: -2983981941314494403
+      spr_player_epic_blackflame_1_7: -6492513198381689562
+      spr_player_epic_blackflame_1_8: -8852261763100644427
+      spr_player_epic_blackflame_1_9: 6360863279514587582
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

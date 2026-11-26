@@ -22,4 +22,11 @@ public class ScreenShakeManager : Singleton<ScreenShakeManager>
             source.GenerateImpulse();
         }
     }
+
+    public void ShakeScreen(float force) {
+        if (source != null)
+        {
+            source.GenerateImpulse(force);
+        }
+    }
 }

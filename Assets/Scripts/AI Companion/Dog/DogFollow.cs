@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(Animator), typeof(SpriteRenderer))]
 public class DogFollow : MonoBehaviour
@@ -10,7 +11,7 @@ public class DogFollow : MonoBehaviour
     public float teleportDistance = 10f;
 
     [Header("Command Settings")]
-    public KeyCode commandKey = KeyCode.G;
+    public Key commandKey = Key.G;
     public LayerMask targetMask; // Enemy & Dummy layers
     public float commandRange = 20f;
 
@@ -75,9 +76,12 @@ public class DogFollow : MonoBehaviour
 
     private void HandleCommand()
     {
-        if (Input.GetKeyDown(commandKey))
+        var kb = Keyboard.current;
+        var mouse = Mouse.current;
+        if (kb != null && kb[commandKey].wasPressedThisFrame && mouse != null && Camera.main != null)
         {
-            Vector2 mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+            Vector2 screenPos = mouse.position.ReadValue();
+            Vector2 mousePos = Camera.main.ScreenToWorldPoint(new Vector3(screenPos.x, screenPos.y, 0f));
             Collider2D hit = Physics2D.OverlapPoint(mousePos, targetMask);
 
             if (hit != null)

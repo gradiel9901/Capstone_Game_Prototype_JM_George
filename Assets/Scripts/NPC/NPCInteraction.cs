@@ -21,6 +21,7 @@ public class NPCInteraction : MonoBehaviour
     [SerializeField] private string npcName;
     [SerializeField] private Sprite npcSprite;
 
+#pragma warning disable CS0414
     [Header("Dialogue Settings")]
     [SerializeField] private float completionTextDuration = 4f;
     [SerializeField, TextArea(2, 5)] private string[] dialogueLines;
@@ -44,6 +45,7 @@ public class NPCInteraction : MonoBehaviour
     private bool questActive = false;
     private bool questCompleted = false;
     private bool isCompletingQuest = false;
+#pragma warning restore CS0414
 
     private Transform player;
     private PlayerController playerController;

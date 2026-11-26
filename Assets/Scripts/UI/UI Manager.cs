@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 public class DialogueManager : MonoBehaviour
@@ -33,7 +34,7 @@ public class DialogueManager : MonoBehaviour
 
     void Update()
     {
-        if (isActive && Input.GetKeyDown(KeyCode.E))
+        if (isActive && Keyboard.current != null && Keyboard.current.lKey.wasPressedThisFrame)
         {
             NextLine();
         }

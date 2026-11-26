@@ -1,13 +1,42 @@
-﻿using UnityEngine;
+using UnityEngine;
 
 public class DamageSource : MonoBehaviour
 {
     private int damageAmount;
+    private bool hasCustomDamage = false;
+    private System.Action<GameObject> onHitTarget;
 
     private void Start()
     {
-        MonoBehaviour currentActiveWeapon = ActiveWeapon.Instance.CurrentActiveWeapon;
-        damageAmount = (currentActiveWeapon as IWeapon).GetWeaponInfo().weaponDamage;
+        if (!hasCustomDamage)
+        {
+            ResetDamageToWeaponDefault();
+        }
+    }
+
+    public void SetDamage(int amount)
+    {
+        damageAmount = amount;
+        hasCustomDamage = true;
+    }
+
+    public void SetHitCallback(System.Action<GameObject> callback)
+    {
+        onHitTarget = callback;
+    }
+
+    public void ClearHitCallback()
+    {
+        onHitTarget = null;
+    }
+
+    public void ResetDamageToWeaponDefault()
+    {
+        hasCustomDamage = false;
+        if (ActiveWeapon.Instance != null && ActiveWeapon.Instance.CurrentActiveWeapon is IWeapon weapon)
+        {
+            damageAmount = weapon.GetWeaponInfo().weaponDamage;
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -17,6 +46,7 @@ public class DamageSource : MonoBehaviour
         if (enemyHealth != null)
         {
             enemyHealth.TakeDamage(damageAmount);
+            onHitTarget?.Invoke(other.gameObject);
             return;
         }
 
@@ -25,6 +55,7 @@ public class DamageSource : MonoBehaviour
         if (dummy != null)
         {
             dummy.TakeDamage(damageAmount);
+            onHitTarget?.Invoke(other.gameObject);
             return;
         }
     }

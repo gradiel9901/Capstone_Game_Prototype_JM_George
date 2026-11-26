@@ -1,0 +1,345 @@
+fileFormatVersion: 2
+guid: 64a47863943aa4444ab7bcf7ebfbc137
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2167438459733638040
+    second: spr_player_bow_burning_fan_0
+  - first:
+      213: -4084082425881744468
+    second: spr_player_bow_burning_fan_1
+  - first:
+      213: -1191173858047093871
+    second: spr_player_bow_burning_fan_2
+  - first:
+      213: -250103273768125851
+    second: spr_player_bow_burning_fan_3
+  - first:
+      213: -7312730492015383295
+    second: spr_player_bow_burning_fan_4
+  - first:
+      213: -6378768331671724769
+    second: spr_player_bow_burning_fan_5
+  - first:
+      213: 4977046300151295545
+    second: spr_player_bow_burning_fan_6
+  - first:
+      213: -4138635697874893881
+    second: spr_player_bow_burning_fan_7
+  - first:
+      213: -7829033445641855291
+    second: spr_player_bow_burning_fan_8
+  - first:
+      213: 7021260680182147603
+    second: spr_player_bow_burning_fan_9
+  - first:
+      213: 4238400543973185592
+    second: spr_player_bow_burning_fan_10
+  - first:
+      213: 1264620072526507637
+    second: spr_player_bow_burning_fan_11
+  - first:
+      213: 5927892567802004320
+    second: spr_player_bow_burning_fan_12
+  - first:
+      213: -737512423362134013
+    second: spr_player_bow_burning_fan_13
+  - first:
+      213: -9018528566676012473
+    second: spr_player_bow_burning_fan_14
+  - first:
+      213: 1687400312799876911
+    second: spr_player_bow_burning_fan_15
+  - first:
+      213: -4407839551467925935
+    second: spr_player_bow_burning_fan_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spr_player_bow_burning_fan_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8648e075436bbe1e0800000000000000
+      internalID: -2167438459733638040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_player_bow_burning_fan_1
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab27eb0cac6257c0800000000000000
+      internalID: -4084082425881744468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_player_bow_burning_fan_2
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1931f5defa9187fe0800000000000000
+      internalID: -1191173858047093871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_player_bow_burning_fan_3
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a73e9c564778cf0800000000000000
+      internalID: -250103273768125851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_player_bow_burning_fan_4
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d614dac56f38a90800000000000000
+      internalID: -7312730492015383295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_player_bow_burning_fan_5
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 320
+        height: 320
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d123e9fff0a77a0800000000000000
+      internalID: -6378768331671724769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spr_player_bow_burning_fan_0: -2167438459733638040
+      spr_player_bow_burning_fan_1: -4084082425881744468
+      spr_player_bow_burning_fan_10: 4238400543973185592
+      spr_player_bow_burning_fan_11: 1264620072526507637
+      spr_player_bow_burning_fan_12: 5927892567802004320
+      spr_player_bow_burning_fan_13: -737512423362134013
+      spr_player_bow_burning_fan_14: -9018528566676012473
+      spr_player_bow_burning_fan_15: 1687400312799876911
+      spr_player_bow_burning_fan_16: -4407839551467925935
+      spr_player_bow_burning_fan_2: -1191173858047093871
+      spr_player_bow_burning_fan_3: -250103273768125851
+      spr_player_bow_burning_fan_4: -7312730492015383295
+      spr_player_bow_burning_fan_5: -6378768331671724769
+      spr_player_bow_burning_fan_6: 4977046300151295545
+      spr_player_bow_burning_fan_7: -4138635697874893881
+      spr_player_bow_burning_fan_8: -7829033445641855291
+      spr_player_bow_burning_fan_9: 7021260680182147603
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,615 @@
+fileFormatVersion: 2
+guid: 72eaea05c2c153045b5b4a3df41cbc87
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5785977398083003092
+    second: Corrupted Boar Sprite Atlas_0
+  - first:
+      213: 4372257577275547566
+    second: Corrupted Boar Sprite Atlas_1
+  - first:
+      213: -3469228876033291425
+    second: Corrupted Boar Sprite Atlas_2
+  - first:
+      213: 5322851557387693226
+    second: Corrupted Boar Sprite Atlas_3
+  - first:
+      213: -1321688856336790422
+    second: Corrupted Boar Sprite Atlas_4
+  - first:
+      213: -7039954739467504104
+    second: Corrupted Boar Sprite Atlas_5
+  - first:
+      213: 7211205147125705567
+    second: Corrupted Boar Sprite Atlas_6
+  - first:
+      213: 8059436490354981027
+    second: Corrupted Boar Sprite Atlas_7
+  - first:
+      213: 8964891254269160582
+    second: Corrupted Boar Sprite Atlas_8
+  - first:
+      213: -7162732141303284703
+    second: Corrupted Boar Sprite Atlas_9
+  - first:
+      213: -4477202819954313577
+    second: Corrupted Boar Sprite Atlas_10
+  - first:
+      213: -710705554859379161
+    second: Corrupted Boar Sprite Atlas_11
+  - first:
+      213: -3340037652712977358
+    second: Corrupted Boar Sprite Atlas_12
+  - first:
+      213: -4618423020255356073
+    second: Corrupted Boar Sprite Atlas_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 96
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boar_Idle_Down_0
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 865
+        width: 129
+        height: 150
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3915f85cf1f2e3341be328316e08bc3b
+      internalID: 1162059587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Idle_Side_0
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 866
+        width: 159
+        height: 141
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 725e47ac4f98c7d4ebf97a5dcd656a12
+      internalID: -1440370427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Idle_Up_0
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 866
+        width: 109
+        height: 148
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e330552a672e2e64281d77ba1917f9be
+      internalID: 1270468603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Idle_Down_1
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 718
+        width: 126
+        height: 137
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0074940aa35511e4ea9d7129b75207bd
+      internalID: -1944253993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Idle_Side_1
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 717
+        width: 162
+        height: 126
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7661078c7cd60f740a67aefb04e7b743
+      internalID: -140761668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Idle_Up_1
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 716
+        width: 109
+        height: 134
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4689746c5671ed44c93eadef83af8d92
+      internalID: -1954331755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Walk_Down_0
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 554
+        width: 129
+        height: 140
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa46f434b61786f46a0f9cba1f3cc54a
+      internalID: -1281674874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Walk_Side_0
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 558
+        width: 156
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e1f6efb190fd841bda327a622a2003
+      internalID: -1384205112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Walk_Up_0
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 556
+        width: 109
+        height: 136
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd0be5599392749418dfd831390c66b1
+      internalID: 1511433236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Walk_Down_1
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 422
+        width: 126
+        height: 121
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bc419e736021b64a997dc9f05c561a4
+      internalID: -755669574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Walk_Side_1
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 417
+        width: 153
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 917d690f46ca2a449b4c86c18ebf8604
+      internalID: -2059827476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Walk_Up_1
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 416
+        width: 106
+        height: 116
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f6034fdf1bd5b841831f2b9f2af52f4
+      internalID: -858446637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Run_Down_0
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 265
+        width: 129
+        height: 137
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63db23d423a703844a0e3af7e3c63115
+      internalID: 290563174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Run_Side_0
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 277
+        width: 148
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5740f2e48a4b5c24da8f54d10385db14
+      internalID: 1026171704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Run_Up_0
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 276
+        width: 109
+        height: 123
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aa3603fa432c024b94c65ab687d71ec
+      internalID: -1273942877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Attack_Down_0
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 8
+        width: 124
+        height: 245
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a3b5ae975dd22e4485abf33679ac5da
+      internalID: 888623538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Attack_Side_0
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 14
+        width: 145
+        height: 231
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8177ebf26d0906a4e9dde497c851ef9c
+      internalID: 1612069732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boar_Attack_Up_0
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 13
+        width: 109
+        height: 233
+      alignment: 7
+      pivot: {x: 0.5, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89ea258f2dac74b42a1d676a9e8be2e1
+      internalID: -582116567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b684f0caeab8a854f9bbbb17732282c9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boar_Attack_Down_0: 888623538
+      Boar_Attack_Side_0: 1612069732
+      Boar_Attack_Up_0: -582116567
+      Boar_Idle_Down_0: 1162059587
+      Boar_Idle_Down_1: -1944253993
+      Boar_Idle_Side_0: -1440370427
+      Boar_Idle_Side_1: -140761668
+      Boar_Idle_Up_0: 1270468603
+      Boar_Idle_Up_1: -1954331755
+      Boar_Run_Down_0: 290563174
+      Boar_Run_Side_0: 1026171704
+      Boar_Run_Up_0: -1273942877
+      Boar_Walk_Down_0: -1281674874
+      Boar_Walk_Down_1: -755669574
+      Boar_Walk_Side_0: -1384205112
+      Boar_Walk_Side_1: -2059827476
+      Boar_Walk_Up_0: 1511433236
+      Boar_Walk_Up_1: -858446637
+      Corrupted Boar Sprite Atlas_0: 5785977398083003092
+      Corrupted Boar Sprite Atlas_1: 4372257577275547566
+      Corrupted Boar Sprite Atlas_10: -4477202819954313577
+      Corrupted Boar Sprite Atlas_11: -710705554859379161
+      Corrupted Boar Sprite Atlas_12: -3340037652712977358
+      Corrupted Boar Sprite Atlas_13: -4618423020255356073
+      Corrupted Boar Sprite Atlas_2: -3469228876033291425
+      Corrupted Boar Sprite Atlas_3: 5322851557387693226
+      Corrupted Boar Sprite Atlas_4: -1321688856336790422
+      Corrupted Boar Sprite Atlas_5: -7039954739467504104
+      Corrupted Boar Sprite Atlas_6: 7211205147125705567
+      Corrupted Boar Sprite Atlas_7: 8059436490354981027
+      Corrupted Boar Sprite Atlas_8: 8964891254269160582
+      Corrupted Boar Sprite Atlas_9: -7162732141303284703
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -13,7 +13,7 @@ public class QuestManager : MonoBehaviour
         {
             if (instance == null)
             {
-                instance = FindFirstObjectByType<QuestManager>();
+                instance = FindAnyObjectByType<QuestManager>();
                 if (instance == null)
                 {
                     GameObject go = new GameObject("QuestManager");
@@ -58,6 +58,8 @@ public class QuestManager : MonoBehaviour
     private void Start()
     {
         BindUI();
+        if (dialogueBox != null) dialogueBox.SetActive(false);
+        if (characterArtImage != null) characterArtImage.gameObject.SetActive(false);
         UpdateHUD();
     }
 

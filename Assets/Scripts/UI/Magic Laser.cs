@@ -7,9 +7,12 @@ public class MagicLaser : MonoBehaviour
     [SerializeField] private float laserGrowTime = 2f;
 
     private bool isGrowing = true;
+    private bool directionSet = false;
     private float laserRange;
     private SpriteRenderer spriteRenderer;
     private CapsuleCollider2D capsuleCollider2D;
+    private MaterialPropertyBlock propBlock;
+    private static readonly int ColorId = Shader.PropertyToID("_Color");
 
     private void Awake()
     {
@@ -17,9 +20,40 @@ public class MagicLaser : MonoBehaviour
         capsuleCollider2D = GetComponent<CapsuleCollider2D>();
     }
 
+    public void SetDirection(Vector2 dir)
+    {
+        if (dir.sqrMagnitude <= 0.0001f) return;
+        transform.right = dir.normalized;
+        directionSet = true;
+    }
+
+    public void SetVisualStyle(float widthScale, Color? hdrColor = null, float customGrowTime = -1f)
+    {
+        if (widthScale > 0f)
+        {
+            transform.localScale = new Vector3(1f, widthScale, 1f);
+        }
+        if (hdrColor.HasValue && spriteRenderer != null)
+        {
+            spriteRenderer.color = hdrColor.Value;
+            if (propBlock == null) propBlock = new MaterialPropertyBlock();
+            spriteRenderer.GetPropertyBlock(propBlock);
+            propBlock.SetColor(ColorId, hdrColor.Value);
+            spriteRenderer.SetPropertyBlock(propBlock);
+        }
+        if (customGrowTime > 0f)
+        {
+            laserGrowTime = customGrowTime;
+        }
+    }
+
     private void Start()
     {
-        LaserFaceMouse();
+        // Direction is set by Staff.SpawnStaffProjectileAnimEvent; only fallback to aim if not explicitly set.
+        if (!directionSet && transform.right == Vector3.right && PlayerController.Instance != null)
+        {
+            transform.right = PlayerController.Instance.GetAimDirection();
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -56,13 +90,5 @@ public class MagicLaser : MonoBehaviour
         }
 
         StartCoroutine(GetComponent<SpriteFade>().SlowFadeRoutine());
-    }
-
-    private void LaserFaceMouse()
-    {
-        Vector3 mousePosition = Input.mousePosition;
-        mousePosition = Camera.main.ScreenToWorldPoint(mousePosition);
-        Vector2 direction = transform.position - mousePosition;
-        transform.right = -direction;
     }
 }

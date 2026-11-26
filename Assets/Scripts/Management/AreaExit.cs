@@ -1,39 +1,94 @@
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
 
 public class AreaExit : MonoBehaviour
 {
     [Header("Settings")]
+#if UNITY_EDITOR
+    [Tooltip("Drag & drop Scene assets here — their names automatically sync to Scene To Load for builds.")]
+    [SerializeField] private SceneAsset[] sceneAssets;
+#endif
     [SerializeField] private string[] sceneToLoad;
     [SerializeField] private string sceneTransitionName;
-    [SerializeField] private float waitToLoadTime = 1f;
+    [SerializeField] private float waitToLoadTime = 0.65f;
+
+    private bool isTransitioning = false;
+
+#if UNITY_EDITOR
+    private void OnValidate()
+    {
+        if (sceneAssets != null && sceneAssets.Length > 0)
+        {
+            bool hasAny = false;
+            for (int i = 0; i < sceneAssets.Length; i++)
+            {
+                if (sceneAssets[i] != null) { hasAny = true; break; }
+            }
+
+            if (hasAny)
+            {
+                sceneToLoad = new string[sceneAssets.Length];
+                for (int i = 0; i < sceneAssets.Length; i++)
+                {
+                    sceneToLoad[i] = sceneAssets[i] != null ? sceneAssets[i].name : "";
+                }
+            }
+        }
+    }
+#endif
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.GetComponent<PlayerController>())
+        if (isTransitioning) return;
+        var player = other.GetComponent<PlayerController>();
+        if (player == null) return;
+
+        // Strictly guard against leaving before completing area quests
+        if (!CanLeaveCurrentArea())
         {
-            // Strictly guard against leaving before completing area quests
-            if (!CanLeaveCurrentArea())
-            {
-                Debug.LogWarning("[AreaExit] Player cannot exit area yet: Incomplete quests for this zone!");
-                return;
-            }
-
-            // 1. Force Unpause to ensure physics/logic works
-            Time.timeScale = 1f;
-
-            // 2. Play Transition Effects
-            if (SceneManagement.Instance != null)
-                SceneManagement.Instance.SetTransitionName(sceneTransitionName);
-
-            if (UIFade.Instance != null)
-                UIFade.Instance.FadeToBlack();
-
-            // 3. Start Loading Logic
-            StartCoroutine(LoadSceneRoutine());
+            Debug.LogWarning("[AreaExit] Player cannot exit area yet: Incomplete quests for this zone!");
+            return;
         }
+
+        string targetScene = ResolveTargetScene();
+        if (string.IsNullOrEmpty(targetScene))
+        {
+            Debug.LogError("[AreaExit] No valid target scene configured in 'sceneToLoad'!");
+            return;
+        }
+
+        if (!Application.CanStreamedLevelBeLoaded(targetScene))
+        {
+            Debug.LogError($"[AreaExit] Scene '{targetScene}' is not in Build Settings! Aborting transition to prevent black screen.");
+            return;
+        }
+
+        isTransitioning = true;
+        Time.timeScale = 1f;
+        player.DisableMovement();
+
+        SceneManagement.SetPendingTransition(sceneTransitionName);
+        if (UIFade.Instance != null)
+            UIFade.Instance.FadeToBlack();
+
+        StartCoroutine(LoadSceneRoutine(targetScene));
+    }
+
+    private string ResolveTargetScene()
+    {
+        if (sceneToLoad == null || sceneToLoad.Length == 0) return null;
+
+        if (EconomyManager.Instance != null && EconomyManager.Instance.currentGold >= 10 && sceneToLoad.Length > 1)
+        {
+            if (!string.IsNullOrEmpty(sceneToLoad[1]))
+                return sceneToLoad[1];
+        }
+
+        return sceneToLoad[0];
     }
 
     private bool CanLeaveCurrentArea()
@@ -71,43 +126,23 @@ public class AreaExit : MonoBehaviour
         return true;
     }
 
-    private IEnumerator LoadSceneRoutine()
+    private IEnumerator LoadSceneRoutine(string targetScene)
     {
-        // [FIX 1] Use Realtime. This timer works even if the game is paused/frozen.
-        // It replaces the 'while' loop which was getting stuck.
-        yield return new WaitForSecondsRealtime(waitToLoadTime);
+        yield return new WaitForSecondsRealtime(Mathf.Max(0.15f, waitToLoadTime));
 
-        // 4. Safety Checks (Prevents the Black Screen freeze)
-        if (EconomyManager.Instance == null)
+        AsyncOperation op = SceneManager.LoadSceneAsync(targetScene, LoadSceneMode.Single);
+        if (op == null)
         {
-            Debug.LogError("CRITICAL ERROR: EconomyManager is missing! Cannot check gold.");
-            yield break; // Stop here to prevent crash
-        }
-
-        if (sceneToLoad == null || sceneToLoad.Length == 0)
-        {
-            Debug.LogError("CRITICAL ERROR: You forgot to add scenes to the 'Scene To Load' array in the Inspector!");
+            Debug.LogError($"[AreaExit] Failed to start loading scene '{targetScene}'. Restoring screen.");
+            isTransitioning = false;
+            if (UIFade.Instance != null) UIFade.Instance.FadeToClear();
+            if (PlayerController.Instance != null) PlayerController.Instance.EnableMovement();
             yield break;
         }
 
-        // [FIX 2] Check Array bounds before loading
-        if (EconomyManager.Instance.currentGold >= 10)
+        while (!op.isDone)
         {
-            // Check if we actually HAVE a second scene (Element 1)
-            if (sceneToLoad.Length > 1)
-            {
-                SceneManager.LoadScene(sceneToLoad[1]);
-            }
-            else
-            {
-                Debug.LogError("Error: Player has 10+ Gold, but you didn't add a 2nd Scene (Element 1) in the Inspector!");
-                // Fallback to loading the first scene so the game doesn't get stuck
-                SceneManager.LoadScene(sceneToLoad[0]);
-            }
-        }
-        else
-        {
-            SceneManager.LoadScene(sceneToLoad[0]);
+            yield return null;
         }
     }
 }

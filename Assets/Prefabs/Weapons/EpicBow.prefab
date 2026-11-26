@@ -1,0 +1,253 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &976896064533714353
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2890832298924198455}
+  - component: {fileID: 2477587098289458806}
+  - component: {fileID: 1658204710793911107}
+  - component: {fileID: 3194072987042945655}
+  m_Layer: 0
+  m_Name: EpicBow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2890832298924198455
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 976896064533714353}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5996479921573486724}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2477587098289458806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 976896064533714353}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ad48369cd73fb947a546c92f8716013, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  weaponInfo: {fileID: 11400000, guid: f52e9e18845124146a4dc49ad2291be5, type: 2}
+  arrowPrefab: {fileID: 8302316160616194241, guid: 18d8206eeeb739f4bb3d7c55f96867b8, type: 3}
+  arrowSpawnPoint: {fileID: 5996479921573486724}
+  playerAnimatorOverride: {fileID: 22100000, guid: d7b0fd2a0d31ca04cb5c09516c189dd3, type: 2}
+  enableSkills: 1
+  skillTheme: 1
+  normalAttackEnergyGain: 28
+  skillQIcon: {fileID: 21300000, guid: 3c4cba929bcd5034694173152e4ac978, type: 3}
+  skillEIcon: {fileID: 21300000, guid: b103976f990c9ce4cb85cb31fceb0a92, type: 3}
+  rollCooldown: 15
+  rollEnergyGain: 85
+  rollLungeSpeed: 9.2
+  rollDuration: 0.28
+  rollWakeSprite: {fileID: 0}
+  burningFanCooldown: 30
+  burningFanEnergyCost: 500
+  burnDuration: 3
+  burnTickDamageMult: 0.35
+  burningArrowDamageMult: 1.4
+  fireArrowSprite: {fileID: 0}
+  fireFanArcSprite: {fileID: 0}
+  demonHourAnimatorOverride: {fileID: 22100000, guid: ac2670502c4cfdf45b3e69db52aa7a55, type: 2}
+  attackSpeedBoostDuration: 7
+  attackSpeedCooldownScale: 0.56
+  demonHourDuration: 10
+  silverBoltTrueDamageMult: 1.65
+  silverBoltMaxHpPercent: 0.12
+  demonHourHeavyDamageMult: 1.45
+  silverBoltSprite: {fileID: 21300000, guid: 1a6bf9af32a6c3041ab250c1e6a3fd63, type: 3}
+  giantBoltSprite: {fileID: 21300000, guid: db71f7fb5d374aa4c8eaef5214fdbc3f, type: 3}
+  exorciseCrossSprite: {fileID: 21300000, guid: 706b1c2a682866b44955e23008da4971, type: 3}
+  heavyShotBlastSprite: {fileID: 21300000, guid: 9d236ff7b1ea87042af4c0629c41d316, type: 3}
+  comboResetWindow: 1.35
+  comboDamageMultipliers:
+  - 1
+  - 1.2
+  - 1.45
+  - 1.85
+  - 2.85
+  comboCooldowns:
+  - 0.3
+  - 0.34
+  - 0.4
+  - 0.48
+  - 0.68
+  comboReleaseDelays:
+  - 0.06
+  - 0.05
+  - 0.07
+  - 0.1
+  - 0.13
+  comboArrowSpeeds:
+  - 28
+  - 30
+  - 32
+  - 36
+  - 42
+  comboArrowScales:
+  - 0.9
+  - 0.92
+  - 1
+  - 1.3
+  - 1.65
+  comboShakeForces:
+  - 0.08
+  - 0.18
+  - 0.32
+  - 0.6
+  - 1.5
+  autoAimEnabled: 1
+  autoAimRadius: 14
+  targetRefreshRate: 0.05
+  showTargetIndicator: 1
+  pierceFromStepIndex: 3
+  sequentialBurstHit2: 1
+  sequentialBurstDelay: 0.08
+  hit3CustomAngles: []
+  hit4CustomAngles: []
+  hit5CustomAngles:
+  - -8
+  - 0
+  - 8
+  boltTint: {r: 1, g: 0.62, b: 0.78, a: 1}
+  finisherBoltTint: {r: 1, g: 0.88, b: 0.38, a: 1}
+  projectileTrailColor: {r: 0, g: 0, b: 0, a: 0}
+  reticleEnemyColor: {r: 1, g: 0.86, b: 0.32, a: 0.92}
+  burstParticles: {fileID: 0}
+  comboParticleBurstCounts: 0000000000000000000000000000000000000000i
+  burstPrimaryColor: {r: 0.55, g: 1, b: 0.45, a: 1}
+  burstSecondaryColor: {r: 0.18, g: 0.86, b: 0.48, a: 0.95}
+  burstAccentColor: {r: 1, g: 0.92, b: 0.48, a: 0.95}
+--- !u!212 &1658204710793911107
+SpriteRenderer:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 976896064533714353}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: 6448178de9cb4234eafe05eb71326fef, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
+--- !u!95 &3194072987042945655
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 976896064533714353}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 4fe2e077aa84b384db8bfdba8fc8e3d2, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!1 &9030707270259217024
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5996479921573486724}
+  m_Layer: 0
+  m_Name: Arrow Spawn Point
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5996479921573486724
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9030707270259217024}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.38, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2890832298924198455}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

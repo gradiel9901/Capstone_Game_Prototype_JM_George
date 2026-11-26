@@ -1,0 +1,514 @@
+fileFormatVersion: 2
+guid: 398fc882ffd9b0641ac9405668f6fde9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3718704765476288923
+    second: Fox-Eared Rogue Running Sprite Sheet_0
+  - first:
+      213: -301583975516189594
+    second: Fox-Eared Rogue Running Sprite Sheet_1
+  - first:
+      213: -1208897927502804856
+    second: Fox-Eared Rogue Running Sprite Sheet_2
+  - first:
+      213: 2954570030188091075
+    second: Fox-Eared Rogue Running Sprite Sheet_3
+  - first:
+      213: -3325035555673072725
+    second: Fox-Eared Rogue Running Sprite Sheet_4
+  - first:
+      213: 2043116023386182962
+    second: Fox-Eared Rogue Running Sprite Sheet_5
+  - first:
+      213: 21294822883482798
+    second: Fox-Eared Rogue Running Sprite Sheet_6
+  - first:
+      213: 6436105401200072359
+    second: Fox-Eared Rogue Running Sprite Sheet_7
+  - first:
+      213: -6615927040999215113
+    second: Fox-Eared Rogue Running Sprite Sheet_8
+  - first:
+      213: -5986966263323992442
+    second: Fox-Eared Rogue Running Sprite Sheet_9
+  - first:
+      213: -7461717365941016451
+    second: Fox-Eared Rogue Running Sprite Sheet_10
+  - first:
+      213: 2093641673108364006
+    second: Fox-Eared Rogue Running Sprite Sheet_11
+  - first:
+      213: -582394224471001642
+    second: Fox-Eared Rogue Running Sprite Sheet_12
+  - first:
+      213: 8496276577904645347
+    second: Fox-Eared Rogue Running Sprite Sheet_13
+  - first:
+      213: -8144218496662823241
+    second: Fox-Eared Rogue Running Sprite Sheet_14
+  - first:
+      213: -4489565528280302838
+    second: Fox-Eared Rogue Running Sprite Sheet_15
+  - first:
+      213: 8277381831944368002
+    second: Fox-Eared Rogue Running Sprite Sheet_16
+  - first:
+      213: 9017985669456995085
+    second: Fox-Eared Rogue Running Sprite Sheet_17
+  - first:
+      213: 7121902107033308896
+    second: Fox-Eared Rogue Running Sprite Sheet_18
+  - first:
+      213: -8951159731447429527
+    second: Fox-Eared Rogue Running Sprite Sheet_19
+  - first:
+      213: 2148737068935983783
+    second: Fox-Eared Rogue Running Sprite Sheet_20
+  - first:
+      213: -6453578430936133106
+    second: Fox-Eared Rogue Running Sprite Sheet_21
+  - first:
+      213: -6208692555180968213
+    second: Fox-Eared Rogue Running Sprite Sheet_22
+  - first:
+      213: -3549146249153453573
+    second: Fox-Eared Rogue Running Sprite Sheet_23
+  - first:
+      213: -1467458058951533578
+    second: Fox-Eared Rogue Running Sprite Sheet_24
+  - first:
+      213: -2759385072430365210
+    second: Fox-Eared Rogue Running Sprite Sheet_25
+  - first:
+      213: -3449324952540385534
+    second: Fox-Eared Rogue Running Sprite Sheet_26
+  - first:
+      213: 829204937598944768
+    second: Fox-Eared Rogue Running Sprite Sheet_27
+  - first:
+      213: -1161736079697269403
+    second: Fox-Eared Rogue Running Sprite Sheet_28
+  - first:
+      213: 2553202686693411013
+    second: Fox-Eared Rogue Running Sprite Sheet_29
+  - first:
+      213: 4870226714076865311
+    second: Fox-Eared Rogue Running Sprite Sheet_30
+  - first:
+      213: -4920679795129320438
+    second: Fox-Eared Rogue Running Sprite Sheet_31
+  - first:
+      213: -4910426039255335742
+    second: Fox-Eared Rogue Running Sprite Sheet_32
+  - first:
+      213: 1391797682968917376
+    second: Fox-Eared Rogue Running Sprite Sheet_33
+  - first:
+      213: -2308462103822179744
+    second: Fox-Eared Rogue Running Sprite Sheet_34
+  - first:
+      213: -9143389935969522095
+    second: Fox-Eared Rogue Running Sprite Sheet_35
+  - first:
+      213: -1283577082833564371
+    second: Fox-Eared Rogue Running Sprite Sheet_36
+  - first:
+      213: -3313995317917024002
+    second: Fox-Eared Rogue Running Sprite Sheet_37
+  - first:
+      213: 3759840426817733071
+    second: Fox-Eared Rogue Running Sprite Sheet_38
+  - first:
+      213: 5092407500071125233
+    second: Fox-Eared Rogue Running Sprite Sheet_39
+  - first:
+      213: -3873942981005299713
+    second: Fox-Eared Rogue Running Sprite Sheet_40
+  - first:
+      213: 1391381764761093347
+    second: Fox-Eared Rogue Running Sprite Sheet_41
+  - first:
+      213: 2574607159101103633
+    second: Fox-Eared Rogue Running Sprite Sheet_42
+  - first:
+      213: 3617751528708732468
+    second: Fox-Eared Rogue Running Sprite Sheet_43
+  - first:
+      213: -1073506873910231777
+    second: Fox-Eared Rogue Running Sprite Sheet_44
+  - first:
+      213: 1223242153337464427
+    second: Fox-Eared Rogue Running Sprite Sheet_45
+  - first:
+      213: -560906065536906899
+    second: Fox-Eared Rogue Running Sprite Sheet_46
+  - first:
+      213: 92011285871646579
+    second: Fox-Eared Rogue Running Sprite Sheet_47
+  - first:
+      213: 2152274418269107615
+    second: Fox-Eared Rogue Running Sprite Sheet_48
+  - first:
+      213: 2687674927481912059
+    second: Fox-Eared Rogue Running Sprite Sheet_49
+  - first:
+      213: 5387788574182599609
+    second: Fox-Eared Rogue Running Sprite Sheet_50
+  - first:
+      213: -5166581476703642664
+    second: Fox-Eared Rogue Running Sprite Sheet_51
+  - first:
+      213: -8751840425607620172
+    second: Fox-Eared Rogue Running Sprite Sheet_52
+  - first:
+      213: -8499512342385085447
+    second: Fox-Eared Rogue Running Sprite Sheet_53
+  - first:
+      213: -1641631130071839751
+    second: Fox-Eared Rogue Running Sprite Sheet_54
+  - first:
+      213: -2559252336862836694
+    second: Fox-Eared Rogue Running Sprite Sheet_55
+  - first:
+      213: -2836025279632381082
+    second: Fox-Eared Rogue Running Sprite Sheet_56
+  - first:
+      213: -1677445430348672711
+    second: Fox-Eared Rogue Running Sprite Sheet_57
+  - first:
+      213: 3059913975466291479
+    second: Fox-Eared Rogue Running Sprite Sheet_58
+  - first:
+      213: 6639425819967681019
+    second: Fox-Eared Rogue Running Sprite Sheet_59
+  - first:
+      213: 4186640762812361387
+    second: Fox-Eared Rogue Running Sprite Sheet_60
+  - first:
+      213: -3244759050479192902
+    second: Fox-Eared Rogue Running Sprite Sheet_61
+  - first:
+      213: 1758310170855376427
+    second: Fox-Eared Rogue Running Sprite Sheet_62
+  - first:
+      213: 665592904268029093
+    second: Fox-Eared Rogue Running Sprite Sheet_63
+  - first:
+      213: 1191752741890233009
+    second: Fox-Eared Rogue Running Sprite Sheet_64
+  - first:
+      213: -6806085205122571359
+    second: Fox-Eared Rogue Running Sprite Sheet_65
+  - first:
+      213: -1379581011891419174
+    second: Fox-Eared Rogue Running Sprite Sheet_66
+  - first:
+      213: 2320745623294081559
+    second: Fox-Eared Rogue Running Sprite Sheet_67
+  - first:
+      213: -6444451002805850241
+    second: Fox-Eared Rogue Running Sprite Sheet_68
+  - first:
+      213: -1307929236499246181
+    second: Fox-Eared Rogue Running Sprite Sheet_69
+  - first:
+      213: 3758177054076365062
+    second: Fox-Eared Rogue Running Sprite Sheet_70
+  - first:
+      213: 6894548924509233993
+    second: Fox-Eared Rogue Running Sprite Sheet_71
+  - first:
+      213: 5964850284691889398
+    second: Fox-Eared Rogue Running Sprite Sheet_72
+  - first:
+      213: 2539613074341123412
+    second: Fox-Eared Rogue Running Sprite Sheet_73
+  - first:
+      213: 2386414731413104064
+    second: Fox-Eared Rogue Running Sprite Sheet_74
+  - first:
+      213: 7947885499372868764
+    second: Fox-Eared Rogue Running Sprite Sheet_75
+  - first:
+      213: 9036988236950124369
+    second: Fox-Eared Rogue Running Sprite Sheet_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player 12 fram_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 400
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9934ca184e7b9330800000000000000
+      internalID: 3718704765476288923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player 12 fram_1
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 400
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c486dd8fe80dbf0800000000000000
+      internalID: -301583975516189594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player 12 fram_2
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 400
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8884d7d6db1293fe0800000000000000
+      internalID: -1208897927502804856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player 12 fram_3
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 400
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c65069d9cdb00920800000000000000
+      internalID: 2954570030188091075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player 12 fram_4
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 400
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab109667c91bd1d0800000000000000
+      internalID: -3325035555673072725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player 12 fram_5
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 0
+        width: 400
+        height: 724
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23597d8c23b9a5c10800000000000000
+      internalID: 2043116023386182962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 83b7e6710f323d14086d82ba636e173e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player 12 fram_0: 3718704765476288923
+      Player 12 fram_1: -301583975516189594
+      Player 12 fram_2: -1208897927502804856
+      Player 12 fram_3: 2954570030188091075
+      Player 12 fram_4: -3325035555673072725
+      Player 12 fram_5: 2043116023386182962
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

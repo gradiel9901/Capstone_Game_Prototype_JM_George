@@ -14,6 +14,7 @@ public class DummyTarget : MonoBehaviour
     [SerializeField] private Transform floatingTextSpawnPoint;
 
     private int currentHealth;
+    public int MaxHealth => Mathf.Max(1, maxHealth);
     private SpriteRenderer spriteRenderer;
     private float flashTimer;
 
@@ -40,28 +41,45 @@ public class DummyTarget : MonoBehaviour
 
     public void TakeDamage(int damage)
     {
-        currentHealth -= damage;
+        var status = GetComponent<StatusEffectReceiver>();
+        int finalDamage = status != null ? status.ModifyIncomingDamage(damage) : damage;
+        ApplyDummyDamage(finalDamage, Color.white);
+    }
+
+    public void TakeStatusTickDamage(int damage, Color textColor)
+    {
+        ApplyDummyDamage(Mathf.Max(1, damage), textColor);
+    }
+
+    public void TakeTrueDamage(int trueDamage, Color textColor)
+    {
+        ApplyDummyDamage(Mathf.Max(1, trueDamage), textColor);
+    }
+
+    private void ApplyDummyDamage(int finalDamage, Color textColor)
+    {
+        currentHealth -= finalDamage;
         if (spriteRenderer != null && hitMaterial != null)
         {
             spriteRenderer.material = hitMaterial;
             flashTimer = hitFlashTime;
         }
 
-        ShowFloatingText(damage);
+        ShowFloatingText(finalDamage, textColor);
 
         // Report to Warrior Quest
         if (QuestManager.Instance != null)
         {
-            QuestManager.Instance.AdvanceObjective(QuestType.RequirementQuest, "Dummy", damage);
+            QuestManager.Instance.AdvanceObjective(QuestType.RequirementQuest, "Dummy", finalDamage);
         }
 
         if (warriorNPC != null)
         {
-            warriorNPC.RegisterDamage(damage);
+            warriorNPC.RegisterDamage(finalDamage);
         }
         else if (GameManager.Instance != null)
         {
-            GameManager.Instance.RegisterDummyDamage(damage);
+            GameManager.Instance.RegisterDummyDamage(finalDamage);
         }
 
         if (currentHealth <= 0)
@@ -70,12 +88,13 @@ public class DummyTarget : MonoBehaviour
         }
     }
 
-    private void ShowFloatingText(int damage)
+    private void ShowFloatingText(int damage, Color color)
     {
         if (floatingTextPrefab != null)
         {
             TMP_Text floatText = Instantiate(floatingTextPrefab, floatingTextSpawnPoint.position, Quaternion.identity, transform);
             floatText.text = damage.ToString();
+            floatText.color = color;
             Destroy(floatText.gameObject, 1f);
         }
     }

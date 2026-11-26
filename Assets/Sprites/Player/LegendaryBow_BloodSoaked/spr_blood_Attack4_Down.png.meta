@@ -1,0 +1,417 @@
+fileFormatVersion: 2
+guid: d2d3c336fe629fe4bbeb4a0e8188bd2a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7897694618094309834
+    second: spr_blood_Attack4_Down_0
+  - first:
+      213: -4801714360664697094
+    second: spr_blood_Attack4_Down_1
+  - first:
+      213: -2954254869112787952
+    second: spr_blood_Attack4_Down_2
+  - first:
+      213: 2098413899693896036
+    second: spr_blood_Attack4_Down_3
+  - first:
+      213: 3327161442693451324
+    second: spr_blood_Attack4_Down_4
+  - first:
+      213: -2580402403984533725
+    second: spr_blood_Attack4_Down_5
+  - first:
+      213: -7665719632260630295
+    second: spr_blood_Attack4_Down_6
+  - first:
+      213: 6528925804507064709
+    second: spr_blood_Attack4_Down_7
+  - first:
+      213: -4724871815535117929
+    second: spr_blood_Attack4_Down_8
+  - first:
+      213: -5918777499755438885
+    second: spr_blood_Attack4_Down_9
+  - first:
+      213: 5764466084872629895
+    second: spr_blood_Attack4_Down_10
+  - first:
+      213: 3415721987283021708
+    second: spr_blood_Attack4_Down_11
+  - first:
+      213: 8547501374782474806
+    second: spr_blood_Attack4_Down_12
+  - first:
+      213: -3451802370188674302
+    second: spr_blood_Attack4_Down_13
+  - first:
+      213: 5176709908055399012
+    second: spr_blood_Attack4_Down_14
+  - first:
+      213: 1952966959652089493
+    second: spr_blood_Attack4_Down_15
+  - first:
+      213: 614557005478922976
+    second: spr_blood_Attack4_Down_16
+  - first:
+      213: 9103143952754487478
+    second: spr_blood_Attack4_Down_17
+  - first:
+      213: -3548904037488061332
+    second: spr_blood_Attack4_Down_18
+  - first:
+      213: -1133606644204515723
+    second: spr_blood_Attack4_Down_19
+  - first:
+      213: -8812935804024909952
+    second: spr_blood_Attack4_Down_20
+  - first:
+      213: 6161531342338761733
+    second: spr_blood_Attack4_Down_21
+  - first:
+      213: 4574311299172369604
+    second: spr_blood_Attack4_Down_22
+  - first:
+      213: -6401085254301437440
+    second: spr_blood_Attack4_Down_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 64
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spr_blood_Attack4_Down_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac19600596f3a9d60800000000000000
+      internalID: 7897694618094309834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_blood_Attack4_Down_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af650b3ca32ec5db0800000000000000
+      internalID: -4801714360664697094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_blood_Attack4_Down_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c609e49d06007d0800000000000000
+      internalID: -2954254869112787952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_blood_Attack4_Down_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4613ffae2501f1d10800000000000000
+      internalID: 2098413899693896036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_blood_Attack4_Down_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e8e1e34b37c2e20800000000000000
+      internalID: 3327161442693451324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_blood_Attack4_Down_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32710f46fa1903cd0800000000000000
+      internalID: -2580402403984533725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_blood_Attack4_Down_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8fd53fb94ed9590800000000000000
+      internalID: -7665719632260630295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_blood_Attack4_Down_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.37}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589668e6d676b9a50800000000000000
+      internalID: 6528925804507064709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spr_blood_Attack4_Down_0: 7897694618094309834
+      spr_blood_Attack4_Down_1: -4801714360664697094
+      spr_blood_Attack4_Down_10: 5764466084872629895
+      spr_blood_Attack4_Down_11: 3415721987283021708
+      spr_blood_Attack4_Down_12: 8547501374782474806
+      spr_blood_Attack4_Down_13: -3451802370188674302
+      spr_blood_Attack4_Down_14: 5176709908055399012
+      spr_blood_Attack4_Down_15: 1952966959652089493
+      spr_blood_Attack4_Down_16: 614557005478922976
+      spr_blood_Attack4_Down_17: 9103143952754487478
+      spr_blood_Attack4_Down_18: -3548904037488061332
+      spr_blood_Attack4_Down_19: -1133606644204515723
+      spr_blood_Attack4_Down_2: -2954254869112787952
+      spr_blood_Attack4_Down_20: -8812935804024909952
+      spr_blood_Attack4_Down_21: 6161531342338761733
+      spr_blood_Attack4_Down_22: 4574311299172369604
+      spr_blood_Attack4_Down_23: -6401085254301437440
+      spr_blood_Attack4_Down_3: 2098413899693896036
+      spr_blood_Attack4_Down_4: 3327161442693451324
+      spr_blood_Attack4_Down_5: -2580402403984533725
+      spr_blood_Attack4_Down_6: -7665719632260630295
+      spr_blood_Attack4_Down_7: 6528925804507064709
+      spr_blood_Attack4_Down_8: -4724871815535117929
+      spr_blood_Attack4_Down_9: -5918777499755438885
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

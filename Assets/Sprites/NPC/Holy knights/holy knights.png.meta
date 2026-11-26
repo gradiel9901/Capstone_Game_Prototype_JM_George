@@ -1,0 +1,2813 @@
+fileFormatVersion: 2
+guid: e50990f8634dfa647b82844d630bac64
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6535458606472915878
+    second: Fantasy RPG Character Sprite Sheet_0
+  - first:
+      213: -4812046511082961719
+    second: Fantasy RPG Character Sprite Sheet_1
+  - first:
+      213: 3270744703846693154
+    second: Fantasy RPG Character Sprite Sheet_2
+  - first:
+      213: -3269328692024015330
+    second: Fantasy RPG Character Sprite Sheet_3
+  - first:
+      213: 5865433344964234250
+    second: Fantasy RPG Character Sprite Sheet_4
+  - first:
+      213: -7212624857168587521
+    second: Fantasy RPG Character Sprite Sheet_5
+  - first:
+      213: -1207072393116465707
+    second: Fantasy RPG Character Sprite Sheet_6
+  - first:
+      213: -1688053739829289222
+    second: Fantasy RPG Character Sprite Sheet_7
+  - first:
+      213: 4852922240390277423
+    second: Fantasy RPG Character Sprite Sheet_8
+  - first:
+      213: 6311928926226078952
+    second: Fantasy RPG Character Sprite Sheet_9
+  - first:
+      213: 6238996282235592101
+    second: Fantasy RPG Character Sprite Sheet_10
+  - first:
+      213: 111516476876629793
+    second: Fantasy RPG Character Sprite Sheet_11
+  - first:
+      213: 6704710962570923841
+    second: Fantasy RPG Character Sprite Sheet_12
+  - first:
+      213: -5588907703208545926
+    second: Fantasy RPG Character Sprite Sheet_13
+  - first:
+      213: -613514508207358168
+    second: Fantasy RPG Character Sprite Sheet_14
+  - first:
+      213: 3441710979586847670
+    second: Fantasy RPG Character Sprite Sheet_15
+  - first:
+      213: -3764870921767102925
+    second: Fantasy RPG Character Sprite Sheet_16
+  - first:
+      213: 4325033215005617015
+    second: Fantasy RPG Character Sprite Sheet_17
+  - first:
+      213: 6019547861825452358
+    second: Fantasy RPG Character Sprite Sheet_18
+  - first:
+      213: 2650799409427045187
+    second: Fantasy RPG Character Sprite Sheet_19
+  - first:
+      213: -6327372101835030210
+    second: Fantasy RPG Character Sprite Sheet_20
+  - first:
+      213: -765203864185560787
+    second: Fantasy RPG Character Sprite Sheet_21
+  - first:
+      213: -6446459777298444365
+    second: Fantasy RPG Character Sprite Sheet_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 96
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Templar_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 882
+        width: 79
+        height: 114
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 439b58688b7592c47a8a7f6f7455be02
+      internalID: 1378268808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 883
+        width: 72
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d20be7b9939ec147a84b82a6db024e4
+      internalID: 1794538913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 885
+        width: 66
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9adfe2de2fbbdea4e9761537ef18e34a
+      internalID: -936117985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 884
+        width: 67
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e9f6f82c764321498299380ee788f40
+      internalID: -1876366475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 881
+        width: 68
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d2074210caa39e4eb5c0d56c43249b3
+      internalID: 1485053311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 881
+        width: 71
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1bb9ecd8a22e484a9435ce008a02da2
+      internalID: 1930355848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 880
+        width: 76
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab04d334d6b7f844db90d6075ae0f9fd
+      internalID: -1982835341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 685
+        y: 884
+        width: 74
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdb3c1d19e815804e8b3dfc11dfcf3c0
+      internalID: -151734883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 882
+        width: 95
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41f6c4bf70153ef4b80a167eea308f61
+      internalID: -878387054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 881
+        width: 68
+        height: 109
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e40053d3aac1a31449397de85b114329
+      internalID: -921615763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 881
+        width: 89
+        height: 109
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bd8824b2a7500648a8d7de054646008
+      internalID: -12119579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 882
+        width: 62
+        height: 109
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b20200d5449956e4ea15ababb9c6f60f
+      internalID: -1156894250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 885
+        width: 77
+        height: 110
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84422aede30a40c4493007f9a6c7c120
+      internalID: -1395099672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 886
+        width: 70
+        height: 107
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e961659ffd902b7478b34f2430c575ae
+      internalID: 4592665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 885
+        width: 68
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efe08e9b2d24b6047bd57148150fdc54
+      internalID: -2067992282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 885
+        width: 67
+        height: 109
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87ea0184ffaa0e94ab26a39b214a5fad
+      internalID: 95165983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 749
+        width: 75
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a792c765927000244ae0154a02f7b8fe
+      internalID: -2105909857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 749
+        width: 72
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20fc274c9d43bd54fb2e7677e5bd1d0f
+      internalID: -1247790170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 755
+        width: 71
+        height: 106
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99519e6c56e8a0c48aa4e6fc446b21f0
+      internalID: -569766612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 755
+        width: 71
+        height: 106
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17cc320872e47934d9f947a2942a1b83
+      internalID: 537451850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 749
+        width: 77
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a281608acb0092a4f91a7eefb232fcb0
+      internalID: 1555976046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 749
+        width: 71
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8653c0ccdf7fa84b95f653e8536f31a
+      internalID: -1817178960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 749
+        width: 69
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eb6d7abfcb4cf5478c20998b4c1ae59
+      internalID: -945061812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 751
+        width: 76
+        height: 109
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3352b67697296a142aecaae929b14f32
+      internalID: -2053052106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 749
+        width: 80
+        height: 106
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d86681dddd4be0147aba48273ef9ed8a
+      internalID: 1282438148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 749
+        width: 71
+        height: 106
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aadd24313ad3eb49b0a7e8746903ff3
+      internalID: 2093607664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 750
+        width: 85
+        height: 105
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 947b9a10d48eef941acbb0d28f66599e
+      internalID: -1528979939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 750
+        width: 59
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95262420edaf10c4fa09576c2eb83021
+      internalID: -95005550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 750
+        width: 77
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6247c65d008132742a4051eff952e6b1
+      internalID: 1690907579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 750
+        width: 82
+        height: 114
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6780245a75bbb5438c74111467d0641
+      internalID: 219455758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 751
+        width: 84
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43b664a03a1690d469356b41923e7a07
+      internalID: -351240896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 750
+        width: 67
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb8d0f0f89e79ce4daf3dbb35717d36b
+      internalID: -30078880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 615
+        width: 83
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5018ddc1670aef24cbdc11f2782205ac
+      internalID: 1067065356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Walk_5
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 621
+        width: 78
+        height: 107
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b631894f6763d91448e01d35426eff94
+      internalID: 1102929513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Walk_6
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 620
+        width: 66
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a91ed2f4ca45004e8328e5275cd0a62
+      internalID: -1313179899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Walk_7
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 618
+        width: 74
+        height: 109
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc3ec0952e05e6a4fbc14f09fdb6e7b0
+      internalID: 1630943009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 615
+        width: 90
+        height: 114
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0867449a031c0044fb00871b0d8327be
+      internalID: 422948691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Walk_5
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 615
+        width: 74
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe22ca82e9828fa418d5235aba8f9fd8
+      internalID: 1447743635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Walk_6
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 617
+        width: 77
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 218b83337831d884ba0b8e0c671ae235
+      internalID: -529219252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Walk_7
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 621
+        width: 74
+        height: 110
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1193d8517dbf0f74e938a96cf3d6f796
+      internalID: 1990298579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 620
+        width: 87
+        height: 102
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b313d7feab3a84eaa774f12c364102
+      internalID: -1117200873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Walk_5
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 623
+        width: 61
+        height: 105
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dbf57f9075d6c847b1c5489d3ee7aa2
+      internalID: 54947969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Walk_6
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 622
+        width: 87
+        height: 102
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bcf64f956d5d0e43a63c6338f1ba5b0
+      internalID: 697618243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Walk_7
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 622
+        width: 59
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efc6021b87def6244a87b52a3457458f
+      internalID: 672074105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 616
+        width: 83
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2ce4e051ab69cd4789847624b29dea3
+      internalID: -492495448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Walk_5
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 617
+        width: 72
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 729be7d3ee2464844bb1171830bf5acb
+      internalID: -943485982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Walk_6
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 617
+        width: 78
+        height: 107
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04b709769430ff54eac8756e466a1873
+      internalID: -901812869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Walk_7
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 617
+        width: 69
+        height: 110
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80b58ec3829441d4193a66cc022474d4
+      internalID: 427124797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Run_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 482
+        width: 81
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f631d9f9e8287f4478cb6ee29bb1bf25
+      internalID: 2028870607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Run_1
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 479
+        width: 85
+        height: 114
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b43daf3fb2d26a74995dcc891f212369
+      internalID: -1107987368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Run_2
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 480
+        width: 76
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2213e0dc6ff49f42b9d2fa29181e4c0
+      internalID: -1091266215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Run_3
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 483
+        width: 77
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1544f1c6c801cc847850316b1af6aaa1
+      internalID: 2069889971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Run_0
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 479
+        width: 86
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b61dadc0528208c4f845247cb936120e
+      internalID: -1547525262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Run_1
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 479
+        width: 78
+        height: 114
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 879b417e2fe7f854f8bc9541c7cb653e
+      internalID: -712038027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Run_2
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 479
+        width: 79
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3335193eba2cabe4ab0d4d7a9af3fe6a
+      internalID: 8311063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Run_3
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 479
+        width: 83
+        height: 115
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55fa2332e8e31224abc58e7b21f2b32c
+      internalID: 1676344135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Run_0
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 483
+        width: 79
+        height: 109
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ed74143abf981f45a59b9f74b5a35e1
+      internalID: 1194734658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Run_1
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 483
+        width: 78
+        height: 108
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e936f6c342d1e645800fb5960a37345
+      internalID: -2411504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Run_2
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 482
+        width: 89
+        height: 110
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d53409d3731fd14498ae9787cffb46e6
+      internalID: 1973938511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Run_3
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 483
+        width: 64
+        height: 109
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92fa4b562f4d5eb44873f1ec8547e8ae
+      internalID: -1518045205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Run_0
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 480
+        width: 86
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51a4c9eb1fed4c4baad371f1777fb49
+      internalID: 1917983702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Run_1
+      rect:
+        serializedVersion: 2
+        x: 1261
+        y: 482
+        width: 83
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 568bd24db08b103479494c9db6949f6a
+      internalID: -1227844518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Run_2
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 479
+        width: 80
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9976eec1ba4f97d4bb88c0e6265ce7b0
+      internalID: 1627772971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Run_3
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 479
+        width: 73
+        height: 107
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd16d94d415c1474284c128a88a39921
+      internalID: 1372455757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 333
+        width: 89
+        height: 118
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eece54a20d6ba34dae67c7ea5513170
+      internalID: -641023765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 335
+        width: 71
+        height: 115
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e35ed49bbcd9e849bfcb776f3389815
+      internalID: 1114102364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 339
+        width: 79
+        height: 110
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e764cfc0ee5242847b69eebcb1f18058
+      internalID: 1443966024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 340
+        width: 74
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a790ead59d5a7f3499b5aa352dc46b95
+      internalID: -1534913108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 332
+        width: 95
+        height: 114
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 002d8857aef38894b9f9289f0c2f5d56
+      internalID: 1935981925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 332
+        width: 81
+        height: 114
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00a2f0b9570ed564085f42f9ff068358
+      internalID: 711247682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 329
+        width: 86
+        height: 116
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa51ddac81fff9c45b4bf3cfece850e5
+      internalID: 1638170188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 332
+        width: 87
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16554a9fcd5264e468bb487727b16373
+      internalID: -392828083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 332
+        width: 92
+        height: 117
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5eb54388c4511c4598a4b5453358475
+      internalID: 1198894136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 330
+        width: 70
+        height: 123
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 303d788f15f31a2428d0431430356c26
+      internalID: 976306639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 335
+        width: 69
+        height: 116
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f046687f38d98794284b6b14b2ba684b
+      internalID: -2143603087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 339
+        width: 75
+        height: 110
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bce1e4790d9ab1a4b8cb4191c55472df
+      internalID: -2013293084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 330
+        width: 85
+        height: 121
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52f3c93fd6ec79a41959589f36fac585
+      internalID: -156387766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 1265
+        y: 338
+        width: 85
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1247b0d3b4648814a9e140e4479b87bc
+      internalID: 1268236624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 334
+        width: 77
+        height: 115
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aca77671203395846bb0837acbaf98c6
+      internalID: -325191742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 338
+        width: 77
+        height: 111
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36097faafa0601443a74eb16419f636a
+      internalID: 1785041979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 183
+        width: 92
+        height: 124
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbf578d08a1d9bd41a44fc08403ac200
+      internalID: 609141986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 183
+        width: 72
+        height: 125
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 702d06fb530b7a043aaf60bc0c70cc92
+      internalID: -582783887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 183
+        width: 89
+        height: 138
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f6d57dafb9a50f4facd5f00077d2c3a
+      internalID: -2045202420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 183
+        width: 88
+        height: 119
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 910fd70ae9ca8cf40af857ef0cb35acd
+      internalID: 1604789235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 183
+        width: 94
+        height: 126
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf89161daa480648b6c1a95b037f695
+      internalID: -324869157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 183
+        width: 93
+        height: 125
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03f6ba22069c2cd4582ace999980b717
+      internalID: 1331294536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 183
+        width: 84
+        height: 122
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb00b0f43fd90114dabcf748f807661e
+      internalID: -1940493198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 182
+        width: 92
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77ad524db1b3e4445b134b2f40e74eb4
+      internalID: -14101979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 184
+        width: 76
+        height: 122
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b8fb340d2022643bc8c55047edc8ad
+      internalID: 710665202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 189
+        width: 64
+        height: 116
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d0468440a311084eb9b7fccbc3bba82
+      internalID: 255932613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 183
+        width: 68
+        height: 136
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1195988881333fa4c8a1512de431a122
+      internalID: -183705369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 183
+        width: 77
+        height: 132
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 550e53756db3a4e48af3dad19b07edd5
+      internalID: -1001309202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 183
+        width: 78
+        height: 126
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc8352c4672bbcb4384969739feee0cf
+      internalID: 748394068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 183
+        width: 83
+        height: 130
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b491543cf95e15040bcc3ccca5edc1d9
+      internalID: -1529891334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 183
+        width: 78
+        height: 121
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ac58c2733eee0947a6cdb26e91c51df
+      internalID: -880689678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 183
+        width: 79
+        height: 127
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c557a44024c0b9d4894b088351ef0931
+      internalID: 1200969251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Death_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 44
+        width: 80
+        height: 114
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8c85214744fb734ea035fb147bbbc91
+      internalID: -654340343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Death_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 43
+        width: 87
+        height: 102
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41f365ac8a629bc479b4d7b133a07cb9
+      internalID: 714779036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Death_2
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 47
+        width: 86
+        height: 100
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6abe7dabed6b42f41b2ff9dcbd57eef7
+      internalID: -1175513834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Templar_Death_3
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 57
+        width: 99
+        height: 92
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 938f01ac17ac51549933d4f72f91a984
+      internalID: -305548149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Death_0
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 42
+        width: 90
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 079e3310cf81adc4bbfc4970b3aff22e
+      internalID: -1301545600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Death_1
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 44
+        width: 81
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd512026ca0938b4d98d9b3ecd5185ee
+      internalID: -1557033691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Death_2
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 45
+        width: 79
+        height: 112
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d1a081ebbc4174c8674d04ebd63a8b
+      internalID: -1441306877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Paladin_Death_3
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 47
+        width: 87
+        height: 92
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6e5bba4c8674dd478093dfa66b691b9
+      internalID: -1392577550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Death_0
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 43
+        width: 74
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8cb186714492cc418f5dc231e96f923
+      internalID: -1097569474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Death_1
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 43
+        width: 73
+        height: 119
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f82eee31ed1e0664a9b043af40c26955
+      internalID: 146549379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Death_2
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 44
+        width: 65
+        height: 114
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c4cd0aa576609543b743e1c5a2f1a72
+      internalID: -310427488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Priestess_Death_3
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 44
+        width: 66
+        height: 110
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec66074cfd4aa94428dc1dd74b504db9
+      internalID: -1493439073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Death_0
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 44
+        width: 88
+        height: 118
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15a55e7e5b524434c820482041dbc69b
+      internalID: 99515296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Death_1
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 43
+        width: 79
+        height: 115
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0ec861c020bcce41828b95f8143da4f
+      internalID: -671511247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Death_2
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 57
+        width: 83
+        height: 76
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c30c839130464ac43b684a4ba5d1eb9c
+      internalID: 1136294762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Navigator_Death_3
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 60
+        width: 83
+        height: 73
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a34cb519427be34ab78d8a0e5b69071
+      internalID: -1239727235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ca24f434b737b844cab9f71e448ec7e5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fantasy RPG Character Sprite Sheet_0: 6535458606472915878
+      Fantasy RPG Character Sprite Sheet_1: -4812046511082961719
+      Fantasy RPG Character Sprite Sheet_10: 6238996282235592101
+      Fantasy RPG Character Sprite Sheet_11: 111516476876629793
+      Fantasy RPG Character Sprite Sheet_12: 6704710962570923841
+      Fantasy RPG Character Sprite Sheet_13: -5588907703208545926
+      Fantasy RPG Character Sprite Sheet_14: -613514508207358168
+      Fantasy RPG Character Sprite Sheet_15: 3441710979586847670
+      Fantasy RPG Character Sprite Sheet_16: -3764870921767102925
+      Fantasy RPG Character Sprite Sheet_17: 4325033215005617015
+      Fantasy RPG Character Sprite Sheet_18: 6019547861825452358
+      Fantasy RPG Character Sprite Sheet_19: 2650799409427045187
+      Fantasy RPG Character Sprite Sheet_2: 3270744703846693154
+      Fantasy RPG Character Sprite Sheet_20: -6327372101835030210
+      Fantasy RPG Character Sprite Sheet_21: -765203864185560787
+      Fantasy RPG Character Sprite Sheet_22: -6446459777298444365
+      Fantasy RPG Character Sprite Sheet_3: -3269328692024015330
+      Fantasy RPG Character Sprite Sheet_4: 5865433344964234250
+      Fantasy RPG Character Sprite Sheet_5: -7212624857168587521
+      Fantasy RPG Character Sprite Sheet_6: -1207072393116465707
+      Fantasy RPG Character Sprite Sheet_7: -1688053739829289222
+      Fantasy RPG Character Sprite Sheet_8: 4852922240390277423
+      Fantasy RPG Character Sprite Sheet_9: 6311928926226078952
+      Navigator_Attack_0: -156387766
+      Navigator_Attack_1: 1268236624
+      Navigator_Attack_2: -325191742
+      Navigator_Attack_3: 1785041979
+      Navigator_Attack_4: 748394068
+      Navigator_Attack_5: -1529891334
+      Navigator_Attack_6: -880689678
+      Navigator_Attack_7: 1200969251
+      Navigator_Death_0: 99515296
+      Navigator_Death_1: -671511247
+      Navigator_Death_2: 1136294762
+      Navigator_Death_3: -1239727235
+      Navigator_Idle_0: -1395099672
+      Navigator_Idle_1: 4592665
+      Navigator_Idle_2: -2067992282
+      Navigator_Idle_3: 95165983
+      Navigator_Run_0: 1917983702
+      Navigator_Run_1: -1227844518
+      Navigator_Run_2: 1627772971
+      Navigator_Run_3: 1372455757
+      Navigator_Walk_0: 1690907579
+      Navigator_Walk_1: 219455758
+      Navigator_Walk_2: -351240896
+      Navigator_Walk_3: -30078880
+      Navigator_Walk_4: -492495448
+      Navigator_Walk_5: -943485982
+      Navigator_Walk_6: -901812869
+      Navigator_Walk_7: 427124797
+      Paladin_Attack_0: 1935981925
+      Paladin_Attack_1: 711247682
+      Paladin_Attack_2: 1638170188
+      Paladin_Attack_3: -392828083
+      Paladin_Attack_4: -324869157
+      Paladin_Attack_5: 1331294536
+      Paladin_Attack_6: -1940493198
+      Paladin_Attack_7: -14101979
+      Paladin_Death_0: -1301545600
+      Paladin_Death_1: -1557033691
+      Paladin_Death_2: -1441306877
+      Paladin_Death_3: -1392577550
+      Paladin_Idle_0: 1485053311
+      Paladin_Idle_1: 1930355848
+      Paladin_Idle_2: -1982835341
+      Paladin_Idle_3: -151734883
+      Paladin_Run_0: -1547525262
+      Paladin_Run_1: -712038027
+      Paladin_Run_2: 8311063
+      Paladin_Run_3: 1676344135
+      Paladin_Walk_0: 1555976046
+      Paladin_Walk_1: -1817178960
+      Paladin_Walk_2: -945061812
+      Paladin_Walk_3: -2053052106
+      Paladin_Walk_4: 422948691
+      Paladin_Walk_5: 1447743635
+      Paladin_Walk_6: -529219252
+      Paladin_Walk_7: 1990298579
+      Priestess_Attack_0: 1198894136
+      Priestess_Attack_1: 976306639
+      Priestess_Attack_2: -2143603087
+      Priestess_Attack_3: -2013293084
+      Priestess_Attack_4: 710665202
+      Priestess_Attack_5: 255932613
+      Priestess_Attack_6: -183705369
+      Priestess_Attack_7: -1001309202
+      Priestess_Death_0: -1097569474
+      Priestess_Death_1: 146549379
+      Priestess_Death_2: -310427488
+      Priestess_Death_3: -1493439073
+      Priestess_Idle_0: -878387054
+      Priestess_Idle_1: -921615763
+      Priestess_Idle_2: -12119579
+      Priestess_Idle_3: -1156894250
+      Priestess_Run_0: 1194734658
+      Priestess_Run_1: -2411504
+      Priestess_Run_2: 1973938511
+      Priestess_Run_3: -1518045205
+      Priestess_Walk_0: 1282438148
+      Priestess_Walk_1: 2093607664
+      Priestess_Walk_2: -1528979939
+      Priestess_Walk_3: -95005550
+      Priestess_Walk_4: -1117200873
+      Priestess_Walk_5: 54947969
+      Priestess_Walk_6: 697618243
+      Priestess_Walk_7: 672074105
+      Templar_Attack_0: -641023765
+      Templar_Attack_1: 1114102364
+      Templar_Attack_2: 1443966024
+      Templar_Attack_3: -1534913108
+      Templar_Attack_4: 609141986
+      Templar_Attack_5: -582783887
+      Templar_Attack_6: -2045202420
+      Templar_Attack_7: 1604789235
+      Templar_Death_0: -654340343
+      Templar_Death_1: 714779036
+      Templar_Death_2: -1175513834
+      Templar_Death_3: -305548149
+      Templar_Idle_0: 1378268808
+      Templar_Idle_1: 1794538913
+      Templar_Idle_2: -936117985
+      Templar_Idle_3: -1876366475
+      Templar_Run_0: 2028870607
+      Templar_Run_1: -1107987368
+      Templar_Run_2: -1091266215
+      Templar_Run_3: 2069889971
+      Templar_Walk_0: -2105909857
+      Templar_Walk_1: -1247790170
+      Templar_Walk_2: -569766612
+      Templar_Walk_3: 537451850
+      Templar_Walk_4: 1067065356
+      Templar_Walk_5: 1102929513
+      Templar_Walk_6: -1313179899
+      Templar_Walk_7: 1630943009
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

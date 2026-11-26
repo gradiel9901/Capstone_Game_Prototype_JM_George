@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
@@ -13,7 +14,19 @@ public class PlayerHealth : Singleton<PlayerHealth>
     [SerializeField] private float damageRecoveryTime = 1f;
 
     private Slider healthSlider;
+    private Image shieldFillImage;
+    private TMP_Text healthShieldText;
     public int currentHealth;
+    public int currentShield { get; private set; }
+    public bool IsManaShieldActive { get; private set; }
+    public bool IsSkeletonArmorActive { get; private set; }
+    public bool IsBloodBathSubmerged { get; private set; }
+    public event System.Action OnSkeletonArmorBlockedHit;
+    private float manaShieldEnergyPerDamage = 10f;
+    private int baseMaxHealth;
+    private int bonusMaxHealth = 0;
+    public int BonusMaxHealth => bonusMaxHealth;
+    public int MaxHealth => maxHealth;
     private bool canTakeDamage = true;
     private Knockback knockback;
     private Flash flash;
@@ -41,8 +54,44 @@ public class PlayerHealth : Singleton<PlayerHealth>
     private void Start()
     {
         isDead = false;
+        baseMaxHealth = maxHealth;
         currentHealth = maxHealth;
+        currentShield = 0;
 
+        UpdateHealthSlider();
+    }
+
+    public void HealPercentOfMaxHealth(float percent)
+    {
+        if (isDead) return;
+        int healAmt = Mathf.Max(1, Mathf.CeilToInt(maxHealth * percent));
+        currentHealth = Mathf.Min(maxHealth, currentHealth + healAmt);
+        UpdateHealthSlider();
+    }
+
+    public void GrantShieldEqualToMaxHealth()
+    {
+        if (isDead) return;
+        currentShield = maxHealth;
+        UpdateHealthSlider();
+    }
+
+    public void SetBonusMaxHealth(int bonus)
+    {
+        int clamped = Mathf.Max(0, bonus);
+        if (baseMaxHealth <= 0) baseMaxHealth = maxHealth;
+        int oldMax = maxHealth;
+        maxHealth = baseMaxHealth + clamped;
+        int diff = maxHealth - oldMax;
+        if (diff > 0)
+        {
+            currentHealth = Mathf.Min(maxHealth, currentHealth + diff);
+        }
+        else if (currentHealth > maxHealth)
+        {
+            currentHealth = maxHealth;
+        }
+        if (currentShield > maxHealth) currentShield = maxHealth;
         UpdateHealthSlider();
     }
 
@@ -58,22 +107,89 @@ public class PlayerHealth : Singleton<PlayerHealth>
 
     public void HealPlayer()
     {
+        HealAmount(1);
+    }
+
+    public void HealAmount(int amount)
+    {
+        if (isDead || amount <= 0) return;
         if (currentHealth < maxHealth)
         {
-            currentHealth += 1;
+            currentHealth = Mathf.Min(maxHealth, currentHealth + amount);
             UpdateHealthSlider();
         }
     }
 
+    public void SetBloodBathSubmerged(bool submerged)
+    {
+        IsBloodBathSubmerged = submerged;
+    }
+
+    public void SetManaShieldActive(bool active, float energyCostPerDamage = 10f)
+    {
+        IsManaShieldActive = active;
+        manaShieldEnergyPerDamage = Mathf.Max(1f, energyCostPerDamage);
+    }
+
+    public void SetSkeletonArmorActive(bool active)
+    {
+        IsSkeletonArmorActive = active;
+    }
+
+    public void GrantTemporaryInvulnerability(float seconds)
+    {
+        if (seconds <= 0f) return;
+        canTakeDamage = false;
+        StopCoroutine(nameof(TemporaryInvulnRoutine));
+        StartCoroutine(TemporaryInvulnRoutine(seconds));
+    }
+
+    private IEnumerator TemporaryInvulnRoutine(float seconds)
+    {
+        yield return new WaitForSeconds(seconds);
+        canTakeDamage = true;
+    }
+
     public void TakeDamage(int damageAmount, Transform hitTransform)
     {
-        if (!canTakeDamage) { return; }
+        if (!canTakeDamage || IsBloodBathSubmerged) { return; }
+
+        if (IsSkeletonArmorActive)
+        {
+            OnSkeletonArmorBlockedHit?.Invoke();
+            GrantTemporaryInvulnerability(0.32f);
+            return;
+        }
 
         ScreenShakeManager.Instance.ShakeScreen();
         knockback.GetKnockedBack(hitTransform, knockBackThrustAmount);
         StartCoroutine(flash.FlashRoutine());
         canTakeDamage = false;
-        currentHealth -= damageAmount;
+        int remainingDmg = Mathf.Max(0, damageAmount);
+
+        if (IsManaShieldActive && remainingDmg > 0 && PlayerEnergy.Instance != null && PlayerEnergy.Instance.CurrentEnergy > 0f)
+        {
+            float energyCost = remainingDmg * manaShieldEnergyPerDamage;
+            if (PlayerEnergy.Instance.CurrentEnergy >= energyCost)
+            {
+                PlayerEnergy.Instance.TryConsumeEnergy(energyCost);
+                remainingDmg = 0;
+            }
+            else
+            {
+                int partialAbsorb = Mathf.FloorToInt(PlayerEnergy.Instance.CurrentEnergy / manaShieldEnergyPerDamage);
+                PlayerEnergy.Instance.TryConsumeEnergy(PlayerEnergy.Instance.CurrentEnergy);
+                remainingDmg = Mathf.Max(0, remainingDmg - Mathf.Max(1, partialAbsorb));
+            }
+        }
+
+        if (currentShield > 0 && remainingDmg > 0)
+        {
+            int absorbed = Mathf.Min(currentShield, remainingDmg);
+            currentShield -= absorbed;
+            remainingDmg -= absorbed;
+        }
+        currentHealth -= remainingDmg;
         StartCoroutine(DamageRecoveryRoutine());
         UpdateHealthSlider();
         CheckIfPlayerDeath();
@@ -125,6 +241,47 @@ public class PlayerHealth : Singleton<PlayerHealth>
         {
             healthSlider.maxValue = maxHealth;
             healthSlider.value = currentHealth;
+            UpdateShieldVisual();
+        }
+    }
+
+    private void UpdateShieldVisual()
+    {
+        if (healthSlider == null) return;
+        if (shieldFillImage == null && healthSlider.fillRect != null)
+        {
+            Transform parent = healthSlider.fillRect.parent;
+            Transform existing = parent.Find("ShieldFillOverlay");
+            if (existing != null)
+            {
+                shieldFillImage = existing.GetComponent<Image>();
+            }
+            else
+            {
+                var go = new GameObject("ShieldFillOverlay", typeof(RectTransform), typeof(Image));
+                go.transform.SetParent(parent, false);
+                var rt = go.GetComponent<RectTransform>();
+                rt.anchorMin = Vector2.zero;
+                rt.anchorMax = Vector2.one;
+                rt.offsetMin = Vector2.zero;
+                rt.offsetMax = Vector2.zero;
+                shieldFillImage = go.GetComponent<Image>();
+                shieldFillImage.sprite = healthSlider.fillRect.GetComponent<Image>()?.sprite;
+                shieldFillImage.type = Image.Type.Filled;
+                shieldFillImage.fillMethod = Image.FillMethod.Horizontal;
+                shieldFillImage.fillOrigin = (int)Image.OriginHorizontal.Left;
+                shieldFillImage.color = new Color(1f, 0.88f, 0.35f, 0.72f);
+                shieldFillImage.raycastTarget = false;
+            }
+        }
+
+        if (shieldFillImage != null)
+        {
+            shieldFillImage.gameObject.SetActive(currentShield > 0);
+            if (currentShield > 0)
+            {
+                shieldFillImage.fillAmount = Mathf.Clamp01(currentShield / (float)Mathf.Max(1, maxHealth));
+            }
         }
     }
 }

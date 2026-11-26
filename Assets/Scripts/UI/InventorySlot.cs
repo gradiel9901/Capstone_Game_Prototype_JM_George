@@ -9,4 +9,8 @@ public class InventorySlot : MonoBehaviour
     public WeaponInfo GetWeaponInfo() {
         return weaponInfo;
     }
+
+    public void SetWeaponInfo(WeaponInfo info) {
+        weaponInfo = info;
+    }
 }

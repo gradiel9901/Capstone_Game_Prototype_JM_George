@@ -23,10 +23,12 @@ public class EnemyAI : MonoBehaviour
 
     private State state;
     private EnemyPathfinding enemyPathfinding;
+    private StatusEffectReceiver statusEffectReceiver;
 
     private void Awake()
     {
         enemyPathfinding = GetComponent<EnemyPathfinding>();
+        statusEffectReceiver = GetComponent<StatusEffectReceiver>();
         if (enemyType == null)
         {
             enemyType = GetComponent<IEnemy>() as MonoBehaviour;
@@ -41,6 +43,12 @@ public class EnemyAI : MonoBehaviour
 
     private void Update()
     {
+        if (statusEffectReceiver == null) statusEffectReceiver = GetComponent<StatusEffectReceiver>();
+        if (statusEffectReceiver != null && statusEffectReceiver.IsRooted)
+        {
+            enemyPathfinding?.StopMoving();
+            return;
+        }
         MovementStateControl();
     }
 

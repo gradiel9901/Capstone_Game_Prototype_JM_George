@@ -1,0 +1,1225 @@
+fileFormatVersion: 2
+guid: 5ed82850414fcb34c9a6f69b91e89d7d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7283072212177398260
+    second: Hooded Rogue Pixel Sprite Atlas_0
+  - first:
+      213: 3325513337182870192
+    second: Hooded Rogue Pixel Sprite Atlas_1
+  - first:
+      213: 4301673881369215017
+    second: Hooded Rogue Pixel Sprite Atlas_2
+  - first:
+      213: -4327884454430007882
+    second: Hooded Rogue Pixel Sprite Atlas_3
+  - first:
+      213: 2462695671791998463
+    second: Hooded Rogue Pixel Sprite Atlas_4
+  - first:
+      213: -7971297787572229017
+    second: Hooded Rogue Pixel Sprite Atlas_5
+  - first:
+      213: -5185597042621316366
+    second: Hooded Rogue Pixel Sprite Atlas_6
+  - first:
+      213: 4399848298095106402
+    second: Hooded Rogue Pixel Sprite Atlas_7
+  - first:
+      213: -8891816913294281130
+    second: Hooded Rogue Pixel Sprite Atlas_8
+  - first:
+      213: -6055274416727528371
+    second: Hooded Rogue Pixel Sprite Atlas_9
+  - first:
+      213: 1494256913575192824
+    second: Hooded Rogue Pixel Sprite Atlas_10
+  - first:
+      213: 1911958716052247247
+    second: Hooded Rogue Pixel Sprite Atlas_11
+  - first:
+      213: 3585719265164650323
+    second: Hooded Rogue Pixel Sprite Atlas_12
+  - first:
+      213: -2042222235068659308
+    second: Hooded Rogue Pixel Sprite Atlas_13
+  - first:
+      213: -819197694255555322
+    second: Hooded Rogue Pixel Sprite Atlas_14
+  - first:
+      213: 8827685569853410964
+    second: Hooded Rogue Pixel Sprite Atlas_15
+  - first:
+      213: -7374192106394128953
+    second: Hooded Rogue Pixel Sprite Atlas_16
+  - first:
+      213: -4416586500637190947
+    second: Hooded Rogue Pixel Sprite Atlas_17
+  - first:
+      213: -5223266903521523800
+    second: Hooded Rogue Pixel Sprite Atlas_18
+  - first:
+      213: -7516720566803632757
+    second: Hooded Rogue Pixel Sprite Atlas_19
+  - first:
+      213: -8362586255883394878
+    second: Hooded Rogue Pixel Sprite Atlas_20
+  - first:
+      213: -7479584264574500908
+    second: Hooded Rogue Pixel Sprite Atlas_21
+  - first:
+      213: 3550205360108723535
+    second: Hooded Rogue Pixel Sprite Atlas_22
+  - first:
+      213: -3094124708978499250
+    second: Hooded Rogue Pixel Sprite Atlas_23
+  - first:
+      213: 8725235239569312311
+    second: Hooded Rogue Pixel Sprite Atlas_24
+  - first:
+      213: 425319216692646960
+    second: Hooded Rogue Pixel Sprite Atlas_25
+  - first:
+      213: -8148764630782489241
+    second: Hooded Rogue Pixel Sprite Atlas_26
+  - first:
+      213: 2123512118707645110
+    second: Hooded Rogue Pixel Sprite Atlas_27
+  - first:
+      213: -5358329458576745838
+    second: Hooded Rogue Pixel Sprite Atlas_28
+  - first:
+      213: 1022079566245382473
+    second: Hooded Rogue Pixel Sprite Atlas_29
+  - first:
+      213: -3802996886299177116
+    second: Hooded Rogue Pixel Sprite Atlas_30
+  - first:
+      213: -2046726659980542629
+    second: Hooded Rogue Pixel Sprite Atlas_31
+  - first:
+      213: 8678551033603934043
+    second: Hooded Rogue Pixel Sprite Atlas_32
+  - first:
+      213: -3234233692587182582
+    second: Hooded Rogue Pixel Sprite Atlas_33
+  - first:
+      213: 887986920682807418
+    second: Hooded Rogue Pixel Sprite Atlas_34
+  - first:
+      213: 1484969853080628434
+    second: Hooded Rogue Pixel Sprite Atlas_35
+  - first:
+      213: -7943708258582781756
+    second: Hooded Rogue Pixel Sprite Atlas_36
+  - first:
+      213: -8752792933780421875
+    second: Hooded Rogue Pixel Sprite Atlas_37
+  - first:
+      213: 8130030509686222262
+    second: Hooded Rogue Pixel Sprite Atlas_38
+  - first:
+      213: 954386851979225840
+    second: Hooded Rogue Pixel Sprite Atlas_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 135
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cultist_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 814
+        width: 164
+        height: 192
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ab6567194e02b64a9fb1e8f4c1908fc
+      internalID: 664335736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 814
+        width: 164
+        height: 192
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a818f0b181c74354fa015179f625871a
+      internalID: -1024531146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 814
+        width: 164
+        height: 192
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7529e68c24ad7e4da96bc6df21dd861
+      internalID: 891148812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 814
+        width: 164
+        height: 192
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 482e3117aa78d29478470dd8aa3dbdc8
+      internalID: -179136729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 814
+        width: 164
+        height: 192
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6651749b4a22bb4d8dc736b1b86928f
+      internalID: 1608671509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 814
+        width: 164
+        height: 192
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a17dbed274540ce489f8f6f9fd76e6b4
+      internalID: 1143549226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 814
+        width: 164
+        height: 192
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51f5f1bc916b6ff41b90da87a950bc45
+      internalID: 1357126047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 814
+        width: 164
+        height: 192
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31190d26e296da8419178ed961ca01ab
+      internalID: 1039579538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 620
+        width: 164
+        height: 172
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26ee5c5dd4f82234095eabdb17e40538
+      internalID: 2070786926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 620
+        width: 164
+        height: 172
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d6faae4636006b40b1fa250c53daee1
+      internalID: 749299440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 620
+        width: 164
+        height: 172
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2111e0d596cd6e549afb1aeaf1bcee45
+      internalID: 1099577129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 620
+        width: 164
+        height: 172
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab9abeda8045ac4b8ee65271d76b0f3
+      internalID: 1145282227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 620
+        width: 164
+        height: 172
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daa0e3fad542dbc4db9cb0981229b761
+      internalID: -872606524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Walk_5
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 620
+        width: 164
+        height: 172
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0ccaa832db77824eb44288f0a7839d7
+      internalID: -1960473854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Walk_6
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 620
+        width: 164
+        height: 172
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 431a60c2888756643a0320f5f4ca2833
+      internalID: 177802204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Walk_7
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 620
+        width: 164
+        height: 172
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7edd79c9932fb849b46eefcc65aef56
+      internalID: -242125582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Run_0
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 436
+        width: 164
+        height: 168
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c587593c58a6e51469a4439066bfc4fb
+      internalID: -911877439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Run_1
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 436
+        width: 164
+        height: 168
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25cfccde1d64d7d42a1a77c26f6b8b26
+      internalID: 1294762127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Run_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 436
+        width: 164
+        height: 168
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bb1f881f6f2e604da1edea3ef022dbd
+      internalID: 130975586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Run_3
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 436
+        width: 164
+        height: 168
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05a1f6d70d6850f47ac0cbb3cacd1801
+      internalID: -1008172009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Run_4
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 436
+        width: 164
+        height: 168
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3683cc0293351c44d90c4ff53a4994af
+      internalID: -1509330980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Run_5
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 436
+        width: 164
+        height: 168
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e585d7ef04cc584c9930fd834ed970d
+      internalID: -848084802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Run_6
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 436
+        width: 164
+        height: 168
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 718df9c225b919440b14b34cf5a21ce7
+      internalID: -1795300274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Run_7
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 436
+        width: 164
+        height: 168
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95a0351a956bbbc4babfdbb4ec82d395
+      internalID: -1138204395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 230
+        width: 164
+        height: 190
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6f58c922e75bd74ab270dbcd5eb891b
+      internalID: 948810395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 230
+        width: 164
+        height: 190
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e67f17e6420974a46b648bed53272886
+      internalID: -165721927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 230
+        width: 164
+        height: 190
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3d6e94e5bd0dd4fa70297782225183
+      internalID: 190034765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 230
+        width: 164
+        height: 190
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c07e26f721cbd4044ab9524c90176294
+      internalID: -1435267741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 230
+        width: 164
+        height: 190
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffa0e39d66af0534485a6632c10e802d
+      internalID: 427865741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 230
+        width: 164
+        height: 190
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8576ca66fc3136149904985163264382
+      internalID: 1790905372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 230
+        width: 164
+        height: 190
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f609a17364d2f74eb9bd9616c9eb5d8
+      internalID: -1677440407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 230
+        width: 164
+        height: 190
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e620a39ccd0c607438d9108b60e9070d
+      internalID: 922189259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Death_0
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 24
+        width: 164
+        height: 188
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6138ab8f9ec02145b6803f87408616d
+      internalID: -703731066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Death_1
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 24
+        width: 164
+        height: 188
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5c2621f7712e61428b179a11af7977d
+      internalID: 640156006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Death_2
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 24
+        width: 164
+        height: 188
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9095e703b5af564d81915ac4b1f8639
+      internalID: -1784125454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Death_3
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 24
+        width: 164
+        height: 188
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f3aea6926ec0624897fc570cc30dd75
+      internalID: 1281824751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Death_4
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 24
+        width: 164
+        height: 188
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b049e0deddca1774e9233646eb06218b
+      internalID: -596219878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Death_5
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 24
+        width: 164
+        height: 188
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25f49874ef6320b4ba19bb112927110d
+      internalID: -1804339279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Death_6
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 24
+        width: 164
+        height: 188
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef56aca9e8e50bc449f3d7ae56c51187
+      internalID: -2129159351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cultist_Death_7
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 24
+        width: 164
+        height: 188
+      alignment: 7
+      pivot: {x: 0.5, y: 0.05}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6ae908695ced9e4ba03ab8c80834648
+      internalID: 1082677632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6bca22e75f2130742aeec0b639f2cbc8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cultist_Attack_0: 948810395
+      Cultist_Attack_1: -165721927
+      Cultist_Attack_2: 190034765
+      Cultist_Attack_3: -1435267741
+      Cultist_Attack_4: 427865741
+      Cultist_Attack_5: 1790905372
+      Cultist_Attack_6: -1677440407
+      Cultist_Attack_7: 922189259
+      Cultist_Death_0: -703731066
+      Cultist_Death_1: 640156006
+      Cultist_Death_2: -1784125454
+      Cultist_Death_3: 1281824751
+      Cultist_Death_4: -596219878
+      Cultist_Death_5: -1804339279
+      Cultist_Death_6: -2129159351
+      Cultist_Death_7: 1082677632
+      Cultist_Idle_0: 664335736
+      Cultist_Idle_1: -1024531146
+      Cultist_Idle_2: 891148812
+      Cultist_Idle_3: -179136729
+      Cultist_Idle_4: 1608671509
+      Cultist_Idle_5: 1143549226
+      Cultist_Idle_6: 1357126047
+      Cultist_Idle_7: 1039579538
+      Cultist_Run_0: -911877439
+      Cultist_Run_1: 1294762127
+      Cultist_Run_2: 130975586
+      Cultist_Run_3: -1008172009
+      Cultist_Run_4: -1509330980
+      Cultist_Run_5: -848084802
+      Cultist_Run_6: -1795300274
+      Cultist_Run_7: -1138204395
+      Cultist_Walk_0: 2070786926
+      Cultist_Walk_1: 749299440
+      Cultist_Walk_2: 1099577129
+      Cultist_Walk_3: 1145282227
+      Cultist_Walk_4: -872606524
+      Cultist_Walk_5: -1960473854
+      Cultist_Walk_6: 177802204
+      Cultist_Walk_7: -242125582
+      Hooded Rogue Pixel Sprite Atlas_0: -7283072212177398260
+      Hooded Rogue Pixel Sprite Atlas_1: 3325513337182870192
+      Hooded Rogue Pixel Sprite Atlas_10: 1494256913575192824
+      Hooded Rogue Pixel Sprite Atlas_11: 1911958716052247247
+      Hooded Rogue Pixel Sprite Atlas_12: 3585719265164650323
+      Hooded Rogue Pixel Sprite Atlas_13: -2042222235068659308
+      Hooded Rogue Pixel Sprite Atlas_14: -819197694255555322
+      Hooded Rogue Pixel Sprite Atlas_15: 8827685569853410964
+      Hooded Rogue Pixel Sprite Atlas_16: -7374192106394128953
+      Hooded Rogue Pixel Sprite Atlas_17: -4416586500637190947
+      Hooded Rogue Pixel Sprite Atlas_18: -5223266903521523800
+      Hooded Rogue Pixel Sprite Atlas_19: -7516720566803632757
+      Hooded Rogue Pixel Sprite Atlas_2: 4301673881369215017
+      Hooded Rogue Pixel Sprite Atlas_20: -8362586255883394878
+      Hooded Rogue Pixel Sprite Atlas_21: -7479584264574500908
+      Hooded Rogue Pixel Sprite Atlas_22: 3550205360108723535
+      Hooded Rogue Pixel Sprite Atlas_23: -3094124708978499250
+      Hooded Rogue Pixel Sprite Atlas_24: 8725235239569312311
+      Hooded Rogue Pixel Sprite Atlas_25: 425319216692646960
+      Hooded Rogue Pixel Sprite Atlas_26: -8148764630782489241
+      Hooded Rogue Pixel Sprite Atlas_27: 2123512118707645110
+      Hooded Rogue Pixel Sprite Atlas_28: -5358329458576745838
+      Hooded Rogue Pixel Sprite Atlas_29: 1022079566245382473
+      Hooded Rogue Pixel Sprite Atlas_3: -4327884454430007882
+      Hooded Rogue Pixel Sprite Atlas_30: -3802996886299177116
+      Hooded Rogue Pixel Sprite Atlas_31: -2046726659980542629
+      Hooded Rogue Pixel Sprite Atlas_32: 8678551033603934043
+      Hooded Rogue Pixel Sprite Atlas_33: -3234233692587182582
+      Hooded Rogue Pixel Sprite Atlas_34: 887986920682807418
+      Hooded Rogue Pixel Sprite Atlas_35: 1484969853080628434
+      Hooded Rogue Pixel Sprite Atlas_36: -7943708258582781756
+      Hooded Rogue Pixel Sprite Atlas_37: -8752792933780421875
+      Hooded Rogue Pixel Sprite Atlas_38: 8130030509686222262
+      Hooded Rogue Pixel Sprite Atlas_39: 954386851979225840
+      Hooded Rogue Pixel Sprite Atlas_4: 2462695671791998463
+      Hooded Rogue Pixel Sprite Atlas_5: -7971297787572229017
+      Hooded Rogue Pixel Sprite Atlas_6: -5185597042621316366
+      Hooded Rogue Pixel Sprite Atlas_7: 4399848298095106402
+      Hooded Rogue Pixel Sprite Atlas_8: -8891816913294281130
+      Hooded Rogue Pixel Sprite Atlas_9: -6055274416727528371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

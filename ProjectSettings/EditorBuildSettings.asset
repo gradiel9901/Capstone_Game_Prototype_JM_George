@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/MainMenu.unity
     guid: 39b0260f0238867439af8d7e92c96409
   - enabled: 1
+    path: Assets/Scenes/Place 1.unity
+    guid: c08d73118e8789c4e84b5a1936a5d8d7
+  - enabled: 1
     path: Assets/Scenes/Tutorial.unity
     guid: 5397cce9132078349b69d286b2dd3de5
   - enabled: 1
@@ -32,4 +35,10 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/GameOver.unity
     guid: 90c2c8af21de32c47b0eb63f4c241e6e
+  - enabled: 1
+    path: Assets/Scenes/Place 2.unity
+    guid: 343fcde82f147934197ad010df7bf270
+  - enabled: 1
+    path: Assets/Scenes/the holy knights.unity
+    guid: b45e9b5f65751a5478c03d536c08c4a5
   m_configObjects: {}

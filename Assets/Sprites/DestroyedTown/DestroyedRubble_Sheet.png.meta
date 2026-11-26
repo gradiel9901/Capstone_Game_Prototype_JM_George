@@ -1,0 +1,485 @@
+fileFormatVersion: 2
+guid: 8464210dd4c90bb47b5d6a60f4364b18
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9130423412097020565
+    second: DestroyedRubble_Sheet_0
+  - first:
+      213: -7754190171859385434
+    second: DestroyedRubble_Sheet_1
+  - first:
+      213: 133962568102640414
+    second: DestroyedRubble_Sheet_2
+  - first:
+      213: 4434132700926342345
+    second: DestroyedRubble_Sheet_3
+  - first:
+      213: 2092560336598025745
+    second: DestroyedRubble_Sheet_4
+  - first:
+      213: -6766472975481537247
+    second: DestroyedRubble_Sheet_5
+  - first:
+      213: -4246283626725452046
+    second: DestroyedRubble_Sheet_6
+  - first:
+      213: -4645924366899191754
+    second: DestroyedRubble_Sheet_7
+  - first:
+      213: 3063111233165857267
+    second: DestroyedRubble_Sheet_8
+  - first:
+      213: -777779532724768373
+    second: DestroyedRubble_Sheet_9
+  - first:
+      213: -2166459407414350772
+    second: DestroyedRubble_Sheet_10
+  - first:
+      213: -6029290963129162519
+    second: DestroyedRubble_Sheet_11
+  - first:
+      213: -5885272595130915399
+    second: DestroyedRubble_Sheet_12
+  - first:
+      213: -3826474917818486402
+    second: DestroyedRubble_Sheet_13
+  - first:
+      213: -1528151343642358767
+    second: DestroyedRubble_Sheet_14
+  - first:
+      213: -3254672725316648216
+    second: DestroyedRubble_Sheet_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 36
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rubble_SmallStones
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 145
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dfed2d13b5accd4ba09d28d056042e4
+      internalID: -573189202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_MediumStones
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 140
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d21d2b03d9654fa4bbe2043c227e8e5c
+      internalID: -1749704111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_BrickPile
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 135
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffefa867a6c4e244fb8016947fee1483
+      internalID: -708087072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_CharredPlanks
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 137
+        width: 56
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f5bc91ea500454418ce448646fb1027
+      internalID: -1400804057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_BrokenWall
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 82
+        width: 64
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e9026b279d5aa94b8f6daaf6970d945
+      internalID: 1171783788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_CrackedPillar
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 67
+        width: 34
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a227736efa06284ca5fc7229813b068
+      internalID: 515361538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_BrickCorner
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 67
+        width: 52
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00d6befa1b72824ca3f197f3e165d56
+      internalID: -359398664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_BurntBeams
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 71
+        width: 57
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edaf54a203d7c84408b6558c9cffcd27
+      internalID: 1540125741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_ShatteredBarrel
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 6
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 693d04944437d584db16aa19762411c3
+      internalID: -30045906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_BrokenWheel
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 6
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c826e4421bc5114d9974e34ffd46fbb
+      internalID: -528391686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_CrookedSign
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 6
+        width: 38
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d227ab59b5e0111498414595c7d279e1
+      internalID: 1891244372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rubble_SmolderingAsh
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 13
+        width: 50
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58c21269def493745a028fb3533f291a
+      internalID: 1912307074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8a07d3e4d719172458947837d0530170
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DestroyedRubble_Sheet_0: -9130423412097020565
+      DestroyedRubble_Sheet_1: -7754190171859385434
+      DestroyedRubble_Sheet_10: -2166459407414350772
+      DestroyedRubble_Sheet_11: -6029290963129162519
+      DestroyedRubble_Sheet_12: -5885272595130915399
+      DestroyedRubble_Sheet_13: -3826474917818486402
+      DestroyedRubble_Sheet_14: -1528151343642358767
+      DestroyedRubble_Sheet_15: -3254672725316648216
+      DestroyedRubble_Sheet_2: 133962568102640414
+      DestroyedRubble_Sheet_3: 4434132700926342345
+      DestroyedRubble_Sheet_4: 2092560336598025745
+      DestroyedRubble_Sheet_5: -6766472975481537247
+      DestroyedRubble_Sheet_6: -4246283626725452046
+      DestroyedRubble_Sheet_7: -4645924366899191754
+      DestroyedRubble_Sheet_8: 3063111233165857267
+      DestroyedRubble_Sheet_9: -777779532724768373
+      Rubble_BrickCorner: -359398664
+      Rubble_BrickPile: -708087072
+      Rubble_BrokenWall: 1171783788
+      Rubble_BrokenWheel: -528391686
+      Rubble_BurntBeams: 1540125741
+      Rubble_CharredPlanks: -1400804057
+      Rubble_CrackedPillar: 515361538
+      Rubble_CrookedSign: 1891244372
+      Rubble_MediumStones: -1749704111
+      Rubble_ShatteredBarrel: -30045906
+      Rubble_SmallStones: -573189202
+      Rubble_SmolderingAsh: 1912307074
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

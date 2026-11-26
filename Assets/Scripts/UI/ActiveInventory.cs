@@ -35,9 +35,69 @@ public class ActiveInventory : Singleton<ActiveInventory>
         catch (System.Exception) { }
     }
 
+    public int ActiveSlotIndex => activeSlotIndexNum;
+
+    public WeaponInfo GetActiveWeaponInfo()
+    {
+        if (activeSlotIndexNum < 0 || activeSlotIndexNum >= transform.childCount) return null;
+        var slot = transform.GetChild(activeSlotIndexNum).GetComponentInChildren<InventorySlot>();
+        return slot != null ? slot.GetWeaponInfo() : null;
+    }
+
+    public void EquipWeaponInActiveSlot(WeaponInfo info, Sprite iconSprite)
+    {
+        if (activeSlotIndexNum < 0 || activeSlotIndexNum >= transform.childCount) return;
+        Transform slotObj = transform.GetChild(activeSlotIndexNum);
+        InventorySlot slot = slotObj.GetComponentInChildren<InventorySlot>();
+        if (slot != null) slot.SetWeaponInfo(info);
+
+        Transform itemChild = slotObj.Find("Item");
+        if (itemChild != null)
+        {
+            itemChild.gameObject.SetActive(info != null);
+            var img = itemChild.GetComponent<UnityEngine.UI.Image>();
+            if (img != null && info != null)
+            {
+                img.sprite = iconSprite;
+                img.preserveAspect = true;
+                img.color = Color.white;
+            }
+        }
+        ChangeActiveWeapon();
+    }
+
+    public void ClearWeaponFromHotbar(WeaponInfo info)
+    {
+        if (info == null) return;
+        bool clearedActive = false;
+        for (int i = 0; i < transform.childCount; i++)
+        {
+            Transform slotObj = transform.GetChild(i);
+            InventorySlot slot = slotObj.GetComponentInChildren<InventorySlot>();
+            if (slot != null && slot.GetWeaponInfo() == info)
+            {
+                slot.SetWeaponInfo(null);
+                Transform itemChild = slotObj.Find("Item");
+                if (itemChild != null) itemChild.gameObject.SetActive(false);
+                if (i == activeSlotIndexNum) clearedActive = true;
+            }
+        }
+        if (clearedActive) ChangeActiveWeapon();
+    }
+
     public void EquipStartingWeapon()
     {
-        ToggleActiveHighlight(0);
+        int startIdx = 0;
+        for (int i = 0; i < transform.childCount; i++)
+        {
+            InventorySlot slot = transform.GetChild(i).GetComponentInChildren<InventorySlot>();
+            if (slot != null && slot.GetWeaponInfo() != null)
+            {
+                startIdx = i;
+                break;
+            }
+        }
+        ToggleActiveHighlight(startIdx);
     }
 
     private void ToggleActiveSlot(int numValue)
@@ -64,19 +124,23 @@ public class ActiveInventory : Singleton<ActiveInventory>
 
         if (ActiveWeapon.Instance.CurrentActiveWeapon != null)
         {
-            Destroy(ActiveWeapon.Instance.CurrentActiveWeapon.gameObject);
+            GameObject oldWeapon = ActiveWeapon.Instance.CurrentActiveWeapon.gameObject;
+            ActiveWeapon.Instance.WeaponNull();
+            oldWeapon.SetActive(false);
+            Destroy(oldWeapon);
         }
 
         Transform childTransform = transform.GetChild(activeSlotIndexNum);
         InventorySlot inventorySlot = childTransform.GetComponentInChildren<InventorySlot>();
         WeaponInfo weaponInfo = inventorySlot.GetWeaponInfo();
-        GameObject weaponToSpawn = weaponInfo.weaponPrefab;
 
         if (weaponInfo == null)
         {
             ActiveWeapon.Instance.WeaponNull();
             return;
         }
+
+        GameObject weaponToSpawn = weaponInfo.weaponPrefab;
 
 
         GameObject newWeapon = Instantiate(weaponToSpawn, ActiveWeapon.Instance.transform);

@@ -22,10 +22,14 @@ public class AreaEntrance : MonoBehaviour
 
     private void Start()
     {
-        if (SceneManagement.Instance != null && transitionName == SceneManagement.Instance.SceneTransitionName)
+        string pending = SceneManagement.GetPendingTransition();
+        if (!string.IsNullOrEmpty(pending) && transitionName == pending)
         {
             if (PlayerController.Instance != null)
-                PlayerController.Instance.transform.position = this.transform.position;
+            {
+                PlayerController.Instance.transform.position = transform.position;
+                PlayerController.Instance.EnableMovement();
+            }
 
             if (CameraController.Instance != null)
                 CameraController.Instance.SetPlayerCameraFollow();
@@ -35,6 +39,8 @@ public class AreaEntrance : MonoBehaviour
 
             if (UIFade.Instance != null)
                 UIFade.Instance.FadeToClear();
+
+            SceneManagement.ClearPendingTransition();
         }
     }
 }
