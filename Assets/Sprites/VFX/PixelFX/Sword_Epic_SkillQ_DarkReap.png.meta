@@ -1,0 +1,2005 @@
+fileFormatVersion: 2
+guid: ec1a06015ca1a9a4c84d8ea470b3c4dc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5078733452190352277
+    second: Sword_Epic_SkillQ_DarkReap_0
+  - first:
+      213: -5554275976664593043
+    second: Sword_Epic_SkillQ_DarkReap_1
+  - first:
+      213: 5387273728406235787
+    second: Sword_Epic_SkillQ_DarkReap_2
+  - first:
+      213: -6899225643132291393
+    second: Sword_Epic_SkillQ_DarkReap_3
+  - first:
+      213: 8372615961256291143
+    second: Sword_Epic_SkillQ_DarkReap_4
+  - first:
+      213: -1958690980011137018
+    second: Sword_Epic_SkillQ_DarkReap_5
+  - first:
+      213: -4021828554834316788
+    second: Sword_Epic_SkillQ_DarkReap_6
+  - first:
+      213: 1215521555568759130
+    second: Sword_Epic_SkillQ_DarkReap_7
+  - first:
+      213: 433256954713448381
+    second: Sword_Epic_SkillQ_DarkReap_8
+  - first:
+      213: -3248960539362945459
+    second: Sword_Epic_SkillQ_DarkReap_9
+  - first:
+      213: 6844824629566606752
+    second: Sword_Epic_SkillQ_DarkReap_10
+  - first:
+      213: 6101861272358673086
+    second: Sword_Epic_SkillQ_DarkReap_11
+  - first:
+      213: -1024141014368134367
+    second: Sword_Epic_SkillQ_DarkReap_12
+  - first:
+      213: 7131389215829522050
+    second: Sword_Epic_SkillQ_DarkReap_13
+  - first:
+      213: 7459551747427435327
+    second: Sword_Epic_SkillQ_DarkReap_14
+  - first:
+      213: -2789122973474502886
+    second: Sword_Epic_SkillQ_DarkReap_15
+  - first:
+      213: 2492827862237900577
+    second: Sword_Epic_SkillQ_DarkReap_16
+  - first:
+      213: 467365839165271329
+    second: Sword_Epic_SkillQ_DarkReap_17
+  - first:
+      213: -8976857113972780974
+    second: Sword_Epic_SkillQ_DarkReap_18
+  - first:
+      213: 6198316473405836478
+    second: Sword_Epic_SkillQ_DarkReap_19
+  - first:
+      213: 7115533433247600014
+    second: Sword_Epic_SkillQ_DarkReap_20
+  - first:
+      213: -4039976129337127261
+    second: Sword_Epic_SkillQ_DarkReap_21
+  - first:
+      213: -3866722093416579401
+    second: Sword_Epic_SkillQ_DarkReap_22
+  - first:
+      213: -6184452873650379663
+    second: Sword_Epic_SkillQ_DarkReap_23
+  - first:
+      213: -137405484511619383
+    second: Sword_Epic_SkillQ_DarkReap_24
+  - first:
+      213: -4892106770328204146
+    second: Sword_Epic_SkillQ_DarkReap_25
+  - first:
+      213: 8129563136624431529
+    second: Sword_Epic_SkillQ_DarkReap_26
+  - first:
+      213: -2231336283460920001
+    second: Sword_Epic_SkillQ_DarkReap_27
+  - first:
+      213: -5922865515349552337
+    second: Sword_Epic_SkillQ_DarkReap_28
+  - first:
+      213: 2403811431564573734
+    second: Sword_Epic_SkillQ_DarkReap_29
+  - first:
+      213: 7562092681284400390
+    second: Sword_Epic_SkillQ_DarkReap_30
+  - first:
+      213: -6055329787670958061
+    second: Sword_Epic_SkillQ_DarkReap_31
+  - first:
+      213: -7644438550913378767
+    second: Sword_Epic_SkillQ_DarkReap_32
+  - first:
+      213: 6691626766559219203
+    second: Sword_Epic_SkillQ_DarkReap_33
+  - first:
+      213: 3619127859312952932
+    second: Sword_Epic_SkillQ_DarkReap_34
+  - first:
+      213: -8002562089515657209
+    second: Sword_Epic_SkillQ_DarkReap_35
+  - first:
+      213: -1554043862682021711
+    second: Sword_Epic_SkillQ_DarkReap_36
+  - first:
+      213: 8635194604360596491
+    second: Sword_Epic_SkillQ_DarkReap_37
+  - first:
+      213: -7754391154821110539
+    second: Sword_Epic_SkillQ_DarkReap_38
+  - first:
+      213: 4821356157095788811
+    second: Sword_Epic_SkillQ_DarkReap_39
+  - first:
+      213: 5153528569676203148
+    second: Sword_Epic_SkillQ_DarkReap_40
+  - first:
+      213: 5626547453111776138
+    second: Sword_Epic_SkillQ_DarkReap_41
+  - first:
+      213: 6154938201330244813
+    second: Sword_Epic_SkillQ_DarkReap_42
+  - first:
+      213: -1123756972383240209
+    second: Sword_Epic_SkillQ_DarkReap_43
+  - first:
+      213: -1994093359298424813
+    second: Sword_Epic_SkillQ_DarkReap_44
+  - first:
+      213: -1036127466796965489
+    second: Sword_Epic_SkillQ_DarkReap_45
+  - first:
+      213: 1524307644493447055
+    second: Sword_Epic_SkillQ_DarkReap_46
+  - first:
+      213: 7214854969406730971
+    second: Sword_Epic_SkillQ_DarkReap_47
+  - first:
+      213: 2687789142787690814
+    second: Sword_Epic_SkillQ_DarkReap_48
+  - first:
+      213: 2756027466460428261
+    second: Sword_Epic_SkillQ_DarkReap_49
+  - first:
+      213: -5156887649592126734
+    second: Sword_Epic_SkillQ_DarkReap_50
+  - first:
+      213: -4039757434055903928
+    second: Sword_Epic_SkillQ_DarkReap_51
+  - first:
+      213: -3746384366585734026
+    second: Sword_Epic_SkillQ_DarkReap_52
+  - first:
+      213: -51352054776875235
+    second: Sword_Epic_SkillQ_DarkReap_53
+  - first:
+      213: 4800040340159498264
+    second: Sword_Epic_SkillQ_DarkReap_54
+  - first:
+      213: -1676453260433060425
+    second: Sword_Epic_SkillQ_DarkReap_55
+  - first:
+      213: -1792108480198188147
+    second: Sword_Epic_SkillQ_DarkReap_56
+  - first:
+      213: 1265613155430939543
+    second: Sword_Epic_SkillQ_DarkReap_57
+  - first:
+      213: -5994900299292236660
+    second: Sword_Epic_SkillQ_DarkReap_58
+  - first:
+      213: 850579590402527989
+    second: Sword_Epic_SkillQ_DarkReap_59
+  - first:
+      213: -5581563917107119834
+    second: Sword_Epic_SkillQ_DarkReap_60
+  - first:
+      213: 3161406625130403502
+    second: Sword_Epic_SkillQ_DarkReap_61
+  - first:
+      213: 4974472931871653861
+    second: Sword_Epic_SkillQ_DarkReap_62
+  - first:
+      213: -4126657648361120872
+    second: Sword_Epic_SkillQ_DarkReap_63
+  - first:
+      213: 2001758679731106850
+    second: Sword_Epic_SkillQ_DarkReap_64
+  - first:
+      213: -4550530029263985010
+    second: Sword_Epic_SkillQ_DarkReap_65
+  - first:
+      213: 8929486297464743754
+    second: Sword_Epic_SkillQ_DarkReap_66
+  - first:
+      213: 7119724656317576956
+    second: Sword_Epic_SkillQ_DarkReap_67
+  - first:
+      213: 936337601423118013
+    second: Sword_Epic_SkillQ_DarkReap_68
+  - first:
+      213: 4930080758115855979
+    second: Sword_Epic_SkillQ_DarkReap_69
+  - first:
+      213: -7819038775842980569
+    second: Sword_Epic_SkillQ_DarkReap_70
+  - first:
+      213: 2963434040814639511
+    second: Sword_Epic_SkillQ_DarkReap_71
+  - first:
+      213: -3699824941604604056
+    second: Sword_Epic_SkillQ_DarkReap_72
+  - first:
+      213: 1007605459444464873
+    second: Sword_Epic_SkillQ_DarkReap_73
+  - first:
+      213: -6123907178082785984
+    second: Sword_Epic_SkillQ_DarkReap_74
+  - first:
+      213: -7294358267536313578
+    second: Sword_Epic_SkillQ_DarkReap_75
+  - first:
+      213: -7314957173359045781
+    second: Sword_Epic_SkillQ_DarkReap_76
+  - first:
+      213: 7400205258555658819
+    second: Sword_Epic_SkillQ_DarkReap_77
+  - first:
+      213: -4371476155702909713
+    second: Sword_Epic_SkillQ_DarkReap_78
+  - first:
+      213: -1906908850993609877
+    second: Sword_Epic_SkillQ_DarkReap_79
+  - first:
+      213: -1892440119801776404
+    second: Sword_Epic_SkillQ_DarkReap_80
+  - first:
+      213: -4447685238259080547
+    second: Sword_Epic_SkillQ_DarkReap_81
+  - first:
+      213: 1385009846237667082
+    second: Sword_Epic_SkillQ_DarkReap_82
+  - first:
+      213: 6325231798429764165
+    second: Sword_Epic_SkillQ_DarkReap_83
+  - first:
+      213: -2509578824742339828
+    second: Sword_Epic_SkillQ_DarkReap_84
+  - first:
+      213: 6575583464474115507
+    second: Sword_Epic_SkillQ_DarkReap_85
+  - first:
+      213: -1611006413555716824
+    second: Sword_Epic_SkillQ_DarkReap_86
+  - first:
+      213: 4087813012835224543
+    second: Sword_Epic_SkillQ_DarkReap_87
+  - first:
+      213: 5103738205612840630
+    second: Sword_Epic_SkillQ_DarkReap_88
+  - first:
+      213: -594093151668377348
+    second: Sword_Epic_SkillQ_DarkReap_89
+  - first:
+      213: -9206837163862160893
+    second: Sword_Epic_SkillQ_DarkReap_90
+  - first:
+      213: 374146611054357106
+    second: Sword_Epic_SkillQ_DarkReap_91
+  - first:
+      213: 2904467660694899495
+    second: Sword_Epic_SkillQ_DarkReap_92
+  - first:
+      213: -515151740968084660
+    second: Sword_Epic_SkillQ_DarkReap_93
+  - first:
+      213: 4674947000081254216
+    second: Sword_Epic_SkillQ_DarkReap_94
+  - first:
+      213: 780657904356645008
+    second: Sword_Epic_SkillQ_DarkReap_95
+  - first:
+      213: 3030357481799953869
+    second: Sword_Epic_SkillQ_DarkReap_96
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 42
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1044
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82c3fbd16cfe1e64dac4f2163f2437cd
+      internalID: 1098288492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_001
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1044
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 039bc3e8c2eef284ba856afd0863afe8
+      internalID: -267778213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_002
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1044
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 940e1f508dfbd3a498f8360bf9b759ac
+      internalID: 100235679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_003
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1044
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01fbbb01e5c1e6f4c88ee44f9f7f597a
+      internalID: -889064309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_004
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1044
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 348e0550dc08a6e48bfeecfa5b528b03
+      internalID: -327673753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_005
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1044
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a61ea2b90619aa44987b523f356043bb
+      internalID: -674758236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_006
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1044
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ed1db574826bb0409292c0735ca8a3d
+      internalID: -686303634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9e9394424e4e847be1752ff39ad909
+      internalID: -1656431051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_008
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce46812ecd30d7f46b8c84488b7703fa
+      internalID: 2106769062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_009
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c96ac297e7d3d3d41b266b1966e265c5
+      internalID: -288696327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_010
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0579a7626f5a7f640932c2a675c5153f
+      internalID: -1800223375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_011
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6608e0b38856b0340ae4a64859e683e3
+      internalID: -1787814941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_012
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47e0df064ea9d2547a5c56054d88b232
+      internalID: -657693649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_013
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 928
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 681b3c5e12b1cfc4ba1fc612b589d07f
+      internalID: -1527689165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 459ae72dc37c100478d2c0c52f672464
+      internalID: -627161247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_015
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92f11a5f214edac4ea4a5d239e42ba4e
+      internalID: 1631292952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_016
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c6da07d6400b745ba59fb15d71d2f6
+      internalID: 288291878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_017
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 127b28351e2e5704eaedd12c06d03077
+      internalID: -311003094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_018
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d198828aa4225ad44952eda17492bc8f
+      internalID: 1413669088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_019
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bccc29698567aa142b1a41cfccd391f0
+      internalID: 2018730377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_020
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 812
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fc2cbb8934f91b49bb79cb3e3542407
+      internalID: -155567319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23fc0dd7fdcda724c8eaeaecea9a1ba8
+      internalID: 218834071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_022
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3324cb988db00fc4fb32f84d006edc8c
+      internalID: -1862042228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_023
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d39ff465d6313514d8cac3d2ec654205
+      internalID: 2073936283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_024
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57b5101e9873865468ba05c76c854c15
+      internalID: -1765330368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_025
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b88d32967b0771848a63929212f60e9b
+      internalID: -1988849775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_026
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 061c88b101fb05b46a90199ddc6ba90e
+      internalID: 287590739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_027
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 696
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d2284c2e310f8b46af52a65dd5ab685
+      internalID: -830780586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f108e244173f9eb4f9b82c10607359eb
+      internalID: 21936807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_029
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d986e4cc521f8b4fbe2ea2465b1b053
+      internalID: 134882504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_030
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53d5487d6c856ba42bc479dc287d24af
+      internalID: 906430311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_031
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5230e475f035954dad4cafb9eb3da01
+      internalID: 1024111246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_032
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b433e663b8f00f4dba51cf93d820652
+      internalID: -929153018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_033
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1899f417ab3a8434f9311a4c4bf8f425
+      internalID: -1589152784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_034
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 580
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d3a41bf5262be74086629de1e1d7f81
+      internalID: -13498904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a49a0fdfedf26544b238376e0c6e9ab
+      internalID: -1031402555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_036
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd42aae22680854eb257835ee192d73
+      internalID: -220038913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_037
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c36372c1702214644826bdabe1568988
+      internalID: -1553416559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_038
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bba16af67ecedb458b9d8fd6ba4b903
+      internalID: 789643610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_039
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b69b2922f750e24cbc77d5762e69afb
+      internalID: 781587164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_040
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec9939fba0556d94d8b694f8b47114d9
+      internalID: -12288506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_041
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 464
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8778d475df49264aa7e245784f90247
+      internalID: -606284180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba77c1c93ff967d46bf91e92380bc120
+      internalID: 1435671889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_043
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ace012c6643b584ab1f677ba2bc6474
+      internalID: 1287699585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_044
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99233285dad71c748ac22608d6ca2820
+      internalID: 1030928781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_045
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b002c24898db2fb4cabb5e80c76128f0
+      internalID: -1515703930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_046
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07265299cf49a8642b603db2891a6d48
+      internalID: -409924338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_047
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbe865ccd5217444b863045bb8c3e5c3
+      internalID: -484742922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_048
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 348
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21e9cc9df1653b04fbe886800a3b981c
+      internalID: -1913203882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00d310199ca3554ca14c980f493a14c
+      internalID: 1270205155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_050
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fa959e39e4318549b9851304ff729a3
+      internalID: -1531817069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_051
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9622f51bfa9eaaa489c7cb3645934b92
+      internalID: 697026806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_052
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 105d1d6d4b208cc459c3eebee713aab2
+      internalID: -97875634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_053
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08bfe091650eeae44b9c855cfe213cba
+      internalID: 2052953997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_054
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c257ccc753d3cba41940dd961872ef32
+      internalID: 242909077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_055
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 232
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aaa5b01484e76247b283b7394e04fee
+      internalID: -1080218893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f37a1e9f7a3044fac8430633393791
+      internalID: -831426180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_057
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7351999dc28bb24c9c73dd5db333150
+      internalID: 354449103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_058
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63591b8fe44d8d84aa98524f090ae3e2
+      internalID: -665725118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_059
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ec1d9f19aebedc4f8f8637b572d6cca
+      internalID: -1725119865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_060
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b08ec1e80b300054ba698b7fc97a8281
+      internalID: -356712412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_061
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab393538ef0a58949a029a8a6ca87a1e
+      internalID: 500319863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_062
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 116
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb9dfee0c53839b4a886dd34016a0340
+      internalID: 1273756616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillQ_DarkReap_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 184
+        height: 116
+      alignment: 9
+      pivot: {x: 0.45652175, y: 0.15517241}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef9213a4ec3634045a5d0e9f1e5eb70b
+      internalID: 1016529832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ab19d2e6d77627544bd2c8c0d38273c4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Epic_SkillQ_DarkReap_0: 5078733452190352277
+      Sword_Epic_SkillQ_DarkReap_000: 1098288492
+      Sword_Epic_SkillQ_DarkReap_001: -267778213
+      Sword_Epic_SkillQ_DarkReap_002: 100235679
+      Sword_Epic_SkillQ_DarkReap_003: -889064309
+      Sword_Epic_SkillQ_DarkReap_004: -327673753
+      Sword_Epic_SkillQ_DarkReap_005: -674758236
+      Sword_Epic_SkillQ_DarkReap_006: -686303634
+      Sword_Epic_SkillQ_DarkReap_007: -1656431051
+      Sword_Epic_SkillQ_DarkReap_008: 2106769062
+      Sword_Epic_SkillQ_DarkReap_009: -288696327
+      Sword_Epic_SkillQ_DarkReap_010: -1800223375
+      Sword_Epic_SkillQ_DarkReap_011: -1787814941
+      Sword_Epic_SkillQ_DarkReap_012: -657693649
+      Sword_Epic_SkillQ_DarkReap_013: -1527689165
+      Sword_Epic_SkillQ_DarkReap_014: -627161247
+      Sword_Epic_SkillQ_DarkReap_015: 1631292952
+      Sword_Epic_SkillQ_DarkReap_016: 288291878
+      Sword_Epic_SkillQ_DarkReap_017: -311003094
+      Sword_Epic_SkillQ_DarkReap_018: 1413669088
+      Sword_Epic_SkillQ_DarkReap_019: 2018730377
+      Sword_Epic_SkillQ_DarkReap_020: -155567319
+      Sword_Epic_SkillQ_DarkReap_021: 218834071
+      Sword_Epic_SkillQ_DarkReap_022: -1862042228
+      Sword_Epic_SkillQ_DarkReap_023: 2073936283
+      Sword_Epic_SkillQ_DarkReap_024: -1765330368
+      Sword_Epic_SkillQ_DarkReap_025: -1988849775
+      Sword_Epic_SkillQ_DarkReap_026: 287590739
+      Sword_Epic_SkillQ_DarkReap_027: -830780586
+      Sword_Epic_SkillQ_DarkReap_028: 21936807
+      Sword_Epic_SkillQ_DarkReap_029: 134882504
+      Sword_Epic_SkillQ_DarkReap_030: 906430311
+      Sword_Epic_SkillQ_DarkReap_031: 1024111246
+      Sword_Epic_SkillQ_DarkReap_032: -929153018
+      Sword_Epic_SkillQ_DarkReap_033: -1589152784
+      Sword_Epic_SkillQ_DarkReap_034: -13498904
+      Sword_Epic_SkillQ_DarkReap_035: -1031402555
+      Sword_Epic_SkillQ_DarkReap_036: -220038913
+      Sword_Epic_SkillQ_DarkReap_037: -1553416559
+      Sword_Epic_SkillQ_DarkReap_038: 789643610
+      Sword_Epic_SkillQ_DarkReap_039: 781587164
+      Sword_Epic_SkillQ_DarkReap_040: -12288506
+      Sword_Epic_SkillQ_DarkReap_041: -606284180
+      Sword_Epic_SkillQ_DarkReap_042: 1435671889
+      Sword_Epic_SkillQ_DarkReap_043: 1287699585
+      Sword_Epic_SkillQ_DarkReap_044: 1030928781
+      Sword_Epic_SkillQ_DarkReap_045: -1515703930
+      Sword_Epic_SkillQ_DarkReap_046: -409924338
+      Sword_Epic_SkillQ_DarkReap_047: -484742922
+      Sword_Epic_SkillQ_DarkReap_048: -1913203882
+      Sword_Epic_SkillQ_DarkReap_049: 1270205155
+      Sword_Epic_SkillQ_DarkReap_050: -1531817069
+      Sword_Epic_SkillQ_DarkReap_051: 697026806
+      Sword_Epic_SkillQ_DarkReap_052: -97875634
+      Sword_Epic_SkillQ_DarkReap_053: 2052953997
+      Sword_Epic_SkillQ_DarkReap_054: 242909077
+      Sword_Epic_SkillQ_DarkReap_055: -1080218893
+      Sword_Epic_SkillQ_DarkReap_056: -831426180
+      Sword_Epic_SkillQ_DarkReap_057: 354449103
+      Sword_Epic_SkillQ_DarkReap_058: -665725118
+      Sword_Epic_SkillQ_DarkReap_059: -1725119865
+      Sword_Epic_SkillQ_DarkReap_060: -356712412
+      Sword_Epic_SkillQ_DarkReap_061: 500319863
+      Sword_Epic_SkillQ_DarkReap_062: 1273756616
+      Sword_Epic_SkillQ_DarkReap_063: 1016529832
+      Sword_Epic_SkillQ_DarkReap_1: -5554275976664593043
+      Sword_Epic_SkillQ_DarkReap_10: 6844824629566606752
+      Sword_Epic_SkillQ_DarkReap_11: 6101861272358673086
+      Sword_Epic_SkillQ_DarkReap_12: -1024141014368134367
+      Sword_Epic_SkillQ_DarkReap_13: 7131389215829522050
+      Sword_Epic_SkillQ_DarkReap_14: 7459551747427435327
+      Sword_Epic_SkillQ_DarkReap_15: -2789122973474502886
+      Sword_Epic_SkillQ_DarkReap_16: 2492827862237900577
+      Sword_Epic_SkillQ_DarkReap_17: 467365839165271329
+      Sword_Epic_SkillQ_DarkReap_18: -8976857113972780974
+      Sword_Epic_SkillQ_DarkReap_19: 6198316473405836478
+      Sword_Epic_SkillQ_DarkReap_2: 5387273728406235787
+      Sword_Epic_SkillQ_DarkReap_20: 7115533433247600014
+      Sword_Epic_SkillQ_DarkReap_21: -4039976129337127261
+      Sword_Epic_SkillQ_DarkReap_22: -3866722093416579401
+      Sword_Epic_SkillQ_DarkReap_23: -6184452873650379663
+      Sword_Epic_SkillQ_DarkReap_24: -137405484511619383
+      Sword_Epic_SkillQ_DarkReap_25: -4892106770328204146
+      Sword_Epic_SkillQ_DarkReap_26: 8129563136624431529
+      Sword_Epic_SkillQ_DarkReap_27: -2231336283460920001
+      Sword_Epic_SkillQ_DarkReap_28: -5922865515349552337
+      Sword_Epic_SkillQ_DarkReap_29: 2403811431564573734
+      Sword_Epic_SkillQ_DarkReap_3: -6899225643132291393
+      Sword_Epic_SkillQ_DarkReap_30: 7562092681284400390
+      Sword_Epic_SkillQ_DarkReap_31: -6055329787670958061
+      Sword_Epic_SkillQ_DarkReap_32: -7644438550913378767
+      Sword_Epic_SkillQ_DarkReap_33: 6691626766559219203
+      Sword_Epic_SkillQ_DarkReap_34: 3619127859312952932
+      Sword_Epic_SkillQ_DarkReap_35: -8002562089515657209
+      Sword_Epic_SkillQ_DarkReap_36: -1554043862682021711
+      Sword_Epic_SkillQ_DarkReap_37: 8635194604360596491
+      Sword_Epic_SkillQ_DarkReap_38: -7754391154821110539
+      Sword_Epic_SkillQ_DarkReap_39: 4821356157095788811
+      Sword_Epic_SkillQ_DarkReap_4: 8372615961256291143
+      Sword_Epic_SkillQ_DarkReap_40: 5153528569676203148
+      Sword_Epic_SkillQ_DarkReap_41: 5626547453111776138
+      Sword_Epic_SkillQ_DarkReap_42: 6154938201330244813
+      Sword_Epic_SkillQ_DarkReap_43: -1123756972383240209
+      Sword_Epic_SkillQ_DarkReap_44: -1994093359298424813
+      Sword_Epic_SkillQ_DarkReap_45: -1036127466796965489
+      Sword_Epic_SkillQ_DarkReap_46: 1524307644493447055
+      Sword_Epic_SkillQ_DarkReap_47: 7214854969406730971
+      Sword_Epic_SkillQ_DarkReap_48: 2687789142787690814
+      Sword_Epic_SkillQ_DarkReap_49: 2756027466460428261
+      Sword_Epic_SkillQ_DarkReap_5: -1958690980011137018
+      Sword_Epic_SkillQ_DarkReap_50: -5156887649592126734
+      Sword_Epic_SkillQ_DarkReap_51: -4039757434055903928
+      Sword_Epic_SkillQ_DarkReap_52: -3746384366585734026
+      Sword_Epic_SkillQ_DarkReap_53: -51352054776875235
+      Sword_Epic_SkillQ_DarkReap_54: 4800040340159498264
+      Sword_Epic_SkillQ_DarkReap_55: -1676453260433060425
+      Sword_Epic_SkillQ_DarkReap_56: -1792108480198188147
+      Sword_Epic_SkillQ_DarkReap_57: 1265613155430939543
+      Sword_Epic_SkillQ_DarkReap_58: -5994900299292236660
+      Sword_Epic_SkillQ_DarkReap_59: 850579590402527989
+      Sword_Epic_SkillQ_DarkReap_6: -4021828554834316788
+      Sword_Epic_SkillQ_DarkReap_60: -5581563917107119834
+      Sword_Epic_SkillQ_DarkReap_61: 3161406625130403502
+      Sword_Epic_SkillQ_DarkReap_62: 4974472931871653861
+      Sword_Epic_SkillQ_DarkReap_63: -4126657648361120872
+      Sword_Epic_SkillQ_DarkReap_64: 2001758679731106850
+      Sword_Epic_SkillQ_DarkReap_65: -4550530029263985010
+      Sword_Epic_SkillQ_DarkReap_66: 8929486297464743754
+      Sword_Epic_SkillQ_DarkReap_67: 7119724656317576956
+      Sword_Epic_SkillQ_DarkReap_68: 936337601423118013
+      Sword_Epic_SkillQ_DarkReap_69: 4930080758115855979
+      Sword_Epic_SkillQ_DarkReap_7: 1215521555568759130
+      Sword_Epic_SkillQ_DarkReap_70: -7819038775842980569
+      Sword_Epic_SkillQ_DarkReap_71: 2963434040814639511
+      Sword_Epic_SkillQ_DarkReap_72: -3699824941604604056
+      Sword_Epic_SkillQ_DarkReap_73: 1007605459444464873
+      Sword_Epic_SkillQ_DarkReap_74: -6123907178082785984
+      Sword_Epic_SkillQ_DarkReap_75: -7294358267536313578
+      Sword_Epic_SkillQ_DarkReap_76: -7314957173359045781
+      Sword_Epic_SkillQ_DarkReap_77: 7400205258555658819
+      Sword_Epic_SkillQ_DarkReap_78: -4371476155702909713
+      Sword_Epic_SkillQ_DarkReap_79: -1906908850993609877
+      Sword_Epic_SkillQ_DarkReap_8: 433256954713448381
+      Sword_Epic_SkillQ_DarkReap_80: -1892440119801776404
+      Sword_Epic_SkillQ_DarkReap_81: -4447685238259080547
+      Sword_Epic_SkillQ_DarkReap_82: 1385009846237667082
+      Sword_Epic_SkillQ_DarkReap_83: 6325231798429764165
+      Sword_Epic_SkillQ_DarkReap_84: -2509578824742339828
+      Sword_Epic_SkillQ_DarkReap_85: 6575583464474115507
+      Sword_Epic_SkillQ_DarkReap_86: -1611006413555716824
+      Sword_Epic_SkillQ_DarkReap_87: 4087813012835224543
+      Sword_Epic_SkillQ_DarkReap_88: 5103738205612840630
+      Sword_Epic_SkillQ_DarkReap_89: -594093151668377348
+      Sword_Epic_SkillQ_DarkReap_9: -3248960539362945459
+      Sword_Epic_SkillQ_DarkReap_90: -9206837163862160893
+      Sword_Epic_SkillQ_DarkReap_91: 374146611054357106
+      Sword_Epic_SkillQ_DarkReap_92: 2904467660694899495
+      Sword_Epic_SkillQ_DarkReap_93: -515151740968084660
+      Sword_Epic_SkillQ_DarkReap_94: 4674947000081254216
+      Sword_Epic_SkillQ_DarkReap_95: 780657904356645008
+      Sword_Epic_SkillQ_DarkReap_96: 3030357481799953869
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

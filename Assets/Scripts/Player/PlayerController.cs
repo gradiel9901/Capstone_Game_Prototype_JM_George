@@ -30,7 +30,13 @@ public class PlayerController : Singleton<PlayerController>
     private RuntimeAnimatorController baseAnimatorController;
     private bool isDashing = false;
     private float dashSpeedMultiplier = 1f;
+    private float bonusMoveSpeedMultiplier = 1f;
     private bool canMove = true; // Movement toggle
+
+    public void SetBonusMoveSpeedMultiplier(float multiplier)
+    {
+        bonusMoveSpeedMultiplier = Mathf.Clamp(multiplier, 0.2f, 2.5f);
+    }
     private Vector2 attackLungeVelocity = Vector2.zero;
     private Coroutine attackLungeRoutine;
     private bool isBloodBathSubmerged = false;
@@ -242,7 +248,7 @@ public class PlayerController : Singleton<PlayerController>
             desiredDir = facingDirection.normalized;
         }
 
-        Vector2 targetVel = desiredDir * (startingMoveSpeed * dashSpeedMultiplier);
+        Vector2 targetVel = desiredDir * (startingMoveSpeed * dashSpeedMultiplier * bonusMoveSpeedMultiplier);
         if (dashSpeedMultiplier > 1.05f && !isBloodBathSubmerged)
         {
             currentMoveVelocity = targetVel;

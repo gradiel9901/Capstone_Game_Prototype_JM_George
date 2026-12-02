@@ -1,0 +1,3132 @@
+fileFormatVersion: 2
+guid: 7bf67f02db7aaa94b8f4ab8f839427c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6291805141469738274
+    second: Bow_Basic_FireFan_0
+  - first:
+      213: -5020386909130259225
+    second: Bow_Basic_FireFan_1
+  - first:
+      213: 8450692692093168445
+    second: Bow_Basic_FireFan_2
+  - first:
+      213: -8235572094518150650
+    second: Bow_Basic_FireFan_3
+  - first:
+      213: -8518699480396649699
+    second: Bow_Basic_FireFan_4
+  - first:
+      213: -6838406929788865941
+    second: Bow_Basic_FireFan_5
+  - first:
+      213: 8906370389217125307
+    second: Bow_Basic_FireFan_6
+  - first:
+      213: -3525735618412938207
+    second: Bow_Basic_FireFan_7
+  - first:
+      213: 682073271941105364
+    second: Bow_Basic_FireFan_8
+  - first:
+      213: 3823807757175346862
+    second: Bow_Basic_FireFan_9
+  - first:
+      213: 5209092690343650106
+    second: Bow_Basic_FireFan_10
+  - first:
+      213: -7273131287716230
+    second: Bow_Basic_FireFan_11
+  - first:
+      213: 416958707518800524
+    second: Bow_Basic_FireFan_12
+  - first:
+      213: -7638642724193834612
+    second: Bow_Basic_FireFan_13
+  - first:
+      213: 6510722809859308878
+    second: Bow_Basic_FireFan_14
+  - first:
+      213: 6881759664612875898
+    second: Bow_Basic_FireFan_15
+  - first:
+      213: -645638524114025337
+    second: Bow_Basic_FireFan_16
+  - first:
+      213: 4754496467890872674
+    second: Bow_Basic_FireFan_17
+  - first:
+      213: -1700446181956184647
+    second: Bow_Basic_FireFan_18
+  - first:
+      213: -7200885976215700056
+    second: Bow_Basic_FireFan_19
+  - first:
+      213: 6884417895478587983
+    second: Bow_Basic_FireFan_20
+  - first:
+      213: 7277205787299872834
+    second: Bow_Basic_FireFan_21
+  - first:
+      213: -2550737867777182844
+    second: Bow_Basic_FireFan_22
+  - first:
+      213: -1957367203544436369
+    second: Bow_Basic_FireFan_23
+  - first:
+      213: -8731950430211484142
+    second: Bow_Basic_FireFan_24
+  - first:
+      213: 5946719758554203807
+    second: Bow_Basic_FireFan_25
+  - first:
+      213: 8733430517756421431
+    second: Bow_Basic_FireFan_26
+  - first:
+      213: -35987298438401107
+    second: Bow_Basic_FireFan_27
+  - first:
+      213: 7004936982970247218
+    second: Bow_Basic_FireFan_28
+  - first:
+      213: 584898916513564081
+    second: Bow_Basic_FireFan_29
+  - first:
+      213: -373354173363945467
+    second: Bow_Basic_FireFan_30
+  - first:
+      213: 5847879999828662090
+    second: Bow_Basic_FireFan_31
+  - first:
+      213: -6822758791990828256
+    second: Bow_Basic_FireFan_32
+  - first:
+      213: 6621810894257695469
+    second: Bow_Basic_FireFan_33
+  - first:
+      213: 983332130778014716
+    second: Bow_Basic_FireFan_34
+  - first:
+      213: -2391669752648882371
+    second: Bow_Basic_FireFan_35
+  - first:
+      213: 682323823651890931
+    second: Bow_Basic_FireFan_36
+  - first:
+      213: 3723637503461151968
+    second: Bow_Basic_FireFan_37
+  - first:
+      213: -271780691516845244
+    second: Bow_Basic_FireFan_38
+  - first:
+      213: 1955413515055118609
+    second: Bow_Basic_FireFan_39
+  - first:
+      213: 2957470759756859942
+    second: Bow_Basic_FireFan_40
+  - first:
+      213: -4450089027928618207
+    second: Bow_Basic_FireFan_41
+  - first:
+      213: -546971829118368007
+    second: Bow_Basic_FireFan_42
+  - first:
+      213: -5165558509120091789
+    second: Bow_Basic_FireFan_43
+  - first:
+      213: -7236729001167050635
+    second: Bow_Basic_FireFan_44
+  - first:
+      213: -6621217095304404590
+    second: Bow_Basic_FireFan_45
+  - first:
+      213: 5969853131258243348
+    second: Bow_Basic_FireFan_46
+  - first:
+      213: -5257233673458853816
+    second: Bow_Basic_FireFan_47
+  - first:
+      213: 4016353684591351071
+    second: Bow_Basic_FireFan_48
+  - first:
+      213: 8137508498471868905
+    second: Bow_Basic_FireFan_49
+  - first:
+      213: -4162999024865013818
+    second: Bow_Basic_FireFan_50
+  - first:
+      213: -706685347901326811
+    second: Bow_Basic_FireFan_51
+  - first:
+      213: 9000694608712424174
+    second: Bow_Basic_FireFan_52
+  - first:
+      213: -1709342749909947666
+    second: Bow_Basic_FireFan_53
+  - first:
+      213: -6196152471643949538
+    second: Bow_Basic_FireFan_54
+  - first:
+      213: 4747605529571667889
+    second: Bow_Basic_FireFan_55
+  - first:
+      213: -6495734802691128521
+    second: Bow_Basic_FireFan_56
+  - first:
+      213: 3870309896404945626
+    second: Bow_Basic_FireFan_57
+  - first:
+      213: 8401057209722730895
+    second: Bow_Basic_FireFan_58
+  - first:
+      213: 2320482524082695664
+    second: Bow_Basic_FireFan_59
+  - first:
+      213: 1019558279916946063
+    second: Bow_Basic_FireFan_60
+  - first:
+      213: -5685532046240910684
+    second: Bow_Basic_FireFan_61
+  - first:
+      213: 2591600974621530219
+    second: Bow_Basic_FireFan_62
+  - first:
+      213: 5245966695234065695
+    second: Bow_Basic_FireFan_63
+  - first:
+      213: 2866181390340556977
+    second: Bow_Basic_FireFan_64
+  - first:
+      213: -4137248276874433966
+    second: Bow_Basic_FireFan_65
+  - first:
+      213: -7268404815389878385
+    second: Bow_Basic_FireFan_66
+  - first:
+      213: -5078281191672312835
+    second: Bow_Basic_FireFan_67
+  - first:
+      213: 6430710710369791262
+    second: Bow_Basic_FireFan_68
+  - first:
+      213: 4483199356135598590
+    second: Bow_Basic_FireFan_69
+  - first:
+      213: 6746785744135424338
+    second: Bow_Basic_FireFan_70
+  - first:
+      213: 7521492464376086359
+    second: Bow_Basic_FireFan_71
+  - first:
+      213: -3530263001062239501
+    second: Bow_Basic_FireFan_72
+  - first:
+      213: 3608185115032266401
+    second: Bow_Basic_FireFan_73
+  - first:
+      213: 6376790597950274813
+    second: Bow_Basic_FireFan_74
+  - first:
+      213: 4373389421949944434
+    second: Bow_Basic_FireFan_75
+  - first:
+      213: 3282976159948442416
+    second: Bow_Basic_FireFan_76
+  - first:
+      213: -4342515437056648312
+    second: Bow_Basic_FireFan_77
+  - first:
+      213: 734113014356989715
+    second: Bow_Basic_FireFan_78
+  - first:
+      213: -5236746915825902959
+    second: Bow_Basic_FireFan_79
+  - first:
+      213: -866595509771541516
+    second: Bow_Basic_FireFan_80
+  - first:
+      213: -498980676939834711
+    second: Bow_Basic_FireFan_81
+  - first:
+      213: 1705756368642339804
+    second: Bow_Basic_FireFan_82
+  - first:
+      213: -4618890945884487844
+    second: Bow_Basic_FireFan_83
+  - first:
+      213: -2202011251272296976
+    second: Bow_Basic_FireFan_84
+  - first:
+      213: -6490210849801363186
+    second: Bow_Basic_FireFan_85
+  - first:
+      213: -7918391521222967263
+    second: Bow_Basic_FireFan_86
+  - first:
+      213: -2354720759387273460
+    second: Bow_Basic_FireFan_87
+  - first:
+      213: -7174101722422786374
+    second: Bow_Basic_FireFan_88
+  - first:
+      213: 2113778245647864128
+    second: Bow_Basic_FireFan_89
+  - first:
+      213: -8836752300404878780
+    second: Bow_Basic_FireFan_90
+  - first:
+      213: 3241337103423070943
+    second: Bow_Basic_FireFan_91
+  - first:
+      213: -9197384866048800655
+    second: Bow_Basic_FireFan_92
+  - first:
+      213: -3885384960651786519
+    second: Bow_Basic_FireFan_93
+  - first:
+      213: 5458651008795592989
+    second: Bow_Basic_FireFan_94
+  - first:
+      213: 2017848267519175725
+    second: Bow_Basic_FireFan_95
+  - first:
+      213: -4421592372214479116
+    second: Bow_Basic_FireFan_96
+  - first:
+      213: -6173404764564646804
+    second: Bow_Basic_FireFan_97
+  - first:
+      213: -4300422808026338665
+    second: Bow_Basic_FireFan_98
+  - first:
+      213: -1734301389771185867
+    second: Bow_Basic_FireFan_99
+  - first:
+      213: 1746351062276930654
+    second: Bow_Basic_FireFan_100
+  - first:
+      213: -9126665172243360619
+    second: Bow_Basic_FireFan_101
+  - first:
+      213: 2500796383261229995
+    second: Bow_Basic_FireFan_102
+  - first:
+      213: -2244234878399441908
+    second: Bow_Basic_FireFan_103
+  - first:
+      213: 5758513512388747408
+    second: Bow_Basic_FireFan_104
+  - first:
+      213: -4432804659728665447
+    second: Bow_Basic_FireFan_105
+  - first:
+      213: -6469296328990355665
+    second: Bow_Basic_FireFan_106
+  - first:
+      213: -9068937162964747916
+    second: Bow_Basic_FireFan_107
+  - first:
+      213: 3517609254242124299
+    second: Bow_Basic_FireFan_108
+  - first:
+      213: -534790227941826970
+    second: Bow_Basic_FireFan_109
+  - first:
+      213: -5503151377464223912
+    second: Bow_Basic_FireFan_110
+  - first:
+      213: -2581037295456470490
+    second: Bow_Basic_FireFan_111
+  - first:
+      213: 6821100162324150215
+    second: Bow_Basic_FireFan_112
+  - first:
+      213: 5377486354967250385
+    second: Bow_Basic_FireFan_113
+  - first:
+      213: -6983626100837388014
+    second: Bow_Basic_FireFan_114
+  - first:
+      213: -4378400538121678311
+    second: Bow_Basic_FireFan_115
+  - first:
+      213: -2117519358398324831
+    second: Bow_Basic_FireFan_116
+  - first:
+      213: 741698454323380402
+    second: Bow_Basic_FireFan_117
+  - first:
+      213: 306899088402284556
+    second: Bow_Basic_FireFan_118
+  - first:
+      213: 612933344879788159
+    second: Bow_Basic_FireFan_119
+  - first:
+      213: -3353825311267996613
+    second: Bow_Basic_FireFan_120
+  - first:
+      213: -5971501174283769054
+    second: Bow_Basic_FireFan_121
+  - first:
+      213: 4249880484940308789
+    second: Bow_Basic_FireFan_122
+  - first:
+      213: 2241010430837174206
+    second: Bow_Basic_FireFan_123
+  - first:
+      213: -6839904708313631087
+    second: Bow_Basic_FireFan_124
+  - first:
+      213: 1945584562276119025
+    second: Bow_Basic_FireFan_125
+  - first:
+      213: -2334784713593640476
+    second: Bow_Basic_FireFan_126
+  - first:
+      213: -3187082511093645158
+    second: Bow_Basic_FireFan_127
+  - first:
+      213: -401540369555340556
+    second: Bow_Basic_FireFan_128
+  - first:
+      213: 1763430878814089782
+    second: Bow_Basic_FireFan_129
+  - first:
+      213: -8282178863448034440
+    second: Bow_Basic_FireFan_130
+  - first:
+      213: 7842919818033072494
+    second: Bow_Basic_FireFan_131
+  - first:
+      213: 1007709532731663335
+    second: Bow_Basic_FireFan_132
+  - first:
+      213: -899503933067453223
+    second: Bow_Basic_FireFan_133
+  - first:
+      213: 9080386562815525634
+    second: Bow_Basic_FireFan_134
+  - first:
+      213: -3023027357886572287
+    second: Bow_Basic_FireFan_135
+  - first:
+      213: 3693767426086454098
+    second: Bow_Basic_FireFan_136
+  - first:
+      213: -191452618664654918
+    second: Bow_Basic_FireFan_137
+  - first:
+      213: -8756809805324647059
+    second: Bow_Basic_FireFan_138
+  - first:
+      213: 4184849222624744990
+    second: Bow_Basic_FireFan_139
+  - first:
+      213: 7322145277228567981
+    second: Bow_Basic_FireFan_140
+  - first:
+      213: -5405937067652726900
+    second: Bow_Basic_FireFan_141
+  - first:
+      213: 3162230190377857094
+    second: Bow_Basic_FireFan_142
+  - first:
+      213: 8204533574793026786
+    second: Bow_Basic_FireFan_143
+  - first:
+      213: 1096167705000802102
+    second: Bow_Basic_FireFan_144
+  - first:
+      213: 2099236670198295819
+    second: Bow_Basic_FireFan_145
+  - first:
+      213: 6337086097514622201
+    second: Bow_Basic_FireFan_146
+  - first:
+      213: -4761983132751984949
+    second: Bow_Basic_FireFan_147
+  - first:
+      213: -8019984971644692412
+    second: Bow_Basic_FireFan_148
+  - first:
+      213: -7471078850941004891
+    second: Bow_Basic_FireFan_149
+  - first:
+      213: 7872305753212492305
+    second: Bow_Basic_FireFan_150
+  - first:
+      213: -6918065513638271612
+    second: Bow_Basic_FireFan_151
+  - first:
+      213: 6476050165385367950
+    second: Bow_Basic_FireFan_152
+  - first:
+      213: -8551444126460555280
+    second: Bow_Basic_FireFan_153
+  - first:
+      213: -5995267544930765914
+    second: Bow_Basic_FireFan_154
+  - first:
+      213: -3196787299440663510
+    second: Bow_Basic_FireFan_155
+  - first:
+      213: 2764972151846485665
+    second: Bow_Basic_FireFan_156
+  - first:
+      213: 8020298984227029744
+    second: Bow_Basic_FireFan_157
+  - first:
+      213: -5837052626374853100
+    second: Bow_Basic_FireFan_158
+  - first:
+      213: -1082738409183423705
+    second: Bow_Basic_FireFan_159
+  - first:
+      213: 6858375824599131558
+    second: Bow_Basic_FireFan_160
+  - first:
+      213: -7445905245158888002
+    second: Bow_Basic_FireFan_161
+  - first:
+      213: -1433500243195804521
+    second: Bow_Basic_FireFan_162
+  - first:
+      213: -799764886957003638
+    second: Bow_Basic_FireFan_163
+  - first:
+      213: 2580170561169794330
+    second: Bow_Basic_FireFan_164
+  - first:
+      213: 3924962611134054577
+    second: Bow_Basic_FireFan_165
+  - first:
+      213: -2616888992950951699
+    second: Bow_Basic_FireFan_166
+  - first:
+      213: -2985145414987176512
+    second: Bow_Basic_FireFan_167
+  - first:
+      213: 5786787495886661198
+    second: Bow_Basic_FireFan_168
+  - first:
+      213: 7316847788195105611
+    second: Bow_Basic_FireFan_169
+  - first:
+      213: -4794648520891937258
+    second: Bow_Basic_FireFan_170
+  - first:
+      213: -4160627511433200948
+    second: Bow_Basic_FireFan_171
+  - first:
+      213: 5834903725894925096
+    second: Bow_Basic_FireFan_172
+  - first:
+      213: -4289386907108483443
+    second: Bow_Basic_FireFan_173
+  - first:
+      213: 1726000634960501915
+    second: Bow_Basic_FireFan_174
+  - first:
+      213: -4027715153044065057
+    second: Bow_Basic_FireFan_175
+  - first:
+      213: -2535299113678517789
+    second: Bow_Basic_FireFan_176
+  - first:
+      213: 63506938146393863
+    second: Bow_Basic_FireFan_177
+  - first:
+      213: 7350655292164823795
+    second: Bow_Basic_FireFan_178
+  - first:
+      213: 620010400503142339
+    second: Bow_Basic_FireFan_179
+  - first:
+      213: 8234979185630242163
+    second: Bow_Basic_FireFan_180
+  - first:
+      213: -511133712322063882
+    second: Bow_Basic_FireFan_181
+  - first:
+      213: -3226518060392549400
+    second: Bow_Basic_FireFan_182
+  - first:
+      213: 6847853196201727178
+    second: Bow_Basic_FireFan_183
+  - first:
+      213: 5711316043084565695
+    second: Bow_Basic_FireFan_184
+  - first:
+      213: 1442014730227754433
+    second: Bow_Basic_FireFan_185
+  - first:
+      213: 1194094621908019765
+    second: Bow_Basic_FireFan_186
+  - first:
+      213: -7745903300869966395
+    second: Bow_Basic_FireFan_187
+  - first:
+      213: 5152305851234352907
+    second: Bow_Basic_FireFan_188
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa08532e620a2d74a8cce3258d8ee0d6
+      internalID: 1939183959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_001
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 1056
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83d62154e0964b40aff26463d481c12
+      internalID: 1422946918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_002
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1056
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45fc857df586d7940b69ba6f46c5402f
+      internalID: 811916359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_003
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1056
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a08cc9568388b4f818aaaabd3a3d68
+      internalID: 9275835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_004
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1056
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df4de277e70e92446867ba98f2a33662
+      internalID: -1732082570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_005
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1056
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08a748ff2279fe74fbfe131c2f7e0fe9
+      internalID: -1226806093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_006
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1056
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad6e1ea6bf55cee488777ee621f5f7eb
+      internalID: -1112219477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_007
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1056
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506bb76c0f84d444aafe940be7402c1f
+      internalID: -691019371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 968
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6e130efd7fcd464b8972351df26efdb
+      internalID: 516623508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_009
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 968
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 631e4d2aa5b67bb42ba4494d78c782b9
+      internalID: -241061783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_010
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 968
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d03e1f782c078a646a33a4eb3fd4df50
+      internalID: 1718694470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_011
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 968
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbb2c6918dbe1024789b9e7591526437
+      internalID: -1602498178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_012
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 968
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2c879bcf165c1e42ae087b749cb4b8a
+      internalID: 2098629634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_013
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 968
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 206f233d13c7d0246b964d5335ae3d5f
+      internalID: 1013881494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_014
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 968
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acd6a000fef1fc5488946860e9d6696f
+      internalID: -1894798637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_015
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 968
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dab8dbd19025b00428cb8182c0373d9a
+      internalID: -610602026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d8f6dbda99f680448f65dcca1e64b8e
+      internalID: -2108030892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_017
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 880
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22dbb9a75b240b847a17eced706b9671
+      internalID: -1243830637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_018
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 880
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2d89b6022d7d24ea9d4eef8aff7762
+      internalID: 1811585459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_019
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 880
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b416f146f55547443af4b166273342b1
+      internalID: 598096421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_020
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 880
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 680560d89b07f354680dabe53f6a91ed
+      internalID: -551533094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_021
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 880
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a746704e14cadd447aaee01e834a40a5
+      internalID: -1693563640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_022
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 880
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27afe8b7d8a1b4f4bb3785f967dd7f1a
+      internalID: 1973957718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_023
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 880
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50dcbaada2a947840b701a61c9be3a34
+      internalID: -148445873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 792
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80ed8c6678ded674d99a8612369a86c0
+      internalID: 1833719109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_025
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 792
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd57eb40f568b304c824af695ecb51de
+      internalID: 1521745786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_026
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 792
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35445d406fbf13e4e9265996ffacf437
+      internalID: -720975032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_027
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 792
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3c733ef9b70d5946a52ce0ea03a7eef
+      internalID: 903944414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_028
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 792
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec28be9d0bd1fd48b264fee88f1c9de
+      internalID: 1070093947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_029
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 792
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d70a81c3cc6960d4fa5cd5ad97de10ce
+      internalID: 1347951455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_030
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 792
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72a9903ebb3c2c34fb2dd2e2284699aa
+      internalID: -1884037007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_031
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 792
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d619599e873ba1144be03297efc783f0
+      internalID: 1055823499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 597efa411b383a24fa2436c00177f800
+      internalID: 900493267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_033
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 704
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af3aee71315718344aff235502060ace
+      internalID: 300786901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_034
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 704
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a344bb61698ee6408f7e9c1e88c9d5d
+      internalID: -2095101965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_035
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 704
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28e0d4216f698494782b63c39d05fa0b
+      internalID: 1958423526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_036
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 704
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1e7e795ca87d2a4196f94b7ba3f614b
+      internalID: -1445680661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_037
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 704
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbdae185d18e96044a881ea6c8225450
+      internalID: -483743268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_038
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 704
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93dc9a3f9d293e14a9e23c1a59423a1f
+      internalID: 1213211275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_039
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 704
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2355daf865e655f469aa0ad104d5cd53
+      internalID: 1199038002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 616
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 394065c89eaf33f47ad394dfa5eeba57
+      internalID: 1327618935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_041
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 616
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e8c728b174bf64409033c2625692cca
+      internalID: -841984648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_042
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 616
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a7c0c945c68dbe4bac7823a154dec16
+      internalID: 64650286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_043
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 616
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da35ee9c2b282ab488fb405412bbd63d
+      internalID: -1207296022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_044
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 616
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 002ea2a2b775f624b8ea3d6b0ff17902
+      internalID: 413596244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_045
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 616
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c254dfd478761a49873d55eebe19457
+      internalID: -1401348277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_046
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 616
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83ab5944024c82a4cae787999e85619e
+      internalID: 1515393613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_047
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 616
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ec1a42299bb574ba3ff5f3355bb715
+      internalID: 1504754276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28ea431b8ea460d498552ec17b190d36
+      internalID: 1106983504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_049
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 528
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cfebe180187e334f9daadedccdca2b4
+      internalID: -824924555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_050
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 528
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 387b2f47e4791f44b8cdb29ce1a11423
+      internalID: 1267102424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_051
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 528
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b88b3c270a91ca48a03a6a2884f4e99
+      internalID: -1781114953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_052
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 528
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a754f6b7b1a6d941ad5e4458eb65e6a
+      internalID: -2013728534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_053
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 528
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b37d1a696b632bf4b8157af5c064b6b1
+      internalID: 1554864170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_054
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 528
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adb67a6dfa9fffa4ab044d59d6375577
+      internalID: -338434390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_055
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 528
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98bbe23f82f93914c95c116fe414b8c2
+      internalID: 1138775471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e9af23b208b52d4d9fc005c7f338fb0
+      internalID: 1102308873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_057
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 440
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36f996f75b7a7894180178daa2c78fe2
+      internalID: 890310949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_058
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 440
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8d9beaabbfcfa2419449e8ee18af865
+      internalID: -1177715861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_059
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 440
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3b97b3d9562baa479c1fd22f98b279f
+      internalID: 992563694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_060
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 440
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f0adaf61a688e14b9e246b7e0ae3563
+      internalID: -321809171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_061
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 440
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c71dd8fd3e30c5438610cae23c8ad8a
+      internalID: 342655116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_062
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 440
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bffe7f25e32f28b49b6ee93cd559c105
+      internalID: 1420940537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_063
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 440
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff6f45cf27e265b4e9dbacbfb58cdce0
+      internalID: 1011589676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_064
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b0305e1027a5ac4694db2e61c14c915
+      internalID: 572622075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_065
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 352
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdd8c119a7ec78844ba95d93f04221f0
+      internalID: -544036371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_066
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 352
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a142ae2fbcb42824e92ccaa8ad7eb36a
+      internalID: -367893947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_067
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 352
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa05cfce6edbc7d40bec149b3fd5ce0f
+      internalID: -1683559161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_068
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 352
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8bfc515418c5a14d9aa3bd7fff63137
+      internalID: -220398773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_069
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 352
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5779375df0bbc84ebb36f02210e27f4
+      internalID: -308967585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_070
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 352
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 768a977828993e3458b6d8c4aed8a703
+      internalID: -826482294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_071
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 352
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95e1b01a0244c79438952d765452adf1
+      internalID: 741676863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc7a1729d02bf14b821e6dee40e43a0
+      internalID: 1021346315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_073
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 264
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13fb818642809b84394f42afc3a8108a
+      internalID: 14949922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_074
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 264
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4511c362662d0194499e3508072ddc1f
+      internalID: -1544963802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_075
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 264
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b00772b3d567eb742bf5ad8c7e7bb02c
+      internalID: 923454303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_076
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 264
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4add18aa8ed8444a80776d79dfab1d5
+      internalID: 1308185885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_077
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 264
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a71028aab1062bb488d20b821fc9f21a
+      internalID: -1629580280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_078
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 264
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a639e6a8aa0277744a2383ca3c923c71
+      internalID: -986931745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_079
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 264
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90437beaf506ec42b72226c31a9aecb
+      internalID: -543480062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de7fa76ae45f28a44b9e7259e8f6501c
+      internalID: 1577492845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_081
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 176
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0069b930cc91e3c459ea1c5ca2ee8a01
+      internalID: 188707487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_082
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 176
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afde3fccc43a6ca44a98bf34576a20ac
+      internalID: -306929361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_083
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 176
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46411fae9cf2f564094f8f3dc47c6721
+      internalID: -870871335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_084
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 176
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c073a50ed1e9a543ae6a26966d8a9e3
+      internalID: 1987565660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_085
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 176
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b75e1043a80e8b40ade3bae6eb9c5d3
+      internalID: -634146599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_086
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 176
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 811626195ecc39f42868fcacc79d41fa
+      internalID: -1158351869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_087
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 176
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52a9eee8512f1bd40aa52b61825a04ec
+      internalID: -863066532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 88
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56e3c75a954df8446b5dcc0fb8e7d720
+      internalID: -23074595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_089
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 88
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe2127a75e7660748922a9dc68c6d235
+      internalID: 1322040216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_090
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 88
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65ee0db9b95a90f41b227224b4b8333d
+      internalID: -520605637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_091
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 88
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46d1b8b632e9407459fcc54b439ac01a
+      internalID: -1062651534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_092
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 88
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f756ad23496fd344b73319cb7bbc767
+      internalID: -638488620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_093
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 88
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30f7b14fb62824b4bbcdf7c9c54e679c
+      internalID: 1722435431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_094
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 88
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3ab91d5e81ca2e45aabc407760806f1
+      internalID: -1483241519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_095
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 88
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f149bcf8b453fe49b8ed29e181dd464
+      internalID: 1750195484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_FireFan_096
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 160
+        height: 88
+      alignment: 9
+      pivot: {x: 0.275, y: 0.06818182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d68935ef3849774bab9151a76301a73
+      internalID: 1992597839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cb9894082d6bcb042a56a7cd82c5bc6a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Basic_FireFan_0: 6291805141469738274
+      Bow_Basic_FireFan_000: 1939183959
+      Bow_Basic_FireFan_001: 1422946918
+      Bow_Basic_FireFan_002: 811916359
+      Bow_Basic_FireFan_003: 9275835
+      Bow_Basic_FireFan_004: -1732082570
+      Bow_Basic_FireFan_005: -1226806093
+      Bow_Basic_FireFan_006: -1112219477
+      Bow_Basic_FireFan_007: -691019371
+      Bow_Basic_FireFan_008: 516623508
+      Bow_Basic_FireFan_009: -241061783
+      Bow_Basic_FireFan_010: 1718694470
+      Bow_Basic_FireFan_011: -1602498178
+      Bow_Basic_FireFan_012: 2098629634
+      Bow_Basic_FireFan_013: 1013881494
+      Bow_Basic_FireFan_014: -1894798637
+      Bow_Basic_FireFan_015: -610602026
+      Bow_Basic_FireFan_016: -2108030892
+      Bow_Basic_FireFan_017: -1243830637
+      Bow_Basic_FireFan_018: 1811585459
+      Bow_Basic_FireFan_019: 598096421
+      Bow_Basic_FireFan_020: -551533094
+      Bow_Basic_FireFan_021: -1693563640
+      Bow_Basic_FireFan_022: 1973957718
+      Bow_Basic_FireFan_023: -148445873
+      Bow_Basic_FireFan_024: 1833719109
+      Bow_Basic_FireFan_025: 1521745786
+      Bow_Basic_FireFan_026: -720975032
+      Bow_Basic_FireFan_027: 903944414
+      Bow_Basic_FireFan_028: 1070093947
+      Bow_Basic_FireFan_029: 1347951455
+      Bow_Basic_FireFan_030: -1884037007
+      Bow_Basic_FireFan_031: 1055823499
+      Bow_Basic_FireFan_032: 900493267
+      Bow_Basic_FireFan_033: 300786901
+      Bow_Basic_FireFan_034: -2095101965
+      Bow_Basic_FireFan_035: 1958423526
+      Bow_Basic_FireFan_036: -1445680661
+      Bow_Basic_FireFan_037: -483743268
+      Bow_Basic_FireFan_038: 1213211275
+      Bow_Basic_FireFan_039: 1199038002
+      Bow_Basic_FireFan_040: 1327618935
+      Bow_Basic_FireFan_041: -841984648
+      Bow_Basic_FireFan_042: 64650286
+      Bow_Basic_FireFan_043: -1207296022
+      Bow_Basic_FireFan_044: 413596244
+      Bow_Basic_FireFan_045: -1401348277
+      Bow_Basic_FireFan_046: 1515393613
+      Bow_Basic_FireFan_047: 1504754276
+      Bow_Basic_FireFan_048: 1106983504
+      Bow_Basic_FireFan_049: -824924555
+      Bow_Basic_FireFan_050: 1267102424
+      Bow_Basic_FireFan_051: -1781114953
+      Bow_Basic_FireFan_052: -2013728534
+      Bow_Basic_FireFan_053: 1554864170
+      Bow_Basic_FireFan_054: -338434390
+      Bow_Basic_FireFan_055: 1138775471
+      Bow_Basic_FireFan_056: 1102308873
+      Bow_Basic_FireFan_057: 890310949
+      Bow_Basic_FireFan_058: -1177715861
+      Bow_Basic_FireFan_059: 992563694
+      Bow_Basic_FireFan_060: -321809171
+      Bow_Basic_FireFan_061: 342655116
+      Bow_Basic_FireFan_062: 1420940537
+      Bow_Basic_FireFan_063: 1011589676
+      Bow_Basic_FireFan_064: 572622075
+      Bow_Basic_FireFan_065: -544036371
+      Bow_Basic_FireFan_066: -367893947
+      Bow_Basic_FireFan_067: -1683559161
+      Bow_Basic_FireFan_068: -220398773
+      Bow_Basic_FireFan_069: -308967585
+      Bow_Basic_FireFan_070: -826482294
+      Bow_Basic_FireFan_071: 741676863
+      Bow_Basic_FireFan_072: 1021346315
+      Bow_Basic_FireFan_073: 14949922
+      Bow_Basic_FireFan_074: -1544963802
+      Bow_Basic_FireFan_075: 923454303
+      Bow_Basic_FireFan_076: 1308185885
+      Bow_Basic_FireFan_077: -1629580280
+      Bow_Basic_FireFan_078: -986931745
+      Bow_Basic_FireFan_079: -543480062
+      Bow_Basic_FireFan_080: 1577492845
+      Bow_Basic_FireFan_081: 188707487
+      Bow_Basic_FireFan_082: -306929361
+      Bow_Basic_FireFan_083: -870871335
+      Bow_Basic_FireFan_084: 1987565660
+      Bow_Basic_FireFan_085: -634146599
+      Bow_Basic_FireFan_086: -1158351869
+      Bow_Basic_FireFan_087: -863066532
+      Bow_Basic_FireFan_088: -23074595
+      Bow_Basic_FireFan_089: 1322040216
+      Bow_Basic_FireFan_090: -520605637
+      Bow_Basic_FireFan_091: -1062651534
+      Bow_Basic_FireFan_092: -638488620
+      Bow_Basic_FireFan_093: 1722435431
+      Bow_Basic_FireFan_094: -1483241519
+      Bow_Basic_FireFan_095: 1750195484
+      Bow_Basic_FireFan_096: 1992597839
+      Bow_Basic_FireFan_1: -5020386909130259225
+      Bow_Basic_FireFan_10: 5209092690343650106
+      Bow_Basic_FireFan_100: 1746351062276930654
+      Bow_Basic_FireFan_101: -9126665172243360619
+      Bow_Basic_FireFan_102: 2500796383261229995
+      Bow_Basic_FireFan_103: -2244234878399441908
+      Bow_Basic_FireFan_104: 5758513512388747408
+      Bow_Basic_FireFan_105: -4432804659728665447
+      Bow_Basic_FireFan_106: -6469296328990355665
+      Bow_Basic_FireFan_107: -9068937162964747916
+      Bow_Basic_FireFan_108: 3517609254242124299
+      Bow_Basic_FireFan_109: -534790227941826970
+      Bow_Basic_FireFan_11: -7273131287716230
+      Bow_Basic_FireFan_110: -5503151377464223912
+      Bow_Basic_FireFan_111: -2581037295456470490
+      Bow_Basic_FireFan_112: 6821100162324150215
+      Bow_Basic_FireFan_113: 5377486354967250385
+      Bow_Basic_FireFan_114: -6983626100837388014
+      Bow_Basic_FireFan_115: -4378400538121678311
+      Bow_Basic_FireFan_116: -2117519358398324831
+      Bow_Basic_FireFan_117: 741698454323380402
+      Bow_Basic_FireFan_118: 306899088402284556
+      Bow_Basic_FireFan_119: 612933344879788159
+      Bow_Basic_FireFan_12: 416958707518800524
+      Bow_Basic_FireFan_120: -3353825311267996613
+      Bow_Basic_FireFan_121: -5971501174283769054
+      Bow_Basic_FireFan_122: 4249880484940308789
+      Bow_Basic_FireFan_123: 2241010430837174206
+      Bow_Basic_FireFan_124: -6839904708313631087
+      Bow_Basic_FireFan_125: 1945584562276119025
+      Bow_Basic_FireFan_126: -2334784713593640476
+      Bow_Basic_FireFan_127: -3187082511093645158
+      Bow_Basic_FireFan_128: -401540369555340556
+      Bow_Basic_FireFan_129: 1763430878814089782
+      Bow_Basic_FireFan_13: -7638642724193834612
+      Bow_Basic_FireFan_130: -8282178863448034440
+      Bow_Basic_FireFan_131: 7842919818033072494
+      Bow_Basic_FireFan_132: 1007709532731663335
+      Bow_Basic_FireFan_133: -899503933067453223
+      Bow_Basic_FireFan_134: 9080386562815525634
+      Bow_Basic_FireFan_135: -3023027357886572287
+      Bow_Basic_FireFan_136: 3693767426086454098
+      Bow_Basic_FireFan_137: -191452618664654918
+      Bow_Basic_FireFan_138: -8756809805324647059
+      Bow_Basic_FireFan_139: 4184849222624744990
+      Bow_Basic_FireFan_14: 6510722809859308878
+      Bow_Basic_FireFan_140: 7322145277228567981
+      Bow_Basic_FireFan_141: -5405937067652726900
+      Bow_Basic_FireFan_142: 3162230190377857094
+      Bow_Basic_FireFan_143: 8204533574793026786
+      Bow_Basic_FireFan_144: 1096167705000802102
+      Bow_Basic_FireFan_145: 2099236670198295819
+      Bow_Basic_FireFan_146: 6337086097514622201
+      Bow_Basic_FireFan_147: -4761983132751984949
+      Bow_Basic_FireFan_148: -8019984971644692412
+      Bow_Basic_FireFan_149: -7471078850941004891
+      Bow_Basic_FireFan_15: 6881759664612875898
+      Bow_Basic_FireFan_150: 7872305753212492305
+      Bow_Basic_FireFan_151: -6918065513638271612
+      Bow_Basic_FireFan_152: 6476050165385367950
+      Bow_Basic_FireFan_153: -8551444126460555280
+      Bow_Basic_FireFan_154: -5995267544930765914
+      Bow_Basic_FireFan_155: -3196787299440663510
+      Bow_Basic_FireFan_156: 2764972151846485665
+      Bow_Basic_FireFan_157: 8020298984227029744
+      Bow_Basic_FireFan_158: -5837052626374853100
+      Bow_Basic_FireFan_159: -1082738409183423705
+      Bow_Basic_FireFan_16: -645638524114025337
+      Bow_Basic_FireFan_160: 6858375824599131558
+      Bow_Basic_FireFan_161: -7445905245158888002
+      Bow_Basic_FireFan_162: -1433500243195804521
+      Bow_Basic_FireFan_163: -799764886957003638
+      Bow_Basic_FireFan_164: 2580170561169794330
+      Bow_Basic_FireFan_165: 3924962611134054577
+      Bow_Basic_FireFan_166: -2616888992950951699
+      Bow_Basic_FireFan_167: -2985145414987176512
+      Bow_Basic_FireFan_168: 5786787495886661198
+      Bow_Basic_FireFan_169: 7316847788195105611
+      Bow_Basic_FireFan_17: 4754496467890872674
+      Bow_Basic_FireFan_170: -4794648520891937258
+      Bow_Basic_FireFan_171: -4160627511433200948
+      Bow_Basic_FireFan_172: 5834903725894925096
+      Bow_Basic_FireFan_173: -4289386907108483443
+      Bow_Basic_FireFan_174: 1726000634960501915
+      Bow_Basic_FireFan_175: -4027715153044065057
+      Bow_Basic_FireFan_176: -2535299113678517789
+      Bow_Basic_FireFan_177: 63506938146393863
+      Bow_Basic_FireFan_178: 7350655292164823795
+      Bow_Basic_FireFan_179: 620010400503142339
+      Bow_Basic_FireFan_18: -1700446181956184647
+      Bow_Basic_FireFan_180: 8234979185630242163
+      Bow_Basic_FireFan_181: -511133712322063882
+      Bow_Basic_FireFan_182: -3226518060392549400
+      Bow_Basic_FireFan_183: 6847853196201727178
+      Bow_Basic_FireFan_184: 5711316043084565695
+      Bow_Basic_FireFan_185: 1442014730227754433
+      Bow_Basic_FireFan_186: 1194094621908019765
+      Bow_Basic_FireFan_187: -7745903300869966395
+      Bow_Basic_FireFan_188: 5152305851234352907
+      Bow_Basic_FireFan_19: -7200885976215700056
+      Bow_Basic_FireFan_2: 8450692692093168445
+      Bow_Basic_FireFan_20: 6884417895478587983
+      Bow_Basic_FireFan_21: 7277205787299872834
+      Bow_Basic_FireFan_22: -2550737867777182844
+      Bow_Basic_FireFan_23: -1957367203544436369
+      Bow_Basic_FireFan_24: -8731950430211484142
+      Bow_Basic_FireFan_25: 5946719758554203807
+      Bow_Basic_FireFan_26: 8733430517756421431
+      Bow_Basic_FireFan_27: -35987298438401107
+      Bow_Basic_FireFan_28: 7004936982970247218
+      Bow_Basic_FireFan_29: 584898916513564081
+      Bow_Basic_FireFan_3: -8235572094518150650
+      Bow_Basic_FireFan_30: -373354173363945467
+      Bow_Basic_FireFan_31: 5847879999828662090
+      Bow_Basic_FireFan_32: -6822758791990828256
+      Bow_Basic_FireFan_33: 6621810894257695469
+      Bow_Basic_FireFan_34: 983332130778014716
+      Bow_Basic_FireFan_35: -2391669752648882371
+      Bow_Basic_FireFan_36: 682323823651890931
+      Bow_Basic_FireFan_37: 3723637503461151968
+      Bow_Basic_FireFan_38: -271780691516845244
+      Bow_Basic_FireFan_39: 1955413515055118609
+      Bow_Basic_FireFan_4: -8518699480396649699
+      Bow_Basic_FireFan_40: 2957470759756859942
+      Bow_Basic_FireFan_41: -4450089027928618207
+      Bow_Basic_FireFan_42: -546971829118368007
+      Bow_Basic_FireFan_43: -5165558509120091789
+      Bow_Basic_FireFan_44: -7236729001167050635
+      Bow_Basic_FireFan_45: -6621217095304404590
+      Bow_Basic_FireFan_46: 5969853131258243348
+      Bow_Basic_FireFan_47: -5257233673458853816
+      Bow_Basic_FireFan_48: 4016353684591351071
+      Bow_Basic_FireFan_49: 8137508498471868905
+      Bow_Basic_FireFan_5: -6838406929788865941
+      Bow_Basic_FireFan_50: -4162999024865013818
+      Bow_Basic_FireFan_51: -706685347901326811
+      Bow_Basic_FireFan_52: 9000694608712424174
+      Bow_Basic_FireFan_53: -1709342749909947666
+      Bow_Basic_FireFan_54: -6196152471643949538
+      Bow_Basic_FireFan_55: 4747605529571667889
+      Bow_Basic_FireFan_56: -6495734802691128521
+      Bow_Basic_FireFan_57: 3870309896404945626
+      Bow_Basic_FireFan_58: 8401057209722730895
+      Bow_Basic_FireFan_59: 2320482524082695664
+      Bow_Basic_FireFan_6: 8906370389217125307
+      Bow_Basic_FireFan_60: 1019558279916946063
+      Bow_Basic_FireFan_61: -5685532046240910684
+      Bow_Basic_FireFan_62: 2591600974621530219
+      Bow_Basic_FireFan_63: 5245966695234065695
+      Bow_Basic_FireFan_64: 2866181390340556977
+      Bow_Basic_FireFan_65: -4137248276874433966
+      Bow_Basic_FireFan_66: -7268404815389878385
+      Bow_Basic_FireFan_67: -5078281191672312835
+      Bow_Basic_FireFan_68: 6430710710369791262
+      Bow_Basic_FireFan_69: 4483199356135598590
+      Bow_Basic_FireFan_7: -3525735618412938207
+      Bow_Basic_FireFan_70: 6746785744135424338
+      Bow_Basic_FireFan_71: 7521492464376086359
+      Bow_Basic_FireFan_72: -3530263001062239501
+      Bow_Basic_FireFan_73: 3608185115032266401
+      Bow_Basic_FireFan_74: 6376790597950274813
+      Bow_Basic_FireFan_75: 4373389421949944434
+      Bow_Basic_FireFan_76: 3282976159948442416
+      Bow_Basic_FireFan_77: -4342515437056648312
+      Bow_Basic_FireFan_78: 734113014356989715
+      Bow_Basic_FireFan_79: -5236746915825902959
+      Bow_Basic_FireFan_8: 682073271941105364
+      Bow_Basic_FireFan_80: -866595509771541516
+      Bow_Basic_FireFan_81: -498980676939834711
+      Bow_Basic_FireFan_82: 1705756368642339804
+      Bow_Basic_FireFan_83: -4618890945884487844
+      Bow_Basic_FireFan_84: -2202011251272296976
+      Bow_Basic_FireFan_85: -6490210849801363186
+      Bow_Basic_FireFan_86: -7918391521222967263
+      Bow_Basic_FireFan_87: -2354720759387273460
+      Bow_Basic_FireFan_88: -7174101722422786374
+      Bow_Basic_FireFan_89: 2113778245647864128
+      Bow_Basic_FireFan_9: 3823807757175346862
+      Bow_Basic_FireFan_90: -8836752300404878780
+      Bow_Basic_FireFan_91: 3241337103423070943
+      Bow_Basic_FireFan_92: -9197384866048800655
+      Bow_Basic_FireFan_93: -3885384960651786519
+      Bow_Basic_FireFan_94: 5458651008795592989
+      Bow_Basic_FireFan_95: 2017848267519175725
+      Bow_Basic_FireFan_96: -4421592372214479116
+      Bow_Basic_FireFan_97: -6173404764564646804
+      Bow_Basic_FireFan_98: -4300422808026338665
+      Bow_Basic_FireFan_99: -1734301389771185867
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

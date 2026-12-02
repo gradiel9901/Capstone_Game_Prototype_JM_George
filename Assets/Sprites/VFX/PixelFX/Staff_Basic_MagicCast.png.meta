@@ -1,0 +1,3761 @@
+fileFormatVersion: 2
+guid: c9ec474a54b98a147ac5569145c57757
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7066934438197091328
+    second: Staff_Basic_MagicCast_0
+  - first:
+      213: 3493064841267580827
+    second: Staff_Basic_MagicCast_1
+  - first:
+      213: 2131154351171858598
+    second: Staff_Basic_MagicCast_2
+  - first:
+      213: -5011318352952053964
+    second: Staff_Basic_MagicCast_3
+  - first:
+      213: -5436084595752727973
+    second: Staff_Basic_MagicCast_4
+  - first:
+      213: 8264293906038077517
+    second: Staff_Basic_MagicCast_5
+  - first:
+      213: -8150105483516668946
+    second: Staff_Basic_MagicCast_6
+  - first:
+      213: 9068924400736422914
+    second: Staff_Basic_MagicCast_7
+  - first:
+      213: -4998724111655687888
+    second: Staff_Basic_MagicCast_8
+  - first:
+      213: -8572040046576285998
+    second: Staff_Basic_MagicCast_9
+  - first:
+      213: 6960532438272694907
+    second: Staff_Basic_MagicCast_10
+  - first:
+      213: 6584919799752126506
+    second: Staff_Basic_MagicCast_11
+  - first:
+      213: 220522199239938814
+    second: Staff_Basic_MagicCast_12
+  - first:
+      213: -8653110976470861861
+    second: Staff_Basic_MagicCast_13
+  - first:
+      213: 2943350950303654183
+    second: Staff_Basic_MagicCast_14
+  - first:
+      213: -2073699442383305201
+    second: Staff_Basic_MagicCast_15
+  - first:
+      213: -1147451406141733048
+    second: Staff_Basic_MagicCast_16
+  - first:
+      213: 5180141729212570306
+    second: Staff_Basic_MagicCast_17
+  - first:
+      213: -1184818510021060750
+    second: Staff_Basic_MagicCast_18
+  - first:
+      213: -7631115853282164116
+    second: Staff_Basic_MagicCast_19
+  - first:
+      213: 468142895945998618
+    second: Staff_Basic_MagicCast_20
+  - first:
+      213: 1945180384447753535
+    second: Staff_Basic_MagicCast_21
+  - first:
+      213: 3309548068709830122
+    second: Staff_Basic_MagicCast_22
+  - first:
+      213: 3381669288864853104
+    second: Staff_Basic_MagicCast_23
+  - first:
+      213: 3067967616638552752
+    second: Staff_Basic_MagicCast_24
+  - first:
+      213: 6432314009132599242
+    second: Staff_Basic_MagicCast_25
+  - first:
+      213: 2459534562150384936
+    second: Staff_Basic_MagicCast_26
+  - first:
+      213: -3823635528700446535
+    second: Staff_Basic_MagicCast_27
+  - first:
+      213: -8527306383781564153
+    second: Staff_Basic_MagicCast_28
+  - first:
+      213: 3635606672030864786
+    second: Staff_Basic_MagicCast_29
+  - first:
+      213: 1493410222447327800
+    second: Staff_Basic_MagicCast_30
+  - first:
+      213: 5970428532293675397
+    second: Staff_Basic_MagicCast_31
+  - first:
+      213: 2173013030322378836
+    second: Staff_Basic_MagicCast_32
+  - first:
+      213: -3581614968746041673
+    second: Staff_Basic_MagicCast_33
+  - first:
+      213: -5784123308849073644
+    second: Staff_Basic_MagicCast_34
+  - first:
+      213: -7282507959572830705
+    second: Staff_Basic_MagicCast_35
+  - first:
+      213: -693663255939230058
+    second: Staff_Basic_MagicCast_36
+  - first:
+      213: -8920486430560086574
+    second: Staff_Basic_MagicCast_37
+  - first:
+      213: 5668398445505058797
+    second: Staff_Basic_MagicCast_38
+  - first:
+      213: -6776134969467307713
+    second: Staff_Basic_MagicCast_39
+  - first:
+      213: -6498814083942765673
+    second: Staff_Basic_MagicCast_40
+  - first:
+      213: -1178075725933210538
+    second: Staff_Basic_MagicCast_41
+  - first:
+      213: -496529610509781913
+    second: Staff_Basic_MagicCast_42
+  - first:
+      213: 5946386987406739121
+    second: Staff_Basic_MagicCast_43
+  - first:
+      213: 1596406381662032315
+    second: Staff_Basic_MagicCast_44
+  - first:
+      213: -4436962890403890417
+    second: Staff_Basic_MagicCast_45
+  - first:
+      213: -6950227037347678959
+    second: Staff_Basic_MagicCast_46
+  - first:
+      213: 8467836193444442628
+    second: Staff_Basic_MagicCast_47
+  - first:
+      213: 1872612158814801302
+    second: Staff_Basic_MagicCast_48
+  - first:
+      213: -8017763816119046155
+    second: Staff_Basic_MagicCast_49
+  - first:
+      213: -7251655926018115453
+    second: Staff_Basic_MagicCast_50
+  - first:
+      213: -2632215805916450752
+    second: Staff_Basic_MagicCast_51
+  - first:
+      213: -425811077907385612
+    second: Staff_Basic_MagicCast_52
+  - first:
+      213: -3979751659114280006
+    second: Staff_Basic_MagicCast_53
+  - first:
+      213: -422575281523894986
+    second: Staff_Basic_MagicCast_54
+  - first:
+      213: 1377511157579234140
+    second: Staff_Basic_MagicCast_55
+  - first:
+      213: 5504651248164708862
+    second: Staff_Basic_MagicCast_56
+  - first:
+      213: 1929567181023529919
+    second: Staff_Basic_MagicCast_57
+  - first:
+      213: 1828148473027170028
+    second: Staff_Basic_MagicCast_58
+  - first:
+      213: 2689734566977778436
+    second: Staff_Basic_MagicCast_59
+  - first:
+      213: 2748401932538983858
+    second: Staff_Basic_MagicCast_60
+  - first:
+      213: 4358427935098773050
+    second: Staff_Basic_MagicCast_61
+  - first:
+      213: 2123819003826665333
+    second: Staff_Basic_MagicCast_62
+  - first:
+      213: 2339089348669530136
+    second: Staff_Basic_MagicCast_63
+  - first:
+      213: 5125063107763171194
+    second: Staff_Basic_MagicCast_64
+  - first:
+      213: 6327826418219229988
+    second: Staff_Basic_MagicCast_65
+  - first:
+      213: 2573979996654006265
+    second: Staff_Basic_MagicCast_66
+  - first:
+      213: 6810017473436665924
+    second: Staff_Basic_MagicCast_67
+  - first:
+      213: 114300522578355791
+    second: Staff_Basic_MagicCast_68
+  - first:
+      213: 5418589142299981383
+    second: Staff_Basic_MagicCast_69
+  - first:
+      213: -6449104237726385209
+    second: Staff_Basic_MagicCast_70
+  - first:
+      213: 8653045892836420862
+    second: Staff_Basic_MagicCast_71
+  - first:
+      213: 2574446869503456795
+    second: Staff_Basic_MagicCast_72
+  - first:
+      213: 5655660747141184647
+    second: Staff_Basic_MagicCast_73
+  - first:
+      213: 5654979314130364440
+    second: Staff_Basic_MagicCast_74
+  - first:
+      213: 6767188698390383889
+    second: Staff_Basic_MagicCast_75
+  - first:
+      213: -2676421259447067206
+    second: Staff_Basic_MagicCast_76
+  - first:
+      213: 8272740563466669335
+    second: Staff_Basic_MagicCast_77
+  - first:
+      213: -4411657581581570272
+    second: Staff_Basic_MagicCast_78
+  - first:
+      213: -8248402565630467090
+    second: Staff_Basic_MagicCast_79
+  - first:
+      213: 1677816668491475660
+    second: Staff_Basic_MagicCast_80
+  - first:
+      213: 2186589784421895119
+    second: Staff_Basic_MagicCast_81
+  - first:
+      213: -6734240428521053960
+    second: Staff_Basic_MagicCast_82
+  - first:
+      213: -7859335276692639351
+    second: Staff_Basic_MagicCast_83
+  - first:
+      213: 8504919424135210702
+    second: Staff_Basic_MagicCast_84
+  - first:
+      213: 6775428800250359837
+    second: Staff_Basic_MagicCast_85
+  - first:
+      213: 4699553645113267533
+    second: Staff_Basic_MagicCast_86
+  - first:
+      213: -5572375806932235061
+    second: Staff_Basic_MagicCast_87
+  - first:
+      213: 500261385692628677
+    second: Staff_Basic_MagicCast_88
+  - first:
+      213: 7444048125970712063
+    second: Staff_Basic_MagicCast_89
+  - first:
+      213: -7337030241748362492
+    second: Staff_Basic_MagicCast_90
+  - first:
+      213: 5325809993772438604
+    second: Staff_Basic_MagicCast_91
+  - first:
+      213: 5438966985911196470
+    second: Staff_Basic_MagicCast_92
+  - first:
+      213: 963434560151877680
+    second: Staff_Basic_MagicCast_93
+  - first:
+      213: -4001447690413594519
+    second: Staff_Basic_MagicCast_94
+  - first:
+      213: -3757053587625117809
+    second: Staff_Basic_MagicCast_95
+  - first:
+      213: -6123314558439937667
+    second: Staff_Basic_MagicCast_96
+  - first:
+      213: 6122211613881085362
+    second: Staff_Basic_MagicCast_97
+  - first:
+      213: 5257967050988861009
+    second: Staff_Basic_MagicCast_98
+  - first:
+      213: -6593868677019171672
+    second: Staff_Basic_MagicCast_99
+  - first:
+      213: 1474047210055125829
+    second: Staff_Basic_MagicCast_100
+  - first:
+      213: 1355712940597297038
+    second: Staff_Basic_MagicCast_101
+  - first:
+      213: 1827035402324179181
+    second: Staff_Basic_MagicCast_102
+  - first:
+      213: -3326073106469470728
+    second: Staff_Basic_MagicCast_103
+  - first:
+      213: -3643418479757092787
+    second: Staff_Basic_MagicCast_104
+  - first:
+      213: -618152412981188083
+    second: Staff_Basic_MagicCast_105
+  - first:
+      213: 8050463474061216505
+    second: Staff_Basic_MagicCast_106
+  - first:
+      213: -5615284372247815744
+    second: Staff_Basic_MagicCast_107
+  - first:
+      213: 1862910861545040860
+    second: Staff_Basic_MagicCast_108
+  - first:
+      213: 64475609597949755
+    second: Staff_Basic_MagicCast_109
+  - first:
+      213: 6140294773176009983
+    second: Staff_Basic_MagicCast_110
+  - first:
+      213: -6201471325206584054
+    second: Staff_Basic_MagicCast_111
+  - first:
+      213: 8241128451251570274
+    second: Staff_Basic_MagicCast_112
+  - first:
+      213: 8939386676608773346
+    second: Staff_Basic_MagicCast_113
+  - first:
+      213: 4418972575358951581
+    second: Staff_Basic_MagicCast_114
+  - first:
+      213: 1732424385816414652
+    second: Staff_Basic_MagicCast_115
+  - first:
+      213: -7010989077663963435
+    second: Staff_Basic_MagicCast_116
+  - first:
+      213: -1137047141397605346
+    second: Staff_Basic_MagicCast_117
+  - first:
+      213: -9176091020615354032
+    second: Staff_Basic_MagicCast_118
+  - first:
+      213: 5289831893595527298
+    second: Staff_Basic_MagicCast_119
+  - first:
+      213: -1097418423770182544
+    second: Staff_Basic_MagicCast_120
+  - first:
+      213: -1989869263504858063
+    second: Staff_Basic_MagicCast_121
+  - first:
+      213: 80687695027885233
+    second: Staff_Basic_MagicCast_122
+  - first:
+      213: 1545534160221139782
+    second: Staff_Basic_MagicCast_123
+  - first:
+      213: -664208256301864062
+    second: Staff_Basic_MagicCast_124
+  - first:
+      213: 2103400504741397048
+    second: Staff_Basic_MagicCast_125
+  - first:
+      213: 4895586176126056232
+    second: Staff_Basic_MagicCast_126
+  - first:
+      213: -1362332822663467222
+    second: Staff_Basic_MagicCast_127
+  - first:
+      213: 2778143369299716737
+    second: Staff_Basic_MagicCast_128
+  - first:
+      213: -4653941774192811022
+    second: Staff_Basic_MagicCast_129
+  - first:
+      213: 3953122708166179512
+    second: Staff_Basic_MagicCast_130
+  - first:
+      213: 8161382315090106756
+    second: Staff_Basic_MagicCast_131
+  - first:
+      213: 4540461488391456100
+    second: Staff_Basic_MagicCast_132
+  - first:
+      213: -8283598860397814579
+    second: Staff_Basic_MagicCast_133
+  - first:
+      213: 5705735646884102810
+    second: Staff_Basic_MagicCast_134
+  - first:
+      213: -6444854566934716289
+    second: Staff_Basic_MagicCast_135
+  - first:
+      213: 4376196360807581184
+    second: Staff_Basic_MagicCast_136
+  - first:
+      213: 3320655599140030698
+    second: Staff_Basic_MagicCast_137
+  - first:
+      213: 2668222622167508753
+    second: Staff_Basic_MagicCast_138
+  - first:
+      213: -2080551941981733716
+    second: Staff_Basic_MagicCast_139
+  - first:
+      213: -8192879156513814975
+    second: Staff_Basic_MagicCast_140
+  - first:
+      213: 7621119425138980241
+    second: Staff_Basic_MagicCast_141
+  - first:
+      213: 8698900231087763216
+    second: Staff_Basic_MagicCast_142
+  - first:
+      213: 2797813761776515328
+    second: Staff_Basic_MagicCast_143
+  - first:
+      213: -6183634114893786569
+    second: Staff_Basic_MagicCast_144
+  - first:
+      213: 8328617635892691271
+    second: Staff_Basic_MagicCast_145
+  - first:
+      213: -8233813424917955957
+    second: Staff_Basic_MagicCast_146
+  - first:
+      213: 143539751425768719
+    second: Staff_Basic_MagicCast_147
+  - first:
+      213: 3358191898306790494
+    second: Staff_Basic_MagicCast_148
+  - first:
+      213: -3587648681735522553
+    second: Staff_Basic_MagicCast_149
+  - first:
+      213: 6578045645314544553
+    second: Staff_Basic_MagicCast_150
+  - first:
+      213: -6104171289224330788
+    second: Staff_Basic_MagicCast_151
+  - first:
+      213: 3428291494725182039
+    second: Staff_Basic_MagicCast_152
+  - first:
+      213: 2427566266516558119
+    second: Staff_Basic_MagicCast_153
+  - first:
+      213: 9092103189409307711
+    second: Staff_Basic_MagicCast_154
+  - first:
+      213: 8885910188487331236
+    second: Staff_Basic_MagicCast_155
+  - first:
+      213: 6718627877502240201
+    second: Staff_Basic_MagicCast_156
+  - first:
+      213: -367358489560049037
+    second: Staff_Basic_MagicCast_157
+  - first:
+      213: -9178002254195348096
+    second: Staff_Basic_MagicCast_158
+  - first:
+      213: -3004386785947990037
+    second: Staff_Basic_MagicCast_159
+  - first:
+      213: 3825304848886353134
+    second: Staff_Basic_MagicCast_160
+  - first:
+      213: 1654344236094936016
+    second: Staff_Basic_MagicCast_161
+  - first:
+      213: -2253966178278221792
+    second: Staff_Basic_MagicCast_162
+  - first:
+      213: -5092917795120148541
+    second: Staff_Basic_MagicCast_163
+  - first:
+      213: -8532227351369756341
+    second: Staff_Basic_MagicCast_164
+  - first:
+      213: -8621597915792059071
+    second: Staff_Basic_MagicCast_165
+  - first:
+      213: 5179309189717670737
+    second: Staff_Basic_MagicCast_166
+  - first:
+      213: -6006685235980821725
+    second: Staff_Basic_MagicCast_167
+  - first:
+      213: -2846683824797887500
+    second: Staff_Basic_MagicCast_168
+  - first:
+      213: -7683499648758988070
+    second: Staff_Basic_MagicCast_169
+  - first:
+      213: 5859447462483817841
+    second: Staff_Basic_MagicCast_170
+  - first:
+      213: -3762551393441925370
+    second: Staff_Basic_MagicCast_171
+  - first:
+      213: -8358750464929502096
+    second: Staff_Basic_MagicCast_172
+  - first:
+      213: 8438359780542839372
+    second: Staff_Basic_MagicCast_173
+  - first:
+      213: -1766258033928948049
+    second: Staff_Basic_MagicCast_174
+  - first:
+      213: -1762408947705694405
+    second: Staff_Basic_MagicCast_175
+  - first:
+      213: 1268048899783624690
+    second: Staff_Basic_MagicCast_176
+  - first:
+      213: 180393353128681956
+    second: Staff_Basic_MagicCast_177
+  - first:
+      213: 5357127841907501561
+    second: Staff_Basic_MagicCast_178
+  - first:
+      213: -5740651707081455535
+    second: Staff_Basic_MagicCast_179
+  - first:
+      213: 4958051618644033590
+    second: Staff_Basic_MagicCast_180
+  - first:
+      213: -3780230599072813176
+    second: Staff_Basic_MagicCast_181
+  - first:
+      213: 4316047769758055912
+    second: Staff_Basic_MagicCast_182
+  - first:
+      213: 6987138057043898809
+    second: Staff_Basic_MagicCast_183
+  - first:
+      213: 474833149822963822
+    second: Staff_Basic_MagicCast_184
+  - first:
+      213: 3098378583151850389
+    second: Staff_Basic_MagicCast_185
+  - first:
+      213: -8052129145512174648
+    second: Staff_Basic_MagicCast_186
+  - first:
+      213: 3625316444057639316
+    second: Staff_Basic_MagicCast_187
+  - first:
+      213: 7912193981530402785
+    second: Staff_Basic_MagicCast_188
+  - first:
+      213: -3439739690558693525
+    second: Staff_Basic_MagicCast_189
+  - first:
+      213: -8646305328190223845
+    second: Staff_Basic_MagicCast_190
+  - first:
+      213: 5800782815006144521
+    second: Staff_Basic_MagicCast_191
+  - first:
+      213: -5603811076305278665
+    second: Staff_Basic_MagicCast_192
+  - first:
+      213: 7849930536540466427
+    second: Staff_Basic_MagicCast_193
+  - first:
+      213: -4521552508281656006
+    second: Staff_Basic_MagicCast_194
+  - first:
+      213: 3608621789319414167
+    second: Staff_Basic_MagicCast_195
+  - first:
+      213: -4699607760296477861
+    second: Staff_Basic_MagicCast_196
+  - first:
+      213: 8099435730876902980
+    second: Staff_Basic_MagicCast_197
+  - first:
+      213: -2624398863320147801
+    second: Staff_Basic_MagicCast_198
+  - first:
+      213: -3102034527267124766
+    second: Staff_Basic_MagicCast_199
+  - first:
+      213: 4126793165666139197
+    second: Staff_Basic_MagicCast_200
+  - first:
+      213: -8691866856176015180
+    second: Staff_Basic_MagicCast_201
+  - first:
+      213: -663664464005256860
+    second: Staff_Basic_MagicCast_202
+  - first:
+      213: 2236861360658903825
+    second: Staff_Basic_MagicCast_203
+  - first:
+      213: 2564420468842834499
+    second: Staff_Basic_MagicCast_204
+  - first:
+      213: -4912147454272886390
+    second: Staff_Basic_MagicCast_205
+  - first:
+      213: -7622232602650492864
+    second: Staff_Basic_MagicCast_206
+  - first:
+      213: 3170715785453194601
+    second: Staff_Basic_MagicCast_207
+  - first:
+      213: -7238977601473416926
+    second: Staff_Basic_MagicCast_208
+  - first:
+      213: -8791384843691875943
+    second: Staff_Basic_MagicCast_209
+  - first:
+      213: 2266836810727735551
+    second: Staff_Basic_MagicCast_210
+  - first:
+      213: -5088003603427542774
+    second: Staff_Basic_MagicCast_211
+  - first:
+      213: -1838516007203620890
+    second: Staff_Basic_MagicCast_212
+  - first:
+      213: 7145875967923212578
+    second: Staff_Basic_MagicCast_213
+  - first:
+      213: -7589713602275114171
+    second: Staff_Basic_MagicCast_214
+  - first:
+      213: -442557594117184159
+    second: Staff_Basic_MagicCast_215
+  - first:
+      213: 7333134657264791273
+    second: Staff_Basic_MagicCast_216
+  - first:
+      213: 1516594692953424252
+    second: Staff_Basic_MagicCast_217
+  - first:
+      213: -1685638385347411379
+    second: Staff_Basic_MagicCast_218
+  - first:
+      213: -6254292515387038525
+    second: Staff_Basic_MagicCast_219
+  - first:
+      213: -1952384458852790065
+    second: Staff_Basic_MagicCast_220
+  - first:
+      213: -1486456687136772835
+    second: Staff_Basic_MagicCast_221
+  - first:
+      213: 2996854999913616074
+    second: Staff_Basic_MagicCast_222
+  - first:
+      213: -3539135949478555541
+    second: Staff_Basic_MagicCast_223
+  - first:
+      213: 5927025643672690129
+    second: Staff_Basic_MagicCast_224
+  - first:
+      213: 6076292809427224357
+    second: Staff_Basic_MagicCast_225
+  - first:
+      213: -7638151860008402274
+    second: Staff_Basic_MagicCast_226
+  - first:
+      213: 3898957237941222207
+    second: Staff_Basic_MagicCast_227
+  - first:
+      213: -5507980231309819493
+    second: Staff_Basic_MagicCast_228
+  - first:
+      213: 4711545269550918889
+    second: Staff_Basic_MagicCast_229
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0db538eeb9a73bb4ba0cccd34fb44096
+      internalID: -1454496352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_001
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4446abb14262e64d8d8a5ff009fedab
+      internalID: -1376332673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_002
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a13ca4925f9c2940b305571a9f3f38a
+      internalID: 1595748476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_003
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94ae9374ce0dd3643b41a5c60c0fe0e8
+      internalID: 1003629182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_004
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a6b2133bf4ab8446908b563741d765b
+      internalID: 242436022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_005
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eeb4ef989528904a9358258ed67aa55
+      internalID: -1886184217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_006
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a1365c319a3b544388588c1ad26a973
+      internalID: 183602666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_007
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1008d22855fb9bf41877f7a5fac9390e
+      internalID: -42533366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_008
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ceb47b649ee8d84eb343d1e3d083211
+      internalID: -576693841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_009
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bf5053b79e187945b692cb7a12d5b11
+      internalID: 193008954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_010
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20174d6aac1b4ba41aded0aa24044257
+      internalID: -106138177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_011
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbedf215ce07f264fa4d4b253e2ee3e2
+      internalID: -675036832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00b0aeadeefdf9847bd556a2f50d10ff
+      internalID: -781093390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_013
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce2db3cf853296049bd1f00039f128a3
+      internalID: 883604762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_014
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df8cb4d3670ba4641a8deaa718648d1d
+      internalID: -1343098661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_015
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78be042b32a73fc408f18dba1272ab7f
+      internalID: 1259644313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_016
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ade1bab5b29046246895d2e60b4950f5
+      internalID: 1042352311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_017
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cbfadad0e9996d45a655cc498ee6a62
+      internalID: -1407664866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_018
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e1972037cc0f2e48bea843d4ef9eb41
+      internalID: 2024862887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_019
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c1ba9bbf8ff86945917715a8e683a13
+      internalID: -1557189013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_020
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feb85b8db8968e84fa0e351ab61a0c3d
+      internalID: -1861774960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_021
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f5e68581fabbc946ae8df7643a05e72
+      internalID: -690690469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_022
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caa5793b9d5cbdf46beb9277a88373f9
+      internalID: -2128343519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_023
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49abf3abc0ad1fb4f9e682051d813d1e
+      internalID: 2046185818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1003bfec11121fb44906abc25ca63799
+      internalID: -1911992867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_025
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 145781f2c9b231e408b71fe91b80b572
+      internalID: 74017864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_026
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22930523357597744bc13c9f6a2b29ca
+      internalID: 1130852683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_027
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afda8209f9688e0458b329bfa9f097c2
+      internalID: 1851428422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_028
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10417d5a25e278948bf1762960b963fa
+      internalID: -409941015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_029
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6d7c6f2ae6852c48906b74d26946b5f
+      internalID: -689327001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_030
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc811df9b624bc447a3c33c433bba60f
+      internalID: 320631466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_031
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ac689fad562b834fa228b8ec8f9ab97
+      internalID: -1460046817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_032
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 826bea379c5ea2546a72d623f80d1ad0
+      internalID: -80705568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_033
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 038454cadd5f69c49bbccc718dce53be
+      internalID: -1031578392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_034
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d6dda70d18cec4588e39a076ad2655
+      internalID: 726518201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_035
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d621fb5fe29412c48873b30b47bdb04c
+      internalID: 1744815779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1df696409f6700748b160e49d04886ef
+      internalID: -800877775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_037
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdd75e6bc6623db4ea1ef938f9ab35fe
+      internalID: -1152573382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_038
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f904d3b34717c704aaa3efab081ae331
+      internalID: 444759645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_039
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e6f59e8a228a0945964727b6fac7cf6
+      internalID: 1605159095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_040
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48afef6ecd7ef894fbfa53cf856c4b30
+      internalID: 541422163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_041
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0821e095c6f95ec4eb2e44e6ea4e6010
+      internalID: -13134604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_042
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36db3f5d61921e648ae1454625694b53
+      internalID: -630361053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_043
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34838b01f6671564c991638d79a4f298
+      internalID: -1628802189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_044
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eee618a1f3c78d4d9bd4e6ab1539ced
+      internalID: -102440530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_045
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a32713d8921f5af4690943054b759895
+      internalID: 43991361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_046
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3258f66e9598544c8ae11a8abc78f37
+      internalID: 277491220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_047
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2e1314b08f33184d90c5e874d2af8f4
+      internalID: -1995807610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53800f6d8f33db142b582d93c2156613
+      internalID: -1446392073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_049
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9a8143008ed41442966658f475bc634
+      internalID: 963350201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_050
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39c236da2973ed540a9b1950ec5d9ea1
+      internalID: 335032131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_051
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a1cd6d86b2e06747a437aafb4ae96d9
+      internalID: 452678424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_052
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cac1f5edc6a7ff84f804c4a9c270aa46
+      internalID: -614321857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_053
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1023f372f84ef684b9a007232309d276
+      internalID: -1940548545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_054
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cba787eb2fc3e154091551d9c751b35b
+      internalID: 1849960194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_055
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2ff3633be8eedd4bb52dbaad5adde8c
+      internalID: -237676083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_056
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16c3c3488c051464fade93cb227dc17c
+      internalID: 2063539156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_057
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8327b5e42a4e2e24697f38340b16ba7f
+      internalID: -1485181468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_058
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf4b92d86aca1834eb0578158c216c3d
+      internalID: 722509284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_059
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9964320fef9d4ef4a9d7e25f878c146d
+      internalID: -1179368743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcfc409af5281da468aed807688a1d68
+      internalID: 1638897572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_061
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d9f0a6f7bcc2a743b1847bfcfc9c46b
+      internalID: 691188847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_062
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b524e1deff4c67343980324673cb866b
+      internalID: 994289376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_063
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 878db3402fb859843a02d9b82c880bc3
+      internalID: 639930127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_064
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeedcf9020fcd314f9a27cbff195504c
+      internalID: 1348186176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_065
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 410ff3536a375fe4ea820fedc2cf2d28
+      internalID: -869059416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_066
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d60e6aff1e64ea42b791d7828957bd6
+      internalID: -272409616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_067
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 353f67f3352dff84b9de44f31354fc2e
+      internalID: 949935986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_068
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 916e60e1de0e8c340924b1bf0719705c
+      internalID: -197551416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_069
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df87e18aaddcdf948bed254b6f76261e
+      internalID: -1532420251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_070
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c04271c00fd6684bae88b86dcd00e14
+      internalID: 1382649629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_071
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dbfcd136ba7660479b711d61a9faa0c
+      internalID: -1890443618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0354fb0e11575b84f9de475f428cd21a
+      internalID: -1676419986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_073
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32bdc1d7148ae9643b9b381f40a277e5
+      internalID: 1189121373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_074
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e58b07a1f1526d24c95c27fd8309aaba
+      internalID: -1768788995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_075
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2452c7ebad47cf46bc442b83c4381b5
+      internalID: 50770016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_076
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd77628926f088a4194ae7cdffbe39cd
+      internalID: -1039981309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_077
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6063475b9bd2c84499b9e2c6a0c0f245
+      internalID: 749377632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_078
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e54a5fffb8c46142bc6bc25cb877675
+      internalID: -440204071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_079
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f45bb7301762b2448e52526063bb386
+      internalID: 1714887306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_080
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efd98b7871dc95f4ebcbc852d50e1c00
+      internalID: 2041583866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_081
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b1142bb4d8e80342aba25429beb1826
+      internalID: -376069843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_082
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc755fc3032e6c441a1d8b2321d69393
+      internalID: 1029403436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_083
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5672953fac5ad6e44855c6ff533616c3
+      internalID: 344077530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b144944ddc98ea40b98ba07ddf9eb1e
+      internalID: -2029422955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_085
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746a6256a5c5e0b48af05e41e238d339
+      internalID: -503936881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_086
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4e481b753bc4ff4caa5ed1dc9c9a2bc
+      internalID: 1232335463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_087
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4f80995f5f51534fb0da59f76f63201
+      internalID: -1628038768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_088
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af38d2f31fcd2e4d96508e7ade999c4
+      internalID: -536935259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_089
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6efab0d366b28048a724f26223ba8be
+      internalID: 341652263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_090
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b577d9ec0894c9d409f29706a0ef9487
+      internalID: -475697491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_091
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af01d394d68530478c7be374b658005
+      internalID: -2041227853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_092
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 204d93f27abbc7c44821bb39d0845941
+      internalID: 1286484596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_093
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a6e0d0443eea2f45b5ee7ca88c66c17
+      internalID: -233511120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_094
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50f953112d37d594eaf3fd9f3db3ad24
+      internalID: -113868202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_095
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 730d4e42d4509394aa3b263fc59ca383
+      internalID: 1007008456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_096
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7af830e6738cb5f49ac476dad9b44336
+      internalID: -1183229076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_097
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27fe69c6826eebd40a24f00344441d06
+      internalID: 345243478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_098
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 231512f1f22bc194783cabcea30297bc
+      internalID: -192290284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_099
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21f46e31522b27c4aa98f230ca489fe8
+      internalID: -185930055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_100
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8deea927a4698894fa83afc41ef1966d
+      internalID: 1474047210055125829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_101
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 096561e3ab512b24cb6b72547febe953
+      internalID: 1355712940597297038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_102
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a470655fecce875448721d413991dfdc
+      internalID: 1827035402324179181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_103
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 451ba0bbf4e49e74faa7e63f836e6d74
+      internalID: -3326073106469470728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_104
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff3d759bb397e2545a7369c366b40560
+      internalID: -3643418479757092787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_105
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cad90ff65dd666444a73b35e4aea3727
+      internalID: -618152412981188083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_106
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70602d56d95adc140bcf94e4c9539f39
+      internalID: 8050463474061216505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_107
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 512bcca232b39b34faad3e87734056f8
+      internalID: -5615284372247815744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f82393c0bf9018498b845f563b0087f
+      internalID: 1862910861545040860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_109
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa146eb4da6f1f4eb97e83509587b26
+      internalID: 64475609597949755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_110
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df7a86fd7b6268d4b9546499e42a223f
+      internalID: 6140294773176009983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_111
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9682713351f39e7409ceb7286be8be8b
+      internalID: -6201471325206584054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_112
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29c7273ca94980d44b19e327a62bed85
+      internalID: 8241128451251570274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_113
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83a1bfc3c6a7fbb43ae2391a38199623
+      internalID: 8939386676608773346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_114
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae742182d8776bf4885baeb2df243c19
+      internalID: 4418972575358951581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_115
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c5537aa79c9584ca24049bb3637bee
+      internalID: 1732424385816414652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_116
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb6ba3e43b993b34cb3ee7216b3582e8
+      internalID: -7010989077663963435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_MagicCast_117
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d49f557c1ad6ee48816e2550efda528
+      internalID: -1137047141397605346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e2bab9d70b01e3e4188b70c7f883161e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Basic_MagicCast_0: 7066934438197091328
+      Staff_Basic_MagicCast_000: -1454496352
+      Staff_Basic_MagicCast_001: -1376332673
+      Staff_Basic_MagicCast_002: 1595748476
+      Staff_Basic_MagicCast_003: 1003629182
+      Staff_Basic_MagicCast_004: 242436022
+      Staff_Basic_MagicCast_005: -1886184217
+      Staff_Basic_MagicCast_006: 183602666
+      Staff_Basic_MagicCast_007: -42533366
+      Staff_Basic_MagicCast_008: -576693841
+      Staff_Basic_MagicCast_009: 193008954
+      Staff_Basic_MagicCast_010: -106138177
+      Staff_Basic_MagicCast_011: -675036832
+      Staff_Basic_MagicCast_012: -781093390
+      Staff_Basic_MagicCast_013: 883604762
+      Staff_Basic_MagicCast_014: -1343098661
+      Staff_Basic_MagicCast_015: 1259644313
+      Staff_Basic_MagicCast_016: 1042352311
+      Staff_Basic_MagicCast_017: -1407664866
+      Staff_Basic_MagicCast_018: 2024862887
+      Staff_Basic_MagicCast_019: -1557189013
+      Staff_Basic_MagicCast_020: -1861774960
+      Staff_Basic_MagicCast_021: -690690469
+      Staff_Basic_MagicCast_022: -2128343519
+      Staff_Basic_MagicCast_023: 2046185818
+      Staff_Basic_MagicCast_024: -1911992867
+      Staff_Basic_MagicCast_025: 74017864
+      Staff_Basic_MagicCast_026: 1130852683
+      Staff_Basic_MagicCast_027: 1851428422
+      Staff_Basic_MagicCast_028: -409941015
+      Staff_Basic_MagicCast_029: -689327001
+      Staff_Basic_MagicCast_030: 320631466
+      Staff_Basic_MagicCast_031: -1460046817
+      Staff_Basic_MagicCast_032: -80705568
+      Staff_Basic_MagicCast_033: -1031578392
+      Staff_Basic_MagicCast_034: 726518201
+      Staff_Basic_MagicCast_035: 1744815779
+      Staff_Basic_MagicCast_036: -800877775
+      Staff_Basic_MagicCast_037: -1152573382
+      Staff_Basic_MagicCast_038: 444759645
+      Staff_Basic_MagicCast_039: 1605159095
+      Staff_Basic_MagicCast_040: 541422163
+      Staff_Basic_MagicCast_041: -13134604
+      Staff_Basic_MagicCast_042: -630361053
+      Staff_Basic_MagicCast_043: -1628802189
+      Staff_Basic_MagicCast_044: -102440530
+      Staff_Basic_MagicCast_045: 43991361
+      Staff_Basic_MagicCast_046: 277491220
+      Staff_Basic_MagicCast_047: -1995807610
+      Staff_Basic_MagicCast_048: -1446392073
+      Staff_Basic_MagicCast_049: 963350201
+      Staff_Basic_MagicCast_050: 335032131
+      Staff_Basic_MagicCast_051: 452678424
+      Staff_Basic_MagicCast_052: -614321857
+      Staff_Basic_MagicCast_053: -1940548545
+      Staff_Basic_MagicCast_054: 1849960194
+      Staff_Basic_MagicCast_055: -237676083
+      Staff_Basic_MagicCast_056: 2063539156
+      Staff_Basic_MagicCast_057: -1485181468
+      Staff_Basic_MagicCast_058: 722509284
+      Staff_Basic_MagicCast_059: -1179368743
+      Staff_Basic_MagicCast_060: 1638897572
+      Staff_Basic_MagicCast_061: 691188847
+      Staff_Basic_MagicCast_062: 994289376
+      Staff_Basic_MagicCast_063: 639930127
+      Staff_Basic_MagicCast_064: 1348186176
+      Staff_Basic_MagicCast_065: -869059416
+      Staff_Basic_MagicCast_066: -272409616
+      Staff_Basic_MagicCast_067: 949935986
+      Staff_Basic_MagicCast_068: -197551416
+      Staff_Basic_MagicCast_069: -1532420251
+      Staff_Basic_MagicCast_070: 1382649629
+      Staff_Basic_MagicCast_071: -1890443618
+      Staff_Basic_MagicCast_072: -1676419986
+      Staff_Basic_MagicCast_073: 1189121373
+      Staff_Basic_MagicCast_074: -1768788995
+      Staff_Basic_MagicCast_075: 50770016
+      Staff_Basic_MagicCast_076: -1039981309
+      Staff_Basic_MagicCast_077: 749377632
+      Staff_Basic_MagicCast_078: -440204071
+      Staff_Basic_MagicCast_079: 1714887306
+      Staff_Basic_MagicCast_080: 2041583866
+      Staff_Basic_MagicCast_081: -376069843
+      Staff_Basic_MagicCast_082: 1029403436
+      Staff_Basic_MagicCast_083: 344077530
+      Staff_Basic_MagicCast_084: -2029422955
+      Staff_Basic_MagicCast_085: -503936881
+      Staff_Basic_MagicCast_086: 1232335463
+      Staff_Basic_MagicCast_087: -1628038768
+      Staff_Basic_MagicCast_088: -536935259
+      Staff_Basic_MagicCast_089: 341652263
+      Staff_Basic_MagicCast_090: -475697491
+      Staff_Basic_MagicCast_091: -2041227853
+      Staff_Basic_MagicCast_092: 1286484596
+      Staff_Basic_MagicCast_093: -233511120
+      Staff_Basic_MagicCast_094: -113868202
+      Staff_Basic_MagicCast_095: 1007008456
+      Staff_Basic_MagicCast_096: -1183229076
+      Staff_Basic_MagicCast_097: 345243478
+      Staff_Basic_MagicCast_098: -192290284
+      Staff_Basic_MagicCast_099: -185930055
+      Staff_Basic_MagicCast_1: 3493064841267580827
+      Staff_Basic_MagicCast_10: 6960532438272694907
+      Staff_Basic_MagicCast_100: 1474047210055125829
+      Staff_Basic_MagicCast_101: 1355712940597297038
+      Staff_Basic_MagicCast_102: 1827035402324179181
+      Staff_Basic_MagicCast_103: -3326073106469470728
+      Staff_Basic_MagicCast_104: -3643418479757092787
+      Staff_Basic_MagicCast_105: -618152412981188083
+      Staff_Basic_MagicCast_106: 8050463474061216505
+      Staff_Basic_MagicCast_107: -5615284372247815744
+      Staff_Basic_MagicCast_108: 1862910861545040860
+      Staff_Basic_MagicCast_109: 64475609597949755
+      Staff_Basic_MagicCast_11: 6584919799752126506
+      Staff_Basic_MagicCast_110: 6140294773176009983
+      Staff_Basic_MagicCast_111: -6201471325206584054
+      Staff_Basic_MagicCast_112: 8241128451251570274
+      Staff_Basic_MagicCast_113: 8939386676608773346
+      Staff_Basic_MagicCast_114: 4418972575358951581
+      Staff_Basic_MagicCast_115: 1732424385816414652
+      Staff_Basic_MagicCast_116: -7010989077663963435
+      Staff_Basic_MagicCast_117: -1137047141397605346
+      Staff_Basic_MagicCast_118: -9176091020615354032
+      Staff_Basic_MagicCast_119: 5289831893595527298
+      Staff_Basic_MagicCast_12: 220522199239938814
+      Staff_Basic_MagicCast_120: -1097418423770182544
+      Staff_Basic_MagicCast_121: -1989869263504858063
+      Staff_Basic_MagicCast_122: 80687695027885233
+      Staff_Basic_MagicCast_123: 1545534160221139782
+      Staff_Basic_MagicCast_124: -664208256301864062
+      Staff_Basic_MagicCast_125: 2103400504741397048
+      Staff_Basic_MagicCast_126: 4895586176126056232
+      Staff_Basic_MagicCast_127: -1362332822663467222
+      Staff_Basic_MagicCast_128: 2778143369299716737
+      Staff_Basic_MagicCast_129: -4653941774192811022
+      Staff_Basic_MagicCast_13: -8653110976470861861
+      Staff_Basic_MagicCast_130: 3953122708166179512
+      Staff_Basic_MagicCast_131: 8161382315090106756
+      Staff_Basic_MagicCast_132: 4540461488391456100
+      Staff_Basic_MagicCast_133: -8283598860397814579
+      Staff_Basic_MagicCast_134: 5705735646884102810
+      Staff_Basic_MagicCast_135: -6444854566934716289
+      Staff_Basic_MagicCast_136: 4376196360807581184
+      Staff_Basic_MagicCast_137: 3320655599140030698
+      Staff_Basic_MagicCast_138: 2668222622167508753
+      Staff_Basic_MagicCast_139: -2080551941981733716
+      Staff_Basic_MagicCast_14: 2943350950303654183
+      Staff_Basic_MagicCast_140: -8192879156513814975
+      Staff_Basic_MagicCast_141: 7621119425138980241
+      Staff_Basic_MagicCast_142: 8698900231087763216
+      Staff_Basic_MagicCast_143: 2797813761776515328
+      Staff_Basic_MagicCast_144: -6183634114893786569
+      Staff_Basic_MagicCast_145: 8328617635892691271
+      Staff_Basic_MagicCast_146: -8233813424917955957
+      Staff_Basic_MagicCast_147: 143539751425768719
+      Staff_Basic_MagicCast_148: 3358191898306790494
+      Staff_Basic_MagicCast_149: -3587648681735522553
+      Staff_Basic_MagicCast_15: -2073699442383305201
+      Staff_Basic_MagicCast_150: 6578045645314544553
+      Staff_Basic_MagicCast_151: -6104171289224330788
+      Staff_Basic_MagicCast_152: 3428291494725182039
+      Staff_Basic_MagicCast_153: 2427566266516558119
+      Staff_Basic_MagicCast_154: 9092103189409307711
+      Staff_Basic_MagicCast_155: 8885910188487331236
+      Staff_Basic_MagicCast_156: 6718627877502240201
+      Staff_Basic_MagicCast_157: -367358489560049037
+      Staff_Basic_MagicCast_158: -9178002254195348096
+      Staff_Basic_MagicCast_159: -3004386785947990037
+      Staff_Basic_MagicCast_16: -1147451406141733048
+      Staff_Basic_MagicCast_160: 3825304848886353134
+      Staff_Basic_MagicCast_161: 1654344236094936016
+      Staff_Basic_MagicCast_162: -2253966178278221792
+      Staff_Basic_MagicCast_163: -5092917795120148541
+      Staff_Basic_MagicCast_164: -8532227351369756341
+      Staff_Basic_MagicCast_165: -8621597915792059071
+      Staff_Basic_MagicCast_166: 5179309189717670737
+      Staff_Basic_MagicCast_167: -6006685235980821725
+      Staff_Basic_MagicCast_168: -2846683824797887500
+      Staff_Basic_MagicCast_169: -7683499648758988070
+      Staff_Basic_MagicCast_17: 5180141729212570306
+      Staff_Basic_MagicCast_170: 5859447462483817841
+      Staff_Basic_MagicCast_171: -3762551393441925370
+      Staff_Basic_MagicCast_172: -8358750464929502096
+      Staff_Basic_MagicCast_173: 8438359780542839372
+      Staff_Basic_MagicCast_174: -1766258033928948049
+      Staff_Basic_MagicCast_175: -1762408947705694405
+      Staff_Basic_MagicCast_176: 1268048899783624690
+      Staff_Basic_MagicCast_177: 180393353128681956
+      Staff_Basic_MagicCast_178: 5357127841907501561
+      Staff_Basic_MagicCast_179: -5740651707081455535
+      Staff_Basic_MagicCast_18: -1184818510021060750
+      Staff_Basic_MagicCast_180: 4958051618644033590
+      Staff_Basic_MagicCast_181: -3780230599072813176
+      Staff_Basic_MagicCast_182: 4316047769758055912
+      Staff_Basic_MagicCast_183: 6987138057043898809
+      Staff_Basic_MagicCast_184: 474833149822963822
+      Staff_Basic_MagicCast_185: 3098378583151850389
+      Staff_Basic_MagicCast_186: -8052129145512174648
+      Staff_Basic_MagicCast_187: 3625316444057639316
+      Staff_Basic_MagicCast_188: 7912193981530402785
+      Staff_Basic_MagicCast_189: -3439739690558693525
+      Staff_Basic_MagicCast_19: -7631115853282164116
+      Staff_Basic_MagicCast_190: -8646305328190223845
+      Staff_Basic_MagicCast_191: 5800782815006144521
+      Staff_Basic_MagicCast_192: -5603811076305278665
+      Staff_Basic_MagicCast_193: 7849930536540466427
+      Staff_Basic_MagicCast_194: -4521552508281656006
+      Staff_Basic_MagicCast_195: 3608621789319414167
+      Staff_Basic_MagicCast_196: -4699607760296477861
+      Staff_Basic_MagicCast_197: 8099435730876902980
+      Staff_Basic_MagicCast_198: -2624398863320147801
+      Staff_Basic_MagicCast_199: -3102034527267124766
+      Staff_Basic_MagicCast_2: 2131154351171858598
+      Staff_Basic_MagicCast_20: 468142895945998618
+      Staff_Basic_MagicCast_200: 4126793165666139197
+      Staff_Basic_MagicCast_201: -8691866856176015180
+      Staff_Basic_MagicCast_202: -663664464005256860
+      Staff_Basic_MagicCast_203: 2236861360658903825
+      Staff_Basic_MagicCast_204: 2564420468842834499
+      Staff_Basic_MagicCast_205: -4912147454272886390
+      Staff_Basic_MagicCast_206: -7622232602650492864
+      Staff_Basic_MagicCast_207: 3170715785453194601
+      Staff_Basic_MagicCast_208: -7238977601473416926
+      Staff_Basic_MagicCast_209: -8791384843691875943
+      Staff_Basic_MagicCast_21: 1945180384447753535
+      Staff_Basic_MagicCast_210: 2266836810727735551
+      Staff_Basic_MagicCast_211: -5088003603427542774
+      Staff_Basic_MagicCast_212: -1838516007203620890
+      Staff_Basic_MagicCast_213: 7145875967923212578
+      Staff_Basic_MagicCast_214: -7589713602275114171
+      Staff_Basic_MagicCast_215: -442557594117184159
+      Staff_Basic_MagicCast_216: 7333134657264791273
+      Staff_Basic_MagicCast_217: 1516594692953424252
+      Staff_Basic_MagicCast_218: -1685638385347411379
+      Staff_Basic_MagicCast_219: -6254292515387038525
+      Staff_Basic_MagicCast_22: 3309548068709830122
+      Staff_Basic_MagicCast_220: -1952384458852790065
+      Staff_Basic_MagicCast_221: -1486456687136772835
+      Staff_Basic_MagicCast_222: 2996854999913616074
+      Staff_Basic_MagicCast_223: -3539135949478555541
+      Staff_Basic_MagicCast_224: 5927025643672690129
+      Staff_Basic_MagicCast_225: 6076292809427224357
+      Staff_Basic_MagicCast_226: -7638151860008402274
+      Staff_Basic_MagicCast_227: 3898957237941222207
+      Staff_Basic_MagicCast_228: -5507980231309819493
+      Staff_Basic_MagicCast_229: 4711545269550918889
+      Staff_Basic_MagicCast_23: 3381669288864853104
+      Staff_Basic_MagicCast_24: 3067967616638552752
+      Staff_Basic_MagicCast_25: 6432314009132599242
+      Staff_Basic_MagicCast_26: 2459534562150384936
+      Staff_Basic_MagicCast_27: -3823635528700446535
+      Staff_Basic_MagicCast_28: -8527306383781564153
+      Staff_Basic_MagicCast_29: 3635606672030864786
+      Staff_Basic_MagicCast_3: -5011318352952053964
+      Staff_Basic_MagicCast_30: 1493410222447327800
+      Staff_Basic_MagicCast_31: 5970428532293675397
+      Staff_Basic_MagicCast_32: 2173013030322378836
+      Staff_Basic_MagicCast_33: -3581614968746041673
+      Staff_Basic_MagicCast_34: -5784123308849073644
+      Staff_Basic_MagicCast_35: -7282507959572830705
+      Staff_Basic_MagicCast_36: -693663255939230058
+      Staff_Basic_MagicCast_37: -8920486430560086574
+      Staff_Basic_MagicCast_38: 5668398445505058797
+      Staff_Basic_MagicCast_39: -6776134969467307713
+      Staff_Basic_MagicCast_4: -5436084595752727973
+      Staff_Basic_MagicCast_40: -6498814083942765673
+      Staff_Basic_MagicCast_41: -1178075725933210538
+      Staff_Basic_MagicCast_42: -496529610509781913
+      Staff_Basic_MagicCast_43: 5946386987406739121
+      Staff_Basic_MagicCast_44: 1596406381662032315
+      Staff_Basic_MagicCast_45: -4436962890403890417
+      Staff_Basic_MagicCast_46: -6950227037347678959
+      Staff_Basic_MagicCast_47: 8467836193444442628
+      Staff_Basic_MagicCast_48: 1872612158814801302
+      Staff_Basic_MagicCast_49: -8017763816119046155
+      Staff_Basic_MagicCast_5: 8264293906038077517
+      Staff_Basic_MagicCast_50: -7251655926018115453
+      Staff_Basic_MagicCast_51: -2632215805916450752
+      Staff_Basic_MagicCast_52: -425811077907385612
+      Staff_Basic_MagicCast_53: -3979751659114280006
+      Staff_Basic_MagicCast_54: -422575281523894986
+      Staff_Basic_MagicCast_55: 1377511157579234140
+      Staff_Basic_MagicCast_56: 5504651248164708862
+      Staff_Basic_MagicCast_57: 1929567181023529919
+      Staff_Basic_MagicCast_58: 1828148473027170028
+      Staff_Basic_MagicCast_59: 2689734566977778436
+      Staff_Basic_MagicCast_6: -8150105483516668946
+      Staff_Basic_MagicCast_60: 2748401932538983858
+      Staff_Basic_MagicCast_61: 4358427935098773050
+      Staff_Basic_MagicCast_62: 2123819003826665333
+      Staff_Basic_MagicCast_63: 2339089348669530136
+      Staff_Basic_MagicCast_64: 5125063107763171194
+      Staff_Basic_MagicCast_65: 6327826418219229988
+      Staff_Basic_MagicCast_66: 2573979996654006265
+      Staff_Basic_MagicCast_67: 6810017473436665924
+      Staff_Basic_MagicCast_68: 114300522578355791
+      Staff_Basic_MagicCast_69: 5418589142299981383
+      Staff_Basic_MagicCast_7: 9068924400736422914
+      Staff_Basic_MagicCast_70: -6449104237726385209
+      Staff_Basic_MagicCast_71: 8653045892836420862
+      Staff_Basic_MagicCast_72: 2574446869503456795
+      Staff_Basic_MagicCast_73: 5655660747141184647
+      Staff_Basic_MagicCast_74: 5654979314130364440
+      Staff_Basic_MagicCast_75: 6767188698390383889
+      Staff_Basic_MagicCast_76: -2676421259447067206
+      Staff_Basic_MagicCast_77: 8272740563466669335
+      Staff_Basic_MagicCast_78: -4411657581581570272
+      Staff_Basic_MagicCast_79: -8248402565630467090
+      Staff_Basic_MagicCast_8: -4998724111655687888
+      Staff_Basic_MagicCast_80: 1677816668491475660
+      Staff_Basic_MagicCast_81: 2186589784421895119
+      Staff_Basic_MagicCast_82: -6734240428521053960
+      Staff_Basic_MagicCast_83: -7859335276692639351
+      Staff_Basic_MagicCast_84: 8504919424135210702
+      Staff_Basic_MagicCast_85: 6775428800250359837
+      Staff_Basic_MagicCast_86: 4699553645113267533
+      Staff_Basic_MagicCast_87: -5572375806932235061
+      Staff_Basic_MagicCast_88: 500261385692628677
+      Staff_Basic_MagicCast_89: 7444048125970712063
+      Staff_Basic_MagicCast_9: -8572040046576285998
+      Staff_Basic_MagicCast_90: -7337030241748362492
+      Staff_Basic_MagicCast_91: 5325809993772438604
+      Staff_Basic_MagicCast_92: 5438966985911196470
+      Staff_Basic_MagicCast_93: 963434560151877680
+      Staff_Basic_MagicCast_94: -4001447690413594519
+      Staff_Basic_MagicCast_95: -3757053587625117809
+      Staff_Basic_MagicCast_96: -6123314558439937667
+      Staff_Basic_MagicCast_97: 6122211613881085362
+      Staff_Basic_MagicCast_98: 5257967050988861009
+      Staff_Basic_MagicCast_99: -6593868677019171672
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

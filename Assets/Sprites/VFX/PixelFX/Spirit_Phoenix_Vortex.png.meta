@@ -1,0 +1,1829 @@
+fileFormatVersion: 2
+guid: 7c9b30ad3d964b64ba88c6f6ad63f089
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2527140008231561897
+    second: Spirit_Phoenix_Vortex_0
+  - first:
+      213: -4913531938423264263
+    second: Spirit_Phoenix_Vortex_1
+  - first:
+      213: -5464300013914865273
+    second: Spirit_Phoenix_Vortex_2
+  - first:
+      213: -8589390093321277707
+    second: Spirit_Phoenix_Vortex_3
+  - first:
+      213: 2361790659797455694
+    second: Spirit_Phoenix_Vortex_4
+  - first:
+      213: -373480558612142169
+    second: Spirit_Phoenix_Vortex_5
+  - first:
+      213: -6438290803675325950
+    second: Spirit_Phoenix_Vortex_6
+  - first:
+      213: -888534413874091266
+    second: Spirit_Phoenix_Vortex_7
+  - first:
+      213: 7346118032321208075
+    second: Spirit_Phoenix_Vortex_8
+  - first:
+      213: 611076798803723798
+    second: Spirit_Phoenix_Vortex_9
+  - first:
+      213: 5420251480474870572
+    second: Spirit_Phoenix_Vortex_10
+  - first:
+      213: -3500333755383493690
+    second: Spirit_Phoenix_Vortex_11
+  - first:
+      213: 3342202480711890853
+    second: Spirit_Phoenix_Vortex_12
+  - first:
+      213: -7013516708614291568
+    second: Spirit_Phoenix_Vortex_13
+  - first:
+      213: -35526749904081075
+    second: Spirit_Phoenix_Vortex_14
+  - first:
+      213: 3969498627142275202
+    second: Spirit_Phoenix_Vortex_15
+  - first:
+      213: -4513010363387917264
+    second: Spirit_Phoenix_Vortex_16
+  - first:
+      213: 6984691275056518388
+    second: Spirit_Phoenix_Vortex_17
+  - first:
+      213: -2510673210187385906
+    second: Spirit_Phoenix_Vortex_18
+  - first:
+      213: -6737135239113190796
+    second: Spirit_Phoenix_Vortex_19
+  - first:
+      213: -3577958111573830192
+    second: Spirit_Phoenix_Vortex_20
+  - first:
+      213: -8554886175414112325
+    second: Spirit_Phoenix_Vortex_21
+  - first:
+      213: -6467352142186750242
+    second: Spirit_Phoenix_Vortex_22
+  - first:
+      213: 8525458517615411424
+    second: Spirit_Phoenix_Vortex_23
+  - first:
+      213: 3937005375659163911
+    second: Spirit_Phoenix_Vortex_24
+  - first:
+      213: 4956787666423485038
+    second: Spirit_Phoenix_Vortex_25
+  - first:
+      213: -8809902933808316235
+    second: Spirit_Phoenix_Vortex_26
+  - first:
+      213: 7637887405525385288
+    second: Spirit_Phoenix_Vortex_27
+  - first:
+      213: -7993966212372284931
+    second: Spirit_Phoenix_Vortex_28
+  - first:
+      213: 3235142377024457185
+    second: Spirit_Phoenix_Vortex_29
+  - first:
+      213: -1682269016993001912
+    second: Spirit_Phoenix_Vortex_30
+  - first:
+      213: 1245509049292335104
+    second: Spirit_Phoenix_Vortex_31
+  - first:
+      213: 445539000564588688
+    second: Spirit_Phoenix_Vortex_32
+  - first:
+      213: -6076060816420979392
+    second: Spirit_Phoenix_Vortex_33
+  - first:
+      213: -1633672612145294588
+    second: Spirit_Phoenix_Vortex_34
+  - first:
+      213: -678268284433254772
+    second: Spirit_Phoenix_Vortex_35
+  - first:
+      213: -4641879555425180688
+    second: Spirit_Phoenix_Vortex_36
+  - first:
+      213: -2024235048002646424
+    second: Spirit_Phoenix_Vortex_37
+  - first:
+      213: -4094131284785224836
+    second: Spirit_Phoenix_Vortex_38
+  - first:
+      213: 7069766732611551233
+    second: Spirit_Phoenix_Vortex_39
+  - first:
+      213: -7480028057398601544
+    second: Spirit_Phoenix_Vortex_40
+  - first:
+      213: 2351410331090772308
+    second: Spirit_Phoenix_Vortex_41
+  - first:
+      213: 2145285953546546892
+    second: Spirit_Phoenix_Vortex_42
+  - first:
+      213: -7496564922021007618
+    second: Spirit_Phoenix_Vortex_43
+  - first:
+      213: 8332188858462771394
+    second: Spirit_Phoenix_Vortex_44
+  - first:
+      213: 292438091165888204
+    second: Spirit_Phoenix_Vortex_45
+  - first:
+      213: 3089874799701624162
+    second: Spirit_Phoenix_Vortex_46
+  - first:
+      213: 6657270999413640878
+    second: Spirit_Phoenix_Vortex_47
+  - first:
+      213: -572468117514908358
+    second: Spirit_Phoenix_Vortex_48
+  - first:
+      213: -3216582093627201850
+    second: Spirit_Phoenix_Vortex_49
+  - first:
+      213: 4187488371447142256
+    second: Spirit_Phoenix_Vortex_50
+  - first:
+      213: 3595582866539328509
+    second: Spirit_Phoenix_Vortex_51
+  - first:
+      213: -2586342277761788636
+    second: Spirit_Phoenix_Vortex_52
+  - first:
+      213: 7381043464079100384
+    second: Spirit_Phoenix_Vortex_53
+  - first:
+      213: -6436912969229435048
+    second: Spirit_Phoenix_Vortex_54
+  - first:
+      213: 6562856760439661908
+    second: Spirit_Phoenix_Vortex_55
+  - first:
+      213: 7128585977630448491
+    second: Spirit_Phoenix_Vortex_56
+  - first:
+      213: 725689786689645825
+    second: Spirit_Phoenix_Vortex_57
+  - first:
+      213: -449763423410060441
+    second: Spirit_Phoenix_Vortex_58
+  - first:
+      213: 8424012512065025918
+    second: Spirit_Phoenix_Vortex_59
+  - first:
+      213: 2845172193636302834
+    second: Spirit_Phoenix_Vortex_60
+  - first:
+      213: -8707479093754973306
+    second: Spirit_Phoenix_Vortex_61
+  - first:
+      213: -3573711084440757323
+    second: Spirit_Phoenix_Vortex_62
+  - first:
+      213: -3545198090727582995
+    second: Spirit_Phoenix_Vortex_63
+  - first:
+      213: 3495789683252410068
+    second: Spirit_Phoenix_Vortex_64
+  - first:
+      213: -3893880099716720828
+    second: Spirit_Phoenix_Vortex_65
+  - first:
+      213: 7584554027163309614
+    second: Spirit_Phoenix_Vortex_66
+  - first:
+      213: -8889990039960541203
+    second: Spirit_Phoenix_Vortex_67
+  - first:
+      213: 8874722113532281669
+    second: Spirit_Phoenix_Vortex_68
+  - first:
+      213: -8332125933002685192
+    second: Spirit_Phoenix_Vortex_69
+  - first:
+      213: 2888468094763428957
+    second: Spirit_Phoenix_Vortex_70
+  - first:
+      213: 8048908395245226360
+    second: Spirit_Phoenix_Vortex_71
+  - first:
+      213: -7438340938789223761
+    second: Spirit_Phoenix_Vortex_72
+  - first:
+      213: -572625093895099991
+    second: Spirit_Phoenix_Vortex_73
+  - first:
+      213: 7668970018839827828
+    second: Spirit_Phoenix_Vortex_74
+  - first:
+      213: -5270762201652773574
+    second: Spirit_Phoenix_Vortex_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 912
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a58b5e52b27feae4aa5921c8da9724c0
+      internalID: 525614126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_001
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 912
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59c88e5e5d3b6f246b4f4c7f5ad91240
+      internalID: -1057535745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_002
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 912
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d465f89fda4d2fd4aae553c5a919fc17
+      internalID: 1508088412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_003
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 912
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb7c1a09a6b9d384cbd59db3501bc5ce
+      internalID: -1074797723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_004
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 912
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41db98fd6a493a24b963ee3e6468a97a
+      internalID: 1247117547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_005
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 912
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4225022cdb0bb8641a983c617e162818
+      internalID: 920719363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_006
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 912
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef813770cb102d64895eb4eb4d487775
+      internalID: -160669354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_007
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 912
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 122859ba47a6e064785894992a1877f9
+      internalID: 54609976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_008
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 912
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf7ea52c4531cb847a50ce4c5d60f4b2
+      internalID: 1933674182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 760
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea089d92c1134a745a9564c26d68dfb9
+      internalID: -160901907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_010
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 760
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dad33037cd81fb4ea6bd0a4fe1f5203
+      internalID: -1395041141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_011
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 760
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14932ab520145a943b9270da9e0d4cae
+      internalID: -1342324711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_012
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 760
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9271412fbf911864989e6e3c75fe9b1c
+      internalID: 832018244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_013
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 760
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6dc02695267a424195b6435bb90def6
+      internalID: -79427655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_014
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 760
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c22bfa323cdba94aad474b5a98986d1
+      internalID: 602765737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_015
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 760
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da3c84ebfb055bd4b96e07822d1552d1
+      internalID: -450474765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_016
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 760
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5ed055575e50074b8e0611744e7bed3
+      internalID: -1005011002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_017
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 760
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30f036ae990ec54c916e9b000b8487d
+      internalID: 1254055412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 608
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32d067e546bfc2f478cdb348b6cc6e52
+      internalID: 1988053931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_019
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 608
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 997c44551a9dbb44abb69694d1eb58aa
+      internalID: 988931659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_020
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 608
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22339ccfbeb730a46a802b47a7e7bdf1
+      internalID: 1129644549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_021
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 608
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5848dff34cf15647bd75b3638cc93e1
+      internalID: -718222339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_022
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 608
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e16df78ac5b21f6499724bfda77c1fbb
+      internalID: -1615364363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_023
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 608
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fea5b88839444d4c8e2ed5c2e34eacd
+      internalID: 2044980588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_024
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 608
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27c06007b6c2c664ea47f99e4eeb39e4
+      internalID: -2069171389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_025
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 608
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a57aa3a3b43a604994df886bbb2b741
+      internalID: -833838928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_026
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 608
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 940d6e62f19d97644b54bdfae56be1e1
+      internalID: -1365015872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 456
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2b42b8a6f7f29c4d9550546f45ff0ee
+      internalID: -27189942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_028
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 456
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bc646afce87e294cbda792a388c0cb4
+      internalID: 1829529757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_029
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 456
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fef58df1deb07b4baaeb656dd00e0c7
+      internalID: 834141496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_030
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 456
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1dac68aadab1cc4888718deb8be48e1
+      internalID: 1022212030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_031
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 456
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2adadb2d6f6a5c4c857c9897e997dc9
+      internalID: 1199664432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_032
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 456
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d350ee17f1f08c14784f3dc3f09c0353
+      internalID: -682972870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_033
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 456
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29de0106c10184b4382932aa60efc5cf
+      internalID: 1539703519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_034
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 456
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59163c2e33a38474884923ee918a2198
+      internalID: -2135508077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_035
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 456
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb61eb88d07612c47b74d088c50b66ae
+      internalID: -1143693307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2bf82b316426234ca7c11cef119ff92
+      internalID: 199208865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_037
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 304
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85bc6edc7bb467b44a84318c51de2821
+      internalID: -308097298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_038
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 304
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60ed9fac4959f084abd09acc74985b8e
+      internalID: -1435348785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_039
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 304
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c834ceebba5bcdc42b7ab4485b5cb201
+      internalID: 1164947216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_040
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 304
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18ca50da79d195d45ba235ef0cf614ec
+      internalID: -1650324613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_041
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 304
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f010711bff227a419dcccac69f5a6c0
+      internalID: -991186808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_042
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 304
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b689b43f1f756043bb0f52f4cd70796
+      internalID: -1657914289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_043
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 304
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bb029f1a5bb8494496ab51efeb54f2d
+      internalID: -1790546597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_044
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 304
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92ded59e9573cad409cec87e8ecf768c
+      internalID: 1529012148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6564d061c9b5ec408256ce461974f32
+      internalID: -1096333575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_046
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 152
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10edc09387cd5e547ae1ded15afacf5e
+      internalID: -150219013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_047
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 152
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16fad476819179b4cbd64b75b276c893
+      internalID: -1736035646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_048
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 152
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d8c05ef61086f045847c032d8d7ee19
+      internalID: -1220858741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_049
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 152
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfec3e7f9dae4de4ab24e9314e092843
+      internalID: -1234839840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_050
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 152
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad912d4f21d08ce468b13ea9cb64bf19
+      internalID: -2092154254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_051
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 152
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02a9c357709de014c8b6af28fb7cbacf
+      internalID: -37721036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_052
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 152
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7981186e2e4bd364cafd2d85bbe7f7c2
+      internalID: -1861757314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_053
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 152
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0717a9b354a8f648a2a6c307cdbb7a1
+      internalID: -1474520910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f6d793fabb52004ba3f27cea7c8d8e6
+      internalID: 577524335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_055
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a1f87961cf0ae949990b3e0170cf74a
+      internalID: 566616269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_056
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6f5b6dbe8e20cc468390a1fe5b7ebcd
+      internalID: -695746814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_057
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d3567a2bc11c9740bf3a703ececf74e
+      internalID: 493771352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_058
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edfc3a9a56b6dc64cb92122830f23c94
+      internalID: 506554172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Vortex_059
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 120
+        height: 152
+      alignment: 9
+      pivot: {x: 0.5, y: 0.10526316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3a16250f54df554092c3319acd1bc77
+      internalID: -2123883269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e0841254c5865264f9c0f3a956842d07
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spirit_Phoenix_Vortex_0: 2527140008231561897
+      Spirit_Phoenix_Vortex_000: 525614126
+      Spirit_Phoenix_Vortex_001: -1057535745
+      Spirit_Phoenix_Vortex_002: 1508088412
+      Spirit_Phoenix_Vortex_003: -1074797723
+      Spirit_Phoenix_Vortex_004: 1247117547
+      Spirit_Phoenix_Vortex_005: 920719363
+      Spirit_Phoenix_Vortex_006: -160669354
+      Spirit_Phoenix_Vortex_007: 54609976
+      Spirit_Phoenix_Vortex_008: 1933674182
+      Spirit_Phoenix_Vortex_009: -160901907
+      Spirit_Phoenix_Vortex_010: -1395041141
+      Spirit_Phoenix_Vortex_011: -1342324711
+      Spirit_Phoenix_Vortex_012: 832018244
+      Spirit_Phoenix_Vortex_013: -79427655
+      Spirit_Phoenix_Vortex_014: 602765737
+      Spirit_Phoenix_Vortex_015: -450474765
+      Spirit_Phoenix_Vortex_016: -1005011002
+      Spirit_Phoenix_Vortex_017: 1254055412
+      Spirit_Phoenix_Vortex_018: 1988053931
+      Spirit_Phoenix_Vortex_019: 988931659
+      Spirit_Phoenix_Vortex_020: 1129644549
+      Spirit_Phoenix_Vortex_021: -718222339
+      Spirit_Phoenix_Vortex_022: -1615364363
+      Spirit_Phoenix_Vortex_023: 2044980588
+      Spirit_Phoenix_Vortex_024: -2069171389
+      Spirit_Phoenix_Vortex_025: -833838928
+      Spirit_Phoenix_Vortex_026: -1365015872
+      Spirit_Phoenix_Vortex_027: -27189942
+      Spirit_Phoenix_Vortex_028: 1829529757
+      Spirit_Phoenix_Vortex_029: 834141496
+      Spirit_Phoenix_Vortex_030: 1022212030
+      Spirit_Phoenix_Vortex_031: 1199664432
+      Spirit_Phoenix_Vortex_032: -682972870
+      Spirit_Phoenix_Vortex_033: 1539703519
+      Spirit_Phoenix_Vortex_034: -2135508077
+      Spirit_Phoenix_Vortex_035: -1143693307
+      Spirit_Phoenix_Vortex_036: 199208865
+      Spirit_Phoenix_Vortex_037: -308097298
+      Spirit_Phoenix_Vortex_038: -1435348785
+      Spirit_Phoenix_Vortex_039: 1164947216
+      Spirit_Phoenix_Vortex_040: -1650324613
+      Spirit_Phoenix_Vortex_041: -991186808
+      Spirit_Phoenix_Vortex_042: -1657914289
+      Spirit_Phoenix_Vortex_043: -1790546597
+      Spirit_Phoenix_Vortex_044: 1529012148
+      Spirit_Phoenix_Vortex_045: -1096333575
+      Spirit_Phoenix_Vortex_046: -150219013
+      Spirit_Phoenix_Vortex_047: -1736035646
+      Spirit_Phoenix_Vortex_048: -1220858741
+      Spirit_Phoenix_Vortex_049: -1234839840
+      Spirit_Phoenix_Vortex_050: -2092154254
+      Spirit_Phoenix_Vortex_051: -37721036
+      Spirit_Phoenix_Vortex_052: -1861757314
+      Spirit_Phoenix_Vortex_053: -1474520910
+      Spirit_Phoenix_Vortex_054: 577524335
+      Spirit_Phoenix_Vortex_055: 566616269
+      Spirit_Phoenix_Vortex_056: -695746814
+      Spirit_Phoenix_Vortex_057: 493771352
+      Spirit_Phoenix_Vortex_058: 506554172
+      Spirit_Phoenix_Vortex_059: -2123883269
+      Spirit_Phoenix_Vortex_1: -4913531938423264263
+      Spirit_Phoenix_Vortex_10: 5420251480474870572
+      Spirit_Phoenix_Vortex_11: -3500333755383493690
+      Spirit_Phoenix_Vortex_12: 3342202480711890853
+      Spirit_Phoenix_Vortex_13: -7013516708614291568
+      Spirit_Phoenix_Vortex_14: -35526749904081075
+      Spirit_Phoenix_Vortex_15: 3969498627142275202
+      Spirit_Phoenix_Vortex_16: -4513010363387917264
+      Spirit_Phoenix_Vortex_17: 6984691275056518388
+      Spirit_Phoenix_Vortex_18: -2510673210187385906
+      Spirit_Phoenix_Vortex_19: -6737135239113190796
+      Spirit_Phoenix_Vortex_2: -5464300013914865273
+      Spirit_Phoenix_Vortex_20: -3577958111573830192
+      Spirit_Phoenix_Vortex_21: -8554886175414112325
+      Spirit_Phoenix_Vortex_22: -6467352142186750242
+      Spirit_Phoenix_Vortex_23: 8525458517615411424
+      Spirit_Phoenix_Vortex_24: 3937005375659163911
+      Spirit_Phoenix_Vortex_25: 4956787666423485038
+      Spirit_Phoenix_Vortex_26: -8809902933808316235
+      Spirit_Phoenix_Vortex_27: 7637887405525385288
+      Spirit_Phoenix_Vortex_28: -7993966212372284931
+      Spirit_Phoenix_Vortex_29: 3235142377024457185
+      Spirit_Phoenix_Vortex_3: -8589390093321277707
+      Spirit_Phoenix_Vortex_30: -1682269016993001912
+      Spirit_Phoenix_Vortex_31: 1245509049292335104
+      Spirit_Phoenix_Vortex_32: 445539000564588688
+      Spirit_Phoenix_Vortex_33: -6076060816420979392
+      Spirit_Phoenix_Vortex_34: -1633672612145294588
+      Spirit_Phoenix_Vortex_35: -678268284433254772
+      Spirit_Phoenix_Vortex_36: -4641879555425180688
+      Spirit_Phoenix_Vortex_37: -2024235048002646424
+      Spirit_Phoenix_Vortex_38: -4094131284785224836
+      Spirit_Phoenix_Vortex_39: 7069766732611551233
+      Spirit_Phoenix_Vortex_4: 2361790659797455694
+      Spirit_Phoenix_Vortex_40: -7480028057398601544
+      Spirit_Phoenix_Vortex_41: 2351410331090772308
+      Spirit_Phoenix_Vortex_42: 2145285953546546892
+      Spirit_Phoenix_Vortex_43: -7496564922021007618
+      Spirit_Phoenix_Vortex_44: 8332188858462771394
+      Spirit_Phoenix_Vortex_45: 292438091165888204
+      Spirit_Phoenix_Vortex_46: 3089874799701624162
+      Spirit_Phoenix_Vortex_47: 6657270999413640878
+      Spirit_Phoenix_Vortex_48: -572468117514908358
+      Spirit_Phoenix_Vortex_49: -3216582093627201850
+      Spirit_Phoenix_Vortex_5: -373480558612142169
+      Spirit_Phoenix_Vortex_50: 4187488371447142256
+      Spirit_Phoenix_Vortex_51: 3595582866539328509
+      Spirit_Phoenix_Vortex_52: -2586342277761788636
+      Spirit_Phoenix_Vortex_53: 7381043464079100384
+      Spirit_Phoenix_Vortex_54: -6436912969229435048
+      Spirit_Phoenix_Vortex_55: 6562856760439661908
+      Spirit_Phoenix_Vortex_56: 7128585977630448491
+      Spirit_Phoenix_Vortex_57: 725689786689645825
+      Spirit_Phoenix_Vortex_58: -449763423410060441
+      Spirit_Phoenix_Vortex_59: 8424012512065025918
+      Spirit_Phoenix_Vortex_6: -6438290803675325950
+      Spirit_Phoenix_Vortex_60: 2845172193636302834
+      Spirit_Phoenix_Vortex_61: -8707479093754973306
+      Spirit_Phoenix_Vortex_62: -3573711084440757323
+      Spirit_Phoenix_Vortex_63: -3545198090727582995
+      Spirit_Phoenix_Vortex_64: 3495789683252410068
+      Spirit_Phoenix_Vortex_65: -3893880099716720828
+      Spirit_Phoenix_Vortex_66: 7584554027163309614
+      Spirit_Phoenix_Vortex_67: -8889990039960541203
+      Spirit_Phoenix_Vortex_68: 8874722113532281669
+      Spirit_Phoenix_Vortex_69: -8332125933002685192
+      Spirit_Phoenix_Vortex_7: -888534413874091266
+      Spirit_Phoenix_Vortex_70: 2888468094763428957
+      Spirit_Phoenix_Vortex_71: 8048908395245226360
+      Spirit_Phoenix_Vortex_72: -7438340938789223761
+      Spirit_Phoenix_Vortex_73: -572625093895099991
+      Spirit_Phoenix_Vortex_74: 7668970018839827828
+      Spirit_Phoenix_Vortex_75: -5270762201652773574
+      Spirit_Phoenix_Vortex_8: 7346118032321208075
+      Spirit_Phoenix_Vortex_9: 611076798803723798
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

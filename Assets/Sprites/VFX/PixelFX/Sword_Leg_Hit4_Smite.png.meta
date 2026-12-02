@@ -1,0 +1,3000 @@
+fileFormatVersion: 2
+guid: 4864e303cbf42014db950e5244c154f2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8646612070292305999
+    second: Sword_Leg_Hit4_Smite_0
+  - first:
+      213: -5238288613921194925
+    second: Sword_Leg_Hit4_Smite_1
+  - first:
+      213: 3542373686611633906
+    second: Sword_Leg_Hit4_Smite_2
+  - first:
+      213: 541559388036792765
+    second: Sword_Leg_Hit4_Smite_3
+  - first:
+      213: 8777429728278209628
+    second: Sword_Leg_Hit4_Smite_4
+  - first:
+      213: 1682401682280475541
+    second: Sword_Leg_Hit4_Smite_5
+  - first:
+      213: 1079335914900564385
+    second: Sword_Leg_Hit4_Smite_6
+  - first:
+      213: -8342929327890426473
+    second: Sword_Leg_Hit4_Smite_7
+  - first:
+      213: 8389626980847244688
+    second: Sword_Leg_Hit4_Smite_8
+  - first:
+      213: 1308492213660608839
+    second: Sword_Leg_Hit4_Smite_9
+  - first:
+      213: 77788545097397097
+    second: Sword_Leg_Hit4_Smite_10
+  - first:
+      213: -701675369708697663
+    second: Sword_Leg_Hit4_Smite_11
+  - first:
+      213: 4207734029860126684
+    second: Sword_Leg_Hit4_Smite_12
+  - first:
+      213: -6642822969012421447
+    second: Sword_Leg_Hit4_Smite_13
+  - first:
+      213: 7433945423577971128
+    second: Sword_Leg_Hit4_Smite_14
+  - first:
+      213: 4748936740231863330
+    second: Sword_Leg_Hit4_Smite_15
+  - first:
+      213: -7508423576379654540
+    second: Sword_Leg_Hit4_Smite_16
+  - first:
+      213: 5921051775912426730
+    second: Sword_Leg_Hit4_Smite_17
+  - first:
+      213: -4059682119562789406
+    second: Sword_Leg_Hit4_Smite_18
+  - first:
+      213: -9123933616096201087
+    second: Sword_Leg_Hit4_Smite_19
+  - first:
+      213: -8294824945324796936
+    second: Sword_Leg_Hit4_Smite_20
+  - first:
+      213: 5472464760850271510
+    second: Sword_Leg_Hit4_Smite_21
+  - first:
+      213: 8238538920354209964
+    second: Sword_Leg_Hit4_Smite_22
+  - first:
+      213: -5647430679641319879
+    second: Sword_Leg_Hit4_Smite_23
+  - first:
+      213: -6592611590388597983
+    second: Sword_Leg_Hit4_Smite_24
+  - first:
+      213: 2110901987368589955
+    second: Sword_Leg_Hit4_Smite_25
+  - first:
+      213: -2575279165192780783
+    second: Sword_Leg_Hit4_Smite_26
+  - first:
+      213: 2630024853277165603
+    second: Sword_Leg_Hit4_Smite_27
+  - first:
+      213: 5164929767282442678
+    second: Sword_Leg_Hit4_Smite_28
+  - first:
+      213: 3819054067718690039
+    second: Sword_Leg_Hit4_Smite_29
+  - first:
+      213: 1705211003080141965
+    second: Sword_Leg_Hit4_Smite_30
+  - first:
+      213: 1241040263266868132
+    second: Sword_Leg_Hit4_Smite_31
+  - first:
+      213: 3723350680441361917
+    second: Sword_Leg_Hit4_Smite_32
+  - first:
+      213: 734849273710287844
+    second: Sword_Leg_Hit4_Smite_33
+  - first:
+      213: 6548692826761153016
+    second: Sword_Leg_Hit4_Smite_34
+  - first:
+      213: -7540412023815236773
+    second: Sword_Leg_Hit4_Smite_35
+  - first:
+      213: 6969806401170359808
+    second: Sword_Leg_Hit4_Smite_36
+  - first:
+      213: -4444849972939452186
+    second: Sword_Leg_Hit4_Smite_37
+  - first:
+      213: -1182599408017242622
+    second: Sword_Leg_Hit4_Smite_38
+  - first:
+      213: 4433307646067656967
+    second: Sword_Leg_Hit4_Smite_39
+  - first:
+      213: -6668254214418294534
+    second: Sword_Leg_Hit4_Smite_40
+  - first:
+      213: -981864539272985046
+    second: Sword_Leg_Hit4_Smite_41
+  - first:
+      213: 2705394638460709326
+    second: Sword_Leg_Hit4_Smite_42
+  - first:
+      213: 8970153932154992368
+    second: Sword_Leg_Hit4_Smite_43
+  - first:
+      213: -2761952777285021980
+    second: Sword_Leg_Hit4_Smite_44
+  - first:
+      213: -5350245171095005691
+    second: Sword_Leg_Hit4_Smite_45
+  - first:
+      213: 199259658665442944
+    second: Sword_Leg_Hit4_Smite_46
+  - first:
+      213: -4776382830504120920
+    second: Sword_Leg_Hit4_Smite_47
+  - first:
+      213: -5225981242702310054
+    second: Sword_Leg_Hit4_Smite_48
+  - first:
+      213: 34478893351263692
+    second: Sword_Leg_Hit4_Smite_49
+  - first:
+      213: 5510015089776187373
+    second: Sword_Leg_Hit4_Smite_50
+  - first:
+      213: -8080483857264461886
+    second: Sword_Leg_Hit4_Smite_51
+  - first:
+      213: 1034415334140870665
+    second: Sword_Leg_Hit4_Smite_52
+  - first:
+      213: -3965764427201775847
+    second: Sword_Leg_Hit4_Smite_53
+  - first:
+      213: -7476933215506572460
+    second: Sword_Leg_Hit4_Smite_54
+  - first:
+      213: 8156372448421803244
+    second: Sword_Leg_Hit4_Smite_55
+  - first:
+      213: 8969651330214542623
+    second: Sword_Leg_Hit4_Smite_56
+  - first:
+      213: -6532271097613641385
+    second: Sword_Leg_Hit4_Smite_57
+  - first:
+      213: 8847333199761446154
+    second: Sword_Leg_Hit4_Smite_58
+  - first:
+      213: -7143782684637782616
+    second: Sword_Leg_Hit4_Smite_59
+  - first:
+      213: 2548320543453446708
+    second: Sword_Leg_Hit4_Smite_60
+  - first:
+      213: 3317918760037419157
+    second: Sword_Leg_Hit4_Smite_61
+  - first:
+      213: 5744569475639572087
+    second: Sword_Leg_Hit4_Smite_62
+  - first:
+      213: 7617283949843866024
+    second: Sword_Leg_Hit4_Smite_63
+  - first:
+      213: -8976817832394441208
+    second: Sword_Leg_Hit4_Smite_64
+  - first:
+      213: 438612844068505789
+    second: Sword_Leg_Hit4_Smite_65
+  - first:
+      213: 1098277709618669868
+    second: Sword_Leg_Hit4_Smite_66
+  - first:
+      213: -2073564765700998707
+    second: Sword_Leg_Hit4_Smite_67
+  - first:
+      213: -7860178248068358636
+    second: Sword_Leg_Hit4_Smite_68
+  - first:
+      213: 5823811960744782015
+    second: Sword_Leg_Hit4_Smite_69
+  - first:
+      213: -1314376263861360926
+    second: Sword_Leg_Hit4_Smite_70
+  - first:
+      213: -4707577698518358108
+    second: Sword_Leg_Hit4_Smite_71
+  - first:
+      213: -8700643642866507932
+    second: Sword_Leg_Hit4_Smite_72
+  - first:
+      213: 7565081651436037433
+    second: Sword_Leg_Hit4_Smite_73
+  - first:
+      213: 2444643601444780441
+    second: Sword_Leg_Hit4_Smite_74
+  - first:
+      213: 3482929891888130463
+    second: Sword_Leg_Hit4_Smite_75
+  - first:
+      213: 1178005108893773483
+    second: Sword_Leg_Hit4_Smite_76
+  - first:
+      213: 3917674048028397196
+    second: Sword_Leg_Hit4_Smite_77
+  - first:
+      213: 8601480250887943685
+    second: Sword_Leg_Hit4_Smite_78
+  - first:
+      213: 3516251258834256789
+    second: Sword_Leg_Hit4_Smite_79
+  - first:
+      213: 8984639724597007307
+    second: Sword_Leg_Hit4_Smite_80
+  - first:
+      213: 698946476087408225
+    second: Sword_Leg_Hit4_Smite_81
+  - first:
+      213: -7524309684491220005
+    second: Sword_Leg_Hit4_Smite_82
+  - first:
+      213: -2366430300372139009
+    second: Sword_Leg_Hit4_Smite_83
+  - first:
+      213: 85008703019516543
+    second: Sword_Leg_Hit4_Smite_84
+  - first:
+      213: 6555794418064199359
+    second: Sword_Leg_Hit4_Smite_85
+  - first:
+      213: -6064592515209013463
+    second: Sword_Leg_Hit4_Smite_86
+  - first:
+      213: -2009016476452557540
+    second: Sword_Leg_Hit4_Smite_87
+  - first:
+      213: -7585245275732998588
+    second: Sword_Leg_Hit4_Smite_88
+  - first:
+      213: -83540723396036914
+    second: Sword_Leg_Hit4_Smite_89
+  - first:
+      213: -7839890625239623601
+    second: Sword_Leg_Hit4_Smite_90
+  - first:
+      213: -7637497498001776483
+    second: Sword_Leg_Hit4_Smite_91
+  - first:
+      213: 2616439473378736225
+    second: Sword_Leg_Hit4_Smite_92
+  - first:
+      213: 8592960578979307568
+    second: Sword_Leg_Hit4_Smite_93
+  - first:
+      213: -8439234669017986893
+    second: Sword_Leg_Hit4_Smite_94
+  - first:
+      213: 7080535741981544535
+    second: Sword_Leg_Hit4_Smite_95
+  - first:
+      213: -7848672304152089127
+    second: Sword_Leg_Hit4_Smite_96
+  - first:
+      213: -4960576723372964196
+    second: Sword_Leg_Hit4_Smite_97
+  - first:
+      213: -3762684381747845885
+    second: Sword_Leg_Hit4_Smite_98
+  - first:
+      213: 2210980589419500028
+    second: Sword_Leg_Hit4_Smite_99
+  - first:
+      213: -6896496354096736261
+    second: Sword_Leg_Hit4_Smite_100
+  - first:
+      213: -8010211077685022652
+    second: Sword_Leg_Hit4_Smite_101
+  - first:
+      213: -3377540890145618160
+    second: Sword_Leg_Hit4_Smite_102
+  - first:
+      213: -7412062056512695003
+    second: Sword_Leg_Hit4_Smite_103
+  - first:
+      213: 6950942519775061274
+    second: Sword_Leg_Hit4_Smite_104
+  - first:
+      213: 2546563401334491698
+    second: Sword_Leg_Hit4_Smite_105
+  - first:
+      213: -5114069958720016771
+    second: Sword_Leg_Hit4_Smite_106
+  - first:
+      213: 8454831489192888564
+    second: Sword_Leg_Hit4_Smite_107
+  - first:
+      213: 2130012923018579733
+    second: Sword_Leg_Hit4_Smite_108
+  - first:
+      213: -1489159751953356637
+    second: Sword_Leg_Hit4_Smite_109
+  - first:
+      213: -9040473848167970569
+    second: Sword_Leg_Hit4_Smite_110
+  - first:
+      213: -6390172929181470469
+    second: Sword_Leg_Hit4_Smite_111
+  - first:
+      213: -5094068252806893074
+    second: Sword_Leg_Hit4_Smite_112
+  - first:
+      213: 6283924162799497300
+    second: Sword_Leg_Hit4_Smite_113
+  - first:
+      213: 2757086515564580544
+    second: Sword_Leg_Hit4_Smite_114
+  - first:
+      213: 2040329239306262389
+    second: Sword_Leg_Hit4_Smite_115
+  - first:
+      213: 3842553583184280266
+    second: Sword_Leg_Hit4_Smite_116
+  - first:
+      213: 4872574726422141614
+    second: Sword_Leg_Hit4_Smite_117
+  - first:
+      213: -4037230333915048608
+    second: Sword_Leg_Hit4_Smite_118
+  - first:
+      213: -7553548583934894789
+    second: Sword_Leg_Hit4_Smite_119
+  - first:
+      213: 4904757200172840149
+    second: Sword_Leg_Hit4_Smite_120
+  - first:
+      213: -7686698167821792269
+    second: Sword_Leg_Hit4_Smite_121
+  - first:
+      213: 8378090948283368333
+    second: Sword_Leg_Hit4_Smite_122
+  - first:
+      213: -1072158995130025287
+    second: Sword_Leg_Hit4_Smite_123
+  - first:
+      213: 2387478051773062019
+    second: Sword_Leg_Hit4_Smite_124
+  - first:
+      213: -7050897362605623350
+    second: Sword_Leg_Hit4_Smite_125
+  - first:
+      213: 1282803923353020613
+    second: Sword_Leg_Hit4_Smite_126
+  - first:
+      213: 7945884359713032770
+    second: Sword_Leg_Hit4_Smite_127
+  - first:
+      213: -7370812543749977366
+    second: Sword_Leg_Hit4_Smite_128
+  - first:
+      213: -768829971561305357
+    second: Sword_Leg_Hit4_Smite_129
+  - first:
+      213: 2754504898156207441
+    second: Sword_Leg_Hit4_Smite_130
+  - first:
+      213: 2419152092592292117
+    second: Sword_Leg_Hit4_Smite_131
+  - first:
+      213: -5212075267206329997
+    second: Sword_Leg_Hit4_Smite_132
+  - first:
+      213: -1019988002902631011
+    second: Sword_Leg_Hit4_Smite_133
+  - first:
+      213: 5004308436164713035
+    second: Sword_Leg_Hit4_Smite_134
+  - first:
+      213: -2176962984797742802
+    second: Sword_Leg_Hit4_Smite_135
+  - first:
+      213: -708906184262854643
+    second: Sword_Leg_Hit4_Smite_136
+  - first:
+      213: -4918003688421297661
+    second: Sword_Leg_Hit4_Smite_137
+  - first:
+      213: 3913408804030950585
+    second: Sword_Leg_Hit4_Smite_138
+  - first:
+      213: 2299320739972191881
+    second: Sword_Leg_Hit4_Smite_139
+  - first:
+      213: -3292743949012320612
+    second: Sword_Leg_Hit4_Smite_140
+  - first:
+      213: 3039006741483356472
+    second: Sword_Leg_Hit4_Smite_141
+  - first:
+      213: -6638443808937534981
+    second: Sword_Leg_Hit4_Smite_142
+  - first:
+      213: 3526832659280571549
+    second: Sword_Leg_Hit4_Smite_143
+  - first:
+      213: 4858882931522841890
+    second: Sword_Leg_Hit4_Smite_144
+  - first:
+      213: 8182997230462356351
+    second: Sword_Leg_Hit4_Smite_145
+  - first:
+      213: -1580424108802379149
+    second: Sword_Leg_Hit4_Smite_146
+  - first:
+      213: 9219917154633121749
+    second: Sword_Leg_Hit4_Smite_147
+  - first:
+      213: 7377842481381534225
+    second: Sword_Leg_Hit4_Smite_148
+  - first:
+      213: -2234528199796286765
+    second: Sword_Leg_Hit4_Smite_149
+  - first:
+      213: -4692985864255437955
+    second: Sword_Leg_Hit4_Smite_150
+  - first:
+      213: -7154444155638455057
+    second: Sword_Leg_Hit4_Smite_151
+  - first:
+      213: 45108373539178519
+    second: Sword_Leg_Hit4_Smite_152
+  - first:
+      213: 907509496780500233
+    second: Sword_Leg_Hit4_Smite_153
+  - first:
+      213: -8992104892853512691
+    second: Sword_Leg_Hit4_Smite_154
+  - first:
+      213: -2158874148883876089
+    second: Sword_Leg_Hit4_Smite_155
+  - first:
+      213: -3332413778270341629
+    second: Sword_Leg_Hit4_Smite_156
+  - first:
+      213: -8804841527580211410
+    second: Sword_Leg_Hit4_Smite_157
+  - first:
+      213: 2491916472475894063
+    second: Sword_Leg_Hit4_Smite_158
+  - first:
+      213: 1861670829069361860
+    second: Sword_Leg_Hit4_Smite_159
+  - first:
+      213: 1005921912613240533
+    second: Sword_Leg_Hit4_Smite_160
+  - first:
+      213: 8698360258324866076
+    second: Sword_Leg_Hit4_Smite_161
+  - first:
+      213: -4627915205887157707
+    second: Sword_Leg_Hit4_Smite_162
+  - first:
+      213: 6662015102363222570
+    second: Sword_Leg_Hit4_Smite_163
+  - first:
+      213: -4130320950064727057
+    second: Sword_Leg_Hit4_Smite_164
+  - first:
+      213: -7859074460523688305
+    second: Sword_Leg_Hit4_Smite_165
+  - first:
+      213: -3156620438045616120
+    second: Sword_Leg_Hit4_Smite_166
+  - first:
+      213: 7633099271445757673
+    second: Sword_Leg_Hit4_Smite_167
+  - first:
+      213: -3840604801441478170
+    second: Sword_Leg_Hit4_Smite_168
+  - first:
+      213: -1049654353606475719
+    second: Sword_Leg_Hit4_Smite_169
+  - first:
+      213: -1040302609528858271
+    second: Sword_Leg_Hit4_Smite_170
+  - first:
+      213: 5844299216523018829
+    second: Sword_Leg_Hit4_Smite_171
+  - first:
+      213: 802743820371654842
+    second: Sword_Leg_Hit4_Smite_172
+  - first:
+      213: 7218788143492335113
+    second: Sword_Leg_Hit4_Smite_173
+  - first:
+      213: 8328757310105342625
+    second: Sword_Leg_Hit4_Smite_174
+  - first:
+      213: 3427179460054920722
+    second: Sword_Leg_Hit4_Smite_175
+  - first:
+      213: 4094520860116657687
+    second: Sword_Leg_Hit4_Smite_176
+  - first:
+      213: 3901169335431700948
+    second: Sword_Leg_Hit4_Smite_177
+  - first:
+      213: -3925672822539435167
+    second: Sword_Leg_Hit4_Smite_178
+  - first:
+      213: -2112464690817941651
+    second: Sword_Leg_Hit4_Smite_179
+  - first:
+      213: -1096891273962667697
+    second: Sword_Leg_Hit4_Smite_180
+  - first:
+      213: 8072903364105492077
+    second: Sword_Leg_Hit4_Smite_181
+  - first:
+      213: -2272981152027544482
+    second: Sword_Leg_Hit4_Smite_182
+  - first:
+      213: 821764099100472777
+    second: Sword_Leg_Hit4_Smite_183
+  - first:
+      213: 7969073967996314901
+    second: Sword_Leg_Hit4_Smite_184
+  - first:
+      213: 3022824408951835982
+    second: Sword_Leg_Hit4_Smite_185
+  - first:
+      213: -2783443984406515183
+    second: Sword_Leg_Hit4_Smite_186
+  - first:
+      213: -2347558963602751294
+    second: Sword_Leg_Hit4_Smite_187
+  - first:
+      213: -1431381130995853586
+    second: Sword_Leg_Hit4_Smite_188
+  - first:
+      213: -1505068463212377601
+    second: Sword_Leg_Hit4_Smite_189
+  - first:
+      213: 1089972339733243457
+    second: Sword_Leg_Hit4_Smite_190
+  - first:
+      213: -5219738313492663415
+    second: Sword_Leg_Hit4_Smite_191
+  - first:
+      213: 2764714730940232080
+    second: Sword_Leg_Hit4_Smite_192
+  - first:
+      213: 8998706295643266179
+    second: Sword_Leg_Hit4_Smite_193
+  - first:
+      213: 2721427872577369715
+    second: Sword_Leg_Hit4_Smite_194
+  - first:
+      213: -5830503742108908640
+    second: Sword_Leg_Hit4_Smite_195
+  - first:
+      213: -7556363221316108881
+    second: Sword_Leg_Hit4_Smite_196
+  - first:
+      213: -1783736814346159323
+    second: Sword_Leg_Hit4_Smite_197
+  - first:
+      213: -6347237455478838152
+    second: Sword_Leg_Hit4_Smite_198
+  - first:
+      213: 4114886476373852075
+    second: Sword_Leg_Hit4_Smite_199
+  - first:
+      213: 4269803413105539412
+    second: Sword_Leg_Hit4_Smite_200
+  - first:
+      213: -739224511175860880
+    second: Sword_Leg_Hit4_Smite_201
+  - first:
+      213: 6751355513655947347
+    second: Sword_Leg_Hit4_Smite_202
+  - first:
+      213: -8348902173535432760
+    second: Sword_Leg_Hit4_Smite_203
+  - first:
+      213: -4465232657323627067
+    second: Sword_Leg_Hit4_Smite_204
+  - first:
+      213: 1239796747507676292
+    second: Sword_Leg_Hit4_Smite_205
+  - first:
+      213: -5223063176254838351
+    second: Sword_Leg_Hit4_Smite_206
+  - first:
+      213: -2683389536255845380
+    second: Sword_Leg_Hit4_Smite_207
+  - first:
+      213: -7113553840056631483
+    second: Sword_Leg_Hit4_Smite_208
+  - first:
+      213: -5352782048211767919
+    second: Sword_Leg_Hit4_Smite_209
+  - first:
+      213: 3646588150535519499
+    second: Sword_Leg_Hit4_Smite_210
+  - first:
+      213: -3379083873230969991
+    second: Sword_Leg_Hit4_Smite_211
+  - first:
+      213: -8701780899399913811
+    second: Sword_Leg_Hit4_Smite_212
+  - first:
+      213: -7920408850164281764
+    second: Sword_Leg_Hit4_Smite_213
+  - first:
+      213: 5382825122232153492
+    second: Sword_Leg_Hit4_Smite_214
+  - first:
+      213: -2932189359258964821
+    second: Sword_Leg_Hit4_Smite_215
+  - first:
+      213: 2122847312949709503
+    second: Sword_Leg_Hit4_Smite_216
+  - first:
+      213: 8806044728259558901
+    second: Sword_Leg_Hit4_Smite_217
+  - first:
+      213: -5199144222517920385
+    second: Sword_Leg_Hit4_Smite_218
+  - first:
+      213: -8838576216919295915
+    second: Sword_Leg_Hit4_Smite_219
+  - first:
+      213: -3770037394597584046
+    second: Sword_Leg_Hit4_Smite_220
+  - first:
+      213: 8316278645936587839
+    second: Sword_Leg_Hit4_Smite_221
+  - first:
+      213: 3919057984228307557
+    second: Sword_Leg_Hit4_Smite_222
+  - first:
+      213: -1125329403264998194
+    second: Sword_Leg_Hit4_Smite_223
+  - first:
+      213: -5144323086814705517
+    second: Sword_Leg_Hit4_Smite_224
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d9d19e26a9df9145b9c45a13a436c17
+      internalID: -224801301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_001
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad00420ca06efd0489408ce5fe4de1f6
+      internalID: -804538929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_002
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a04891d18a76a144f9cf404d912a09d2
+      internalID: -2138548224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_003
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e72d1f8cd4d514147ac81c551ef506bb
+      internalID: 2036428169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_004
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c01c3b7199770864098459dfe5e22057
+      internalID: 1435875011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_005
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7633447abcc5546b9dbb77e6630bce
+      internalID: 1250420780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_006
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eca2301f7291f4948a7cf752f6c1ed99
+      internalID: 330588254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_007
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c194d416169adf3428343680a16f00b1
+      internalID: -1342898891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_008
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e77eea8874e6c5c4585e8b3bd8ce8fc4
+      internalID: -897393147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99e6f4a6b37e59e40ac642f794ae4706
+      internalID: 901634119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_010
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecf0b4ae6e50bcf48a7d9241c9f5c8c8
+      internalID: 1960859140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_011
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c2b7b898641344e969063411a0bfe3
+      internalID: 2070079569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_012
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8790cb734a997641bb0008a00d40f30
+      internalID: 2130224460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_013
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd8d12efa5ab78b4190cc15687dc6f4e
+      internalID: -2081238554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_014
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1dc0d87ebb66fe24280034b860e60f0f
+      internalID: -1664737542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_015
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f59334c485518a4ca65d9d01ef872e5
+      internalID: 1978244034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_016
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ab31e66b23758747a0c3d7cb1526b32
+      internalID: 1516441038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_017
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afd5ab5b1552993448734a9304918d9d
+      internalID: 1429154919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39691c3a159bfc44fac1159d7108cbb2
+      internalID: -515429286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_019
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4569c688ce311ea49aa589e11513d5f7
+      internalID: 1074540924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_020
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 882af9a22e6c2d048b473e33a06ab7ab
+      internalID: 2020416760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_021
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5a23adf14bfee04b93508bb85fe13b1
+      internalID: -696671080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_022
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f1c760c5d706ee4e899194ef8abf600
+      internalID: -955482792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_023
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7c43525229fbf84caf376e01311e123
+      internalID: 1424310470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_024
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a895605369a33a4c9601f18dcd9594c
+      internalID: 1504935590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_025
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4387eff090a32849bc0ca75c800ac9f
+      internalID: -161528480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_026
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f60bc7d3d915cf4b904bd2c19badefd
+      internalID: 1491439485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2582d7bc6c3cf9a4196490d0b6c7a172
+      internalID: -1506224030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_028
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b58598ce862cf844ad0493f136055ae
+      internalID: 363344732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_029
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed1936e98f980e4084adaab46ca4e70
+      internalID: -1520363889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_030
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ab1d50b2dabcd04f9d0321c02157366
+      internalID: 1815513533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_031
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36aef2186f96bd443907aaef3d4f049b
+      internalID: 1267045893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_032
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd0ed564857926646b12875c0432a03b
+      internalID: -1893058977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_033
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 605ebfb4535f403419c309e064f3d3f1
+      internalID: 1085910800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_034
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fbd22d5d26d863408b177ddadfcc264
+      internalID: 463896652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_035
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cad71fcfbaa24f41913deb6e2d5bad2
+      internalID: -754591697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e441b1ad6e2184e86f6ef1ed867ddc
+      internalID: -2074535877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_037
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c066ea4d1af60bc468235a8c97a5d5e9
+      internalID: 1278729578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_038
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1aff69176516024478d2dc92346855a2
+      internalID: -1794391525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_039
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01c0d1b4d83a9784f8497536aeadaf8e
+      internalID: -2112903212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_040
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90437fd8a5df6fb4b9c91c0079ddf663
+      internalID: -1924147697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_041
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ae8f8f7356495e488894f62f1602db9
+      internalID: -781100376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_042
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77ab7b83f8d2d66439e39542a042db65
+      internalID: -1360137743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_043
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 243bb2f70a9aac149999f286bc1bce03
+      internalID: -413353628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_044
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9817bc7f5f0a6549b03cf8237b81b15
+      internalID: 1783401727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3c08aa0701f4814bbcceeafedc2ab8a
+      internalID: 1893721338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_046
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe8cd100f9aea8747a49cd7fdff43eda
+      internalID: -1185349166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_047
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bdc9c4124e92004ab0a9e53261cdb24
+      internalID: 1896200328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_048
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e09afa072b66054289c3fdb766aed48
+      internalID: 1838911734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_049
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 328828f902bb8644bb0ff6e726741310
+      internalID: -1531775134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_050
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fd0885836c5c464bb4da3661bbaa20a
+      internalID: 556483563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_051
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91fe47706ea0c3546809a6c22a034ed1
+      internalID: -2010946321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_052
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eea1fab143930b744823d0e138f01569
+      internalID: 1169304485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_053
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 038dba0ad477685458fd3e8ead159d47
+      internalID: 698903222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f27c36875d67634bb45be2a48fba5fd
+      internalID: -466731819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_055
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2a35fa9f9eacc344ab8087ef4597eca
+      internalID: 210827794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_056
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce7a6fd4b364467488f363fe95fd4dd1
+      internalID: 67899694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_057
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83343767619eee04fa02aae8de733d45
+      internalID: 1131651176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_058
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 893137af6c89078468acf260caedfa4c
+      internalID: 1210339532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_059
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31e048b8c576bc641bba8fb32dc52459
+      internalID: -743355564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_060
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 956bbe440a167644db43361bc7e7551a
+      internalID: -1664266032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_061
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b5197b3ee8869f47af8ee7f1b148899
+      internalID: -951272235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_062
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5a21832aa050414b8e2605f883cc764
+      internalID: -2110032546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec99f206cf1ca1546af83e038beaa5b1
+      internalID: -1219176212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_064
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2c07adfa40c5da49a7e6488663b5876
+      internalID: -1380164528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_065
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8ccc8cfd2ffd3b43bc16ad59208bd41
+      internalID: -2039364295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_066
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e0e42e528ef53a4199d04a306ffde77
+      internalID: -668178044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_067
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a09f188824ccf8c4eb608019a8c45005
+      internalID: -189852948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_068
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64073d8a4c030d6418fad637d37a16db
+      internalID: -195537958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_069
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28dc049b8f2aa9346927b849e09b09f7
+      internalID: -1180728974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_070
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d63878606fe93f4c9f8e25dcc4ce4a6
+      internalID: 616826480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_071
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c46873a640f799940b7715fe441223fd
+      internalID: 73996780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6565f340dd61bd049b00d5399553a931
+      internalID: 116438111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_073
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c746aefe04f03fd4dade32c16dc0cfd1
+      internalID: 499972907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_074
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25563d99f32239e40a4aae871bba28c6
+      internalID: -2015626676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_075
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23423ffeb61b6cc4faaff04a576d082d
+      internalID: 970396207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_076
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e65a2f200cc7ef4f863c9e806f9a3ae
+      internalID: 1325097764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_077
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02ee57e940116fe4a9f6f4aa86d8a09a
+      internalID: 836492062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_078
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: febbd03bffb520f4e9f0e00b7894d95d
+      internalID: 470862093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_079
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb15caf9106196e4ea550f0bee0d5cda
+      internalID: 1849656378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_080
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9906b42c5158a848b6a962e4f266cbb
+      internalID: 1619077724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_081
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd10b38d988d7a941bafe8306eba2679
+      internalID: -145346911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_082
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c51f57140a01246ad7f7bf719df4c7
+      internalID: 430409736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_083
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d65677050c81c54c8dbd4f217d81ce7
+      internalID: -1534056359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Smite_084
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e9c53e7e964015468eef4145722074c
+      internalID: -971481138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b9e87a4330428342af20ae29c8c63b1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Leg_Hit4_Smite_0: -8646612070292305999
+      Sword_Leg_Hit4_Smite_000: -224801301
+      Sword_Leg_Hit4_Smite_001: -804538929
+      Sword_Leg_Hit4_Smite_002: -2138548224
+      Sword_Leg_Hit4_Smite_003: 2036428169
+      Sword_Leg_Hit4_Smite_004: 1435875011
+      Sword_Leg_Hit4_Smite_005: 1250420780
+      Sword_Leg_Hit4_Smite_006: 330588254
+      Sword_Leg_Hit4_Smite_007: -1342898891
+      Sword_Leg_Hit4_Smite_008: -897393147
+      Sword_Leg_Hit4_Smite_009: 901634119
+      Sword_Leg_Hit4_Smite_010: 1960859140
+      Sword_Leg_Hit4_Smite_011: 2070079569
+      Sword_Leg_Hit4_Smite_012: 2130224460
+      Sword_Leg_Hit4_Smite_013: -2081238554
+      Sword_Leg_Hit4_Smite_014: -1664737542
+      Sword_Leg_Hit4_Smite_015: 1978244034
+      Sword_Leg_Hit4_Smite_016: 1516441038
+      Sword_Leg_Hit4_Smite_017: 1429154919
+      Sword_Leg_Hit4_Smite_018: -515429286
+      Sword_Leg_Hit4_Smite_019: 1074540924
+      Sword_Leg_Hit4_Smite_020: 2020416760
+      Sword_Leg_Hit4_Smite_021: -696671080
+      Sword_Leg_Hit4_Smite_022: -955482792
+      Sword_Leg_Hit4_Smite_023: 1424310470
+      Sword_Leg_Hit4_Smite_024: 1504935590
+      Sword_Leg_Hit4_Smite_025: -161528480
+      Sword_Leg_Hit4_Smite_026: 1491439485
+      Sword_Leg_Hit4_Smite_027: -1506224030
+      Sword_Leg_Hit4_Smite_028: 363344732
+      Sword_Leg_Hit4_Smite_029: -1520363889
+      Sword_Leg_Hit4_Smite_030: 1815513533
+      Sword_Leg_Hit4_Smite_031: 1267045893
+      Sword_Leg_Hit4_Smite_032: -1893058977
+      Sword_Leg_Hit4_Smite_033: 1085910800
+      Sword_Leg_Hit4_Smite_034: 463896652
+      Sword_Leg_Hit4_Smite_035: -754591697
+      Sword_Leg_Hit4_Smite_036: -2074535877
+      Sword_Leg_Hit4_Smite_037: 1278729578
+      Sword_Leg_Hit4_Smite_038: -1794391525
+      Sword_Leg_Hit4_Smite_039: -2112903212
+      Sword_Leg_Hit4_Smite_040: -1924147697
+      Sword_Leg_Hit4_Smite_041: -781100376
+      Sword_Leg_Hit4_Smite_042: -1360137743
+      Sword_Leg_Hit4_Smite_043: -413353628
+      Sword_Leg_Hit4_Smite_044: 1783401727
+      Sword_Leg_Hit4_Smite_045: 1893721338
+      Sword_Leg_Hit4_Smite_046: -1185349166
+      Sword_Leg_Hit4_Smite_047: 1896200328
+      Sword_Leg_Hit4_Smite_048: 1838911734
+      Sword_Leg_Hit4_Smite_049: -1531775134
+      Sword_Leg_Hit4_Smite_050: 556483563
+      Sword_Leg_Hit4_Smite_051: -2010946321
+      Sword_Leg_Hit4_Smite_052: 1169304485
+      Sword_Leg_Hit4_Smite_053: 698903222
+      Sword_Leg_Hit4_Smite_054: -466731819
+      Sword_Leg_Hit4_Smite_055: 210827794
+      Sword_Leg_Hit4_Smite_056: 67899694
+      Sword_Leg_Hit4_Smite_057: 1131651176
+      Sword_Leg_Hit4_Smite_058: 1210339532
+      Sword_Leg_Hit4_Smite_059: -743355564
+      Sword_Leg_Hit4_Smite_060: -1664266032
+      Sword_Leg_Hit4_Smite_061: -951272235
+      Sword_Leg_Hit4_Smite_062: -2110032546
+      Sword_Leg_Hit4_Smite_063: -1219176212
+      Sword_Leg_Hit4_Smite_064: -1380164528
+      Sword_Leg_Hit4_Smite_065: -2039364295
+      Sword_Leg_Hit4_Smite_066: -668178044
+      Sword_Leg_Hit4_Smite_067: -189852948
+      Sword_Leg_Hit4_Smite_068: -195537958
+      Sword_Leg_Hit4_Smite_069: -1180728974
+      Sword_Leg_Hit4_Smite_070: 616826480
+      Sword_Leg_Hit4_Smite_071: 73996780
+      Sword_Leg_Hit4_Smite_072: 116438111
+      Sword_Leg_Hit4_Smite_073: 499972907
+      Sword_Leg_Hit4_Smite_074: -2015626676
+      Sword_Leg_Hit4_Smite_075: 970396207
+      Sword_Leg_Hit4_Smite_076: 1325097764
+      Sword_Leg_Hit4_Smite_077: 836492062
+      Sword_Leg_Hit4_Smite_078: 470862093
+      Sword_Leg_Hit4_Smite_079: 1849656378
+      Sword_Leg_Hit4_Smite_080: 1619077724
+      Sword_Leg_Hit4_Smite_081: -145346911
+      Sword_Leg_Hit4_Smite_082: 430409736
+      Sword_Leg_Hit4_Smite_083: -1534056359
+      Sword_Leg_Hit4_Smite_084: -971481138
+      Sword_Leg_Hit4_Smite_1: -5238288613921194925
+      Sword_Leg_Hit4_Smite_10: 77788545097397097
+      Sword_Leg_Hit4_Smite_100: -6896496354096736261
+      Sword_Leg_Hit4_Smite_101: -8010211077685022652
+      Sword_Leg_Hit4_Smite_102: -3377540890145618160
+      Sword_Leg_Hit4_Smite_103: -7412062056512695003
+      Sword_Leg_Hit4_Smite_104: 6950942519775061274
+      Sword_Leg_Hit4_Smite_105: 2546563401334491698
+      Sword_Leg_Hit4_Smite_106: -5114069958720016771
+      Sword_Leg_Hit4_Smite_107: 8454831489192888564
+      Sword_Leg_Hit4_Smite_108: 2130012923018579733
+      Sword_Leg_Hit4_Smite_109: -1489159751953356637
+      Sword_Leg_Hit4_Smite_11: -701675369708697663
+      Sword_Leg_Hit4_Smite_110: -9040473848167970569
+      Sword_Leg_Hit4_Smite_111: -6390172929181470469
+      Sword_Leg_Hit4_Smite_112: -5094068252806893074
+      Sword_Leg_Hit4_Smite_113: 6283924162799497300
+      Sword_Leg_Hit4_Smite_114: 2757086515564580544
+      Sword_Leg_Hit4_Smite_115: 2040329239306262389
+      Sword_Leg_Hit4_Smite_116: 3842553583184280266
+      Sword_Leg_Hit4_Smite_117: 4872574726422141614
+      Sword_Leg_Hit4_Smite_118: -4037230333915048608
+      Sword_Leg_Hit4_Smite_119: -7553548583934894789
+      Sword_Leg_Hit4_Smite_12: 4207734029860126684
+      Sword_Leg_Hit4_Smite_120: 4904757200172840149
+      Sword_Leg_Hit4_Smite_121: -7686698167821792269
+      Sword_Leg_Hit4_Smite_122: 8378090948283368333
+      Sword_Leg_Hit4_Smite_123: -1072158995130025287
+      Sword_Leg_Hit4_Smite_124: 2387478051773062019
+      Sword_Leg_Hit4_Smite_125: -7050897362605623350
+      Sword_Leg_Hit4_Smite_126: 1282803923353020613
+      Sword_Leg_Hit4_Smite_127: 7945884359713032770
+      Sword_Leg_Hit4_Smite_128: -7370812543749977366
+      Sword_Leg_Hit4_Smite_129: -768829971561305357
+      Sword_Leg_Hit4_Smite_13: -6642822969012421447
+      Sword_Leg_Hit4_Smite_130: 2754504898156207441
+      Sword_Leg_Hit4_Smite_131: 2419152092592292117
+      Sword_Leg_Hit4_Smite_132: -5212075267206329997
+      Sword_Leg_Hit4_Smite_133: -1019988002902631011
+      Sword_Leg_Hit4_Smite_134: 5004308436164713035
+      Sword_Leg_Hit4_Smite_135: -2176962984797742802
+      Sword_Leg_Hit4_Smite_136: -708906184262854643
+      Sword_Leg_Hit4_Smite_137: -4918003688421297661
+      Sword_Leg_Hit4_Smite_138: 3913408804030950585
+      Sword_Leg_Hit4_Smite_139: 2299320739972191881
+      Sword_Leg_Hit4_Smite_14: 7433945423577971128
+      Sword_Leg_Hit4_Smite_140: -3292743949012320612
+      Sword_Leg_Hit4_Smite_141: 3039006741483356472
+      Sword_Leg_Hit4_Smite_142: -6638443808937534981
+      Sword_Leg_Hit4_Smite_143: 3526832659280571549
+      Sword_Leg_Hit4_Smite_144: 4858882931522841890
+      Sword_Leg_Hit4_Smite_145: 8182997230462356351
+      Sword_Leg_Hit4_Smite_146: -1580424108802379149
+      Sword_Leg_Hit4_Smite_147: 9219917154633121749
+      Sword_Leg_Hit4_Smite_148: 7377842481381534225
+      Sword_Leg_Hit4_Smite_149: -2234528199796286765
+      Sword_Leg_Hit4_Smite_15: 4748936740231863330
+      Sword_Leg_Hit4_Smite_150: -4692985864255437955
+      Sword_Leg_Hit4_Smite_151: -7154444155638455057
+      Sword_Leg_Hit4_Smite_152: 45108373539178519
+      Sword_Leg_Hit4_Smite_153: 907509496780500233
+      Sword_Leg_Hit4_Smite_154: -8992104892853512691
+      Sword_Leg_Hit4_Smite_155: -2158874148883876089
+      Sword_Leg_Hit4_Smite_156: -3332413778270341629
+      Sword_Leg_Hit4_Smite_157: -8804841527580211410
+      Sword_Leg_Hit4_Smite_158: 2491916472475894063
+      Sword_Leg_Hit4_Smite_159: 1861670829069361860
+      Sword_Leg_Hit4_Smite_16: -7508423576379654540
+      Sword_Leg_Hit4_Smite_160: 1005921912613240533
+      Sword_Leg_Hit4_Smite_161: 8698360258324866076
+      Sword_Leg_Hit4_Smite_162: -4627915205887157707
+      Sword_Leg_Hit4_Smite_163: 6662015102363222570
+      Sword_Leg_Hit4_Smite_164: -4130320950064727057
+      Sword_Leg_Hit4_Smite_165: -7859074460523688305
+      Sword_Leg_Hit4_Smite_166: -3156620438045616120
+      Sword_Leg_Hit4_Smite_167: 7633099271445757673
+      Sword_Leg_Hit4_Smite_168: -3840604801441478170
+      Sword_Leg_Hit4_Smite_169: -1049654353606475719
+      Sword_Leg_Hit4_Smite_17: 5921051775912426730
+      Sword_Leg_Hit4_Smite_170: -1040302609528858271
+      Sword_Leg_Hit4_Smite_171: 5844299216523018829
+      Sword_Leg_Hit4_Smite_172: 802743820371654842
+      Sword_Leg_Hit4_Smite_173: 7218788143492335113
+      Sword_Leg_Hit4_Smite_174: 8328757310105342625
+      Sword_Leg_Hit4_Smite_175: 3427179460054920722
+      Sword_Leg_Hit4_Smite_176: 4094520860116657687
+      Sword_Leg_Hit4_Smite_177: 3901169335431700948
+      Sword_Leg_Hit4_Smite_178: -3925672822539435167
+      Sword_Leg_Hit4_Smite_179: -2112464690817941651
+      Sword_Leg_Hit4_Smite_18: -4059682119562789406
+      Sword_Leg_Hit4_Smite_180: -1096891273962667697
+      Sword_Leg_Hit4_Smite_181: 8072903364105492077
+      Sword_Leg_Hit4_Smite_182: -2272981152027544482
+      Sword_Leg_Hit4_Smite_183: 821764099100472777
+      Sword_Leg_Hit4_Smite_184: 7969073967996314901
+      Sword_Leg_Hit4_Smite_185: 3022824408951835982
+      Sword_Leg_Hit4_Smite_186: -2783443984406515183
+      Sword_Leg_Hit4_Smite_187: -2347558963602751294
+      Sword_Leg_Hit4_Smite_188: -1431381130995853586
+      Sword_Leg_Hit4_Smite_189: -1505068463212377601
+      Sword_Leg_Hit4_Smite_19: -9123933616096201087
+      Sword_Leg_Hit4_Smite_190: 1089972339733243457
+      Sword_Leg_Hit4_Smite_191: -5219738313492663415
+      Sword_Leg_Hit4_Smite_192: 2764714730940232080
+      Sword_Leg_Hit4_Smite_193: 8998706295643266179
+      Sword_Leg_Hit4_Smite_194: 2721427872577369715
+      Sword_Leg_Hit4_Smite_195: -5830503742108908640
+      Sword_Leg_Hit4_Smite_196: -7556363221316108881
+      Sword_Leg_Hit4_Smite_197: -1783736814346159323
+      Sword_Leg_Hit4_Smite_198: -6347237455478838152
+      Sword_Leg_Hit4_Smite_199: 4114886476373852075
+      Sword_Leg_Hit4_Smite_2: 3542373686611633906
+      Sword_Leg_Hit4_Smite_20: -8294824945324796936
+      Sword_Leg_Hit4_Smite_200: 4269803413105539412
+      Sword_Leg_Hit4_Smite_201: -739224511175860880
+      Sword_Leg_Hit4_Smite_202: 6751355513655947347
+      Sword_Leg_Hit4_Smite_203: -8348902173535432760
+      Sword_Leg_Hit4_Smite_204: -4465232657323627067
+      Sword_Leg_Hit4_Smite_205: 1239796747507676292
+      Sword_Leg_Hit4_Smite_206: -5223063176254838351
+      Sword_Leg_Hit4_Smite_207: -2683389536255845380
+      Sword_Leg_Hit4_Smite_208: -7113553840056631483
+      Sword_Leg_Hit4_Smite_209: -5352782048211767919
+      Sword_Leg_Hit4_Smite_21: 5472464760850271510
+      Sword_Leg_Hit4_Smite_210: 3646588150535519499
+      Sword_Leg_Hit4_Smite_211: -3379083873230969991
+      Sword_Leg_Hit4_Smite_212: -8701780899399913811
+      Sword_Leg_Hit4_Smite_213: -7920408850164281764
+      Sword_Leg_Hit4_Smite_214: 5382825122232153492
+      Sword_Leg_Hit4_Smite_215: -2932189359258964821
+      Sword_Leg_Hit4_Smite_216: 2122847312949709503
+      Sword_Leg_Hit4_Smite_217: 8806044728259558901
+      Sword_Leg_Hit4_Smite_218: -5199144222517920385
+      Sword_Leg_Hit4_Smite_219: -8838576216919295915
+      Sword_Leg_Hit4_Smite_22: 8238538920354209964
+      Sword_Leg_Hit4_Smite_220: -3770037394597584046
+      Sword_Leg_Hit4_Smite_221: 8316278645936587839
+      Sword_Leg_Hit4_Smite_222: 3919057984228307557
+      Sword_Leg_Hit4_Smite_223: -1125329403264998194
+      Sword_Leg_Hit4_Smite_224: -5144323086814705517
+      Sword_Leg_Hit4_Smite_23: -5647430679641319879
+      Sword_Leg_Hit4_Smite_24: -6592611590388597983
+      Sword_Leg_Hit4_Smite_25: 2110901987368589955
+      Sword_Leg_Hit4_Smite_26: -2575279165192780783
+      Sword_Leg_Hit4_Smite_27: 2630024853277165603
+      Sword_Leg_Hit4_Smite_28: 5164929767282442678
+      Sword_Leg_Hit4_Smite_29: 3819054067718690039
+      Sword_Leg_Hit4_Smite_3: 541559388036792765
+      Sword_Leg_Hit4_Smite_30: 1705211003080141965
+      Sword_Leg_Hit4_Smite_31: 1241040263266868132
+      Sword_Leg_Hit4_Smite_32: 3723350680441361917
+      Sword_Leg_Hit4_Smite_33: 734849273710287844
+      Sword_Leg_Hit4_Smite_34: 6548692826761153016
+      Sword_Leg_Hit4_Smite_35: -7540412023815236773
+      Sword_Leg_Hit4_Smite_36: 6969806401170359808
+      Sword_Leg_Hit4_Smite_37: -4444849972939452186
+      Sword_Leg_Hit4_Smite_38: -1182599408017242622
+      Sword_Leg_Hit4_Smite_39: 4433307646067656967
+      Sword_Leg_Hit4_Smite_4: 8777429728278209628
+      Sword_Leg_Hit4_Smite_40: -6668254214418294534
+      Sword_Leg_Hit4_Smite_41: -981864539272985046
+      Sword_Leg_Hit4_Smite_42: 2705394638460709326
+      Sword_Leg_Hit4_Smite_43: 8970153932154992368
+      Sword_Leg_Hit4_Smite_44: -2761952777285021980
+      Sword_Leg_Hit4_Smite_45: -5350245171095005691
+      Sword_Leg_Hit4_Smite_46: 199259658665442944
+      Sword_Leg_Hit4_Smite_47: -4776382830504120920
+      Sword_Leg_Hit4_Smite_48: -5225981242702310054
+      Sword_Leg_Hit4_Smite_49: 34478893351263692
+      Sword_Leg_Hit4_Smite_5: 1682401682280475541
+      Sword_Leg_Hit4_Smite_50: 5510015089776187373
+      Sword_Leg_Hit4_Smite_51: -8080483857264461886
+      Sword_Leg_Hit4_Smite_52: 1034415334140870665
+      Sword_Leg_Hit4_Smite_53: -3965764427201775847
+      Sword_Leg_Hit4_Smite_54: -7476933215506572460
+      Sword_Leg_Hit4_Smite_55: 8156372448421803244
+      Sword_Leg_Hit4_Smite_56: 8969651330214542623
+      Sword_Leg_Hit4_Smite_57: -6532271097613641385
+      Sword_Leg_Hit4_Smite_58: 8847333199761446154
+      Sword_Leg_Hit4_Smite_59: -7143782684637782616
+      Sword_Leg_Hit4_Smite_6: 1079335914900564385
+      Sword_Leg_Hit4_Smite_60: 2548320543453446708
+      Sword_Leg_Hit4_Smite_61: 3317918760037419157
+      Sword_Leg_Hit4_Smite_62: 5744569475639572087
+      Sword_Leg_Hit4_Smite_63: 7617283949843866024
+      Sword_Leg_Hit4_Smite_64: -8976817832394441208
+      Sword_Leg_Hit4_Smite_65: 438612844068505789
+      Sword_Leg_Hit4_Smite_66: 1098277709618669868
+      Sword_Leg_Hit4_Smite_67: -2073564765700998707
+      Sword_Leg_Hit4_Smite_68: -7860178248068358636
+      Sword_Leg_Hit4_Smite_69: 5823811960744782015
+      Sword_Leg_Hit4_Smite_7: -8342929327890426473
+      Sword_Leg_Hit4_Smite_70: -1314376263861360926
+      Sword_Leg_Hit4_Smite_71: -4707577698518358108
+      Sword_Leg_Hit4_Smite_72: -8700643642866507932
+      Sword_Leg_Hit4_Smite_73: 7565081651436037433
+      Sword_Leg_Hit4_Smite_74: 2444643601444780441
+      Sword_Leg_Hit4_Smite_75: 3482929891888130463
+      Sword_Leg_Hit4_Smite_76: 1178005108893773483
+      Sword_Leg_Hit4_Smite_77: 3917674048028397196
+      Sword_Leg_Hit4_Smite_78: 8601480250887943685
+      Sword_Leg_Hit4_Smite_79: 3516251258834256789
+      Sword_Leg_Hit4_Smite_8: 8389626980847244688
+      Sword_Leg_Hit4_Smite_80: 8984639724597007307
+      Sword_Leg_Hit4_Smite_81: 698946476087408225
+      Sword_Leg_Hit4_Smite_82: -7524309684491220005
+      Sword_Leg_Hit4_Smite_83: -2366430300372139009
+      Sword_Leg_Hit4_Smite_84: 85008703019516543
+      Sword_Leg_Hit4_Smite_85: 6555794418064199359
+      Sword_Leg_Hit4_Smite_86: -6064592515209013463
+      Sword_Leg_Hit4_Smite_87: -2009016476452557540
+      Sword_Leg_Hit4_Smite_88: -7585245275732998588
+      Sword_Leg_Hit4_Smite_89: -83540723396036914
+      Sword_Leg_Hit4_Smite_9: 1308492213660608839
+      Sword_Leg_Hit4_Smite_90: -7839890625239623601
+      Sword_Leg_Hit4_Smite_91: -7637497498001776483
+      Sword_Leg_Hit4_Smite_92: 2616439473378736225
+      Sword_Leg_Hit4_Smite_93: 8592960578979307568
+      Sword_Leg_Hit4_Smite_94: -8439234669017986893
+      Sword_Leg_Hit4_Smite_95: 7080535741981544535
+      Sword_Leg_Hit4_Smite_96: -7848672304152089127
+      Sword_Leg_Hit4_Smite_97: -4960576723372964196
+      Sword_Leg_Hit4_Smite_98: -3762684381747845885
+      Sword_Leg_Hit4_Smite_99: 2210980589419500028
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

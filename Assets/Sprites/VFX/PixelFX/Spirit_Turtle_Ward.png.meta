@@ -1,0 +1,3365 @@
+fileFormatVersion: 2
+guid: e243215574fd58547b048364c053a2e9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6821879719302328463
+    second: Spirit_Turtle_Ward_0
+  - first:
+      213: -1316180546055069393
+    second: Spirit_Turtle_Ward_1
+  - first:
+      213: 1750712556488142255
+    second: Spirit_Turtle_Ward_2
+  - first:
+      213: -756482547362347820
+    second: Spirit_Turtle_Ward_3
+  - first:
+      213: 7940003399834253719
+    second: Spirit_Turtle_Ward_4
+  - first:
+      213: -7886549905046774130
+    second: Spirit_Turtle_Ward_5
+  - first:
+      213: -3545988016286464090
+    second: Spirit_Turtle_Ward_6
+  - first:
+      213: 6206205585287773432
+    second: Spirit_Turtle_Ward_7
+  - first:
+      213: -3880002099517310803
+    second: Spirit_Turtle_Ward_8
+  - first:
+      213: 7731757260202585644
+    second: Spirit_Turtle_Ward_9
+  - first:
+      213: 1826198897899694035
+    second: Spirit_Turtle_Ward_10
+  - first:
+      213: 215711271068796207
+    second: Spirit_Turtle_Ward_11
+  - first:
+      213: -6365623308791964961
+    second: Spirit_Turtle_Ward_12
+  - first:
+      213: -1468854362268940521
+    second: Spirit_Turtle_Ward_13
+  - first:
+      213: -6473750899946459048
+    second: Spirit_Turtle_Ward_14
+  - first:
+      213: -2166646836969388002
+    second: Spirit_Turtle_Ward_15
+  - first:
+      213: -8016259807125529471
+    second: Spirit_Turtle_Ward_16
+  - first:
+      213: 6047693457359266134
+    second: Spirit_Turtle_Ward_17
+  - first:
+      213: 4807933821122485122
+    second: Spirit_Turtle_Ward_18
+  - first:
+      213: 1922706353350840501
+    second: Spirit_Turtle_Ward_19
+  - first:
+      213: 6566651949283069439
+    second: Spirit_Turtle_Ward_20
+  - first:
+      213: 70778038353937102
+    second: Spirit_Turtle_Ward_21
+  - first:
+      213: 2814027971125884017
+    second: Spirit_Turtle_Ward_22
+  - first:
+      213: 1272701413669220214
+    second: Spirit_Turtle_Ward_23
+  - first:
+      213: -7020273911386018515
+    second: Spirit_Turtle_Ward_24
+  - first:
+      213: 2688965823685183590
+    second: Spirit_Turtle_Ward_25
+  - first:
+      213: -3661389599598265451
+    second: Spirit_Turtle_Ward_26
+  - first:
+      213: 8567484459946483253
+    second: Spirit_Turtle_Ward_27
+  - first:
+      213: 6974024782204321024
+    second: Spirit_Turtle_Ward_28
+  - first:
+      213: -1050950217718924011
+    second: Spirit_Turtle_Ward_29
+  - first:
+      213: -5175256940319281136
+    second: Spirit_Turtle_Ward_30
+  - first:
+      213: -4132021543613995499
+    second: Spirit_Turtle_Ward_31
+  - first:
+      213: -8517845570108288314
+    second: Spirit_Turtle_Ward_32
+  - first:
+      213: 6721154401552224514
+    second: Spirit_Turtle_Ward_33
+  - first:
+      213: -441234139406970578
+    second: Spirit_Turtle_Ward_34
+  - first:
+      213: -8132232345908267600
+    second: Spirit_Turtle_Ward_35
+  - first:
+      213: -7020120821233221371
+    second: Spirit_Turtle_Ward_36
+  - first:
+      213: -8331583574079482012
+    second: Spirit_Turtle_Ward_37
+  - first:
+      213: 1105432843304113687
+    second: Spirit_Turtle_Ward_38
+  - first:
+      213: -1777499403200577339
+    second: Spirit_Turtle_Ward_39
+  - first:
+      213: 614067650923654922
+    second: Spirit_Turtle_Ward_40
+  - first:
+      213: -6811741386589789345
+    second: Spirit_Turtle_Ward_41
+  - first:
+      213: 1305167433526822314
+    second: Spirit_Turtle_Ward_42
+  - first:
+      213: 1967349290618382066
+    second: Spirit_Turtle_Ward_43
+  - first:
+      213: 7083522788284167644
+    second: Spirit_Turtle_Ward_44
+  - first:
+      213: -4965095284504842978
+    second: Spirit_Turtle_Ward_45
+  - first:
+      213: -4946467401950435574
+    second: Spirit_Turtle_Ward_46
+  - first:
+      213: -430288318249245111
+    second: Spirit_Turtle_Ward_47
+  - first:
+      213: -8882642689850541160
+    second: Spirit_Turtle_Ward_48
+  - first:
+      213: 3200130298254755929
+    second: Spirit_Turtle_Ward_49
+  - first:
+      213: -7381605065584677892
+    second: Spirit_Turtle_Ward_50
+  - first:
+      213: 6014959305942573902
+    second: Spirit_Turtle_Ward_51
+  - first:
+      213: -5354191464729870481
+    second: Spirit_Turtle_Ward_52
+  - first:
+      213: -7413220848496210242
+    second: Spirit_Turtle_Ward_53
+  - first:
+      213: 3980306143579037400
+    second: Spirit_Turtle_Ward_54
+  - first:
+      213: 3211316571235152351
+    second: Spirit_Turtle_Ward_55
+  - first:
+      213: -8953837581377536911
+    second: Spirit_Turtle_Ward_56
+  - first:
+      213: -4484744715640399504
+    second: Spirit_Turtle_Ward_57
+  - first:
+      213: 2714389766986335364
+    second: Spirit_Turtle_Ward_58
+  - first:
+      213: 4287318722442722238
+    second: Spirit_Turtle_Ward_59
+  - first:
+      213: -8993524998482342653
+    second: Spirit_Turtle_Ward_60
+  - first:
+      213: 7721336375031484419
+    second: Spirit_Turtle_Ward_61
+  - first:
+      213: 3252724487469720524
+    second: Spirit_Turtle_Ward_62
+  - first:
+      213: -663620769450779042
+    second: Spirit_Turtle_Ward_63
+  - first:
+      213: 2204904843425648079
+    second: Spirit_Turtle_Ward_64
+  - first:
+      213: 4456757655268596942
+    second: Spirit_Turtle_Ward_65
+  - first:
+      213: 6045463965746697689
+    second: Spirit_Turtle_Ward_66
+  - first:
+      213: 8111033926487685475
+    second: Spirit_Turtle_Ward_67
+  - first:
+      213: 3124818010636400708
+    second: Spirit_Turtle_Ward_68
+  - first:
+      213: 6882998636024135432
+    second: Spirit_Turtle_Ward_69
+  - first:
+      213: -4274076408626638443
+    second: Spirit_Turtle_Ward_70
+  - first:
+      213: -4012892850932887401
+    second: Spirit_Turtle_Ward_71
+  - first:
+      213: -3710604353435493849
+    second: Spirit_Turtle_Ward_72
+  - first:
+      213: -5850599317662788192
+    second: Spirit_Turtle_Ward_73
+  - first:
+      213: -5361127500122576769
+    second: Spirit_Turtle_Ward_74
+  - first:
+      213: -1281322894016484725
+    second: Spirit_Turtle_Ward_75
+  - first:
+      213: -3296160011494403006
+    second: Spirit_Turtle_Ward_76
+  - first:
+      213: 7194098529287853134
+    second: Spirit_Turtle_Ward_77
+  - first:
+      213: 2152793017779534482
+    second: Spirit_Turtle_Ward_78
+  - first:
+      213: 3054280065238097418
+    second: Spirit_Turtle_Ward_79
+  - first:
+      213: 3415644044106281742
+    second: Spirit_Turtle_Ward_80
+  - first:
+      213: 6137648761000358468
+    second: Spirit_Turtle_Ward_81
+  - first:
+      213: -8319402295760323255
+    second: Spirit_Turtle_Ward_82
+  - first:
+      213: -2194242763836052088
+    second: Spirit_Turtle_Ward_83
+  - first:
+      213: -8594060797399076486
+    second: Spirit_Turtle_Ward_84
+  - first:
+      213: -7605251369218826931
+    second: Spirit_Turtle_Ward_85
+  - first:
+      213: -6555538241190402105
+    second: Spirit_Turtle_Ward_86
+  - first:
+      213: -2628705818346269566
+    second: Spirit_Turtle_Ward_87
+  - first:
+      213: 3764582009377047295
+    second: Spirit_Turtle_Ward_88
+  - first:
+      213: -2529326599830965251
+    second: Spirit_Turtle_Ward_89
+  - first:
+      213: 255891101482689270
+    second: Spirit_Turtle_Ward_90
+  - first:
+      213: -7073722742229415501
+    second: Spirit_Turtle_Ward_91
+  - first:
+      213: -6105860673104797521
+    second: Spirit_Turtle_Ward_92
+  - first:
+      213: -4252736080509888448
+    second: Spirit_Turtle_Ward_93
+  - first:
+      213: -3348691348265771821
+    second: Spirit_Turtle_Ward_94
+  - first:
+      213: -835736193744748851
+    second: Spirit_Turtle_Ward_95
+  - first:
+      213: -4831747920571179188
+    second: Spirit_Turtle_Ward_96
+  - first:
+      213: 6881787564290353889
+    second: Spirit_Turtle_Ward_97
+  - first:
+      213: 2887006049533555045
+    second: Spirit_Turtle_Ward_98
+  - first:
+      213: 8524221000029097305
+    second: Spirit_Turtle_Ward_99
+  - first:
+      213: 4961867391860555564
+    second: Spirit_Turtle_Ward_100
+  - first:
+      213: -5153963370886574319
+    second: Spirit_Turtle_Ward_101
+  - first:
+      213: 4559273527254162518
+    second: Spirit_Turtle_Ward_102
+  - first:
+      213: -3420318071748304087
+    second: Spirit_Turtle_Ward_103
+  - first:
+      213: -7628905501402167602
+    second: Spirit_Turtle_Ward_104
+  - first:
+      213: 2837429374303358757
+    second: Spirit_Turtle_Ward_105
+  - first:
+      213: -8578559801003695381
+    second: Spirit_Turtle_Ward_106
+  - first:
+      213: 425767439823239032
+    second: Spirit_Turtle_Ward_107
+  - first:
+      213: -6161096347662857997
+    second: Spirit_Turtle_Ward_108
+  - first:
+      213: -3954023311345420290
+    second: Spirit_Turtle_Ward_109
+  - first:
+      213: -5967282994144581670
+    second: Spirit_Turtle_Ward_110
+  - first:
+      213: -340264429157653347
+    second: Spirit_Turtle_Ward_111
+  - first:
+      213: -3934380908907956726
+    second: Spirit_Turtle_Ward_112
+  - first:
+      213: -5637530061828769893
+    second: Spirit_Turtle_Ward_113
+  - first:
+      213: -2141505656509540027
+    second: Spirit_Turtle_Ward_114
+  - first:
+      213: 11366637362480907
+    second: Spirit_Turtle_Ward_115
+  - first:
+      213: -5608744193003799176
+    second: Spirit_Turtle_Ward_116
+  - first:
+      213: -7717932145762166010
+    second: Spirit_Turtle_Ward_117
+  - first:
+      213: 7290237351178711085
+    second: Spirit_Turtle_Ward_118
+  - first:
+      213: -889628876610956452
+    second: Spirit_Turtle_Ward_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e185c0d2b5c84e84a9599fcbd26e21a9
+      internalID: -356755094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a9f602fabeda184796b0e68383ba770
+      internalID: 2142478709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 257097107f6a40d4ab26680f93c84f87
+      internalID: -1368274786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_003
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5df9720c31b2c3147a572d05d16acafa
+      internalID: -148651196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_004
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0f42f67c347a864f97b97c47c8e4603
+      internalID: -666150725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_005
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68dbc9da44b751844a187efa50087d71
+      internalID: -398566037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_006
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d421b7e485fd140971ebeee66d3e86
+      internalID: 1945657574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_007
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd2960f53fe7716418d1404c6653d099
+      internalID: -1683666100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_008
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d06dd404936066438075ce2ed4338fc
+      internalID: -1767111186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_009
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd3ccf70212950940b4aef75635b1ed5
+      internalID: -556863377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f444dce45faf88a45a81ae175eca8241
+      internalID: 498232314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_011
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 043c88aa04221d943b14faa22aaa6fa0
+      internalID: 2129141813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_012
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f983f01b316e2874481701ffca452757
+      internalID: 321154456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_013
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d2b05b969d01f4698264410688bc6d
+      internalID: 110467675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_014
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 913ea9b908decf049919dc6d62c61869
+      internalID: -307547746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_015
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e923fe640007a84db1da64800cfe46d
+      internalID: -352094957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_016
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0aad9c4235ed1e4b94fa4be4a06748b
+      internalID: 2083325130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_017
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b0b5d15641e824882411e272492b7a
+      internalID: -857736391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_018
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8287e1522a33b9340b4a41cc34548c4f
+      internalID: -1378684247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_019
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed50bd692d31995409bf9183e551852a
+      internalID: 1705909850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5349de9e02fc2c54b864d9ded746722e
+      internalID: 1657205923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_021
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b951395d77eb0a40b4459f4b0eeae25
+      internalID: -151131954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_022
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3afa330023982c84aa7f5a55750c5062
+      internalID: -690445496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_023
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b76b3b0c534c3ee4fbda48c3dd31fd67
+      internalID: 1612308420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_024
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ae7481a58bb0f046838fd33dc7f7924
+      internalID: -1589279854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_025
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a7f80010edb9bd46a022ae570f1b81d
+      internalID: -1330106644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_026
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20e881199e9f70d48aabd7c3d0c5ab12
+      internalID: 1126630142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_027
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a5af76e2f3a55c4794942b61eaacad6
+      internalID: 902671812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_028
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 587a1e10f13d0944b9587a9490e1f796
+      internalID: -1551982544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_029
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4245e9872b92f142b49cb62f8508f11
+      internalID: -1535231237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72575e1c1080ed941917adcba0e882e7
+      internalID: 894767565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_031
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 098a1cd2f896c934da8aef0c304cf7c7
+      internalID: -1339721115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_032
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8b614c4a12878a4baaf080dc42c0606
+      internalID: -369241241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_033
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b5510fff0b8b84cbc288a5575522a5
+      internalID: 120853466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_034
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e942758b06d53e4596fce9f8852a227
+      internalID: 312719104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_035
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2c044a213e6f9f4dbd27b39a31d7526
+      internalID: 502503621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_036
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67d4168865386784eabf310d1327449d
+      internalID: -1803076641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_037
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e3447b97e007ac4ab0aab56e27e564d
+      internalID: -890530487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_038
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeace555c0fab234ba877fe6194d20e6
+      internalID: 272280244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_039
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d067e6eb5ae1a14db8369084294ab97
+      internalID: -1673296664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7022ac7db2b1cd0419e91faaf2b7ae26
+      internalID: -1291385470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_041
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b190c346a59506241999ddca42fb25a2
+      internalID: -254456396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_042
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 866c2a7bd82203b4299b79bfc808bcf4
+      internalID: 1712006395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_043
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78ee6a2fceaebb840ba30bdc30054d45
+      internalID: 1558017212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_044
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16cb5644aa6885646b0c2c6c673078e1
+      internalID: -77140289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_045
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46948c7a682a60941a2535cb6010a943
+      internalID: -2001985079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_046
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e8b9006e23367b4db6df516b0d03452
+      internalID: -1321331731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_047
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fd7a4edc2e29de4090fbdabad4256d9
+      internalID: 309969843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_048
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 179f8e4d515882b458eed1c9a14cb664
+      internalID: 1893650355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_049
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cc2c21dc7caf5b478d645738f425dbd
+      internalID: -13203237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20c9ae256479ebc42a8ca951fc7f469b
+      internalID: -1328849799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_051
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 806525dd56b4aa54d9876989d14e71d2
+      internalID: -1656448967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_052
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9779fbc3a12957742bcd848f7a702e83
+      internalID: 672554922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_053
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a44b981ad1040a4aa465dc706c9d95d
+      internalID: -55869637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_054
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eb9d06b51223f04eb9bd7c022f89afa
+      internalID: 1179584972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_055
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34ace7947b021e04b8a2902e32a5e90c
+      internalID: 1609946492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_056
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77477d9ccdba7c64e9fee545b7520d76
+      internalID: 906493450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_057
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 984541c7e5605b14fbfb13b07c1c9956
+      internalID: -1934335465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_058
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b95851dd9c90cb459dc051cbb68114a
+      internalID: -856235509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_059
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10ca3efb1699de040b695220d29ee0fa
+      internalID: -924644879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9576f67f9382ad44886a7487a3c10bfc
+      internalID: -1055944562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_061
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a318d76f6151676418199c6046f48dc3
+      internalID: 594737909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_062
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33585d74ac3f22247856887acfcb8f06
+      internalID: -941357862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_063
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 088931697188bc1449a1357cfc3c0f01
+      internalID: 745681404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_064
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75e03adf1dfd3d408e378b7655d76f4
+      internalID: 1615970678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_065
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bcb24c343bb33b44b54545cdcce2d7b
+      internalID: -268885188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_066
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4eaaf27494e61041878ba2bb1d644b8
+      internalID: -472643164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_067
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddad6ceb71452414a8cc0d0a5f455f51
+      internalID: -229733543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_068
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab0506120360d0409cf80d1c1aa19a1
+      internalID: -1316583399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_069
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 357af5ef873b59f4caace6058fb9c422
+      internalID: -949924453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 483e9f9d79376764e92cb1d4003ae30a
+      internalID: -1550551163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_071
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f336459183288b4ab4f819d1f69ad03
+      internalID: 693351399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_072
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66533f04020718f41a4d07c0da0dfd6b
+      internalID: 1533927174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_073
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94262df50283e8f47a44e813204edd8b
+      internalID: -1747734852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_074
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91e331449ecc82e48ba79b1d358e4e2e
+      internalID: 524524263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_075
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac66aa2c1947c7041b0b556093f5ef69
+      internalID: -227616009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_076
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed3d32ff10045984e86f51d1ebfda24c
+      internalID: -1299538513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_077
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24da78ff67ee332489e286076136b03c
+      internalID: 933548610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_078
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 680da3fe2a5b16d40b8b10ede6426740
+      internalID: 106241330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_079
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ecbb6d33d70f0341a0048dbdcc2cfa2
+      internalID: 900396777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2feec808e4d8f24e9f115dcf4362c84
+      internalID: 2128597262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_081
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfbdf33a99b14eb4889fa9df9dc14264
+      internalID: 1591269233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_082
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bb89aff324d5c047867b813576dee9b
+      internalID: 1883418546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_083
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 981c467c0ef9a5f4bba172f97f9e757b
+      internalID: 1877400405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_084
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35de29c69b73d154184b96f9d92325ba
+      internalID: 52046550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_085
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c9251c37dc01d147afd1691b86e5fa4
+      internalID: -1270771989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_086
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d627c7c37a1f2d428b11a4c743c55f8
+      internalID: -1963405306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_087
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7919b5bfa110dad458b519de60ccfca7
+      internalID: 893589534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_088
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebf49c5f21d25984f8ab2be766b827c6
+      internalID: -814822071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_089
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7e775091207f9943936e8c664b2213e
+      internalID: 538464841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7769d26fff461154fab23f99f04464b9
+      internalID: -1063856576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_091
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58d74412ce72dd9439c43bbf2fc484e7
+      internalID: 153378528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_092
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f9a02a5e63a6c84abf3ed73e34f0e93
+      internalID: -734540058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_093
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 094fa16255131454ba99d484ccce1a86
+      internalID: 2145165486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_094
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6451c4c33d0ac6349b436ef0f74decb4
+      internalID: 52022271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_095
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 433f08a274c4468468af73eddc56a8df
+      internalID: -363979584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_096
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21e10ddc624765c49afb0e217db1beae
+      internalID: -573759962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_097
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b3ec60353753f409b91885fae535b0
+      internalID: -744189030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_098
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59ba1dc6aa8f5524aa0f5909fa8d7a05
+      internalID: 1827522174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_099
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eadfaf97dcd883f4f87ded6e3253665c
+      internalID: -838481357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2216b5fc80dad84a9306b8a7c7e0be4
+      internalID: 4961867391860555564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_101
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9f637d3908843947989ffb5197c1695
+      internalID: -5153963370886574319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_102
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 989fff2c9de73964188c74b0c2125c5e
+      internalID: 4559273527254162518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_103
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5b34f9f126f406469110000222ca11c
+      internalID: -3420318071748304087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_104
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3635904a031a056459fe18feecac246d
+      internalID: -7628905501402167602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_105
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e2283e3d17305f44bcbdc0fe600c71d
+      internalID: 2837429374303358757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_106
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c698bfa2923a7345a1ac45451f0760f
+      internalID: -8578559801003695381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_107
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c61365aa9ef0814d9a5016742721746
+      internalID: 425767439823239032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_108
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c5304a0ff0edc4bb8fa420bd7113b0
+      internalID: -6161096347662857997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_109
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b553cdf49f723d48932e19c82297281
+      internalID: -3954023311345420290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 859c00fb422333347bfcf18d907f7522
+      internalID: -5967282994144581670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_111
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84aafbf0e4138ba4294767c48c5682af
+      internalID: -340264429157653347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_112
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 392efa6796537e64890c977f79082dfd
+      internalID: -3934380908907956726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_113
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29c905f03e44ae74cbb2cdf59a78dad2
+      internalID: -5637530061828769893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_114
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37d39282bab00394cb71e0dbc2b30d07
+      internalID: -2141505656509540027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_115
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b66f2ab4f621d349847b2f24418b340
+      internalID: 11366637362480907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_116
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfa013ea110c4a04a9f9889743b6ac0e
+      internalID: -5608744193003799176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_117
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eefb5da1bf0a35a4780bdb34a858b328
+      internalID: -7717932145762166010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_118
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec70d48fe20464746ba62e8be58e2dcd
+      internalID: 7290237351178711085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Ward_119
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 105f1db768182c14eb496d97b8fbcb8f
+      internalID: -889628876610956452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 197767f6113cc0f44aa9c0e49bda1d0b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spirit_Turtle_Ward_0: 6821879719302328463
+      Spirit_Turtle_Ward_000: -356755094
+      Spirit_Turtle_Ward_001: 2142478709
+      Spirit_Turtle_Ward_002: -1368274786
+      Spirit_Turtle_Ward_003: -148651196
+      Spirit_Turtle_Ward_004: -666150725
+      Spirit_Turtle_Ward_005: -398566037
+      Spirit_Turtle_Ward_006: 1945657574
+      Spirit_Turtle_Ward_007: -1683666100
+      Spirit_Turtle_Ward_008: -1767111186
+      Spirit_Turtle_Ward_009: -556863377
+      Spirit_Turtle_Ward_010: 498232314
+      Spirit_Turtle_Ward_011: 2129141813
+      Spirit_Turtle_Ward_012: 321154456
+      Spirit_Turtle_Ward_013: 110467675
+      Spirit_Turtle_Ward_014: -307547746
+      Spirit_Turtle_Ward_015: -352094957
+      Spirit_Turtle_Ward_016: 2083325130
+      Spirit_Turtle_Ward_017: -857736391
+      Spirit_Turtle_Ward_018: -1378684247
+      Spirit_Turtle_Ward_019: 1705909850
+      Spirit_Turtle_Ward_020: 1657205923
+      Spirit_Turtle_Ward_021: -151131954
+      Spirit_Turtle_Ward_022: -690445496
+      Spirit_Turtle_Ward_023: 1612308420
+      Spirit_Turtle_Ward_024: -1589279854
+      Spirit_Turtle_Ward_025: -1330106644
+      Spirit_Turtle_Ward_026: 1126630142
+      Spirit_Turtle_Ward_027: 902671812
+      Spirit_Turtle_Ward_028: -1551982544
+      Spirit_Turtle_Ward_029: -1535231237
+      Spirit_Turtle_Ward_030: 894767565
+      Spirit_Turtle_Ward_031: -1339721115
+      Spirit_Turtle_Ward_032: -369241241
+      Spirit_Turtle_Ward_033: 120853466
+      Spirit_Turtle_Ward_034: 312719104
+      Spirit_Turtle_Ward_035: 502503621
+      Spirit_Turtle_Ward_036: -1803076641
+      Spirit_Turtle_Ward_037: -890530487
+      Spirit_Turtle_Ward_038: 272280244
+      Spirit_Turtle_Ward_039: -1673296664
+      Spirit_Turtle_Ward_040: -1291385470
+      Spirit_Turtle_Ward_041: -254456396
+      Spirit_Turtle_Ward_042: 1712006395
+      Spirit_Turtle_Ward_043: 1558017212
+      Spirit_Turtle_Ward_044: -77140289
+      Spirit_Turtle_Ward_045: -2001985079
+      Spirit_Turtle_Ward_046: -1321331731
+      Spirit_Turtle_Ward_047: 309969843
+      Spirit_Turtle_Ward_048: 1893650355
+      Spirit_Turtle_Ward_049: -13203237
+      Spirit_Turtle_Ward_050: -1328849799
+      Spirit_Turtle_Ward_051: -1656448967
+      Spirit_Turtle_Ward_052: 672554922
+      Spirit_Turtle_Ward_053: -55869637
+      Spirit_Turtle_Ward_054: 1179584972
+      Spirit_Turtle_Ward_055: 1609946492
+      Spirit_Turtle_Ward_056: 906493450
+      Spirit_Turtle_Ward_057: -1934335465
+      Spirit_Turtle_Ward_058: -856235509
+      Spirit_Turtle_Ward_059: -924644879
+      Spirit_Turtle_Ward_060: -1055944562
+      Spirit_Turtle_Ward_061: 594737909
+      Spirit_Turtle_Ward_062: -941357862
+      Spirit_Turtle_Ward_063: 745681404
+      Spirit_Turtle_Ward_064: 1615970678
+      Spirit_Turtle_Ward_065: -268885188
+      Spirit_Turtle_Ward_066: -472643164
+      Spirit_Turtle_Ward_067: -229733543
+      Spirit_Turtle_Ward_068: -1316583399
+      Spirit_Turtle_Ward_069: -949924453
+      Spirit_Turtle_Ward_070: -1550551163
+      Spirit_Turtle_Ward_071: 693351399
+      Spirit_Turtle_Ward_072: 1533927174
+      Spirit_Turtle_Ward_073: -1747734852
+      Spirit_Turtle_Ward_074: 524524263
+      Spirit_Turtle_Ward_075: -227616009
+      Spirit_Turtle_Ward_076: -1299538513
+      Spirit_Turtle_Ward_077: 933548610
+      Spirit_Turtle_Ward_078: 106241330
+      Spirit_Turtle_Ward_079: 900396777
+      Spirit_Turtle_Ward_080: 2128597262
+      Spirit_Turtle_Ward_081: 1591269233
+      Spirit_Turtle_Ward_082: 1883418546
+      Spirit_Turtle_Ward_083: 1877400405
+      Spirit_Turtle_Ward_084: 52046550
+      Spirit_Turtle_Ward_085: -1270771989
+      Spirit_Turtle_Ward_086: -1963405306
+      Spirit_Turtle_Ward_087: 893589534
+      Spirit_Turtle_Ward_088: -814822071
+      Spirit_Turtle_Ward_089: 538464841
+      Spirit_Turtle_Ward_090: -1063856576
+      Spirit_Turtle_Ward_091: 153378528
+      Spirit_Turtle_Ward_092: -734540058
+      Spirit_Turtle_Ward_093: 2145165486
+      Spirit_Turtle_Ward_094: 52022271
+      Spirit_Turtle_Ward_095: -363979584
+      Spirit_Turtle_Ward_096: -573759962
+      Spirit_Turtle_Ward_097: -744189030
+      Spirit_Turtle_Ward_098: 1827522174
+      Spirit_Turtle_Ward_099: -838481357
+      Spirit_Turtle_Ward_1: -1316180546055069393
+      Spirit_Turtle_Ward_10: 1826198897899694035
+      Spirit_Turtle_Ward_100: 4961867391860555564
+      Spirit_Turtle_Ward_101: -5153963370886574319
+      Spirit_Turtle_Ward_102: 4559273527254162518
+      Spirit_Turtle_Ward_103: -3420318071748304087
+      Spirit_Turtle_Ward_104: -7628905501402167602
+      Spirit_Turtle_Ward_105: 2837429374303358757
+      Spirit_Turtle_Ward_106: -8578559801003695381
+      Spirit_Turtle_Ward_107: 425767439823239032
+      Spirit_Turtle_Ward_108: -6161096347662857997
+      Spirit_Turtle_Ward_109: -3954023311345420290
+      Spirit_Turtle_Ward_11: 215711271068796207
+      Spirit_Turtle_Ward_110: -5967282994144581670
+      Spirit_Turtle_Ward_111: -340264429157653347
+      Spirit_Turtle_Ward_112: -3934380908907956726
+      Spirit_Turtle_Ward_113: -5637530061828769893
+      Spirit_Turtle_Ward_114: -2141505656509540027
+      Spirit_Turtle_Ward_115: 11366637362480907
+      Spirit_Turtle_Ward_116: -5608744193003799176
+      Spirit_Turtle_Ward_117: -7717932145762166010
+      Spirit_Turtle_Ward_118: 7290237351178711085
+      Spirit_Turtle_Ward_119: -889628876610956452
+      Spirit_Turtle_Ward_12: -6365623308791964961
+      Spirit_Turtle_Ward_13: -1468854362268940521
+      Spirit_Turtle_Ward_14: -6473750899946459048
+      Spirit_Turtle_Ward_15: -2166646836969388002
+      Spirit_Turtle_Ward_16: -8016259807125529471
+      Spirit_Turtle_Ward_17: 6047693457359266134
+      Spirit_Turtle_Ward_18: 4807933821122485122
+      Spirit_Turtle_Ward_19: 1922706353350840501
+      Spirit_Turtle_Ward_2: 1750712556488142255
+      Spirit_Turtle_Ward_20: 6566651949283069439
+      Spirit_Turtle_Ward_21: 70778038353937102
+      Spirit_Turtle_Ward_22: 2814027971125884017
+      Spirit_Turtle_Ward_23: 1272701413669220214
+      Spirit_Turtle_Ward_24: -7020273911386018515
+      Spirit_Turtle_Ward_25: 2688965823685183590
+      Spirit_Turtle_Ward_26: -3661389599598265451
+      Spirit_Turtle_Ward_27: 8567484459946483253
+      Spirit_Turtle_Ward_28: 6974024782204321024
+      Spirit_Turtle_Ward_29: -1050950217718924011
+      Spirit_Turtle_Ward_3: -756482547362347820
+      Spirit_Turtle_Ward_30: -5175256940319281136
+      Spirit_Turtle_Ward_31: -4132021543613995499
+      Spirit_Turtle_Ward_32: -8517845570108288314
+      Spirit_Turtle_Ward_33: 6721154401552224514
+      Spirit_Turtle_Ward_34: -441234139406970578
+      Spirit_Turtle_Ward_35: -8132232345908267600
+      Spirit_Turtle_Ward_36: -7020120821233221371
+      Spirit_Turtle_Ward_37: -8331583574079482012
+      Spirit_Turtle_Ward_38: 1105432843304113687
+      Spirit_Turtle_Ward_39: -1777499403200577339
+      Spirit_Turtle_Ward_4: 7940003399834253719
+      Spirit_Turtle_Ward_40: 614067650923654922
+      Spirit_Turtle_Ward_41: -6811741386589789345
+      Spirit_Turtle_Ward_42: 1305167433526822314
+      Spirit_Turtle_Ward_43: 1967349290618382066
+      Spirit_Turtle_Ward_44: 7083522788284167644
+      Spirit_Turtle_Ward_45: -4965095284504842978
+      Spirit_Turtle_Ward_46: -4946467401950435574
+      Spirit_Turtle_Ward_47: -430288318249245111
+      Spirit_Turtle_Ward_48: -8882642689850541160
+      Spirit_Turtle_Ward_49: 3200130298254755929
+      Spirit_Turtle_Ward_5: -7886549905046774130
+      Spirit_Turtle_Ward_50: -7381605065584677892
+      Spirit_Turtle_Ward_51: 6014959305942573902
+      Spirit_Turtle_Ward_52: -5354191464729870481
+      Spirit_Turtle_Ward_53: -7413220848496210242
+      Spirit_Turtle_Ward_54: 3980306143579037400
+      Spirit_Turtle_Ward_55: 3211316571235152351
+      Spirit_Turtle_Ward_56: -8953837581377536911
+      Spirit_Turtle_Ward_57: -4484744715640399504
+      Spirit_Turtle_Ward_58: 2714389766986335364
+      Spirit_Turtle_Ward_59: 4287318722442722238
+      Spirit_Turtle_Ward_6: -3545988016286464090
+      Spirit_Turtle_Ward_60: -8993524998482342653
+      Spirit_Turtle_Ward_61: 7721336375031484419
+      Spirit_Turtle_Ward_62: 3252724487469720524
+      Spirit_Turtle_Ward_63: -663620769450779042
+      Spirit_Turtle_Ward_64: 2204904843425648079
+      Spirit_Turtle_Ward_65: 4456757655268596942
+      Spirit_Turtle_Ward_66: 6045463965746697689
+      Spirit_Turtle_Ward_67: 8111033926487685475
+      Spirit_Turtle_Ward_68: 3124818010636400708
+      Spirit_Turtle_Ward_69: 6882998636024135432
+      Spirit_Turtle_Ward_7: 6206205585287773432
+      Spirit_Turtle_Ward_70: -4274076408626638443
+      Spirit_Turtle_Ward_71: -4012892850932887401
+      Spirit_Turtle_Ward_72: -3710604353435493849
+      Spirit_Turtle_Ward_73: -5850599317662788192
+      Spirit_Turtle_Ward_74: -5361127500122576769
+      Spirit_Turtle_Ward_75: -1281322894016484725
+      Spirit_Turtle_Ward_76: -3296160011494403006
+      Spirit_Turtle_Ward_77: 7194098529287853134
+      Spirit_Turtle_Ward_78: 2152793017779534482
+      Spirit_Turtle_Ward_79: 3054280065238097418
+      Spirit_Turtle_Ward_8: -3880002099517310803
+      Spirit_Turtle_Ward_80: 3415644044106281742
+      Spirit_Turtle_Ward_81: 6137648761000358468
+      Spirit_Turtle_Ward_82: -8319402295760323255
+      Spirit_Turtle_Ward_83: -2194242763836052088
+      Spirit_Turtle_Ward_84: -8594060797399076486
+      Spirit_Turtle_Ward_85: -7605251369218826931
+      Spirit_Turtle_Ward_86: -6555538241190402105
+      Spirit_Turtle_Ward_87: -2628705818346269566
+      Spirit_Turtle_Ward_88: 3764582009377047295
+      Spirit_Turtle_Ward_89: -2529326599830965251
+      Spirit_Turtle_Ward_9: 7731757260202585644
+      Spirit_Turtle_Ward_90: 255891101482689270
+      Spirit_Turtle_Ward_91: -7073722742229415501
+      Spirit_Turtle_Ward_92: -6105860673104797521
+      Spirit_Turtle_Ward_93: -4252736080509888448
+      Spirit_Turtle_Ward_94: -3348691348265771821
+      Spirit_Turtle_Ward_95: -835736193744748851
+      Spirit_Turtle_Ward_96: -4831747920571179188
+      Spirit_Turtle_Ward_97: 6881787564290353889
+      Spirit_Turtle_Ward_98: 2887006049533555045
+      Spirit_Turtle_Ward_99: 8524221000029097305
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

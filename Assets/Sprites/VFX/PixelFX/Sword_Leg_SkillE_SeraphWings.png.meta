@@ -1,0 +1,4947 @@
+fileFormatVersion: 2
+guid: 7109f51b13d9a624cb491bb8a8a2f111
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1178858864003466719
+    second: Sword_Leg_SkillE_SeraphWings_0
+  - first:
+      213: 8413983322063453958
+    second: Sword_Leg_SkillE_SeraphWings_1
+  - first:
+      213: 2494584257353973777
+    second: Sword_Leg_SkillE_SeraphWings_2
+  - first:
+      213: 8989527168938225837
+    second: Sword_Leg_SkillE_SeraphWings_3
+  - first:
+      213: -6953671609607789794
+    second: Sword_Leg_SkillE_SeraphWings_4
+  - first:
+      213: -4651597366484620029
+    second: Sword_Leg_SkillE_SeraphWings_5
+  - first:
+      213: -4854201377165086081
+    second: Sword_Leg_SkillE_SeraphWings_6
+  - first:
+      213: -7100304507457026004
+    second: Sword_Leg_SkillE_SeraphWings_7
+  - first:
+      213: 5386326236379102778
+    second: Sword_Leg_SkillE_SeraphWings_8
+  - first:
+      213: -7634588111770577543
+    second: Sword_Leg_SkillE_SeraphWings_9
+  - first:
+      213: 8766792718885730871
+    second: Sword_Leg_SkillE_SeraphWings_10
+  - first:
+      213: 6954413646405655389
+    second: Sword_Leg_SkillE_SeraphWings_11
+  - first:
+      213: -7680084613945376230
+    second: Sword_Leg_SkillE_SeraphWings_12
+  - first:
+      213: 8320698895958552068
+    second: Sword_Leg_SkillE_SeraphWings_13
+  - first:
+      213: 4112500220566579629
+    second: Sword_Leg_SkillE_SeraphWings_14
+  - first:
+      213: 6163855088677152057
+    second: Sword_Leg_SkillE_SeraphWings_15
+  - first:
+      213: -50573354463204793
+    second: Sword_Leg_SkillE_SeraphWings_16
+  - first:
+      213: 414516525708702590
+    second: Sword_Leg_SkillE_SeraphWings_17
+  - first:
+      213: -158444228181349249
+    second: Sword_Leg_SkillE_SeraphWings_18
+  - first:
+      213: -6287652092666348914
+    second: Sword_Leg_SkillE_SeraphWings_19
+  - first:
+      213: -5488285801990767887
+    second: Sword_Leg_SkillE_SeraphWings_20
+  - first:
+      213: -1097727164556255813
+    second: Sword_Leg_SkillE_SeraphWings_21
+  - first:
+      213: 8604962992918516699
+    second: Sword_Leg_SkillE_SeraphWings_22
+  - first:
+      213: -629320889948849335
+    second: Sword_Leg_SkillE_SeraphWings_23
+  - first:
+      213: 3228905303275071781
+    second: Sword_Leg_SkillE_SeraphWings_24
+  - first:
+      213: -8581619325049843750
+    second: Sword_Leg_SkillE_SeraphWings_25
+  - first:
+      213: 7404603820042884095
+    second: Sword_Leg_SkillE_SeraphWings_26
+  - first:
+      213: 3181288726674664993
+    second: Sword_Leg_SkillE_SeraphWings_27
+  - first:
+      213: -4607131767776682549
+    second: Sword_Leg_SkillE_SeraphWings_28
+  - first:
+      213: 2534771163951341904
+    second: Sword_Leg_SkillE_SeraphWings_29
+  - first:
+      213: -2526235192566992695
+    second: Sword_Leg_SkillE_SeraphWings_30
+  - first:
+      213: -4932952092380896272
+    second: Sword_Leg_SkillE_SeraphWings_31
+  - first:
+      213: -8293668946142492789
+    second: Sword_Leg_SkillE_SeraphWings_32
+  - first:
+      213: -1907727156438523661
+    second: Sword_Leg_SkillE_SeraphWings_33
+  - first:
+      213: -7876066526205505764
+    second: Sword_Leg_SkillE_SeraphWings_34
+  - first:
+      213: 8311976143090833810
+    second: Sword_Leg_SkillE_SeraphWings_35
+  - first:
+      213: -3950158587438085475
+    second: Sword_Leg_SkillE_SeraphWings_36
+  - first:
+      213: -6414702790296766755
+    second: Sword_Leg_SkillE_SeraphWings_37
+  - first:
+      213: -1775711869904458971
+    second: Sword_Leg_SkillE_SeraphWings_38
+  - first:
+      213: 6161134968491326310
+    second: Sword_Leg_SkillE_SeraphWings_39
+  - first:
+      213: 309295247839797238
+    second: Sword_Leg_SkillE_SeraphWings_40
+  - first:
+      213: 2190706196049196718
+    second: Sword_Leg_SkillE_SeraphWings_41
+  - first:
+      213: -2709114890063198070
+    second: Sword_Leg_SkillE_SeraphWings_42
+  - first:
+      213: 7638918850870219912
+    second: Sword_Leg_SkillE_SeraphWings_43
+  - first:
+      213: 2782062962039163744
+    second: Sword_Leg_SkillE_SeraphWings_44
+  - first:
+      213: 571878292439827876
+    second: Sword_Leg_SkillE_SeraphWings_45
+  - first:
+      213: 7808218287629069964
+    second: Sword_Leg_SkillE_SeraphWings_46
+  - first:
+      213: 5094581253074253437
+    second: Sword_Leg_SkillE_SeraphWings_47
+  - first:
+      213: 7641321199363063051
+    second: Sword_Leg_SkillE_SeraphWings_48
+  - first:
+      213: 2074943386675752423
+    second: Sword_Leg_SkillE_SeraphWings_49
+  - first:
+      213: -6988477857609182287
+    second: Sword_Leg_SkillE_SeraphWings_50
+  - first:
+      213: 4037342486201358970
+    second: Sword_Leg_SkillE_SeraphWings_51
+  - first:
+      213: -1619791786062217236
+    second: Sword_Leg_SkillE_SeraphWings_52
+  - first:
+      213: 6028491204768649168
+    second: Sword_Leg_SkillE_SeraphWings_53
+  - first:
+      213: 3163343389552371659
+    second: Sword_Leg_SkillE_SeraphWings_54
+  - first:
+      213: -1908332510334285217
+    second: Sword_Leg_SkillE_SeraphWings_55
+  - first:
+      213: -1234694418879785615
+    second: Sword_Leg_SkillE_SeraphWings_56
+  - first:
+      213: 3447162826766515255
+    second: Sword_Leg_SkillE_SeraphWings_57
+  - first:
+      213: -6062802485522353285
+    second: Sword_Leg_SkillE_SeraphWings_58
+  - first:
+      213: 4362257245115946410
+    second: Sword_Leg_SkillE_SeraphWings_59
+  - first:
+      213: 5857638409413515427
+    second: Sword_Leg_SkillE_SeraphWings_60
+  - first:
+      213: -614553350513774645
+    second: Sword_Leg_SkillE_SeraphWings_61
+  - first:
+      213: 8717708498755079547
+    second: Sword_Leg_SkillE_SeraphWings_62
+  - first:
+      213: 294232682621517950
+    second: Sword_Leg_SkillE_SeraphWings_63
+  - first:
+      213: -8146054827421031398
+    second: Sword_Leg_SkillE_SeraphWings_64
+  - first:
+      213: -8886504928750551651
+    second: Sword_Leg_SkillE_SeraphWings_65
+  - first:
+      213: 7435645405495992161
+    second: Sword_Leg_SkillE_SeraphWings_66
+  - first:
+      213: -4131289039382838246
+    second: Sword_Leg_SkillE_SeraphWings_67
+  - first:
+      213: 3877878206662078432
+    second: Sword_Leg_SkillE_SeraphWings_68
+  - first:
+      213: -4392581895497810563
+    second: Sword_Leg_SkillE_SeraphWings_69
+  - first:
+      213: -4767030097638784345
+    second: Sword_Leg_SkillE_SeraphWings_70
+  - first:
+      213: -4365097076637328464
+    second: Sword_Leg_SkillE_SeraphWings_71
+  - first:
+      213: -7278991374400512525
+    second: Sword_Leg_SkillE_SeraphWings_72
+  - first:
+      213: 586467356577804929
+    second: Sword_Leg_SkillE_SeraphWings_73
+  - first:
+      213: -7063303145702584406
+    second: Sword_Leg_SkillE_SeraphWings_74
+  - first:
+      213: 4474427671390663170
+    second: Sword_Leg_SkillE_SeraphWings_75
+  - first:
+      213: 296252124271815923
+    second: Sword_Leg_SkillE_SeraphWings_76
+  - first:
+      213: 3593019875854254072
+    second: Sword_Leg_SkillE_SeraphWings_77
+  - first:
+      213: 4547280913528601596
+    second: Sword_Leg_SkillE_SeraphWings_78
+  - first:
+      213: 8990795323578552313
+    second: Sword_Leg_SkillE_SeraphWings_79
+  - first:
+      213: -3854229491883047890
+    second: Sword_Leg_SkillE_SeraphWings_80
+  - first:
+      213: 248794517851987943
+    second: Sword_Leg_SkillE_SeraphWings_81
+  - first:
+      213: -1287511299636905704
+    second: Sword_Leg_SkillE_SeraphWings_82
+  - first:
+      213: 1073302816495767228
+    second: Sword_Leg_SkillE_SeraphWings_83
+  - first:
+      213: 8213358252164799137
+    second: Sword_Leg_SkillE_SeraphWings_84
+  - first:
+      213: 3497474329788595993
+    second: Sword_Leg_SkillE_SeraphWings_85
+  - first:
+      213: 7167098931190077548
+    second: Sword_Leg_SkillE_SeraphWings_86
+  - first:
+      213: -9121531803843875892
+    second: Sword_Leg_SkillE_SeraphWings_87
+  - first:
+      213: -1768352584858505570
+    second: Sword_Leg_SkillE_SeraphWings_88
+  - first:
+      213: -4707737379549649088
+    second: Sword_Leg_SkillE_SeraphWings_89
+  - first:
+      213: 5678961017480348287
+    second: Sword_Leg_SkillE_SeraphWings_90
+  - first:
+      213: 5662676081260193335
+    second: Sword_Leg_SkillE_SeraphWings_91
+  - first:
+      213: -7379352318996045887
+    second: Sword_Leg_SkillE_SeraphWings_92
+  - first:
+      213: 2713106463623938243
+    second: Sword_Leg_SkillE_SeraphWings_93
+  - first:
+      213: -4009531004002424006
+    second: Sword_Leg_SkillE_SeraphWings_94
+  - first:
+      213: -7358249821189195457
+    second: Sword_Leg_SkillE_SeraphWings_95
+  - first:
+      213: -2232157624554903228
+    second: Sword_Leg_SkillE_SeraphWings_96
+  - first:
+      213: 3465119322065691374
+    second: Sword_Leg_SkillE_SeraphWings_97
+  - first:
+      213: -868664715354622433
+    second: Sword_Leg_SkillE_SeraphWings_98
+  - first:
+      213: 2919690851318341347
+    second: Sword_Leg_SkillE_SeraphWings_99
+  - first:
+      213: 5061227989977767988
+    second: Sword_Leg_SkillE_SeraphWings_100
+  - first:
+      213: 5051659895125529050
+    second: Sword_Leg_SkillE_SeraphWings_101
+  - first:
+      213: 2660247972958686042
+    second: Sword_Leg_SkillE_SeraphWings_102
+  - first:
+      213: -7647361579765986281
+    second: Sword_Leg_SkillE_SeraphWings_103
+  - first:
+      213: 5407237341342180216
+    second: Sword_Leg_SkillE_SeraphWings_104
+  - first:
+      213: 3816309116579736848
+    second: Sword_Leg_SkillE_SeraphWings_105
+  - first:
+      213: -1723544714717361152
+    second: Sword_Leg_SkillE_SeraphWings_106
+  - first:
+      213: -2534764804301269808
+    second: Sword_Leg_SkillE_SeraphWings_107
+  - first:
+      213: -5141586924622636596
+    second: Sword_Leg_SkillE_SeraphWings_108
+  - first:
+      213: 581343826183670601
+    second: Sword_Leg_SkillE_SeraphWings_109
+  - first:
+      213: -6657120668284451576
+    second: Sword_Leg_SkillE_SeraphWings_110
+  - first:
+      213: 7457083592284793822
+    second: Sword_Leg_SkillE_SeraphWings_111
+  - first:
+      213: 8834765981036505413
+    second: Sword_Leg_SkillE_SeraphWings_112
+  - first:
+      213: -2687122413247560709
+    second: Sword_Leg_SkillE_SeraphWings_113
+  - first:
+      213: -1536650519515209535
+    second: Sword_Leg_SkillE_SeraphWings_114
+  - first:
+      213: -4336769692886703
+    second: Sword_Leg_SkillE_SeraphWings_115
+  - first:
+      213: 8698019816987081405
+    second: Sword_Leg_SkillE_SeraphWings_116
+  - first:
+      213: 983684568191410539
+    second: Sword_Leg_SkillE_SeraphWings_117
+  - first:
+      213: -3715850325376532125
+    second: Sword_Leg_SkillE_SeraphWings_118
+  - first:
+      213: -7077669515083942598
+    second: Sword_Leg_SkillE_SeraphWings_119
+  - first:
+      213: -2800899916920059193
+    second: Sword_Leg_SkillE_SeraphWings_120
+  - first:
+      213: -576540996338106662
+    second: Sword_Leg_SkillE_SeraphWings_121
+  - first:
+      213: 8459309651939835371
+    second: Sword_Leg_SkillE_SeraphWings_122
+  - first:
+      213: -4798628691297400983
+    second: Sword_Leg_SkillE_SeraphWings_123
+  - first:
+      213: -4090166791257600452
+    second: Sword_Leg_SkillE_SeraphWings_124
+  - first:
+      213: 8171793943518709952
+    second: Sword_Leg_SkillE_SeraphWings_125
+  - first:
+      213: -7527931096588249054
+    second: Sword_Leg_SkillE_SeraphWings_126
+  - first:
+      213: 3088350188014717724
+    second: Sword_Leg_SkillE_SeraphWings_127
+  - first:
+      213: 5469528782007099403
+    second: Sword_Leg_SkillE_SeraphWings_128
+  - first:
+      213: 5003469202708322767
+    second: Sword_Leg_SkillE_SeraphWings_129
+  - first:
+      213: 6682819230930557267
+    second: Sword_Leg_SkillE_SeraphWings_130
+  - first:
+      213: -4960225936601501996
+    second: Sword_Leg_SkillE_SeraphWings_131
+  - first:
+      213: 5015041897315973276
+    second: Sword_Leg_SkillE_SeraphWings_132
+  - first:
+      213: -7358391818238886567
+    second: Sword_Leg_SkillE_SeraphWings_133
+  - first:
+      213: -8872078736311339456
+    second: Sword_Leg_SkillE_SeraphWings_134
+  - first:
+      213: -3042125501671869062
+    second: Sword_Leg_SkillE_SeraphWings_135
+  - first:
+      213: -6618037058849525019
+    second: Sword_Leg_SkillE_SeraphWings_136
+  - first:
+      213: 4516023533246959685
+    second: Sword_Leg_SkillE_SeraphWings_137
+  - first:
+      213: -4225067557310927403
+    second: Sword_Leg_SkillE_SeraphWings_138
+  - first:
+      213: 144053747908512737
+    second: Sword_Leg_SkillE_SeraphWings_139
+  - first:
+      213: -9169770770206659418
+    second: Sword_Leg_SkillE_SeraphWings_140
+  - first:
+      213: -9008304860647954120
+    second: Sword_Leg_SkillE_SeraphWings_141
+  - first:
+      213: 2975890164352038443
+    second: Sword_Leg_SkillE_SeraphWings_142
+  - first:
+      213: 8329513827772067577
+    second: Sword_Leg_SkillE_SeraphWings_143
+  - first:
+      213: 1081531576070773299
+    second: Sword_Leg_SkillE_SeraphWings_144
+  - first:
+      213: 3982782081568745285
+    second: Sword_Leg_SkillE_SeraphWings_145
+  - first:
+      213: 2408420512401844981
+    second: Sword_Leg_SkillE_SeraphWings_146
+  - first:
+      213: -3743141659221254960
+    second: Sword_Leg_SkillE_SeraphWings_147
+  - first:
+      213: -2636526342306312837
+    second: Sword_Leg_SkillE_SeraphWings_148
+  - first:
+      213: 8153431669218676192
+    second: Sword_Leg_SkillE_SeraphWings_149
+  - first:
+      213: -3090335388642150832
+    second: Sword_Leg_SkillE_SeraphWings_150
+  - first:
+      213: -1351096180200965870
+    second: Sword_Leg_SkillE_SeraphWings_151
+  - first:
+      213: 9217696081831754263
+    second: Sword_Leg_SkillE_SeraphWings_152
+  - first:
+      213: 7858164054333418188
+    second: Sword_Leg_SkillE_SeraphWings_153
+  - first:
+      213: 6486428110150426058
+    second: Sword_Leg_SkillE_SeraphWings_154
+  - first:
+      213: 6948094789621149667
+    second: Sword_Leg_SkillE_SeraphWings_155
+  - first:
+      213: 8491378688659783348
+    second: Sword_Leg_SkillE_SeraphWings_156
+  - first:
+      213: 850683973334735198
+    second: Sword_Leg_SkillE_SeraphWings_157
+  - first:
+      213: -3768397090988761225
+    second: Sword_Leg_SkillE_SeraphWings_158
+  - first:
+      213: -318717802903612454
+    second: Sword_Leg_SkillE_SeraphWings_159
+  - first:
+      213: 1027088894662946134
+    second: Sword_Leg_SkillE_SeraphWings_160
+  - first:
+      213: -2861113507988035829
+    second: Sword_Leg_SkillE_SeraphWings_161
+  - first:
+      213: -5171712633057966367
+    second: Sword_Leg_SkillE_SeraphWings_162
+  - first:
+      213: -1664265983266456776
+    second: Sword_Leg_SkillE_SeraphWings_163
+  - first:
+      213: 7516990788793636775
+    second: Sword_Leg_SkillE_SeraphWings_164
+  - first:
+      213: 6841938496416684898
+    second: Sword_Leg_SkillE_SeraphWings_165
+  - first:
+      213: 938378860717295912
+    second: Sword_Leg_SkillE_SeraphWings_166
+  - first:
+      213: 2280095562516259942
+    second: Sword_Leg_SkillE_SeraphWings_167
+  - first:
+      213: -1323447493918575334
+    second: Sword_Leg_SkillE_SeraphWings_168
+  - first:
+      213: -128973988244616714
+    second: Sword_Leg_SkillE_SeraphWings_169
+  - first:
+      213: 6210026929929655160
+    second: Sword_Leg_SkillE_SeraphWings_170
+  - first:
+      213: 5220736024698123696
+    second: Sword_Leg_SkillE_SeraphWings_171
+  - first:
+      213: -7040201212547845951
+    second: Sword_Leg_SkillE_SeraphWings_172
+  - first:
+      213: -4570195522552658949
+    second: Sword_Leg_SkillE_SeraphWings_173
+  - first:
+      213: 3955080387192160186
+    second: Sword_Leg_SkillE_SeraphWings_174
+  - first:
+      213: 5576362157720863538
+    second: Sword_Leg_SkillE_SeraphWings_175
+  - first:
+      213: -3037217132122680006
+    second: Sword_Leg_SkillE_SeraphWings_176
+  - first:
+      213: -8377979388646802985
+    second: Sword_Leg_SkillE_SeraphWings_177
+  - first:
+      213: 9221872116208455571
+    second: Sword_Leg_SkillE_SeraphWings_178
+  - first:
+      213: -5074382347312363162
+    second: Sword_Leg_SkillE_SeraphWings_179
+  - first:
+      213: -1783084277512341236
+    second: Sword_Leg_SkillE_SeraphWings_180
+  - first:
+      213: -5414123903674547436
+    second: Sword_Leg_SkillE_SeraphWings_181
+  - first:
+      213: -1467935907891054122
+    second: Sword_Leg_SkillE_SeraphWings_182
+  - first:
+      213: -1566392050850743982
+    second: Sword_Leg_SkillE_SeraphWings_183
+  - first:
+      213: 8447974502055055369
+    second: Sword_Leg_SkillE_SeraphWings_184
+  - first:
+      213: -2501054342231378828
+    second: Sword_Leg_SkillE_SeraphWings_185
+  - first:
+      213: 8416110569944898562
+    second: Sword_Leg_SkillE_SeraphWings_186
+  - first:
+      213: -6021332989973071192
+    second: Sword_Leg_SkillE_SeraphWings_187
+  - first:
+      213: 5928555536491449256
+    second: Sword_Leg_SkillE_SeraphWings_188
+  - first:
+      213: -4964757639699520715
+    second: Sword_Leg_SkillE_SeraphWings_189
+  - first:
+      213: 617656569612080206
+    second: Sword_Leg_SkillE_SeraphWings_190
+  - first:
+      213: 3279808068465777953
+    second: Sword_Leg_SkillE_SeraphWings_191
+  - first:
+      213: 1237807366941029884
+    second: Sword_Leg_SkillE_SeraphWings_192
+  - first:
+      213: -3380201159784978391
+    second: Sword_Leg_SkillE_SeraphWings_193
+  - first:
+      213: -3210045383990616704
+    second: Sword_Leg_SkillE_SeraphWings_194
+  - first:
+      213: -6230446426394561998
+    second: Sword_Leg_SkillE_SeraphWings_195
+  - first:
+      213: -6433355254495450538
+    second: Sword_Leg_SkillE_SeraphWings_196
+  - first:
+      213: -813801898432508788
+    second: Sword_Leg_SkillE_SeraphWings_197
+  - first:
+      213: 35531099844897217
+    second: Sword_Leg_SkillE_SeraphWings_198
+  - first:
+      213: -7827965736626849973
+    second: Sword_Leg_SkillE_SeraphWings_199
+  - first:
+      213: 3424324658797278528
+    second: Sword_Leg_SkillE_SeraphWings_200
+  - first:
+      213: 9204737466589173140
+    second: Sword_Leg_SkillE_SeraphWings_201
+  - first:
+      213: -6777648166535349785
+    second: Sword_Leg_SkillE_SeraphWings_202
+  - first:
+      213: 2936222605010491891
+    second: Sword_Leg_SkillE_SeraphWings_203
+  - first:
+      213: -7089893814906447495
+    second: Sword_Leg_SkillE_SeraphWings_204
+  - first:
+      213: -6425869342195644001
+    second: Sword_Leg_SkillE_SeraphWings_205
+  - first:
+      213: 6127220154042484397
+    second: Sword_Leg_SkillE_SeraphWings_206
+  - first:
+      213: -8813022092172110332
+    second: Sword_Leg_SkillE_SeraphWings_207
+  - first:
+      213: -3141691002798362764
+    second: Sword_Leg_SkillE_SeraphWings_208
+  - first:
+      213: 3783152551352044325
+    second: Sword_Leg_SkillE_SeraphWings_209
+  - first:
+      213: 6735916938593641871
+    second: Sword_Leg_SkillE_SeraphWings_210
+  - first:
+      213: 15596652853415418
+    second: Sword_Leg_SkillE_SeraphWings_211
+  - first:
+      213: 5975162403338111398
+    second: Sword_Leg_SkillE_SeraphWings_212
+  - first:
+      213: 416320741920278886
+    second: Sword_Leg_SkillE_SeraphWings_213
+  - first:
+      213: -6946817944268211175
+    second: Sword_Leg_SkillE_SeraphWings_214
+  - first:
+      213: -9123520981214895506
+    second: Sword_Leg_SkillE_SeraphWings_215
+  - first:
+      213: -6902183386358012351
+    second: Sword_Leg_SkillE_SeraphWings_216
+  - first:
+      213: -5671956749092735344
+    second: Sword_Leg_SkillE_SeraphWings_217
+  - first:
+      213: 7456893423889807252
+    second: Sword_Leg_SkillE_SeraphWings_218
+  - first:
+      213: -5988543807666738174
+    second: Sword_Leg_SkillE_SeraphWings_219
+  - first:
+      213: 184061429998708658
+    second: Sword_Leg_SkillE_SeraphWings_220
+  - first:
+      213: 1987270562506698261
+    second: Sword_Leg_SkillE_SeraphWings_221
+  - first:
+      213: 7176001372132494282
+    second: Sword_Leg_SkillE_SeraphWings_222
+  - first:
+      213: 8418213858844892174
+    second: Sword_Leg_SkillE_SeraphWings_223
+  - first:
+      213: 7097195916212753565
+    second: Sword_Leg_SkillE_SeraphWings_224
+  - first:
+      213: -7423930476979884555
+    second: Sword_Leg_SkillE_SeraphWings_225
+  - first:
+      213: -3767704857517172820
+    second: Sword_Leg_SkillE_SeraphWings_226
+  - first:
+      213: -3317036087581502772
+    second: Sword_Leg_SkillE_SeraphWings_227
+  - first:
+      213: 2897228377098169186
+    second: Sword_Leg_SkillE_SeraphWings_228
+  - first:
+      213: -2302713674409868756
+    second: Sword_Leg_SkillE_SeraphWings_229
+  - first:
+      213: -8580871340769744425
+    second: Sword_Leg_SkillE_SeraphWings_230
+  - first:
+      213: -8121219344279014612
+    second: Sword_Leg_SkillE_SeraphWings_231
+  - first:
+      213: 5993787390875691543
+    second: Sword_Leg_SkillE_SeraphWings_232
+  - first:
+      213: -2865571025557499999
+    second: Sword_Leg_SkillE_SeraphWings_233
+  - first:
+      213: 6928888540558838758
+    second: Sword_Leg_SkillE_SeraphWings_234
+  - first:
+      213: 7064703103036066193
+    second: Sword_Leg_SkillE_SeraphWings_235
+  - first:
+      213: 3708450684242423983
+    second: Sword_Leg_SkillE_SeraphWings_236
+  - first:
+      213: -511719993893625753
+    second: Sword_Leg_SkillE_SeraphWings_237
+  - first:
+      213: -8138027493664230146
+    second: Sword_Leg_SkillE_SeraphWings_238
+  - first:
+      213: 7929073221641216442
+    second: Sword_Leg_SkillE_SeraphWings_239
+  - first:
+      213: 1358274558631947115
+    second: Sword_Leg_SkillE_SeraphWings_240
+  - first:
+      213: 5927022633716076108
+    second: Sword_Leg_SkillE_SeraphWings_241
+  - first:
+      213: 6583643148928818994
+    second: Sword_Leg_SkillE_SeraphWings_242
+  - first:
+      213: 6922901025527253262
+    second: Sword_Leg_SkillE_SeraphWings_243
+  - first:
+      213: 7038570986247138267
+    second: Sword_Leg_SkillE_SeraphWings_244
+  - first:
+      213: -4495882663867454732
+    second: Sword_Leg_SkillE_SeraphWings_245
+  - first:
+      213: 6124306265193164927
+    second: Sword_Leg_SkillE_SeraphWings_246
+  - first:
+      213: -5936254595399687121
+    second: Sword_Leg_SkillE_SeraphWings_247
+  - first:
+      213: -5124205729702370608
+    second: Sword_Leg_SkillE_SeraphWings_248
+  - first:
+      213: 856087407882445099
+    second: Sword_Leg_SkillE_SeraphWings_249
+  - first:
+      213: -8244650493924458347
+    second: Sword_Leg_SkillE_SeraphWings_250
+  - first:
+      213: 6437799939843532093
+    second: Sword_Leg_SkillE_SeraphWings_251
+  - first:
+      213: 3079529075245178896
+    second: Sword_Leg_SkillE_SeraphWings_252
+  - first:
+      213: 4151571475777054879
+    second: Sword_Leg_SkillE_SeraphWings_253
+  - first:
+      213: -2872363393885722148
+    second: Sword_Leg_SkillE_SeraphWings_254
+  - first:
+      213: -3904345259944160244
+    second: Sword_Leg_SkillE_SeraphWings_255
+  - first:
+      213: -4941418422510996091
+    second: Sword_Leg_SkillE_SeraphWings_256
+  - first:
+      213: 7384589860991665636
+    second: Sword_Leg_SkillE_SeraphWings_257
+  - first:
+      213: -6221375911096290795
+    second: Sword_Leg_SkillE_SeraphWings_258
+  - first:
+      213: -6865601755159787528
+    second: Sword_Leg_SkillE_SeraphWings_259
+  - first:
+      213: -8106833890673579909
+    second: Sword_Leg_SkillE_SeraphWings_260
+  - first:
+      213: 3873931544923445787
+    second: Sword_Leg_SkillE_SeraphWings_261
+  - first:
+      213: 2448686743583171552
+    second: Sword_Leg_SkillE_SeraphWings_262
+  - first:
+      213: 7074173060119627686
+    second: Sword_Leg_SkillE_SeraphWings_263
+  - first:
+      213: 391346236104786003
+    second: Sword_Leg_SkillE_SeraphWings_264
+  - first:
+      213: -7826193797388630366
+    second: Sword_Leg_SkillE_SeraphWings_265
+  - first:
+      213: -6344449387351655192
+    second: Sword_Leg_SkillE_SeraphWings_266
+  - first:
+      213: 4778561057919798544
+    second: Sword_Leg_SkillE_SeraphWings_267
+  - first:
+      213: -5611593529928394673
+    second: Sword_Leg_SkillE_SeraphWings_268
+  - first:
+      213: 2417536119211861381
+    second: Sword_Leg_SkillE_SeraphWings_269
+  - first:
+      213: 8646967938315693832
+    second: Sword_Leg_SkillE_SeraphWings_270
+  - first:
+      213: 2539003980664344567
+    second: Sword_Leg_SkillE_SeraphWings_271
+  - first:
+      213: 6773744859862147539
+    second: Sword_Leg_SkillE_SeraphWings_272
+  - first:
+      213: -797026903056904975
+    second: Sword_Leg_SkillE_SeraphWings_273
+  - first:
+      213: -8045698147340727890
+    second: Sword_Leg_SkillE_SeraphWings_274
+  - first:
+      213: -4943502871074728394
+    second: Sword_Leg_SkillE_SeraphWings_275
+  - first:
+      213: -2191086399625465786
+    second: Sword_Leg_SkillE_SeraphWings_276
+  - first:
+      213: 4248109073487126972
+    second: Sword_Leg_SkillE_SeraphWings_277
+  - first:
+      213: 7225468696141336319
+    second: Sword_Leg_SkillE_SeraphWings_278
+  - first:
+      213: -137342713212259741
+    second: Sword_Leg_SkillE_SeraphWings_279
+  - first:
+      213: -1736508359996097752
+    second: Sword_Leg_SkillE_SeraphWings_280
+  - first:
+      213: 8743849066184130205
+    second: Sword_Leg_SkillE_SeraphWings_281
+  - first:
+      213: 7970740269511029565
+    second: Sword_Leg_SkillE_SeraphWings_282
+  - first:
+      213: 4313144683351845333
+    second: Sword_Leg_SkillE_SeraphWings_283
+  - first:
+      213: 318319374809356731
+    second: Sword_Leg_SkillE_SeraphWings_284
+  - first:
+      213: -7953465756148419386
+    second: Sword_Leg_SkillE_SeraphWings_285
+  - first:
+      213: 807570966383142531
+    second: Sword_Leg_SkillE_SeraphWings_286
+  - first:
+      213: -2276708664130916238
+    second: Sword_Leg_SkillE_SeraphWings_287
+  - first:
+      213: 6297011963904586514
+    second: Sword_Leg_SkillE_SeraphWings_288
+  - first:
+      213: 8065306066350322035
+    second: Sword_Leg_SkillE_SeraphWings_289
+  - first:
+      213: 536426455835670604
+    second: Sword_Leg_SkillE_SeraphWings_290
+  - first:
+      213: 6461774603276366914
+    second: Sword_Leg_SkillE_SeraphWings_291
+  - first:
+      213: -4888973457508541476
+    second: Sword_Leg_SkillE_SeraphWings_292
+  - first:
+      213: 5883646260875992715
+    second: Sword_Leg_SkillE_SeraphWings_293
+  - first:
+      213: 2465219991441555076
+    second: Sword_Leg_SkillE_SeraphWings_294
+  - first:
+      213: 3002592918551612329
+    second: Sword_Leg_SkillE_SeraphWings_295
+  - first:
+      213: -9103361724461361519
+    second: Sword_Leg_SkillE_SeraphWings_296
+  - first:
+      213: -5310287667333981197
+    second: Sword_Leg_SkillE_SeraphWings_297
+  - first:
+      213: 5081613616984396923
+    second: Sword_Leg_SkillE_SeraphWings_298
+  - first:
+      213: 3324135944708286881
+    second: Sword_Leg_SkillE_SeraphWings_299
+  - first:
+      213: 1767298270509288973
+    second: Sword_Leg_SkillE_SeraphWings_300
+  - first:
+      213: 8008695132987484661
+    second: Sword_Leg_SkillE_SeraphWings_301
+  - first:
+      213: -8951044692366032944
+    second: Sword_Leg_SkillE_SeraphWings_302
+  - first:
+      213: 2707328359612719538
+    second: Sword_Leg_SkillE_SeraphWings_303
+  - first:
+      213: -1782907012087243354
+    second: Sword_Leg_SkillE_SeraphWings_304
+  - first:
+      213: -2970621602333004724
+    second: Sword_Leg_SkillE_SeraphWings_305
+  - first:
+      213: -6872642149864438800
+    second: Sword_Leg_SkillE_SeraphWings_306
+  - first:
+      213: 899018258978076984
+    second: Sword_Leg_SkillE_SeraphWings_307
+  - first:
+      213: 2685362070616311483
+    second: Sword_Leg_SkillE_SeraphWings_308
+  - first:
+      213: 8497059221273267538
+    second: Sword_Leg_SkillE_SeraphWings_309
+  - first:
+      213: -6819126850204118658
+    second: Sword_Leg_SkillE_SeraphWings_310
+  - first:
+      213: -5916704923547444172
+    second: Sword_Leg_SkillE_SeraphWings_311
+  - first:
+      213: 555674114616633967
+    second: Sword_Leg_SkillE_SeraphWings_312
+  - first:
+      213: -5800831357817761193
+    second: Sword_Leg_SkillE_SeraphWings_313
+  - first:
+      213: -5159571680895113591
+    second: Sword_Leg_SkillE_SeraphWings_314
+  - first:
+      213: 2080157524606618376
+    second: Sword_Leg_SkillE_SeraphWings_315
+  - first:
+      213: -6546590189036861414
+    second: Sword_Leg_SkillE_SeraphWings_316
+  - first:
+      213: 2577903678037688524
+    second: Sword_Leg_SkillE_SeraphWings_317
+  - first:
+      213: 945121230155584742
+    second: Sword_Leg_SkillE_SeraphWings_318
+  - first:
+      213: 4265916209518489039
+    second: Sword_Leg_SkillE_SeraphWings_319
+  - first:
+      213: 2397775156950407996
+    second: Sword_Leg_SkillE_SeraphWings_320
+  - first:
+      213: -7545702092661831557
+    second: Sword_Leg_SkillE_SeraphWings_321
+  - first:
+      213: 9046915516552617613
+    second: Sword_Leg_SkillE_SeraphWings_322
+  - first:
+      213: 2956020447861981497
+    second: Sword_Leg_SkillE_SeraphWings_323
+  - first:
+      213: -8506174877267390259
+    second: Sword_Leg_SkillE_SeraphWings_324
+  - first:
+      213: -8773966937830758376
+    second: Sword_Leg_SkillE_SeraphWings_325
+  - first:
+      213: -1185252373551163977
+    second: Sword_Leg_SkillE_SeraphWings_326
+  - first:
+      213: 727989151712943052
+    second: Sword_Leg_SkillE_SeraphWings_327
+  - first:
+      213: -3431799508796275884
+    second: Sword_Leg_SkillE_SeraphWings_328
+  - first:
+      213: 4796013313497784972
+    second: Sword_Leg_SkillE_SeraphWings_329
+  - first:
+      213: 8073575366120458225
+    second: Sword_Leg_SkillE_SeraphWings_330
+  - first:
+      213: 5518412410140164357
+    second: Sword_Leg_SkillE_SeraphWings_331
+  - first:
+      213: -7197686824080914266
+    second: Sword_Leg_SkillE_SeraphWings_332
+  - first:
+      213: 5529260974978483340
+    second: Sword_Leg_SkillE_SeraphWings_333
+  - first:
+      213: -1466480583452078018
+    second: Sword_Leg_SkillE_SeraphWings_334
+  - first:
+      213: -7699223903596091489
+    second: Sword_Leg_SkillE_SeraphWings_335
+  - first:
+      213: 1883231479246929274
+    second: Sword_Leg_SkillE_SeraphWings_336
+  - first:
+      213: -3376922055844666
+    second: Sword_Leg_SkillE_SeraphWings_337
+  - first:
+      213: -3329647264947533121
+    second: Sword_Leg_SkillE_SeraphWings_338
+  - first:
+      213: 3766522846458036023
+    second: Sword_Leg_SkillE_SeraphWings_339
+  - first:
+      213: 3376695337018356599
+    second: Sword_Leg_SkillE_SeraphWings_340
+  - first:
+      213: -4374061057086711433
+    second: Sword_Leg_SkillE_SeraphWings_341
+  - first:
+      213: 1683380778105944130
+    second: Sword_Leg_SkillE_SeraphWings_342
+  - first:
+      213: -2650823765711760621
+    second: Sword_Leg_SkillE_SeraphWings_343
+  - first:
+      213: 5787385318036478353
+    second: Sword_Leg_SkillE_SeraphWings_344
+  - first:
+      213: 5732242485260406952
+    second: Sword_Leg_SkillE_SeraphWings_345
+  - first:
+      213: -4102440971058685988
+    second: Sword_Leg_SkillE_SeraphWings_346
+  - first:
+      213: 4094643092829090133
+    second: Sword_Leg_SkillE_SeraphWings_347
+  - first:
+      213: 7578559454934131982
+    second: Sword_Leg_SkillE_SeraphWings_348
+  - first:
+      213: 7258982344154775975
+    second: Sword_Leg_SkillE_SeraphWings_349
+  - first:
+      213: 4402687869284386994
+    second: Sword_Leg_SkillE_SeraphWings_350
+  - first:
+      213: 1832620993776328383
+    second: Sword_Leg_SkillE_SeraphWings_351
+  - first:
+      213: -8356096076040725573
+    second: Sword_Leg_SkillE_SeraphWings_352
+  - first:
+      213: -1574355201982110254
+    second: Sword_Leg_SkillE_SeraphWings_353
+  - first:
+      213: -5018701411370289048
+    second: Sword_Leg_SkillE_SeraphWings_354
+  - first:
+      213: -1507213476866878427
+    second: Sword_Leg_SkillE_SeraphWings_355
+  - first:
+      213: -6209634513056776157
+    second: Sword_Leg_SkillE_SeraphWings_356
+  - first:
+      213: 2668643610540452176
+    second: Sword_Leg_SkillE_SeraphWings_357
+  - first:
+      213: 29792175728178293
+    second: Sword_Leg_SkillE_SeraphWings_358
+  - first:
+      213: 1014451588693956921
+    second: Sword_Leg_SkillE_SeraphWings_359
+  - first:
+      213: -9065215117861997348
+    second: Sword_Leg_SkillE_SeraphWings_360
+  - first:
+      213: 3786618068264363675
+    second: Sword_Leg_SkillE_SeraphWings_361
+  - first:
+      213: 5214201473942254200
+    second: Sword_Leg_SkillE_SeraphWings_362
+  - first:
+      213: -1278902142203986265
+    second: Sword_Leg_SkillE_SeraphWings_363
+  - first:
+      213: -597025832174696631
+    second: Sword_Leg_SkillE_SeraphWings_364
+  - first:
+      213: -3179028037836715012
+    second: Sword_Leg_SkillE_SeraphWings_365
+  - first:
+      213: -3930790550596558104
+    second: Sword_Leg_SkillE_SeraphWings_366
+  - first:
+      213: 4311348146216462569
+    second: Sword_Leg_SkillE_SeraphWings_367
+  - first:
+      213: 1613731537520131346
+    second: Sword_Leg_SkillE_SeraphWings_368
+  - first:
+      213: -5427553632954205167
+    second: Sword_Leg_SkillE_SeraphWings_369
+  - first:
+      213: 6410223306620621536
+    second: Sword_Leg_SkillE_SeraphWings_370
+  - first:
+      213: -796315707809201024
+    second: Sword_Leg_SkillE_SeraphWings_371
+  - first:
+      213: 8111593758493856069
+    second: Sword_Leg_SkillE_SeraphWings_372
+  - first:
+      213: -6587626367457500854
+    second: Sword_Leg_SkillE_SeraphWings_373
+  - first:
+      213: -171292347227306650
+    second: Sword_Leg_SkillE_SeraphWings_374
+  - first:
+      213: 3460707012537059860
+    second: Sword_Leg_SkillE_SeraphWings_375
+  - first:
+      213: -6487428642923478554
+    second: Sword_Leg_SkillE_SeraphWings_376
+  - first:
+      213: 8941656933370013192
+    second: Sword_Leg_SkillE_SeraphWings_377
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0adecc24db04cca4c96401fae312e09c
+      internalID: 655921183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_001
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 639772360845d7d448f94fb8a1f9e596
+      internalID: 318553376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_002
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59f32443a969d754a9fe452e03b5c2f5
+      internalID: 1924814753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_003
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eebfe386834115b40a878b6cd900bee1
+      internalID: -336624413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_004
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46cd86b59f79155488ed8ab10135a8e1
+      internalID: 29162909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_005
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eae59cc7366e1c4e9cf7c545d06ede3
+      internalID: 1449261001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_006
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5ef2534881ad8a4e8845dad6db4b8b4
+      internalID: 28626682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_007
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07cb926ced56fb2449c17e29b44861fb
+      internalID: 443695441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_008
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 154ac5d6fa5dd4149ae1d2f6f3cec4c1
+      internalID: 1077814648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_009
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9507c1af42e9bd4b8cda4dec477ab41
+      internalID: -40358787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_010
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2080
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3493ac7a72f9084cbd61e5a35b8ee65
+      internalID: -1794691831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43ffd117b12c193448229982e052e509
+      internalID: -2144115771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_012
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbae18953047a484a895530f76364464
+      internalID: 1190542162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_013
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afc67988fa2bca64e891428c936c8f6a
+      internalID: 540480178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_014
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed8e07ceaf08a074f8653603a38bc68c
+      internalID: -134533731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_015
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a62eeeeff14e9df4d96df19f388c63f8
+      internalID: 90538743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_016
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 029d2bf8822aeab479178659b7ee7ecf
+      internalID: -40545912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_017
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d192793400bcf7c4696a9ab22248131c
+      internalID: -583349323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_018
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c0a4e86b05969541b6e46b3f5ef2b3c
+      internalID: -1151949898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_019
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2400fb66f6cfc14aa84f41a7197f321
+      internalID: -1244864396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_020
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dc1a8615df59244cb57f3101f6a8c3b
+      internalID: -1486320100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_021
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1920
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b6ed126c0d26814b89440b867a10164
+      internalID: 651295861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96ede4897b1de4c41b8517a1f8bf86e5
+      internalID: -755289152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_023
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13fe5534d29d23b43a3e239b3ffcfd4d
+      internalID: 629680868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_024
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c3b8cbb58610144ba830fa4508e57e
+      internalID: 688359838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_025
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa050988fe298a9458c9e3b436aa438c
+      internalID: -692201178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_026
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5b312780391bd1438a25f6d8cad791a
+      internalID: -868503256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_027
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61449de6e90795348863fdcf91c0645e
+      internalID: 1750035057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_028
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 758f59203c833d64eb7c4c145a67e452
+      internalID: -796393573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_029
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9cf4a97db06e6a41815df3f5409ca20
+      internalID: -516131287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_030
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b1ad21ce4222fe498e6bb25c7bd047b
+      internalID: 345146336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_031
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dda3c2571737e04fbaef542bcfd6daa
+      internalID: 231915173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_032
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1760
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec15da987dfb1de41a2c3d850abe978d
+      internalID: -1490254020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_033
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4c85ee1e2832fd458b2161fe9321379
+      internalID: -169952426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_034
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e403f3f80542ee04b9bbb4fd15cda2f5
+      internalID: 1257502112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_035
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cddefb69ae9d9c34490347b4f183197a
+      internalID: 941763789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_036
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60745ad06a2f6c24ca9af4646048b49d
+      internalID: -1352920302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_037
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 895c2fcae225d3b43a725da6ea13c19d
+      internalID: -698170825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_038
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37adb596dbe6f1147b76e66272119494
+      internalID: 338322422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_039
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50f62a32541470f4eb56a01b483364b0
+      internalID: 853239302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_040
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09d126c22c6ffe748aa256e7c0ebba84
+      internalID: -1627019050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_041
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03983d9068c8a2e43ba349210895395f
+      internalID: -671659415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_042
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f09190c61d2d1439ef13be0258f654
+      internalID: 529418711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_043
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1600
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7783ea232b81dbe49a7dc5ed00b2a274
+      internalID: -487306148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65a6a69cf49f6d24099b1d4d305fd295
+      internalID: -614008854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_045
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1125bef9dd263e419597a2d9d82d54a
+      internalID: -1296637148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_046
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdea4b07622be1b4cb15f86bd72a8fdb
+      internalID: 1349712404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_047
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2202bce2a0554834a8351a08340c5695
+      internalID: 968913777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_048
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f20445bb10f76540b9e562cc30da57f
+      internalID: -29737739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_049
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8808843eadae0f1448a453f7c5799b45
+      internalID: 1158295530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_050
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ee005d86a992b43a52b6d241fac24e
+      internalID: 438866168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_051
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b838efc0746a6245a521f756dfb66ee
+      internalID: 1731421392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_052
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7218e11b4dc81d44890651a8ae06f31
+      internalID: -2076755778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_053
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aca6d7516fccce545b91e069abab7849
+      internalID: -1334770329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_054
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1440
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fd3bca7be4a1934e843581700c7f894
+      internalID: -1827030435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc7f638821f34cd42b14561a7f571287
+      internalID: 1733427806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_056
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 271a35805f4522848b225063c2ab975d
+      internalID: 785010467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_057
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f01e4a86bfbcf9342a80879c42ceffaa
+      internalID: -1503631466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_058
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9577cec1def560744a794abb42b03b09
+      internalID: 607733336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_059
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca9bde3604658fa4d9c5fdbb87bee18f
+      internalID: -1008327707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_060
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfb3001d25c2747479c98f6860208860
+      internalID: -1299999298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_061
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d1b690d556ad284db22e6abe03c9490
+      internalID: 900843029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_062
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 243c9a72fc047b240bbb8361d8f6f02a
+      internalID: 1980876576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_063
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77591e7591333034cb0ae3c2c95ccec2
+      internalID: -1383978430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_064
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97c875f01c65f8b4983a2dcb376452df
+      internalID: -1430895606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_065
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1280
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbf5e581a17c709479fd1b7dd6a4f8f5
+      internalID: -853062281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07c30be0e20d726488c5b0d2a8058cab
+      internalID: 324479676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_067
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06bbc668e003b2148a07631f7cbe7106
+      internalID: -1633540767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_068
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bda46388eb07ffc4a8fdccb709dfc68e
+      internalID: 1781263467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_069
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3585f65715b91544902d4a58c3f9c2b
+      internalID: 1729802994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_070
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d84a812cea10cb4081deb3e47c50f27
+      internalID: 1890964380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_071
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92b8d21a1732e604981b11a221acbb6d
+      internalID: 237208043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_072
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9c6f669341bf9745af8f6ee2aa74e15
+      internalID: -1952739142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_073
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a7c46ffd2931b34eaf9613e84faa94c
+      internalID: 1192850301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_074
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a24019f65c3d0649ba2a6222a5d9edc
+      internalID: 1562230991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_075
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f232418c9eb000945a13759e7e98b455
+      internalID: -628682852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_076
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1120
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c7ff47b603cf8b41907b812697f7f38
+      internalID: -1932322043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce437dcd2c7fab64a8f7aec5490cbb6f
+      internalID: -102136024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_078
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b27ddd46e0dd8634ca6c3cafbee815ca
+      internalID: 441887334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_079
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35142658d178d604699ab253e7ed4205
+      internalID: -1311084838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_080
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebc5e8a0852424d4f86ead2316ace5b6
+      internalID: 1997643700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_081
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7d2e6018ed3f6d4299922989df48d34
+      internalID: -535527977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_082
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2cf38e966cb3d942bc8d32eb1d63e0c
+      internalID: 2015587771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_083
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5620c36f0310628449d2d816d18a5c93
+      internalID: -2112252120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_084
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 165e2ea2a7ab07c4bb0d466a2758dc65
+      internalID: 1184530850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_085
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acedaa998d84edd4f887767249c37677
+      internalID: -1080925779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_086
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a026e6ac9cc374684dcd5d91994f19
+      internalID: 1505208935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_087
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 960
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3a748d0919be30438abf2c72ab85aec
+      internalID: -1855741553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1678dfd8fea020409d0ce4aee2c83b3
+      internalID: -640528496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_089
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26d3f840d7482aa46a08f6add6d8f5fd
+      internalID: 2098295860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_090
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6434db4b99c00b646a1f4ff8e6829e5a
+      internalID: 1040992071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_091
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 379f7aa73cae24f43b8e9aa933c63cd9
+      internalID: 103063416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_092
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a352646bb70fa084ba714f7b8434b6ee
+      internalID: -1506138610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_093
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad20c4fe3f25d1a4d9bae86ad8d15c13
+      internalID: 1696685885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_094
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75f726fa62707e442a8a05125669f5f7
+      internalID: 1607603498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_095
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54619bfa48726d24c8b586c3601c7169
+      internalID: 1482977775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_096
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88d9b14758c56b94a920019f52309693
+      internalID: 2042512082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_097
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 525fdfca2f390e540b0e136fc8a07f0e
+      internalID: -1755546473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_098
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 800
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f78a0708885e5d4fb1d77c0ac82688d
+      internalID: -32430222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87bfaf3b53af53a43b27553f5580750f
+      internalID: 789826407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_100
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a796871f7e48c8b4fad0c440acfc501e
+      internalID: 5061227989977767988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_101
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a291e83bebb4be140837b79ed3f43e64
+      internalID: 5051659895125529050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_102
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea0a89d8e4b4a324cb22d7895e945e74
+      internalID: 2660247972958686042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_103
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45ea607d71b6efc4e912ca1a569a9d55
+      internalID: -7647361579765986281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_104
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5a804191f3c4524c880b6139fac596b
+      internalID: 5407237341342180216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_105
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc65cf34eed164a48bf748d026f52928
+      internalID: 3816309116579736848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_106
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14f3d5571621dc74390f9ee5a70cccc3
+      internalID: -1723544714717361152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_107
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 983e9ce8bd667c2448269ec8803e3dba
+      internalID: -2534764804301269808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_108
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6c7c62dad224bb429fb8c7c53662c91
+      internalID: -5141586924622636596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_109
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 640
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1e40ef29f464c84ba9aa0399d375c51
+      internalID: 581343826183670601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78eb19ecad27a27439e586980e975795
+      internalID: -6657120668284451576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_111
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2382cfa0822eb24dac2eef1108cb020
+      internalID: 7457083592284793822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_112
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28bd8084e377e84091e204a454422f3
+      internalID: 8834765981036505413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_113
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d1bac159844cad4f99310b13ec3cc7f
+      internalID: -2687122413247560709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_114
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d6cae5ef8b635147b9139d70dfcf636
+      internalID: -1536650519515209535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_115
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db62b2c0668b7ae439392e67f134e978
+      internalID: -4336769692886703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_116
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3c53fe8838e53f4894e823aa8e627d9
+      internalID: 8698019816987081405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_117
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d23b2432166c5ff4db2fac5a54ba4a66
+      internalID: 983684568191410539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_118
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02d9f3c02b076ec4685fbc7651183a0c
+      internalID: -3715850325376532125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_119
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0041d954f159cb248892bc2a9026f713
+      internalID: -7077669515083942598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_120
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 480
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19580e1c19ae3774baee21637efef6e8
+      internalID: -2800899916920059193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_121
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a14d8af95f5acf49915f8638bb8495b
+      internalID: -576540996338106662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_122
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f100e687bcfdc940bc59169a3c5900b
+      internalID: 8459309651939835371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_123
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b98c9d383024c3143bcc0af27c9a6f07
+      internalID: -4798628691297400983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_124
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2063eb1bae2e9348ba0af7149b86735
+      internalID: -4090166791257600452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_125
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3b6600de5851214ca04174bc4bb1a27
+      internalID: 8171793943518709952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_126
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cb799c0e1deb8246a033cb534e3f4fd
+      internalID: -7527931096588249054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_127
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97e6e380afbc16640a64df8780f0e055
+      internalID: 3088350188014717724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_128
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64d368e198c19342ae4651d11dca9cc
+      internalID: 5469528782007099403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_129
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b0a5cda5fd911e41914127088de275a
+      internalID: 5003469202708322767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_130
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea843be4cdd15a04881a845878863aa5
+      internalID: 6682819230930557267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_131
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 320
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01d56a05162fcfe44b59162903193ae7
+      internalID: -4960225936601501996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db1d6975f5bf87c42aa9a863ce8ef7ee
+      internalID: 5015041897315973276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_133
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 939ae37ed0e3365499ab32009f0d2c83
+      internalID: -7358391818238886567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_134
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ddead9f16e5a444891df538a41585af
+      internalID: -8872078736311339456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_135
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55b56063f0b666241b7a5cd520638f83
+      internalID: -3042125501671869062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_136
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac1e137226f328547bc601538703e8c2
+      internalID: -6618037058849525019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_137
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd6f04c4d0823b45b9ca3eee79df2e1
+      internalID: 4516023533246959685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_138
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28e909aea4e038a4a8d8ad7953b48f63
+      internalID: -4225067557310927403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_139
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fb20e4dcf39f2f4f8d1687ce812e244
+      internalID: 144053747908512737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_140
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cdd135619efcd44bb9f9f8c37e5c732
+      internalID: -9169770770206659418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_141
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de4260315de4bca4387d7b207abb6cd8
+      internalID: -9008304860647954120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_142
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 160
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67c0ca77d1893714f87a7d8c9beff8ee
+      internalID: 2975890164352038443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_143
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 186ccfb4cde554942800a62a2b5306f2
+      internalID: 8329513827772067577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillE_SeraphWings_144
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 160
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6bfdb5bb94490047a4edcf0e6c71ad1
+      internalID: 1081531576070773299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 613b31f0bce11144fbedccfd406b487e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Leg_SkillE_SeraphWings_0: -1178858864003466719
+      Sword_Leg_SkillE_SeraphWings_000: 655921183
+      Sword_Leg_SkillE_SeraphWings_001: 318553376
+      Sword_Leg_SkillE_SeraphWings_002: 1924814753
+      Sword_Leg_SkillE_SeraphWings_003: -336624413
+      Sword_Leg_SkillE_SeraphWings_004: 29162909
+      Sword_Leg_SkillE_SeraphWings_005: 1449261001
+      Sword_Leg_SkillE_SeraphWings_006: 28626682
+      Sword_Leg_SkillE_SeraphWings_007: 443695441
+      Sword_Leg_SkillE_SeraphWings_008: 1077814648
+      Sword_Leg_SkillE_SeraphWings_009: -40358787
+      Sword_Leg_SkillE_SeraphWings_010: -1794691831
+      Sword_Leg_SkillE_SeraphWings_011: -2144115771
+      Sword_Leg_SkillE_SeraphWings_012: 1190542162
+      Sword_Leg_SkillE_SeraphWings_013: 540480178
+      Sword_Leg_SkillE_SeraphWings_014: -134533731
+      Sword_Leg_SkillE_SeraphWings_015: 90538743
+      Sword_Leg_SkillE_SeraphWings_016: -40545912
+      Sword_Leg_SkillE_SeraphWings_017: -583349323
+      Sword_Leg_SkillE_SeraphWings_018: -1151949898
+      Sword_Leg_SkillE_SeraphWings_019: -1244864396
+      Sword_Leg_SkillE_SeraphWings_020: -1486320100
+      Sword_Leg_SkillE_SeraphWings_021: 651295861
+      Sword_Leg_SkillE_SeraphWings_022: -755289152
+      Sword_Leg_SkillE_SeraphWings_023: 629680868
+      Sword_Leg_SkillE_SeraphWings_024: 688359838
+      Sword_Leg_SkillE_SeraphWings_025: -692201178
+      Sword_Leg_SkillE_SeraphWings_026: -868503256
+      Sword_Leg_SkillE_SeraphWings_027: 1750035057
+      Sword_Leg_SkillE_SeraphWings_028: -796393573
+      Sword_Leg_SkillE_SeraphWings_029: -516131287
+      Sword_Leg_SkillE_SeraphWings_030: 345146336
+      Sword_Leg_SkillE_SeraphWings_031: 231915173
+      Sword_Leg_SkillE_SeraphWings_032: -1490254020
+      Sword_Leg_SkillE_SeraphWings_033: -169952426
+      Sword_Leg_SkillE_SeraphWings_034: 1257502112
+      Sword_Leg_SkillE_SeraphWings_035: 941763789
+      Sword_Leg_SkillE_SeraphWings_036: -1352920302
+      Sword_Leg_SkillE_SeraphWings_037: -698170825
+      Sword_Leg_SkillE_SeraphWings_038: 338322422
+      Sword_Leg_SkillE_SeraphWings_039: 853239302
+      Sword_Leg_SkillE_SeraphWings_040: -1627019050
+      Sword_Leg_SkillE_SeraphWings_041: -671659415
+      Sword_Leg_SkillE_SeraphWings_042: 529418711
+      Sword_Leg_SkillE_SeraphWings_043: -487306148
+      Sword_Leg_SkillE_SeraphWings_044: -614008854
+      Sword_Leg_SkillE_SeraphWings_045: -1296637148
+      Sword_Leg_SkillE_SeraphWings_046: 1349712404
+      Sword_Leg_SkillE_SeraphWings_047: 968913777
+      Sword_Leg_SkillE_SeraphWings_048: -29737739
+      Sword_Leg_SkillE_SeraphWings_049: 1158295530
+      Sword_Leg_SkillE_SeraphWings_050: 438866168
+      Sword_Leg_SkillE_SeraphWings_051: 1731421392
+      Sword_Leg_SkillE_SeraphWings_052: -2076755778
+      Sword_Leg_SkillE_SeraphWings_053: -1334770329
+      Sword_Leg_SkillE_SeraphWings_054: -1827030435
+      Sword_Leg_SkillE_SeraphWings_055: 1733427806
+      Sword_Leg_SkillE_SeraphWings_056: 785010467
+      Sword_Leg_SkillE_SeraphWings_057: -1503631466
+      Sword_Leg_SkillE_SeraphWings_058: 607733336
+      Sword_Leg_SkillE_SeraphWings_059: -1008327707
+      Sword_Leg_SkillE_SeraphWings_060: -1299999298
+      Sword_Leg_SkillE_SeraphWings_061: 900843029
+      Sword_Leg_SkillE_SeraphWings_062: 1980876576
+      Sword_Leg_SkillE_SeraphWings_063: -1383978430
+      Sword_Leg_SkillE_SeraphWings_064: -1430895606
+      Sword_Leg_SkillE_SeraphWings_065: -853062281
+      Sword_Leg_SkillE_SeraphWings_066: 324479676
+      Sword_Leg_SkillE_SeraphWings_067: -1633540767
+      Sword_Leg_SkillE_SeraphWings_068: 1781263467
+      Sword_Leg_SkillE_SeraphWings_069: 1729802994
+      Sword_Leg_SkillE_SeraphWings_070: 1890964380
+      Sword_Leg_SkillE_SeraphWings_071: 237208043
+      Sword_Leg_SkillE_SeraphWings_072: -1952739142
+      Sword_Leg_SkillE_SeraphWings_073: 1192850301
+      Sword_Leg_SkillE_SeraphWings_074: 1562230991
+      Sword_Leg_SkillE_SeraphWings_075: -628682852
+      Sword_Leg_SkillE_SeraphWings_076: -1932322043
+      Sword_Leg_SkillE_SeraphWings_077: -102136024
+      Sword_Leg_SkillE_SeraphWings_078: 441887334
+      Sword_Leg_SkillE_SeraphWings_079: -1311084838
+      Sword_Leg_SkillE_SeraphWings_080: 1997643700
+      Sword_Leg_SkillE_SeraphWings_081: -535527977
+      Sword_Leg_SkillE_SeraphWings_082: 2015587771
+      Sword_Leg_SkillE_SeraphWings_083: -2112252120
+      Sword_Leg_SkillE_SeraphWings_084: 1184530850
+      Sword_Leg_SkillE_SeraphWings_085: -1080925779
+      Sword_Leg_SkillE_SeraphWings_086: 1505208935
+      Sword_Leg_SkillE_SeraphWings_087: -1855741553
+      Sword_Leg_SkillE_SeraphWings_088: -640528496
+      Sword_Leg_SkillE_SeraphWings_089: 2098295860
+      Sword_Leg_SkillE_SeraphWings_090: 1040992071
+      Sword_Leg_SkillE_SeraphWings_091: 103063416
+      Sword_Leg_SkillE_SeraphWings_092: -1506138610
+      Sword_Leg_SkillE_SeraphWings_093: 1696685885
+      Sword_Leg_SkillE_SeraphWings_094: 1607603498
+      Sword_Leg_SkillE_SeraphWings_095: 1482977775
+      Sword_Leg_SkillE_SeraphWings_096: 2042512082
+      Sword_Leg_SkillE_SeraphWings_097: -1755546473
+      Sword_Leg_SkillE_SeraphWings_098: -32430222
+      Sword_Leg_SkillE_SeraphWings_099: 789826407
+      Sword_Leg_SkillE_SeraphWings_1: 8413983322063453958
+      Sword_Leg_SkillE_SeraphWings_10: 8766792718885730871
+      Sword_Leg_SkillE_SeraphWings_100: 5061227989977767988
+      Sword_Leg_SkillE_SeraphWings_101: 5051659895125529050
+      Sword_Leg_SkillE_SeraphWings_102: 2660247972958686042
+      Sword_Leg_SkillE_SeraphWings_103: -7647361579765986281
+      Sword_Leg_SkillE_SeraphWings_104: 5407237341342180216
+      Sword_Leg_SkillE_SeraphWings_105: 3816309116579736848
+      Sword_Leg_SkillE_SeraphWings_106: -1723544714717361152
+      Sword_Leg_SkillE_SeraphWings_107: -2534764804301269808
+      Sword_Leg_SkillE_SeraphWings_108: -5141586924622636596
+      Sword_Leg_SkillE_SeraphWings_109: 581343826183670601
+      Sword_Leg_SkillE_SeraphWings_11: 6954413646405655389
+      Sword_Leg_SkillE_SeraphWings_110: -6657120668284451576
+      Sword_Leg_SkillE_SeraphWings_111: 7457083592284793822
+      Sword_Leg_SkillE_SeraphWings_112: 8834765981036505413
+      Sword_Leg_SkillE_SeraphWings_113: -2687122413247560709
+      Sword_Leg_SkillE_SeraphWings_114: -1536650519515209535
+      Sword_Leg_SkillE_SeraphWings_115: -4336769692886703
+      Sword_Leg_SkillE_SeraphWings_116: 8698019816987081405
+      Sword_Leg_SkillE_SeraphWings_117: 983684568191410539
+      Sword_Leg_SkillE_SeraphWings_118: -3715850325376532125
+      Sword_Leg_SkillE_SeraphWings_119: -7077669515083942598
+      Sword_Leg_SkillE_SeraphWings_12: -7680084613945376230
+      Sword_Leg_SkillE_SeraphWings_120: -2800899916920059193
+      Sword_Leg_SkillE_SeraphWings_121: -576540996338106662
+      Sword_Leg_SkillE_SeraphWings_122: 8459309651939835371
+      Sword_Leg_SkillE_SeraphWings_123: -4798628691297400983
+      Sword_Leg_SkillE_SeraphWings_124: -4090166791257600452
+      Sword_Leg_SkillE_SeraphWings_125: 8171793943518709952
+      Sword_Leg_SkillE_SeraphWings_126: -7527931096588249054
+      Sword_Leg_SkillE_SeraphWings_127: 3088350188014717724
+      Sword_Leg_SkillE_SeraphWings_128: 5469528782007099403
+      Sword_Leg_SkillE_SeraphWings_129: 5003469202708322767
+      Sword_Leg_SkillE_SeraphWings_13: 8320698895958552068
+      Sword_Leg_SkillE_SeraphWings_130: 6682819230930557267
+      Sword_Leg_SkillE_SeraphWings_131: -4960225936601501996
+      Sword_Leg_SkillE_SeraphWings_132: 5015041897315973276
+      Sword_Leg_SkillE_SeraphWings_133: -7358391818238886567
+      Sword_Leg_SkillE_SeraphWings_134: -8872078736311339456
+      Sword_Leg_SkillE_SeraphWings_135: -3042125501671869062
+      Sword_Leg_SkillE_SeraphWings_136: -6618037058849525019
+      Sword_Leg_SkillE_SeraphWings_137: 4516023533246959685
+      Sword_Leg_SkillE_SeraphWings_138: -4225067557310927403
+      Sword_Leg_SkillE_SeraphWings_139: 144053747908512737
+      Sword_Leg_SkillE_SeraphWings_14: 4112500220566579629
+      Sword_Leg_SkillE_SeraphWings_140: -9169770770206659418
+      Sword_Leg_SkillE_SeraphWings_141: -9008304860647954120
+      Sword_Leg_SkillE_SeraphWings_142: 2975890164352038443
+      Sword_Leg_SkillE_SeraphWings_143: 8329513827772067577
+      Sword_Leg_SkillE_SeraphWings_144: 1081531576070773299
+      Sword_Leg_SkillE_SeraphWings_145: 3982782081568745285
+      Sword_Leg_SkillE_SeraphWings_146: 2408420512401844981
+      Sword_Leg_SkillE_SeraphWings_147: -3743141659221254960
+      Sword_Leg_SkillE_SeraphWings_148: -2636526342306312837
+      Sword_Leg_SkillE_SeraphWings_149: 8153431669218676192
+      Sword_Leg_SkillE_SeraphWings_15: 6163855088677152057
+      Sword_Leg_SkillE_SeraphWings_150: -3090335388642150832
+      Sword_Leg_SkillE_SeraphWings_151: -1351096180200965870
+      Sword_Leg_SkillE_SeraphWings_152: 9217696081831754263
+      Sword_Leg_SkillE_SeraphWings_153: 7858164054333418188
+      Sword_Leg_SkillE_SeraphWings_154: 6486428110150426058
+      Sword_Leg_SkillE_SeraphWings_155: 6948094789621149667
+      Sword_Leg_SkillE_SeraphWings_156: 8491378688659783348
+      Sword_Leg_SkillE_SeraphWings_157: 850683973334735198
+      Sword_Leg_SkillE_SeraphWings_158: -3768397090988761225
+      Sword_Leg_SkillE_SeraphWings_159: -318717802903612454
+      Sword_Leg_SkillE_SeraphWings_16: -50573354463204793
+      Sword_Leg_SkillE_SeraphWings_160: 1027088894662946134
+      Sword_Leg_SkillE_SeraphWings_161: -2861113507988035829
+      Sword_Leg_SkillE_SeraphWings_162: -5171712633057966367
+      Sword_Leg_SkillE_SeraphWings_163: -1664265983266456776
+      Sword_Leg_SkillE_SeraphWings_164: 7516990788793636775
+      Sword_Leg_SkillE_SeraphWings_165: 6841938496416684898
+      Sword_Leg_SkillE_SeraphWings_166: 938378860717295912
+      Sword_Leg_SkillE_SeraphWings_167: 2280095562516259942
+      Sword_Leg_SkillE_SeraphWings_168: -1323447493918575334
+      Sword_Leg_SkillE_SeraphWings_169: -128973988244616714
+      Sword_Leg_SkillE_SeraphWings_17: 414516525708702590
+      Sword_Leg_SkillE_SeraphWings_170: 6210026929929655160
+      Sword_Leg_SkillE_SeraphWings_171: 5220736024698123696
+      Sword_Leg_SkillE_SeraphWings_172: -7040201212547845951
+      Sword_Leg_SkillE_SeraphWings_173: -4570195522552658949
+      Sword_Leg_SkillE_SeraphWings_174: 3955080387192160186
+      Sword_Leg_SkillE_SeraphWings_175: 5576362157720863538
+      Sword_Leg_SkillE_SeraphWings_176: -3037217132122680006
+      Sword_Leg_SkillE_SeraphWings_177: -8377979388646802985
+      Sword_Leg_SkillE_SeraphWings_178: 9221872116208455571
+      Sword_Leg_SkillE_SeraphWings_179: -5074382347312363162
+      Sword_Leg_SkillE_SeraphWings_18: -158444228181349249
+      Sword_Leg_SkillE_SeraphWings_180: -1783084277512341236
+      Sword_Leg_SkillE_SeraphWings_181: -5414123903674547436
+      Sword_Leg_SkillE_SeraphWings_182: -1467935907891054122
+      Sword_Leg_SkillE_SeraphWings_183: -1566392050850743982
+      Sword_Leg_SkillE_SeraphWings_184: 8447974502055055369
+      Sword_Leg_SkillE_SeraphWings_185: -2501054342231378828
+      Sword_Leg_SkillE_SeraphWings_186: 8416110569944898562
+      Sword_Leg_SkillE_SeraphWings_187: -6021332989973071192
+      Sword_Leg_SkillE_SeraphWings_188: 5928555536491449256
+      Sword_Leg_SkillE_SeraphWings_189: -4964757639699520715
+      Sword_Leg_SkillE_SeraphWings_19: -6287652092666348914
+      Sword_Leg_SkillE_SeraphWings_190: 617656569612080206
+      Sword_Leg_SkillE_SeraphWings_191: 3279808068465777953
+      Sword_Leg_SkillE_SeraphWings_192: 1237807366941029884
+      Sword_Leg_SkillE_SeraphWings_193: -3380201159784978391
+      Sword_Leg_SkillE_SeraphWings_194: -3210045383990616704
+      Sword_Leg_SkillE_SeraphWings_195: -6230446426394561998
+      Sword_Leg_SkillE_SeraphWings_196: -6433355254495450538
+      Sword_Leg_SkillE_SeraphWings_197: -813801898432508788
+      Sword_Leg_SkillE_SeraphWings_198: 35531099844897217
+      Sword_Leg_SkillE_SeraphWings_199: -7827965736626849973
+      Sword_Leg_SkillE_SeraphWings_2: 2494584257353973777
+      Sword_Leg_SkillE_SeraphWings_20: -5488285801990767887
+      Sword_Leg_SkillE_SeraphWings_200: 3424324658797278528
+      Sword_Leg_SkillE_SeraphWings_201: 9204737466589173140
+      Sword_Leg_SkillE_SeraphWings_202: -6777648166535349785
+      Sword_Leg_SkillE_SeraphWings_203: 2936222605010491891
+      Sword_Leg_SkillE_SeraphWings_204: -7089893814906447495
+      Sword_Leg_SkillE_SeraphWings_205: -6425869342195644001
+      Sword_Leg_SkillE_SeraphWings_206: 6127220154042484397
+      Sword_Leg_SkillE_SeraphWings_207: -8813022092172110332
+      Sword_Leg_SkillE_SeraphWings_208: -3141691002798362764
+      Sword_Leg_SkillE_SeraphWings_209: 3783152551352044325
+      Sword_Leg_SkillE_SeraphWings_21: -1097727164556255813
+      Sword_Leg_SkillE_SeraphWings_210: 6735916938593641871
+      Sword_Leg_SkillE_SeraphWings_211: 15596652853415418
+      Sword_Leg_SkillE_SeraphWings_212: 5975162403338111398
+      Sword_Leg_SkillE_SeraphWings_213: 416320741920278886
+      Sword_Leg_SkillE_SeraphWings_214: -6946817944268211175
+      Sword_Leg_SkillE_SeraphWings_215: -9123520981214895506
+      Sword_Leg_SkillE_SeraphWings_216: -6902183386358012351
+      Sword_Leg_SkillE_SeraphWings_217: -5671956749092735344
+      Sword_Leg_SkillE_SeraphWings_218: 7456893423889807252
+      Sword_Leg_SkillE_SeraphWings_219: -5988543807666738174
+      Sword_Leg_SkillE_SeraphWings_22: 8604962992918516699
+      Sword_Leg_SkillE_SeraphWings_220: 184061429998708658
+      Sword_Leg_SkillE_SeraphWings_221: 1987270562506698261
+      Sword_Leg_SkillE_SeraphWings_222: 7176001372132494282
+      Sword_Leg_SkillE_SeraphWings_223: 8418213858844892174
+      Sword_Leg_SkillE_SeraphWings_224: 7097195916212753565
+      Sword_Leg_SkillE_SeraphWings_225: -7423930476979884555
+      Sword_Leg_SkillE_SeraphWings_226: -3767704857517172820
+      Sword_Leg_SkillE_SeraphWings_227: -3317036087581502772
+      Sword_Leg_SkillE_SeraphWings_228: 2897228377098169186
+      Sword_Leg_SkillE_SeraphWings_229: -2302713674409868756
+      Sword_Leg_SkillE_SeraphWings_23: -629320889948849335
+      Sword_Leg_SkillE_SeraphWings_230: -8580871340769744425
+      Sword_Leg_SkillE_SeraphWings_231: -8121219344279014612
+      Sword_Leg_SkillE_SeraphWings_232: 5993787390875691543
+      Sword_Leg_SkillE_SeraphWings_233: -2865571025557499999
+      Sword_Leg_SkillE_SeraphWings_234: 6928888540558838758
+      Sword_Leg_SkillE_SeraphWings_235: 7064703103036066193
+      Sword_Leg_SkillE_SeraphWings_236: 3708450684242423983
+      Sword_Leg_SkillE_SeraphWings_237: -511719993893625753
+      Sword_Leg_SkillE_SeraphWings_238: -8138027493664230146
+      Sword_Leg_SkillE_SeraphWings_239: 7929073221641216442
+      Sword_Leg_SkillE_SeraphWings_24: 3228905303275071781
+      Sword_Leg_SkillE_SeraphWings_240: 1358274558631947115
+      Sword_Leg_SkillE_SeraphWings_241: 5927022633716076108
+      Sword_Leg_SkillE_SeraphWings_242: 6583643148928818994
+      Sword_Leg_SkillE_SeraphWings_243: 6922901025527253262
+      Sword_Leg_SkillE_SeraphWings_244: 7038570986247138267
+      Sword_Leg_SkillE_SeraphWings_245: -4495882663867454732
+      Sword_Leg_SkillE_SeraphWings_246: 6124306265193164927
+      Sword_Leg_SkillE_SeraphWings_247: -5936254595399687121
+      Sword_Leg_SkillE_SeraphWings_248: -5124205729702370608
+      Sword_Leg_SkillE_SeraphWings_249: 856087407882445099
+      Sword_Leg_SkillE_SeraphWings_25: -8581619325049843750
+      Sword_Leg_SkillE_SeraphWings_250: -8244650493924458347
+      Sword_Leg_SkillE_SeraphWings_251: 6437799939843532093
+      Sword_Leg_SkillE_SeraphWings_252: 3079529075245178896
+      Sword_Leg_SkillE_SeraphWings_253: 4151571475777054879
+      Sword_Leg_SkillE_SeraphWings_254: -2872363393885722148
+      Sword_Leg_SkillE_SeraphWings_255: -3904345259944160244
+      Sword_Leg_SkillE_SeraphWings_256: -4941418422510996091
+      Sword_Leg_SkillE_SeraphWings_257: 7384589860991665636
+      Sword_Leg_SkillE_SeraphWings_258: -6221375911096290795
+      Sword_Leg_SkillE_SeraphWings_259: -6865601755159787528
+      Sword_Leg_SkillE_SeraphWings_26: 7404603820042884095
+      Sword_Leg_SkillE_SeraphWings_260: -8106833890673579909
+      Sword_Leg_SkillE_SeraphWings_261: 3873931544923445787
+      Sword_Leg_SkillE_SeraphWings_262: 2448686743583171552
+      Sword_Leg_SkillE_SeraphWings_263: 7074173060119627686
+      Sword_Leg_SkillE_SeraphWings_264: 391346236104786003
+      Sword_Leg_SkillE_SeraphWings_265: -7826193797388630366
+      Sword_Leg_SkillE_SeraphWings_266: -6344449387351655192
+      Sword_Leg_SkillE_SeraphWings_267: 4778561057919798544
+      Sword_Leg_SkillE_SeraphWings_268: -5611593529928394673
+      Sword_Leg_SkillE_SeraphWings_269: 2417536119211861381
+      Sword_Leg_SkillE_SeraphWings_27: 3181288726674664993
+      Sword_Leg_SkillE_SeraphWings_270: 8646967938315693832
+      Sword_Leg_SkillE_SeraphWings_271: 2539003980664344567
+      Sword_Leg_SkillE_SeraphWings_272: 6773744859862147539
+      Sword_Leg_SkillE_SeraphWings_273: -797026903056904975
+      Sword_Leg_SkillE_SeraphWings_274: -8045698147340727890
+      Sword_Leg_SkillE_SeraphWings_275: -4943502871074728394
+      Sword_Leg_SkillE_SeraphWings_276: -2191086399625465786
+      Sword_Leg_SkillE_SeraphWings_277: 4248109073487126972
+      Sword_Leg_SkillE_SeraphWings_278: 7225468696141336319
+      Sword_Leg_SkillE_SeraphWings_279: -137342713212259741
+      Sword_Leg_SkillE_SeraphWings_28: -4607131767776682549
+      Sword_Leg_SkillE_SeraphWings_280: -1736508359996097752
+      Sword_Leg_SkillE_SeraphWings_281: 8743849066184130205
+      Sword_Leg_SkillE_SeraphWings_282: 7970740269511029565
+      Sword_Leg_SkillE_SeraphWings_283: 4313144683351845333
+      Sword_Leg_SkillE_SeraphWings_284: 318319374809356731
+      Sword_Leg_SkillE_SeraphWings_285: -7953465756148419386
+      Sword_Leg_SkillE_SeraphWings_286: 807570966383142531
+      Sword_Leg_SkillE_SeraphWings_287: -2276708664130916238
+      Sword_Leg_SkillE_SeraphWings_288: 6297011963904586514
+      Sword_Leg_SkillE_SeraphWings_289: 8065306066350322035
+      Sword_Leg_SkillE_SeraphWings_29: 2534771163951341904
+      Sword_Leg_SkillE_SeraphWings_290: 536426455835670604
+      Sword_Leg_SkillE_SeraphWings_291: 6461774603276366914
+      Sword_Leg_SkillE_SeraphWings_292: -4888973457508541476
+      Sword_Leg_SkillE_SeraphWings_293: 5883646260875992715
+      Sword_Leg_SkillE_SeraphWings_294: 2465219991441555076
+      Sword_Leg_SkillE_SeraphWings_295: 3002592918551612329
+      Sword_Leg_SkillE_SeraphWings_296: -9103361724461361519
+      Sword_Leg_SkillE_SeraphWings_297: -5310287667333981197
+      Sword_Leg_SkillE_SeraphWings_298: 5081613616984396923
+      Sword_Leg_SkillE_SeraphWings_299: 3324135944708286881
+      Sword_Leg_SkillE_SeraphWings_3: 8989527168938225837
+      Sword_Leg_SkillE_SeraphWings_30: -2526235192566992695
+      Sword_Leg_SkillE_SeraphWings_300: 1767298270509288973
+      Sword_Leg_SkillE_SeraphWings_301: 8008695132987484661
+      Sword_Leg_SkillE_SeraphWings_302: -8951044692366032944
+      Sword_Leg_SkillE_SeraphWings_303: 2707328359612719538
+      Sword_Leg_SkillE_SeraphWings_304: -1782907012087243354
+      Sword_Leg_SkillE_SeraphWings_305: -2970621602333004724
+      Sword_Leg_SkillE_SeraphWings_306: -6872642149864438800
+      Sword_Leg_SkillE_SeraphWings_307: 899018258978076984
+      Sword_Leg_SkillE_SeraphWings_308: 2685362070616311483
+      Sword_Leg_SkillE_SeraphWings_309: 8497059221273267538
+      Sword_Leg_SkillE_SeraphWings_31: -4932952092380896272
+      Sword_Leg_SkillE_SeraphWings_310: -6819126850204118658
+      Sword_Leg_SkillE_SeraphWings_311: -5916704923547444172
+      Sword_Leg_SkillE_SeraphWings_312: 555674114616633967
+      Sword_Leg_SkillE_SeraphWings_313: -5800831357817761193
+      Sword_Leg_SkillE_SeraphWings_314: -5159571680895113591
+      Sword_Leg_SkillE_SeraphWings_315: 2080157524606618376
+      Sword_Leg_SkillE_SeraphWings_316: -6546590189036861414
+      Sword_Leg_SkillE_SeraphWings_317: 2577903678037688524
+      Sword_Leg_SkillE_SeraphWings_318: 945121230155584742
+      Sword_Leg_SkillE_SeraphWings_319: 4265916209518489039
+      Sword_Leg_SkillE_SeraphWings_32: -8293668946142492789
+      Sword_Leg_SkillE_SeraphWings_320: 2397775156950407996
+      Sword_Leg_SkillE_SeraphWings_321: -7545702092661831557
+      Sword_Leg_SkillE_SeraphWings_322: 9046915516552617613
+      Sword_Leg_SkillE_SeraphWings_323: 2956020447861981497
+      Sword_Leg_SkillE_SeraphWings_324: -8506174877267390259
+      Sword_Leg_SkillE_SeraphWings_325: -8773966937830758376
+      Sword_Leg_SkillE_SeraphWings_326: -1185252373551163977
+      Sword_Leg_SkillE_SeraphWings_327: 727989151712943052
+      Sword_Leg_SkillE_SeraphWings_328: -3431799508796275884
+      Sword_Leg_SkillE_SeraphWings_329: 4796013313497784972
+      Sword_Leg_SkillE_SeraphWings_33: -1907727156438523661
+      Sword_Leg_SkillE_SeraphWings_330: 8073575366120458225
+      Sword_Leg_SkillE_SeraphWings_331: 5518412410140164357
+      Sword_Leg_SkillE_SeraphWings_332: -7197686824080914266
+      Sword_Leg_SkillE_SeraphWings_333: 5529260974978483340
+      Sword_Leg_SkillE_SeraphWings_334: -1466480583452078018
+      Sword_Leg_SkillE_SeraphWings_335: -7699223903596091489
+      Sword_Leg_SkillE_SeraphWings_336: 1883231479246929274
+      Sword_Leg_SkillE_SeraphWings_337: -3376922055844666
+      Sword_Leg_SkillE_SeraphWings_338: -3329647264947533121
+      Sword_Leg_SkillE_SeraphWings_339: 3766522846458036023
+      Sword_Leg_SkillE_SeraphWings_34: -7876066526205505764
+      Sword_Leg_SkillE_SeraphWings_340: 3376695337018356599
+      Sword_Leg_SkillE_SeraphWings_341: -4374061057086711433
+      Sword_Leg_SkillE_SeraphWings_342: 1683380778105944130
+      Sword_Leg_SkillE_SeraphWings_343: -2650823765711760621
+      Sword_Leg_SkillE_SeraphWings_344: 5787385318036478353
+      Sword_Leg_SkillE_SeraphWings_345: 5732242485260406952
+      Sword_Leg_SkillE_SeraphWings_346: -4102440971058685988
+      Sword_Leg_SkillE_SeraphWings_347: 4094643092829090133
+      Sword_Leg_SkillE_SeraphWings_348: 7578559454934131982
+      Sword_Leg_SkillE_SeraphWings_349: 7258982344154775975
+      Sword_Leg_SkillE_SeraphWings_35: 8311976143090833810
+      Sword_Leg_SkillE_SeraphWings_350: 4402687869284386994
+      Sword_Leg_SkillE_SeraphWings_351: 1832620993776328383
+      Sword_Leg_SkillE_SeraphWings_352: -8356096076040725573
+      Sword_Leg_SkillE_SeraphWings_353: -1574355201982110254
+      Sword_Leg_SkillE_SeraphWings_354: -5018701411370289048
+      Sword_Leg_SkillE_SeraphWings_355: -1507213476866878427
+      Sword_Leg_SkillE_SeraphWings_356: -6209634513056776157
+      Sword_Leg_SkillE_SeraphWings_357: 2668643610540452176
+      Sword_Leg_SkillE_SeraphWings_358: 29792175728178293
+      Sword_Leg_SkillE_SeraphWings_359: 1014451588693956921
+      Sword_Leg_SkillE_SeraphWings_36: -3950158587438085475
+      Sword_Leg_SkillE_SeraphWings_360: -9065215117861997348
+      Sword_Leg_SkillE_SeraphWings_361: 3786618068264363675
+      Sword_Leg_SkillE_SeraphWings_362: 5214201473942254200
+      Sword_Leg_SkillE_SeraphWings_363: -1278902142203986265
+      Sword_Leg_SkillE_SeraphWings_364: -597025832174696631
+      Sword_Leg_SkillE_SeraphWings_365: -3179028037836715012
+      Sword_Leg_SkillE_SeraphWings_366: -3930790550596558104
+      Sword_Leg_SkillE_SeraphWings_367: 4311348146216462569
+      Sword_Leg_SkillE_SeraphWings_368: 1613731537520131346
+      Sword_Leg_SkillE_SeraphWings_369: -5427553632954205167
+      Sword_Leg_SkillE_SeraphWings_37: -6414702790296766755
+      Sword_Leg_SkillE_SeraphWings_370: 6410223306620621536
+      Sword_Leg_SkillE_SeraphWings_371: -796315707809201024
+      Sword_Leg_SkillE_SeraphWings_372: 8111593758493856069
+      Sword_Leg_SkillE_SeraphWings_373: -6587626367457500854
+      Sword_Leg_SkillE_SeraphWings_374: -171292347227306650
+      Sword_Leg_SkillE_SeraphWings_375: 3460707012537059860
+      Sword_Leg_SkillE_SeraphWings_376: -6487428642923478554
+      Sword_Leg_SkillE_SeraphWings_377: 8941656933370013192
+      Sword_Leg_SkillE_SeraphWings_38: -1775711869904458971
+      Sword_Leg_SkillE_SeraphWings_39: 6161134968491326310
+      Sword_Leg_SkillE_SeraphWings_4: -6953671609607789794
+      Sword_Leg_SkillE_SeraphWings_40: 309295247839797238
+      Sword_Leg_SkillE_SeraphWings_41: 2190706196049196718
+      Sword_Leg_SkillE_SeraphWings_42: -2709114890063198070
+      Sword_Leg_SkillE_SeraphWings_43: 7638918850870219912
+      Sword_Leg_SkillE_SeraphWings_44: 2782062962039163744
+      Sword_Leg_SkillE_SeraphWings_45: 571878292439827876
+      Sword_Leg_SkillE_SeraphWings_46: 7808218287629069964
+      Sword_Leg_SkillE_SeraphWings_47: 5094581253074253437
+      Sword_Leg_SkillE_SeraphWings_48: 7641321199363063051
+      Sword_Leg_SkillE_SeraphWings_49: 2074943386675752423
+      Sword_Leg_SkillE_SeraphWings_5: -4651597366484620029
+      Sword_Leg_SkillE_SeraphWings_50: -6988477857609182287
+      Sword_Leg_SkillE_SeraphWings_51: 4037342486201358970
+      Sword_Leg_SkillE_SeraphWings_52: -1619791786062217236
+      Sword_Leg_SkillE_SeraphWings_53: 6028491204768649168
+      Sword_Leg_SkillE_SeraphWings_54: 3163343389552371659
+      Sword_Leg_SkillE_SeraphWings_55: -1908332510334285217
+      Sword_Leg_SkillE_SeraphWings_56: -1234694418879785615
+      Sword_Leg_SkillE_SeraphWings_57: 3447162826766515255
+      Sword_Leg_SkillE_SeraphWings_58: -6062802485522353285
+      Sword_Leg_SkillE_SeraphWings_59: 4362257245115946410
+      Sword_Leg_SkillE_SeraphWings_6: -4854201377165086081
+      Sword_Leg_SkillE_SeraphWings_60: 5857638409413515427
+      Sword_Leg_SkillE_SeraphWings_61: -614553350513774645
+      Sword_Leg_SkillE_SeraphWings_62: 8717708498755079547
+      Sword_Leg_SkillE_SeraphWings_63: 294232682621517950
+      Sword_Leg_SkillE_SeraphWings_64: -8146054827421031398
+      Sword_Leg_SkillE_SeraphWings_65: -8886504928750551651
+      Sword_Leg_SkillE_SeraphWings_66: 7435645405495992161
+      Sword_Leg_SkillE_SeraphWings_67: -4131289039382838246
+      Sword_Leg_SkillE_SeraphWings_68: 3877878206662078432
+      Sword_Leg_SkillE_SeraphWings_69: -4392581895497810563
+      Sword_Leg_SkillE_SeraphWings_7: -7100304507457026004
+      Sword_Leg_SkillE_SeraphWings_70: -4767030097638784345
+      Sword_Leg_SkillE_SeraphWings_71: -4365097076637328464
+      Sword_Leg_SkillE_SeraphWings_72: -7278991374400512525
+      Sword_Leg_SkillE_SeraphWings_73: 586467356577804929
+      Sword_Leg_SkillE_SeraphWings_74: -7063303145702584406
+      Sword_Leg_SkillE_SeraphWings_75: 4474427671390663170
+      Sword_Leg_SkillE_SeraphWings_76: 296252124271815923
+      Sword_Leg_SkillE_SeraphWings_77: 3593019875854254072
+      Sword_Leg_SkillE_SeraphWings_78: 4547280913528601596
+      Sword_Leg_SkillE_SeraphWings_79: 8990795323578552313
+      Sword_Leg_SkillE_SeraphWings_8: 5386326236379102778
+      Sword_Leg_SkillE_SeraphWings_80: -3854229491883047890
+      Sword_Leg_SkillE_SeraphWings_81: 248794517851987943
+      Sword_Leg_SkillE_SeraphWings_82: -1287511299636905704
+      Sword_Leg_SkillE_SeraphWings_83: 1073302816495767228
+      Sword_Leg_SkillE_SeraphWings_84: 8213358252164799137
+      Sword_Leg_SkillE_SeraphWings_85: 3497474329788595993
+      Sword_Leg_SkillE_SeraphWings_86: 7167098931190077548
+      Sword_Leg_SkillE_SeraphWings_87: -9121531803843875892
+      Sword_Leg_SkillE_SeraphWings_88: -1768352584858505570
+      Sword_Leg_SkillE_SeraphWings_89: -4707737379549649088
+      Sword_Leg_SkillE_SeraphWings_9: -7634588111770577543
+      Sword_Leg_SkillE_SeraphWings_90: 5678961017480348287
+      Sword_Leg_SkillE_SeraphWings_91: 5662676081260193335
+      Sword_Leg_SkillE_SeraphWings_92: -7379352318996045887
+      Sword_Leg_SkillE_SeraphWings_93: 2713106463623938243
+      Sword_Leg_SkillE_SeraphWings_94: -4009531004002424006
+      Sword_Leg_SkillE_SeraphWings_95: -7358249821189195457
+      Sword_Leg_SkillE_SeraphWings_96: -2232157624554903228
+      Sword_Leg_SkillE_SeraphWings_97: 3465119322065691374
+      Sword_Leg_SkillE_SeraphWings_98: -868664715354622433
+      Sword_Leg_SkillE_SeraphWings_99: 2919690851318341347
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

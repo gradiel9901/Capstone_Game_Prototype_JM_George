@@ -1,0 +1,4021 @@
+fileFormatVersion: 2
+guid: 18cd1b176cab13b4dbf0f66ac21bddd9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8029852099965883114
+    second: Bow_Leg_MirethSanctuary_0
+  - first:
+      213: 7391967094278439689
+    second: Bow_Leg_MirethSanctuary_1
+  - first:
+      213: -4010408857166794490
+    second: Bow_Leg_MirethSanctuary_2
+  - first:
+      213: -3798462847690885014
+    second: Bow_Leg_MirethSanctuary_3
+  - first:
+      213: 370163206405356894
+    second: Bow_Leg_MirethSanctuary_4
+  - first:
+      213: -9159182637824295784
+    second: Bow_Leg_MirethSanctuary_5
+  - first:
+      213: 3338208877735907732
+    second: Bow_Leg_MirethSanctuary_6
+  - first:
+      213: 2880819054360019403
+    second: Bow_Leg_MirethSanctuary_7
+  - first:
+      213: 8562510449595723059
+    second: Bow_Leg_MirethSanctuary_8
+  - first:
+      213: 5527088661008142007
+    second: Bow_Leg_MirethSanctuary_9
+  - first:
+      213: 2220677737103717820
+    second: Bow_Leg_MirethSanctuary_10
+  - first:
+      213: 430373787420624368
+    second: Bow_Leg_MirethSanctuary_11
+  - first:
+      213: 5778180747136963381
+    second: Bow_Leg_MirethSanctuary_12
+  - first:
+      213: -7957993907312213173
+    second: Bow_Leg_MirethSanctuary_13
+  - first:
+      213: 6153679143797024628
+    second: Bow_Leg_MirethSanctuary_14
+  - first:
+      213: 6723569767495257716
+    second: Bow_Leg_MirethSanctuary_15
+  - first:
+      213: -8905321227854503646
+    second: Bow_Leg_MirethSanctuary_16
+  - first:
+      213: -3259009169753550063
+    second: Bow_Leg_MirethSanctuary_17
+  - first:
+      213: -5069459217031697997
+    second: Bow_Leg_MirethSanctuary_18
+  - first:
+      213: 8820114714287722248
+    second: Bow_Leg_MirethSanctuary_19
+  - first:
+      213: 6278121361687179733
+    second: Bow_Leg_MirethSanctuary_20
+  - first:
+      213: -6058369087859555370
+    second: Bow_Leg_MirethSanctuary_21
+  - first:
+      213: -7774288618154508901
+    second: Bow_Leg_MirethSanctuary_22
+  - first:
+      213: -8195973203294512925
+    second: Bow_Leg_MirethSanctuary_23
+  - first:
+      213: -1451114384386367294
+    second: Bow_Leg_MirethSanctuary_24
+  - first:
+      213: -8712347912706909795
+    second: Bow_Leg_MirethSanctuary_25
+  - first:
+      213: 247589069337433600
+    second: Bow_Leg_MirethSanctuary_26
+  - first:
+      213: 2650848611018649783
+    second: Bow_Leg_MirethSanctuary_27
+  - first:
+      213: 786682276478773677
+    second: Bow_Leg_MirethSanctuary_28
+  - first:
+      213: -5864636593551613671
+    second: Bow_Leg_MirethSanctuary_29
+  - first:
+      213: 323776553393033159
+    second: Bow_Leg_MirethSanctuary_30
+  - first:
+      213: -7126565975829148847
+    second: Bow_Leg_MirethSanctuary_31
+  - first:
+      213: 2713160566517363092
+    second: Bow_Leg_MirethSanctuary_32
+  - first:
+      213: -5138922428783211007
+    second: Bow_Leg_MirethSanctuary_33
+  - first:
+      213: 2000877651796572865
+    second: Bow_Leg_MirethSanctuary_34
+  - first:
+      213: 3352161221866598644
+    second: Bow_Leg_MirethSanctuary_35
+  - first:
+      213: 5956175773147163293
+    second: Bow_Leg_MirethSanctuary_36
+  - first:
+      213: -3514240687030854606
+    second: Bow_Leg_MirethSanctuary_37
+  - first:
+      213: -997899115356273964
+    second: Bow_Leg_MirethSanctuary_38
+  - first:
+      213: 5779112981917340547
+    second: Bow_Leg_MirethSanctuary_39
+  - first:
+      213: 2715750830418394574
+    second: Bow_Leg_MirethSanctuary_40
+  - first:
+      213: 1456681094076641091
+    second: Bow_Leg_MirethSanctuary_41
+  - first:
+      213: -1091485494978832142
+    second: Bow_Leg_MirethSanctuary_42
+  - first:
+      213: 4842673018679045436
+    second: Bow_Leg_MirethSanctuary_43
+  - first:
+      213: -4190122149326303047
+    second: Bow_Leg_MirethSanctuary_44
+  - first:
+      213: 7336879945090233322
+    second: Bow_Leg_MirethSanctuary_45
+  - first:
+      213: -2343362084415361084
+    second: Bow_Leg_MirethSanctuary_46
+  - first:
+      213: 9102776889775914793
+    second: Bow_Leg_MirethSanctuary_47
+  - first:
+      213: -1206481138651850908
+    second: Bow_Leg_MirethSanctuary_48
+  - first:
+      213: -2092219113648048475
+    second: Bow_Leg_MirethSanctuary_49
+  - first:
+      213: 6891204304230807211
+    second: Bow_Leg_MirethSanctuary_50
+  - first:
+      213: -5225785517279328574
+    second: Bow_Leg_MirethSanctuary_51
+  - first:
+      213: -5850913185177914694
+    second: Bow_Leg_MirethSanctuary_52
+  - first:
+      213: -101787882405615545
+    second: Bow_Leg_MirethSanctuary_53
+  - first:
+      213: -7513907953304819928
+    second: Bow_Leg_MirethSanctuary_54
+  - first:
+      213: -8266851906028452831
+    second: Bow_Leg_MirethSanctuary_55
+  - first:
+      213: -8067036713016770300
+    second: Bow_Leg_MirethSanctuary_56
+  - first:
+      213: 187993976525049170
+    second: Bow_Leg_MirethSanctuary_57
+  - first:
+      213: -316875935175068200
+    second: Bow_Leg_MirethSanctuary_58
+  - first:
+      213: -8734615609286763655
+    second: Bow_Leg_MirethSanctuary_59
+  - first:
+      213: -2652804078169074649
+    second: Bow_Leg_MirethSanctuary_60
+  - first:
+      213: 4225204591415912728
+    second: Bow_Leg_MirethSanctuary_61
+  - first:
+      213: -3147132718317379289
+    second: Bow_Leg_MirethSanctuary_62
+  - first:
+      213: 1776511348977351893
+    second: Bow_Leg_MirethSanctuary_63
+  - first:
+      213: 2203144212390795889
+    second: Bow_Leg_MirethSanctuary_64
+  - first:
+      213: 8201114911146881785
+    second: Bow_Leg_MirethSanctuary_65
+  - first:
+      213: 1892431790587861333
+    second: Bow_Leg_MirethSanctuary_66
+  - first:
+      213: -1701222521515062947
+    second: Bow_Leg_MirethSanctuary_67
+  - first:
+      213: -1791880476192695156
+    second: Bow_Leg_MirethSanctuary_68
+  - first:
+      213: -2686252468750265496
+    second: Bow_Leg_MirethSanctuary_69
+  - first:
+      213: 3556772468140308658
+    second: Bow_Leg_MirethSanctuary_70
+  - first:
+      213: 8169681369750147996
+    second: Bow_Leg_MirethSanctuary_71
+  - first:
+      213: 5190054239627681834
+    second: Bow_Leg_MirethSanctuary_72
+  - first:
+      213: -2425434168360890248
+    second: Bow_Leg_MirethSanctuary_73
+  - first:
+      213: 3207536701687441120
+    second: Bow_Leg_MirethSanctuary_74
+  - first:
+      213: 1919622814349854591
+    second: Bow_Leg_MirethSanctuary_75
+  - first:
+      213: 6627611222090333772
+    second: Bow_Leg_MirethSanctuary_76
+  - first:
+      213: 8835100512846511937
+    second: Bow_Leg_MirethSanctuary_77
+  - first:
+      213: 4783393106080388076
+    second: Bow_Leg_MirethSanctuary_78
+  - first:
+      213: -9097019015617075990
+    second: Bow_Leg_MirethSanctuary_79
+  - first:
+      213: 4154120725796966602
+    second: Bow_Leg_MirethSanctuary_80
+  - first:
+      213: 4813940373683113007
+    second: Bow_Leg_MirethSanctuary_81
+  - first:
+      213: -3814238716509639288
+    second: Bow_Leg_MirethSanctuary_82
+  - first:
+      213: 233137582247420332
+    second: Bow_Leg_MirethSanctuary_83
+  - first:
+      213: -351048980109454643
+    second: Bow_Leg_MirethSanctuary_84
+  - first:
+      213: -2060120586242699140
+    second: Bow_Leg_MirethSanctuary_85
+  - first:
+      213: -6346970662333130540
+    second: Bow_Leg_MirethSanctuary_86
+  - first:
+      213: -4104981728337744476
+    second: Bow_Leg_MirethSanctuary_87
+  - first:
+      213: 6759331290538801573
+    second: Bow_Leg_MirethSanctuary_88
+  - first:
+      213: 7304304784509232969
+    second: Bow_Leg_MirethSanctuary_89
+  - first:
+      213: -3147226010040705427
+    second: Bow_Leg_MirethSanctuary_90
+  - first:
+      213: -1009567888519627273
+    second: Bow_Leg_MirethSanctuary_91
+  - first:
+      213: 2512559234120805465
+    second: Bow_Leg_MirethSanctuary_92
+  - first:
+      213: 8656192441875678696
+    second: Bow_Leg_MirethSanctuary_93
+  - first:
+      213: 8230175571424636947
+    second: Bow_Leg_MirethSanctuary_94
+  - first:
+      213: 6526553834721756553
+    second: Bow_Leg_MirethSanctuary_95
+  - first:
+      213: 613870055959412233
+    second: Bow_Leg_MirethSanctuary_96
+  - first:
+      213: 7390014016281125328
+    second: Bow_Leg_MirethSanctuary_97
+  - first:
+      213: 4695625714839938175
+    second: Bow_Leg_MirethSanctuary_98
+  - first:
+      213: -3434061830118413848
+    second: Bow_Leg_MirethSanctuary_99
+  - first:
+      213: 5281250150980476807
+    second: Bow_Leg_MirethSanctuary_100
+  - first:
+      213: -9035013387101896299
+    second: Bow_Leg_MirethSanctuary_101
+  - first:
+      213: 4011564699798411505
+    second: Bow_Leg_MirethSanctuary_102
+  - first:
+      213: 1852426243659685308
+    second: Bow_Leg_MirethSanctuary_103
+  - first:
+      213: -1282357792723475477
+    second: Bow_Leg_MirethSanctuary_104
+  - first:
+      213: -5489886201682429756
+    second: Bow_Leg_MirethSanctuary_105
+  - first:
+      213: -3021125858502654451
+    second: Bow_Leg_MirethSanctuary_106
+  - first:
+      213: -4986707984919725581
+    second: Bow_Leg_MirethSanctuary_107
+  - first:
+      213: -6401792528188403021
+    second: Bow_Leg_MirethSanctuary_108
+  - first:
+      213: 5317580325173588699
+    second: Bow_Leg_MirethSanctuary_109
+  - first:
+      213: 1793583404041754443
+    second: Bow_Leg_MirethSanctuary_110
+  - first:
+      213: 590951073581701333
+    second: Bow_Leg_MirethSanctuary_111
+  - first:
+      213: -8836282899672950491
+    second: Bow_Leg_MirethSanctuary_112
+  - first:
+      213: 4039613446369924209
+    second: Bow_Leg_MirethSanctuary_113
+  - first:
+      213: 836363224279818679
+    second: Bow_Leg_MirethSanctuary_114
+  - first:
+      213: -5406680607870882516
+    second: Bow_Leg_MirethSanctuary_115
+  - first:
+      213: -4670826602716238301
+    second: Bow_Leg_MirethSanctuary_116
+  - first:
+      213: -2963903831156144244
+    second: Bow_Leg_MirethSanctuary_117
+  - first:
+      213: -2074057996069010811
+    second: Bow_Leg_MirethSanctuary_118
+  - first:
+      213: -2574238810204400607
+    second: Bow_Leg_MirethSanctuary_119
+  - first:
+      213: 74012949973136870
+    second: Bow_Leg_MirethSanctuary_120
+  - first:
+      213: -5247227618146819571
+    second: Bow_Leg_MirethSanctuary_121
+  - first:
+      213: -8721671377060637169
+    second: Bow_Leg_MirethSanctuary_122
+  - first:
+      213: 6125171209269580515
+    second: Bow_Leg_MirethSanctuary_123
+  - first:
+      213: -2503309652511520187
+    second: Bow_Leg_MirethSanctuary_124
+  - first:
+      213: 1771925166075648815
+    second: Bow_Leg_MirethSanctuary_125
+  - first:
+      213: 6329908233171772824
+    second: Bow_Leg_MirethSanctuary_126
+  - first:
+      213: -4744041551566808643
+    second: Bow_Leg_MirethSanctuary_127
+  - first:
+      213: -8638166668881960992
+    second: Bow_Leg_MirethSanctuary_128
+  - first:
+      213: -4526820541400182709
+    second: Bow_Leg_MirethSanctuary_129
+  - first:
+      213: -3773259676009538275
+    second: Bow_Leg_MirethSanctuary_130
+  - first:
+      213: 1816038989861441889
+    second: Bow_Leg_MirethSanctuary_131
+  - first:
+      213: -1468161918241166525
+    second: Bow_Leg_MirethSanctuary_132
+  - first:
+      213: 6659496423064814890
+    second: Bow_Leg_MirethSanctuary_133
+  - first:
+      213: -6192706771026739560
+    second: Bow_Leg_MirethSanctuary_134
+  - first:
+      213: 3885062264220840873
+    second: Bow_Leg_MirethSanctuary_135
+  - first:
+      213: -7370132114402710638
+    second: Bow_Leg_MirethSanctuary_136
+  - first:
+      213: 487159097255811706
+    second: Bow_Leg_MirethSanctuary_137
+  - first:
+      213: 5745217978359956197
+    second: Bow_Leg_MirethSanctuary_138
+  - first:
+      213: -7398337643015949970
+    second: Bow_Leg_MirethSanctuary_139
+  - first:
+      213: 401681638955725909
+    second: Bow_Leg_MirethSanctuary_140
+  - first:
+      213: 7111623094638443966
+    second: Bow_Leg_MirethSanctuary_141
+  - first:
+      213: -3869315078064139983
+    second: Bow_Leg_MirethSanctuary_142
+  - first:
+      213: -8145024646513564959
+    second: Bow_Leg_MirethSanctuary_143
+  - first:
+      213: -1833768168411004325
+    second: Bow_Leg_MirethSanctuary_144
+  - first:
+      213: -1783599248206242055
+    second: Bow_Leg_MirethSanctuary_145
+  - first:
+      213: 7343191440503987478
+    second: Bow_Leg_MirethSanctuary_146
+  - first:
+      213: -1761239912996551705
+    second: Bow_Leg_MirethSanctuary_147
+  - first:
+      213: -3478563833135512303
+    second: Bow_Leg_MirethSanctuary_148
+  - first:
+      213: -4213382482549956289
+    second: Bow_Leg_MirethSanctuary_149
+  - first:
+      213: -8550387087894252996
+    second: Bow_Leg_MirethSanctuary_150
+  - first:
+      213: 8269281374968042502
+    second: Bow_Leg_MirethSanctuary_151
+  - first:
+      213: 2305778185770769954
+    second: Bow_Leg_MirethSanctuary_152
+  - first:
+      213: 2932057489491986295
+    second: Bow_Leg_MirethSanctuary_153
+  - first:
+      213: 6471481674818136712
+    second: Bow_Leg_MirethSanctuary_154
+  - first:
+      213: 4850700524008087782
+    second: Bow_Leg_MirethSanctuary_155
+  - first:
+      213: -4582604755198079160
+    second: Bow_Leg_MirethSanctuary_156
+  - first:
+      213: -2869126939331877376
+    second: Bow_Leg_MirethSanctuary_157
+  - first:
+      213: 8527181536687138323
+    second: Bow_Leg_MirethSanctuary_158
+  - first:
+      213: -8798680943243678815
+    second: Bow_Leg_MirethSanctuary_159
+  - first:
+      213: 5174472009969707558
+    second: Bow_Leg_MirethSanctuary_160
+  - first:
+      213: 5076859994375852550
+    second: Bow_Leg_MirethSanctuary_161
+  - first:
+      213: -394396943044255323
+    second: Bow_Leg_MirethSanctuary_162
+  - first:
+      213: 5605915584683792375
+    second: Bow_Leg_MirethSanctuary_163
+  - first:
+      213: -907547483909344373
+    second: Bow_Leg_MirethSanctuary_164
+  - first:
+      213: -7023980771896768499
+    second: Bow_Leg_MirethSanctuary_165
+  - first:
+      213: 6201568506890278488
+    second: Bow_Leg_MirethSanctuary_166
+  - first:
+      213: -4691683407615379320
+    second: Bow_Leg_MirethSanctuary_167
+  - first:
+      213: -3443284490343459296
+    second: Bow_Leg_MirethSanctuary_168
+  - first:
+      213: 7290626138828251433
+    second: Bow_Leg_MirethSanctuary_169
+  - first:
+      213: 6372179563503814982
+    second: Bow_Leg_MirethSanctuary_170
+  - first:
+      213: 2009056251497430986
+    second: Bow_Leg_MirethSanctuary_171
+  - first:
+      213: 3422008648055051165
+    second: Bow_Leg_MirethSanctuary_172
+  - first:
+      213: 8441145298627753485
+    second: Bow_Leg_MirethSanctuary_173
+  - first:
+      213: 1999827621054872985
+    second: Bow_Leg_MirethSanctuary_174
+  - first:
+      213: -3888536238432412522
+    second: Bow_Leg_MirethSanctuary_175
+  - first:
+      213: -5768271650762978992
+    second: Bow_Leg_MirethSanctuary_176
+  - first:
+      213: 6016527878047290126
+    second: Bow_Leg_MirethSanctuary_177
+  - first:
+      213: -2068025619630192821
+    second: Bow_Leg_MirethSanctuary_178
+  - first:
+      213: -358063737250142478
+    second: Bow_Leg_MirethSanctuary_179
+  - first:
+      213: -6078388822747270504
+    second: Bow_Leg_MirethSanctuary_180
+  - first:
+      213: 2362438276234289388
+    second: Bow_Leg_MirethSanctuary_181
+  - first:
+      213: 3101420915597850979
+    second: Bow_Leg_MirethSanctuary_182
+  - first:
+      213: -7709287934853052500
+    second: Bow_Leg_MirethSanctuary_183
+  - first:
+      213: -7607268980301963299
+    second: Bow_Leg_MirethSanctuary_184
+  - first:
+      213: -7355763799536661437
+    second: Bow_Leg_MirethSanctuary_185
+  - first:
+      213: 3289237609654717305
+    second: Bow_Leg_MirethSanctuary_186
+  - first:
+      213: 7105508981558483932
+    second: Bow_Leg_MirethSanctuary_187
+  - first:
+      213: 7208080381035254674
+    second: Bow_Leg_MirethSanctuary_188
+  - first:
+      213: 1131358894754562963
+    second: Bow_Leg_MirethSanctuary_189
+  - first:
+      213: -1718947648215799460
+    second: Bow_Leg_MirethSanctuary_190
+  - first:
+      213: -4790807334666721690
+    second: Bow_Leg_MirethSanctuary_191
+  - first:
+      213: -8073207210744259664
+    second: Bow_Leg_MirethSanctuary_192
+  - first:
+      213: -2753263247235859427
+    second: Bow_Leg_MirethSanctuary_193
+  - first:
+      213: 3470361103623679032
+    second: Bow_Leg_MirethSanctuary_194
+  - first:
+      213: -5588605404237771904
+    second: Bow_Leg_MirethSanctuary_195
+  - first:
+      213: -3169056196949925813
+    second: Bow_Leg_MirethSanctuary_196
+  - first:
+      213: 7037561737231764893
+    second: Bow_Leg_MirethSanctuary_197
+  - first:
+      213: -3489469350910771467
+    second: Bow_Leg_MirethSanctuary_198
+  - first:
+      213: 3052126888988248309
+    second: Bow_Leg_MirethSanctuary_199
+  - first:
+      213: 2367217262685400190
+    second: Bow_Leg_MirethSanctuary_200
+  - first:
+      213: -2152012528436855432
+    second: Bow_Leg_MirethSanctuary_201
+  - first:
+      213: 548802073358377370
+    second: Bow_Leg_MirethSanctuary_202
+  - first:
+      213: -5699287431022907293
+    second: Bow_Leg_MirethSanctuary_203
+  - first:
+      213: -2493383858144727696
+    second: Bow_Leg_MirethSanctuary_204
+  - first:
+      213: -3125439384565979887
+    second: Bow_Leg_MirethSanctuary_205
+  - first:
+      213: -4411749209243085349
+    second: Bow_Leg_MirethSanctuary_206
+  - first:
+      213: -1784263544256787471
+    second: Bow_Leg_MirethSanctuary_207
+  - first:
+      213: 8508975325699809453
+    second: Bow_Leg_MirethSanctuary_208
+  - first:
+      213: 5152245999279906272
+    second: Bow_Leg_MirethSanctuary_209
+  - first:
+      213: -1732009293872007080
+    second: Bow_Leg_MirethSanctuary_210
+  - first:
+      213: 1618872850443648603
+    second: Bow_Leg_MirethSanctuary_211
+  - first:
+      213: -1444948796975892917
+    second: Bow_Leg_MirethSanctuary_212
+  - first:
+      213: 3179795777511198308
+    second: Bow_Leg_MirethSanctuary_213
+  - first:
+      213: 4421557353939127195
+    second: Bow_Leg_MirethSanctuary_214
+  - first:
+      213: -3332027869105546760
+    second: Bow_Leg_MirethSanctuary_215
+  - first:
+      213: 1322662368107692561
+    second: Bow_Leg_MirethSanctuary_216
+  - first:
+      213: 2102142557269748696
+    second: Bow_Leg_MirethSanctuary_217
+  - first:
+      213: 4586680428554040690
+    second: Bow_Leg_MirethSanctuary_218
+  - first:
+      213: -4627740414735528379
+    second: Bow_Leg_MirethSanctuary_219
+  - first:
+      213: -3471749613761741975
+    second: Bow_Leg_MirethSanctuary_220
+  - first:
+      213: 2400400831494938928
+    second: Bow_Leg_MirethSanctuary_221
+  - first:
+      213: 3939560438036284952
+    second: Bow_Leg_MirethSanctuary_222
+  - first:
+      213: -2720190281676280637
+    second: Bow_Leg_MirethSanctuary_223
+  - first:
+      213: -8630800962253079197
+    second: Bow_Leg_MirethSanctuary_224
+  - first:
+      213: -1604572576794269424
+    second: Bow_Leg_MirethSanctuary_225
+  - first:
+      213: -3665299228312928346
+    second: Bow_Leg_MirethSanctuary_226
+  - first:
+      213: 1275905665608653715
+    second: Bow_Leg_MirethSanctuary_227
+  - first:
+      213: 4091196182397406452
+    second: Bow_Leg_MirethSanctuary_228
+  - first:
+      213: -4704528277847716983
+    second: Bow_Leg_MirethSanctuary_229
+  - first:
+      213: -635493492150479459
+    second: Bow_Leg_MirethSanctuary_230
+  - first:
+      213: 4605452680835833024
+    second: Bow_Leg_MirethSanctuary_231
+  - first:
+      213: 6810005513229237330
+    second: Bow_Leg_MirethSanctuary_232
+  - first:
+      213: 7452453504257095162
+    second: Bow_Leg_MirethSanctuary_233
+  - first:
+      213: -4742444794161473767
+    second: Bow_Leg_MirethSanctuary_234
+  - first:
+      213: 688871003615040700
+    second: Bow_Leg_MirethSanctuary_235
+  - first:
+      213: 723183234125964819
+    second: Bow_Leg_MirethSanctuary_236
+  - first:
+      213: -3650528268609513447
+    second: Bow_Leg_MirethSanctuary_237
+  - first:
+      213: -1518854221067451037
+    second: Bow_Leg_MirethSanctuary_238
+  - first:
+      213: -1182713003285183115
+    second: Bow_Leg_MirethSanctuary_239
+  - first:
+      213: -441107265657771558
+    second: Bow_Leg_MirethSanctuary_240
+  - first:
+      213: -9044829140662563004
+    second: Bow_Leg_MirethSanctuary_241
+  - first:
+      213: -2363138745701098656
+    second: Bow_Leg_MirethSanctuary_242
+  - first:
+      213: 157386015647877478
+    second: Bow_Leg_MirethSanctuary_243
+  - first:
+      213: 3420930212749224728
+    second: Bow_Leg_MirethSanctuary_244
+  - first:
+      213: 4150548460372048016
+    second: Bow_Leg_MirethSanctuary_245
+  - first:
+      213: 9060167035601097014
+    second: Bow_Leg_MirethSanctuary_246
+  - first:
+      213: 5480029631878052895
+    second: Bow_Leg_MirethSanctuary_247
+  - first:
+      213: -5820325289657131081
+    second: Bow_Leg_MirethSanctuary_248
+  - first:
+      213: -7255303022054155450
+    second: Bow_Leg_MirethSanctuary_249
+  - first:
+      213: 8630922376057565548
+    second: Bow_Leg_MirethSanctuary_250
+  - first:
+      213: -746299939043356763
+    second: Bow_Leg_MirethSanctuary_251
+  - first:
+      213: 2085939267681427903
+    second: Bow_Leg_MirethSanctuary_252
+  - first:
+      213: 9127562534093044764
+    second: Bow_Leg_MirethSanctuary_253
+  - first:
+      213: -2303263208846893787
+    second: Bow_Leg_MirethSanctuary_254
+  - first:
+      213: -4507262534673999995
+    second: Bow_Leg_MirethSanctuary_255
+  - first:
+      213: 4770181782862903498
+    second: Bow_Leg_MirethSanctuary_256
+  - first:
+      213: 8405936371458381217
+    second: Bow_Leg_MirethSanctuary_257
+  - first:
+      213: 8730590598936900043
+    second: Bow_Leg_MirethSanctuary_258
+  - first:
+      213: -3090514953186319515
+    second: Bow_Leg_MirethSanctuary_259
+  - first:
+      213: 9177364496035204608
+    second: Bow_Leg_MirethSanctuary_260
+  - first:
+      213: 5908677091006255950
+    second: Bow_Leg_MirethSanctuary_261
+  - first:
+      213: 3697741647765680046
+    second: Bow_Leg_MirethSanctuary_262
+  - first:
+      213: 1641023998788387746
+    second: Bow_Leg_MirethSanctuary_263
+  - first:
+      213: -7845269231066769946
+    second: Bow_Leg_MirethSanctuary_264
+  - first:
+      213: -1724058921069932637
+    second: Bow_Leg_MirethSanctuary_265
+  - first:
+      213: -8992434352132095746
+    second: Bow_Leg_MirethSanctuary_266
+  - first:
+      213: -5585187959808743680
+    second: Bow_Leg_MirethSanctuary_267
+  - first:
+      213: 1835950359172851464
+    second: Bow_Leg_MirethSanctuary_268
+  - first:
+      213: -4381067006429260096
+    second: Bow_Leg_MirethSanctuary_269
+  - first:
+      213: -7718954359220161448
+    second: Bow_Leg_MirethSanctuary_270
+  - first:
+      213: 8056369141831349493
+    second: Bow_Leg_MirethSanctuary_271
+  - first:
+      213: -3359688467103272716
+    second: Bow_Leg_MirethSanctuary_272
+  - first:
+      213: -3204483613818890788
+    second: Bow_Leg_MirethSanctuary_273
+  - first:
+      213: 3933044878139332432
+    second: Bow_Leg_MirethSanctuary_274
+  - first:
+      213: -6956397580337273831
+    second: Bow_Leg_MirethSanctuary_275
+  - first:
+      213: -8615891142214757963
+    second: Bow_Leg_MirethSanctuary_276
+  - first:
+      213: 116732576141982341
+    second: Bow_Leg_MirethSanctuary_277
+  - first:
+      213: 5537208233692049204
+    second: Bow_Leg_MirethSanctuary_278
+  - first:
+      213: -7771341093070115072
+    second: Bow_Leg_MirethSanctuary_279
+  - first:
+      213: -256563293439319068
+    second: Bow_Leg_MirethSanctuary_280
+  - first:
+      213: -526163960664455524
+    second: Bow_Leg_MirethSanctuary_281
+  - first:
+      213: 3262643590956076301
+    second: Bow_Leg_MirethSanctuary_282
+  - first:
+      213: 7734527345344143312
+    second: Bow_Leg_MirethSanctuary_283
+  - first:
+      213: -1318715482378439338
+    second: Bow_Leg_MirethSanctuary_284
+  - first:
+      213: -268395901549843866
+    second: Bow_Leg_MirethSanctuary_285
+  - first:
+      213: 6074540759213644385
+    second: Bow_Leg_MirethSanctuary_286
+  - first:
+      213: -4807654488443026250
+    second: Bow_Leg_MirethSanctuary_287
+  - first:
+      213: -3065368630024743440
+    second: Bow_Leg_MirethSanctuary_288
+  - first:
+      213: 7767227007178360165
+    second: Bow_Leg_MirethSanctuary_289
+  - first:
+      213: 8150460587683242898
+    second: Bow_Leg_MirethSanctuary_290
+  - first:
+      213: 7873699847361681436
+    second: Bow_Leg_MirethSanctuary_291
+  - first:
+      213: -478984414233567010
+    second: Bow_Leg_MirethSanctuary_292
+  - first:
+      213: 5910925647064656183
+    second: Bow_Leg_MirethSanctuary_293
+  - first:
+      213: -2406429326151711701
+    second: Bow_Leg_MirethSanctuary_294
+  - first:
+      213: 1101465663055453283
+    second: Bow_Leg_MirethSanctuary_295
+  - first:
+      213: 2003267282616649940
+    second: Bow_Leg_MirethSanctuary_296
+  - first:
+      213: -4703537341382053987
+    second: Bow_Leg_MirethSanctuary_297
+  - first:
+      213: 7063255057177788272
+    second: Bow_Leg_MirethSanctuary_298
+  - first:
+      213: 2623206206190609978
+    second: Bow_Leg_MirethSanctuary_299
+  - first:
+      213: 3251611529497791313
+    second: Bow_Leg_MirethSanctuary_300
+  - first:
+      213: -136170855211418207
+    second: Bow_Leg_MirethSanctuary_301
+  - first:
+      213: -8919842337637348347
+    second: Bow_Leg_MirethSanctuary_302
+  - first:
+      213: 6125156400195301115
+    second: Bow_Leg_MirethSanctuary_303
+  - first:
+      213: -2266829014555351037
+    second: Bow_Leg_MirethSanctuary_304
+  - first:
+      213: 3777039399105482620
+    second: Bow_Leg_MirethSanctuary_305
+  - first:
+      213: -770843237553985141
+    second: Bow_Leg_MirethSanctuary_306
+  - first:
+      213: 5219216892480049005
+    second: Bow_Leg_MirethSanctuary_307
+  - first:
+      213: 5263696336272906669
+    second: Bow_Leg_MirethSanctuary_308
+  - first:
+      213: -935484513075286516
+    second: Bow_Leg_MirethSanctuary_309
+  - first:
+      213: -6392160494446340071
+    second: Bow_Leg_MirethSanctuary_310
+  - first:
+      213: -6682111160275991440
+    second: Bow_Leg_MirethSanctuary_311
+  - first:
+      213: 9026053011028410750
+    second: Bow_Leg_MirethSanctuary_312
+  - first:
+      213: -758199607710240331
+    second: Bow_Leg_MirethSanctuary_313
+  - first:
+      213: -2369374989571270959
+    second: Bow_Leg_MirethSanctuary_314
+  - first:
+      213: -5282034651353665457
+    second: Bow_Leg_MirethSanctuary_315
+  - first:
+      213: -951023042542742958
+    second: Bow_Leg_MirethSanctuary_316
+  - first:
+      213: 5360380449424485221
+    second: Bow_Leg_MirethSanctuary_317
+  - first:
+      213: -6351504569854844217
+    second: Bow_Leg_MirethSanctuary_318
+  - first:
+      213: 4113213111305192330
+    second: Bow_Leg_MirethSanctuary_319
+  - first:
+      213: 1605843892303754631
+    second: Bow_Leg_MirethSanctuary_320
+  - first:
+      213: 5843296956935337277
+    second: Bow_Leg_MirethSanctuary_321
+  - first:
+      213: 6270016366669103921
+    second: Bow_Leg_MirethSanctuary_322
+  - first:
+      213: -579188829578119449
+    second: Bow_Leg_MirethSanctuary_323
+  - first:
+      213: -141139433511823795
+    second: Bow_Leg_MirethSanctuary_324
+  - first:
+      213: -6930275300661474143
+    second: Bow_Leg_MirethSanctuary_325
+  - first:
+      213: -7512186078484482274
+    second: Bow_Leg_MirethSanctuary_326
+  - first:
+      213: -8976292218714578201
+    second: Bow_Leg_MirethSanctuary_327
+  - first:
+      213: 7053187358143607834
+    second: Bow_Leg_MirethSanctuary_328
+  - first:
+      213: 7470355071175755223
+    second: Bow_Leg_MirethSanctuary_329
+  - first:
+      213: -4702166599373597709
+    second: Bow_Leg_MirethSanctuary_330
+  - first:
+      213: -226351119259121077
+    second: Bow_Leg_MirethSanctuary_331
+  - first:
+      213: 8893359513883001685
+    second: Bow_Leg_MirethSanctuary_332
+  - first:
+      213: -2560873594388683149
+    second: Bow_Leg_MirethSanctuary_333
+  - first:
+      213: -58770682742469731
+    second: Bow_Leg_MirethSanctuary_334
+  - first:
+      213: -3314626538856946475
+    second: Bow_Leg_MirethSanctuary_335
+  - first:
+      213: 8640895154091021445
+    second: Bow_Leg_MirethSanctuary_336
+  - first:
+      213: -6568759035280703529
+    second: Bow_Leg_MirethSanctuary_337
+  - first:
+      213: 2831928933252149209
+    second: Bow_Leg_MirethSanctuary_338
+  - first:
+      213: 2973003137992477686
+    second: Bow_Leg_MirethSanctuary_339
+  - first:
+      213: 5551014512345806263
+    second: Bow_Leg_MirethSanctuary_340
+  - first:
+      213: -5831645544648397821
+    second: Bow_Leg_MirethSanctuary_341
+  - first:
+      213: -4712371210197980658
+    second: Bow_Leg_MirethSanctuary_342
+  - first:
+      213: 5542280170799320815
+    second: Bow_Leg_MirethSanctuary_343
+  - first:
+      213: 4783978551809330209
+    second: Bow_Leg_MirethSanctuary_344
+  - first:
+      213: 6505631835937887112
+    second: Bow_Leg_MirethSanctuary_345
+  - first:
+      213: 1902304518666804178
+    second: Bow_Leg_MirethSanctuary_346
+  - first:
+      213: -2673943843993918870
+    second: Bow_Leg_MirethSanctuary_347
+  - first:
+      213: 7362813479800968898
+    second: Bow_Leg_MirethSanctuary_348
+  - first:
+      213: 8790882701207443123
+    second: Bow_Leg_MirethSanctuary_349
+  - first:
+      213: -122797947878934540
+    second: Bow_Leg_MirethSanctuary_350
+  - first:
+      213: 4630026433049526021
+    second: Bow_Leg_MirethSanctuary_351
+  - first:
+      213: -9032650105118905389
+    second: Bow_Leg_MirethSanctuary_352
+  - first:
+      213: -1088305400712380199
+    second: Bow_Leg_MirethSanctuary_353
+  - first:
+      213: -3202047448330095316
+    second: Bow_Leg_MirethSanctuary_354
+  - first:
+      213: -8742808541154798712
+    second: Bow_Leg_MirethSanctuary_355
+  - first:
+      213: -1160617123282831445
+    second: Bow_Leg_MirethSanctuary_356
+  - first:
+      213: 138176465216464138
+    second: Bow_Leg_MirethSanctuary_357
+  - first:
+      213: -3245883123024068970
+    second: Bow_Leg_MirethSanctuary_358
+  - first:
+      213: -6270480077784409671
+    second: Bow_Leg_MirethSanctuary_359
+  - first:
+      213: -2062174347643609073
+    second: Bow_Leg_MirethSanctuary_360
+  - first:
+      213: 887037688719524411
+    second: Bow_Leg_MirethSanctuary_361
+  - first:
+      213: 6887694129237724495
+    second: Bow_Leg_MirethSanctuary_362
+  - first:
+      213: -961470935775473371
+    second: Bow_Leg_MirethSanctuary_363
+  - first:
+      213: -154299607637908022
+    second: Bow_Leg_MirethSanctuary_364
+  - first:
+      213: -3548465826681618376
+    second: Bow_Leg_MirethSanctuary_365
+  - first:
+      213: -4974762278852792009
+    second: Bow_Leg_MirethSanctuary_366
+  - first:
+      213: -3648203817728048274
+    second: Bow_Leg_MirethSanctuary_367
+  - first:
+      213: 8573592420932515114
+    second: Bow_Leg_MirethSanctuary_368
+  - first:
+      213: 7084450928051956679
+    second: Bow_Leg_MirethSanctuary_369
+  - first:
+      213: -2631276926226989708
+    second: Bow_Leg_MirethSanctuary_370
+  - first:
+      213: 4117474796302176994
+    second: Bow_Leg_MirethSanctuary_371
+  - first:
+      213: 7366496855804032935
+    second: Bow_Leg_MirethSanctuary_372
+  - first:
+      213: -1078576976201159866
+    second: Bow_Leg_MirethSanctuary_373
+  - first:
+      213: 2820020021755537008
+    second: Bow_Leg_MirethSanctuary_374
+  - first:
+      213: 5191976465312552752
+    second: Bow_Leg_MirethSanctuary_375
+  - first:
+      213: 3176611750077997917
+    second: Bow_Leg_MirethSanctuary_376
+  - first:
+      213: 124198636912386450
+    second: Bow_Leg_MirethSanctuary_377
+  - first:
+      213: 3961891319279998308
+    second: Bow_Leg_MirethSanctuary_378
+  - first:
+      213: -3282221746385506176
+    second: Bow_Leg_MirethSanctuary_379
+  - first:
+      213: -8018284581377522073
+    second: Bow_Leg_MirethSanctuary_380
+  - first:
+      213: 1933996896960543546
+    second: Bow_Leg_MirethSanctuary_381
+  - first:
+      213: -2324909466072873187
+    second: Bow_Leg_MirethSanctuary_382
+  - first:
+      213: -1858473739064089001
+    second: Bow_Leg_MirethSanctuary_383
+  - first:
+      213: 4290886997822128672
+    second: Bow_Leg_MirethSanctuary_384
+  - first:
+      213: 6640387657392058211
+    second: Bow_Leg_MirethSanctuary_385
+  - first:
+      213: 317719508734075290
+    second: Bow_Leg_MirethSanctuary_386
+  - first:
+      213: 5187706115835408879
+    second: Bow_Leg_MirethSanctuary_387
+  - first:
+      213: -149377474790982948
+    second: Bow_Leg_MirethSanctuary_388
+  - first:
+      213: 6367305228808073968
+    second: Bow_Leg_MirethSanctuary_389
+  - first:
+      213: 6628244460113810206
+    second: Bow_Leg_MirethSanctuary_390
+  - first:
+      213: 374415339135064408
+    second: Bow_Leg_MirethSanctuary_391
+  - first:
+      213: 2165180695098738531
+    second: Bow_Leg_MirethSanctuary_392
+  - first:
+      213: -4622224771782314029
+    second: Bow_Leg_MirethSanctuary_393
+  - first:
+      213: 631543005431293560
+    second: Bow_Leg_MirethSanctuary_394
+  - first:
+      213: 5614770869640801069
+    second: Bow_Leg_MirethSanctuary_395
+  - first:
+      213: -4689225080927273932
+    second: Bow_Leg_MirethSanctuary_396
+  - first:
+      213: 7226099944071424089
+    second: Bow_Leg_MirethSanctuary_397
+  - first:
+      213: 274971501898053821
+    second: Bow_Leg_MirethSanctuary_398
+  - first:
+      213: 6970084088410654798
+    second: Bow_Leg_MirethSanctuary_399
+  - first:
+      213: -3054195014933500616
+    second: Bow_Leg_MirethSanctuary_400
+  - first:
+      213: 1939388003421281354
+    second: Bow_Leg_MirethSanctuary_401
+  - first:
+      213: 6054523257409599641
+    second: Bow_Leg_MirethSanctuary_402
+  - first:
+      213: 5210426442221726391
+    second: Bow_Leg_MirethSanctuary_403
+  - first:
+      213: -8511014361118790632
+    second: Bow_Leg_MirethSanctuary_404
+  - first:
+      213: -295953835614958782
+    second: Bow_Leg_MirethSanctuary_405
+  - first:
+      213: 881077680928305101
+    second: Bow_Leg_MirethSanctuary_406
+  - first:
+      213: 8492443639775696144
+    second: Bow_Leg_MirethSanctuary_407
+  - first:
+      213: 9143416682913739537
+    second: Bow_Leg_MirethSanctuary_408
+  - first:
+      213: 4028817988624265221
+    second: Bow_Leg_MirethSanctuary_409
+  - first:
+      213: -3566411611721410869
+    second: Bow_Leg_MirethSanctuary_410
+  - first:
+      213: 1184118274504028987
+    second: Bow_Leg_MirethSanctuary_411
+  - first:
+      213: -6828026456645670194
+    second: Bow_Leg_MirethSanctuary_412
+  - first:
+      213: -4034356031007446798
+    second: Bow_Leg_MirethSanctuary_413
+  - first:
+      213: 7055350083919703009
+    second: Bow_Leg_MirethSanctuary_414
+  - first:
+      213: -1088536782779285076
+    second: Bow_Leg_MirethSanctuary_415
+  - first:
+      213: 7813570017778926538
+    second: Bow_Leg_MirethSanctuary_416
+  - first:
+      213: 434689584384172108
+    second: Bow_Leg_MirethSanctuary_417
+  - first:
+      213: 7437212193258391665
+    second: Bow_Leg_MirethSanctuary_418
+  - first:
+      213: 6103025624979891446
+    second: Bow_Leg_MirethSanctuary_419
+  - first:
+      213: -4146876133952937127
+    second: Bow_Leg_MirethSanctuary_420
+  - first:
+      213: -4031424731862953016
+    second: Bow_Leg_MirethSanctuary_421
+  - first:
+      213: 7786509497896111089
+    second: Bow_Leg_MirethSanctuary_422
+  - first:
+      213: -2613230028069046664
+    second: Bow_Leg_MirethSanctuary_423
+  - first:
+      213: -326885188019619149
+    second: Bow_Leg_MirethSanctuary_424
+  - first:
+      213: -9056358849151608944
+    second: Bow_Leg_MirethSanctuary_425
+  - first:
+      213: -3799365047346741825
+    second: Bow_Leg_MirethSanctuary_426
+  - first:
+      213: 1255242272720645625
+    second: Bow_Leg_MirethSanctuary_427
+  - first:
+      213: 4128220282394545307
+    second: Bow_Leg_MirethSanctuary_428
+  - first:
+      213: -2353528887790091059
+    second: Bow_Leg_MirethSanctuary_429
+  - first:
+      213: 228028891529045660
+    second: Bow_Leg_MirethSanctuary_430
+  - first:
+      213: -5148129608284841142
+    second: Bow_Leg_MirethSanctuary_431
+  - first:
+      213: -8083747486654967104
+    second: Bow_Leg_MirethSanctuary_432
+  - first:
+      213: 8334874439316152543
+    second: Bow_Leg_MirethSanctuary_433
+  - first:
+      213: 5419760470809324910
+    second: Bow_Leg_MirethSanctuary_434
+  - first:
+      213: 6643200194340839969
+    second: Bow_Leg_MirethSanctuary_435
+  - first:
+      213: 8545218686468647542
+    second: Bow_Leg_MirethSanctuary_436
+  - first:
+      213: 9008861925705992518
+    second: Bow_Leg_MirethSanctuary_437
+  - first:
+      213: -7041870008851044301
+    second: Bow_Leg_MirethSanctuary_438
+  - first:
+      213: 2397749181004667489
+    second: Bow_Leg_MirethSanctuary_439
+  - first:
+      213: -6257238914259835597
+    second: Bow_Leg_MirethSanctuary_440
+  - first:
+      213: 5784208904107616847
+    second: Bow_Leg_MirethSanctuary_441
+  - first:
+      213: -8318311901070456909
+    second: Bow_Leg_MirethSanctuary_442
+  - first:
+      213: -1408302449555859284
+    second: Bow_Leg_MirethSanctuary_443
+  - first:
+      213: -2520290900022215849
+    second: Bow_Leg_MirethSanctuary_444
+  - first:
+      213: 5722532721103118767
+    second: Bow_Leg_MirethSanctuary_445
+  - first:
+      213: 2823105738187437654
+    second: Bow_Leg_MirethSanctuary_446
+  - first:
+      213: -1831609832167031192
+    second: Bow_Leg_MirethSanctuary_447
+  - first:
+      213: 8883880936945875342
+    second: Bow_Leg_MirethSanctuary_448
+  - first:
+      213: 7820348418640418480
+    second: Bow_Leg_MirethSanctuary_449
+  - first:
+      213: -4278042339188997434
+    second: Bow_Leg_MirethSanctuary_450
+  - first:
+      213: -6558470900871380279
+    second: Bow_Leg_MirethSanctuary_451
+  - first:
+      213: 7054902688307070940
+    second: Bow_Leg_MirethSanctuary_452
+  - first:
+      213: 5283834137357637280
+    second: Bow_Leg_MirethSanctuary_453
+  - first:
+      213: -3696759947214428625
+    second: Bow_Leg_MirethSanctuary_454
+  - first:
+      213: 4649927289753864207
+    second: Bow_Leg_MirethSanctuary_455
+  - first:
+      213: -5111496097606033562
+    second: Bow_Leg_MirethSanctuary_456
+  - first:
+      213: 790255703689271844
+    second: Bow_Leg_MirethSanctuary_457
+  - first:
+      213: -1340151804016395577
+    second: Bow_Leg_MirethSanctuary_458
+  - first:
+      213: 2999799911527024327
+    second: Bow_Leg_MirethSanctuary_459
+  - first:
+      213: -471065112185623489
+    second: Bow_Leg_MirethSanctuary_460
+  - first:
+      213: 1269776774701751543
+    second: Bow_Leg_MirethSanctuary_461
+  - first:
+      213: 504646197269051253
+    second: Bow_Leg_MirethSanctuary_462
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a7f0e44601ec03439e98fc47d31bb63
+      internalID: 957309073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_001
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f68fab19c80a0c45a9cdcc3e5874692
+      internalID: 1996343065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_002
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56fcd26a5f0c3c941bed8644aa127df6
+      internalID: 509979483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_003
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86e95403944328e45963e4f6597295fb
+      internalID: -923943763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_004
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 727195aa0934189489fe0412ebf0181c
+      internalID: 906980789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_005
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e1876ea47f6f6468da6b1866087821
+      internalID: 677800123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_006
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c25065a506c952844b714a0d5af47932
+      internalID: -1099475299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56bdca3acf42be946bb99c725cb781f3
+      internalID: -1898066426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_008
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f7d4b3fe6c625a40af451b569889436
+      internalID: 664005147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_009
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2af1d3752c4a40d4398e82196287c492
+      internalID: -2140656855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_010
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29367a48d133cc44a8acfffdcb5a8189
+      internalID: -918281167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_011
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cad06aa3e16a10445b6dd950dc40f7b6
+      internalID: -367334642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_012
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aec29014424f59e449398629eb7ecf1a
+      internalID: 1127449452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_013
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6a9b325019ee69478f22c27249db5d4
+      internalID: 638755965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f220cbdf61d5a40bd1344380a567d6
+      internalID: -1629180451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_015
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 669e8efd88148cd45b4ef4a262a53c56
+      internalID: -47731527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_016
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd6dd6b81364fa41a0676b4fae2f96a
+      internalID: 1998037601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_017
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da7e402820472d44ab70dcef5d35846a
+      internalID: 1212662820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_018
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf3bbff98ff805e4587abd12d9e97320
+      internalID: 781636635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_019
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5e497ef1c1457498a385b832f6f3a7
+      internalID: -1778593373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_020
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc39391deb68c834aaaad723483a5b93
+      internalID: -1504323153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e93d53f287a75542ba785a73dadc225
+      internalID: 1372477444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_022
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7feb9ff9491617b42b95a364b10d4273
+      internalID: 823106102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_023
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f691ba4219171c4fa8583073f1c8549
+      internalID: -90956421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_024
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 395d89a7e1ffe254381a31a47f041ae8
+      internalID: -1800548311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_025
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c4822d60fad3fe46a642fad65d8569e
+      internalID: 175616226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_026
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8fd0502d4372fc4998df9ead7be147b
+      internalID: 215123759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_027
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f19b798fcbff22b48ae82c6dc5413638
+      internalID: -1621083757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70184344b09954e4999ee876a5a3bfc2
+      internalID: 592957615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_029
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a62ad5feccdf90e4b8bab18f970bef92
+      internalID: -1381649600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_030
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e44d8f34a28853f46b4dd075dc6796ab
+      internalID: -2042412769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_031
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6425ff42d598c542a34df2500f8b835
+      internalID: -1556169197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_032
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5992c1359fe3744c92b5b14f0fe6203
+      internalID: 68862624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_033
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34082422afd21a24581ebf349ffda71d
+      internalID: 1301109941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_034
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a1291fbbb052d7489a2573b37d1e974
+      internalID: 474248689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a9c5c721af61f442996a84ab9122629
+      internalID: 1603468914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_036
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59362571926f05d4eb5b3a004190229a
+      internalID: 1551602746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_037
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93d9327546e13614a811068753d30e27
+      internalID: -269572370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_038
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff08e10f6ccfa0446ad02cce8f7566d2
+      internalID: 409153107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_039
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3681e3c8789b2554ebb8f45a0ed5e9fe
+      internalID: 979030086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_040
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ed8a6dc8f6714c4cb54e2aacdba43f0
+      internalID: 121806312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_041
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78485106644831f4ebded2772dfaa9cb
+      internalID: 2080841161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8df563d3628a47c498db9a47494a2d13
+      internalID: 1265358231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_043
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 078cb30220db9a14f8fe5ccba2c0464d
+      internalID: -1266587285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_044
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 064e1d88122f6374880256578c03b4a0
+      internalID: 385620553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_045
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbd33490764a40143b46cd1227637f96
+      internalID: 49590563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_046
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19479ba93fe02ce4e8fdf568f571163a
+      internalID: -2063549529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_047
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf3073cbc6baca04aa8ebe3b9a4fe33d
+      internalID: -1122182997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_048
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96ce45e37b254a541ba88a83c765fbc6
+      internalID: -1615245517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04277277e46ecee428eecb81dfa94e35
+      internalID: -1619441575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_050
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cbed61ab5fe1bc4aa00f47eb19d8fde
+      internalID: -1884768445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_051
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8adb61d9d97d20a429fcba4bd9f3c06e
+      internalID: -41651654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_052
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72369eae6805de24ba488d7c41c95380
+      internalID: 352266846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_053
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7e609cd5c449f0488340780f67d5480
+      internalID: -511511855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_054
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 115811ae5ee1630448db3e6506f4c138
+      internalID: 600855372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_055
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 181be00d73da97d42865bcfa1ae28ef7
+      internalID: 1163400721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd926a9ea439ad84ba3c8792470ed852
+      internalID: -356330910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_057
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27b5498a4b3dc8e498cc3d189e488431
+      internalID: -1323827894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_058
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d21943408a945a4d9e4874f7653590d
+      internalID: -1336125749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_059
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f899c7db35cf54189729bdb5ec81c5
+      internalID: 1891751011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_060
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a753ef14a7bc614dbc8473b37c261c3
+      internalID: -932129402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_061
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc533eb7bc0e46f4ea6d952f516135bd
+      internalID: 2023021531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_062
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db89b58fd3999c540b011c6c70f8615f
+      internalID: 1638536467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75852691dffd43c4d8d9b30e02445bbf
+      internalID: 1690159575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_064
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01b6cb596cb03d842b7a342ce7eb54db
+      internalID: -1812565566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_065
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7736030537cd0d8498b8865c3d1c0226
+      internalID: 248608654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_066
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a93ea5d4bb9b9db4ab595f96ed99c069
+      internalID: 1441891069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_067
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6094776f627aec4b87602c59308313b
+      internalID: -1269601291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_068
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97939ecbf4188aa4ca21e8044ac772fe
+      internalID: -494647982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_069
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98d72d2034ffe0a4a9a82752977f7096
+      internalID: -863390291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c930ff90f7c607e42b2c9225b9512eb6
+      internalID: 1022540186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_071
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd39924b71c9d264585b919e51d5bab9
+      internalID: -198750558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_072
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ab740e8e42b4ac4aa4e1878cd69cc09
+      internalID: -1426293462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_073
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b14f666790697cd44be2caa7f6a28027
+      internalID: -1635192307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_074
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1f7a59f6cea41843be864b5ed240bed
+      internalID: 1956463113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_075
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f9cdff3ed71db43adb17bb66c8a681
+      internalID: -424927459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_076
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54a46f55212839b49981d8cc35b6e09f
+      internalID: -1834007995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dffdd9a5e73ced45adbc9c826cc5194
+      internalID: -1915750962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_078
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1916d69d4f5204fa6dcc5de3abe35b
+      internalID: -1655262042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_079
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de069c74395973a4b89230cc817e8e0c
+      internalID: 1971265693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_080
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e201ea7cea03e944ca85ad8a2a429dfc
+      internalID: 1875129094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_081
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a53c6ec93164ce549ba289de1f8ab7ff
+      internalID: -1807970859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_082
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe459e3c2e17b374db737d5cf0e753b7
+      internalID: -553145409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_083
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bb64941e0073ca42ad547bfe5c8c30f
+      internalID: 656196596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e94249cf974107469396ad0a77a40d9
+      internalID: 41769123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_085
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4549de35f8cf3e94d8cb03418e080190
+      internalID: -86182222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_086
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52b097dd11219dd428f659a1e6ec8113
+      internalID: 1484166116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethSanctuary_087
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20365dfb08c12944287cd90215097631
+      internalID: -519611583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e7f6dc3cd532dbd4b99f5e97ace567ec
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Leg_MirethSanctuary_0: 8029852099965883114
+      Bow_Leg_MirethSanctuary_000: 957309073
+      Bow_Leg_MirethSanctuary_001: 1996343065
+      Bow_Leg_MirethSanctuary_002: 509979483
+      Bow_Leg_MirethSanctuary_003: -923943763
+      Bow_Leg_MirethSanctuary_004: 906980789
+      Bow_Leg_MirethSanctuary_005: 677800123
+      Bow_Leg_MirethSanctuary_006: -1099475299
+      Bow_Leg_MirethSanctuary_007: -1898066426
+      Bow_Leg_MirethSanctuary_008: 664005147
+      Bow_Leg_MirethSanctuary_009: -2140656855
+      Bow_Leg_MirethSanctuary_010: -918281167
+      Bow_Leg_MirethSanctuary_011: -367334642
+      Bow_Leg_MirethSanctuary_012: 1127449452
+      Bow_Leg_MirethSanctuary_013: 638755965
+      Bow_Leg_MirethSanctuary_014: -1629180451
+      Bow_Leg_MirethSanctuary_015: -47731527
+      Bow_Leg_MirethSanctuary_016: 1998037601
+      Bow_Leg_MirethSanctuary_017: 1212662820
+      Bow_Leg_MirethSanctuary_018: 781636635
+      Bow_Leg_MirethSanctuary_019: -1778593373
+      Bow_Leg_MirethSanctuary_020: -1504323153
+      Bow_Leg_MirethSanctuary_021: 1372477444
+      Bow_Leg_MirethSanctuary_022: 823106102
+      Bow_Leg_MirethSanctuary_023: -90956421
+      Bow_Leg_MirethSanctuary_024: -1800548311
+      Bow_Leg_MirethSanctuary_025: 175616226
+      Bow_Leg_MirethSanctuary_026: 215123759
+      Bow_Leg_MirethSanctuary_027: -1621083757
+      Bow_Leg_MirethSanctuary_028: 592957615
+      Bow_Leg_MirethSanctuary_029: -1381649600
+      Bow_Leg_MirethSanctuary_030: -2042412769
+      Bow_Leg_MirethSanctuary_031: -1556169197
+      Bow_Leg_MirethSanctuary_032: 68862624
+      Bow_Leg_MirethSanctuary_033: 1301109941
+      Bow_Leg_MirethSanctuary_034: 474248689
+      Bow_Leg_MirethSanctuary_035: 1603468914
+      Bow_Leg_MirethSanctuary_036: 1551602746
+      Bow_Leg_MirethSanctuary_037: -269572370
+      Bow_Leg_MirethSanctuary_038: 409153107
+      Bow_Leg_MirethSanctuary_039: 979030086
+      Bow_Leg_MirethSanctuary_040: 121806312
+      Bow_Leg_MirethSanctuary_041: 2080841161
+      Bow_Leg_MirethSanctuary_042: 1265358231
+      Bow_Leg_MirethSanctuary_043: -1266587285
+      Bow_Leg_MirethSanctuary_044: 385620553
+      Bow_Leg_MirethSanctuary_045: 49590563
+      Bow_Leg_MirethSanctuary_046: -2063549529
+      Bow_Leg_MirethSanctuary_047: -1122182997
+      Bow_Leg_MirethSanctuary_048: -1615245517
+      Bow_Leg_MirethSanctuary_049: -1619441575
+      Bow_Leg_MirethSanctuary_050: -1884768445
+      Bow_Leg_MirethSanctuary_051: -41651654
+      Bow_Leg_MirethSanctuary_052: 352266846
+      Bow_Leg_MirethSanctuary_053: -511511855
+      Bow_Leg_MirethSanctuary_054: 600855372
+      Bow_Leg_MirethSanctuary_055: 1163400721
+      Bow_Leg_MirethSanctuary_056: -356330910
+      Bow_Leg_MirethSanctuary_057: -1323827894
+      Bow_Leg_MirethSanctuary_058: -1336125749
+      Bow_Leg_MirethSanctuary_059: 1891751011
+      Bow_Leg_MirethSanctuary_060: -932129402
+      Bow_Leg_MirethSanctuary_061: 2023021531
+      Bow_Leg_MirethSanctuary_062: 1638536467
+      Bow_Leg_MirethSanctuary_063: 1690159575
+      Bow_Leg_MirethSanctuary_064: -1812565566
+      Bow_Leg_MirethSanctuary_065: 248608654
+      Bow_Leg_MirethSanctuary_066: 1441891069
+      Bow_Leg_MirethSanctuary_067: -1269601291
+      Bow_Leg_MirethSanctuary_068: -494647982
+      Bow_Leg_MirethSanctuary_069: -863390291
+      Bow_Leg_MirethSanctuary_070: 1022540186
+      Bow_Leg_MirethSanctuary_071: -198750558
+      Bow_Leg_MirethSanctuary_072: -1426293462
+      Bow_Leg_MirethSanctuary_073: -1635192307
+      Bow_Leg_MirethSanctuary_074: 1956463113
+      Bow_Leg_MirethSanctuary_075: -424927459
+      Bow_Leg_MirethSanctuary_076: -1834007995
+      Bow_Leg_MirethSanctuary_077: -1915750962
+      Bow_Leg_MirethSanctuary_078: -1655262042
+      Bow_Leg_MirethSanctuary_079: 1971265693
+      Bow_Leg_MirethSanctuary_080: 1875129094
+      Bow_Leg_MirethSanctuary_081: -1807970859
+      Bow_Leg_MirethSanctuary_082: -553145409
+      Bow_Leg_MirethSanctuary_083: 656196596
+      Bow_Leg_MirethSanctuary_084: 41769123
+      Bow_Leg_MirethSanctuary_085: -86182222
+      Bow_Leg_MirethSanctuary_086: 1484166116
+      Bow_Leg_MirethSanctuary_087: -519611583
+      Bow_Leg_MirethSanctuary_1: 7391967094278439689
+      Bow_Leg_MirethSanctuary_10: 2220677737103717820
+      Bow_Leg_MirethSanctuary_100: 5281250150980476807
+      Bow_Leg_MirethSanctuary_101: -9035013387101896299
+      Bow_Leg_MirethSanctuary_102: 4011564699798411505
+      Bow_Leg_MirethSanctuary_103: 1852426243659685308
+      Bow_Leg_MirethSanctuary_104: -1282357792723475477
+      Bow_Leg_MirethSanctuary_105: -5489886201682429756
+      Bow_Leg_MirethSanctuary_106: -3021125858502654451
+      Bow_Leg_MirethSanctuary_107: -4986707984919725581
+      Bow_Leg_MirethSanctuary_108: -6401792528188403021
+      Bow_Leg_MirethSanctuary_109: 5317580325173588699
+      Bow_Leg_MirethSanctuary_11: 430373787420624368
+      Bow_Leg_MirethSanctuary_110: 1793583404041754443
+      Bow_Leg_MirethSanctuary_111: 590951073581701333
+      Bow_Leg_MirethSanctuary_112: -8836282899672950491
+      Bow_Leg_MirethSanctuary_113: 4039613446369924209
+      Bow_Leg_MirethSanctuary_114: 836363224279818679
+      Bow_Leg_MirethSanctuary_115: -5406680607870882516
+      Bow_Leg_MirethSanctuary_116: -4670826602716238301
+      Bow_Leg_MirethSanctuary_117: -2963903831156144244
+      Bow_Leg_MirethSanctuary_118: -2074057996069010811
+      Bow_Leg_MirethSanctuary_119: -2574238810204400607
+      Bow_Leg_MirethSanctuary_12: 5778180747136963381
+      Bow_Leg_MirethSanctuary_120: 74012949973136870
+      Bow_Leg_MirethSanctuary_121: -5247227618146819571
+      Bow_Leg_MirethSanctuary_122: -8721671377060637169
+      Bow_Leg_MirethSanctuary_123: 6125171209269580515
+      Bow_Leg_MirethSanctuary_124: -2503309652511520187
+      Bow_Leg_MirethSanctuary_125: 1771925166075648815
+      Bow_Leg_MirethSanctuary_126: 6329908233171772824
+      Bow_Leg_MirethSanctuary_127: -4744041551566808643
+      Bow_Leg_MirethSanctuary_128: -8638166668881960992
+      Bow_Leg_MirethSanctuary_129: -4526820541400182709
+      Bow_Leg_MirethSanctuary_13: -7957993907312213173
+      Bow_Leg_MirethSanctuary_130: -3773259676009538275
+      Bow_Leg_MirethSanctuary_131: 1816038989861441889
+      Bow_Leg_MirethSanctuary_132: -1468161918241166525
+      Bow_Leg_MirethSanctuary_133: 6659496423064814890
+      Bow_Leg_MirethSanctuary_134: -6192706771026739560
+      Bow_Leg_MirethSanctuary_135: 3885062264220840873
+      Bow_Leg_MirethSanctuary_136: -7370132114402710638
+      Bow_Leg_MirethSanctuary_137: 487159097255811706
+      Bow_Leg_MirethSanctuary_138: 5745217978359956197
+      Bow_Leg_MirethSanctuary_139: -7398337643015949970
+      Bow_Leg_MirethSanctuary_14: 6153679143797024628
+      Bow_Leg_MirethSanctuary_140: 401681638955725909
+      Bow_Leg_MirethSanctuary_141: 7111623094638443966
+      Bow_Leg_MirethSanctuary_142: -3869315078064139983
+      Bow_Leg_MirethSanctuary_143: -8145024646513564959
+      Bow_Leg_MirethSanctuary_144: -1833768168411004325
+      Bow_Leg_MirethSanctuary_145: -1783599248206242055
+      Bow_Leg_MirethSanctuary_146: 7343191440503987478
+      Bow_Leg_MirethSanctuary_147: -1761239912996551705
+      Bow_Leg_MirethSanctuary_148: -3478563833135512303
+      Bow_Leg_MirethSanctuary_149: -4213382482549956289
+      Bow_Leg_MirethSanctuary_15: 6723569767495257716
+      Bow_Leg_MirethSanctuary_150: -8550387087894252996
+      Bow_Leg_MirethSanctuary_151: 8269281374968042502
+      Bow_Leg_MirethSanctuary_152: 2305778185770769954
+      Bow_Leg_MirethSanctuary_153: 2932057489491986295
+      Bow_Leg_MirethSanctuary_154: 6471481674818136712
+      Bow_Leg_MirethSanctuary_155: 4850700524008087782
+      Bow_Leg_MirethSanctuary_156: -4582604755198079160
+      Bow_Leg_MirethSanctuary_157: -2869126939331877376
+      Bow_Leg_MirethSanctuary_158: 8527181536687138323
+      Bow_Leg_MirethSanctuary_159: -8798680943243678815
+      Bow_Leg_MirethSanctuary_16: -8905321227854503646
+      Bow_Leg_MirethSanctuary_160: 5174472009969707558
+      Bow_Leg_MirethSanctuary_161: 5076859994375852550
+      Bow_Leg_MirethSanctuary_162: -394396943044255323
+      Bow_Leg_MirethSanctuary_163: 5605915584683792375
+      Bow_Leg_MirethSanctuary_164: -907547483909344373
+      Bow_Leg_MirethSanctuary_165: -7023980771896768499
+      Bow_Leg_MirethSanctuary_166: 6201568506890278488
+      Bow_Leg_MirethSanctuary_167: -4691683407615379320
+      Bow_Leg_MirethSanctuary_168: -3443284490343459296
+      Bow_Leg_MirethSanctuary_169: 7290626138828251433
+      Bow_Leg_MirethSanctuary_17: -3259009169753550063
+      Bow_Leg_MirethSanctuary_170: 6372179563503814982
+      Bow_Leg_MirethSanctuary_171: 2009056251497430986
+      Bow_Leg_MirethSanctuary_172: 3422008648055051165
+      Bow_Leg_MirethSanctuary_173: 8441145298627753485
+      Bow_Leg_MirethSanctuary_174: 1999827621054872985
+      Bow_Leg_MirethSanctuary_175: -3888536238432412522
+      Bow_Leg_MirethSanctuary_176: -5768271650762978992
+      Bow_Leg_MirethSanctuary_177: 6016527878047290126
+      Bow_Leg_MirethSanctuary_178: -2068025619630192821
+      Bow_Leg_MirethSanctuary_179: -358063737250142478
+      Bow_Leg_MirethSanctuary_18: -5069459217031697997
+      Bow_Leg_MirethSanctuary_180: -6078388822747270504
+      Bow_Leg_MirethSanctuary_181: 2362438276234289388
+      Bow_Leg_MirethSanctuary_182: 3101420915597850979
+      Bow_Leg_MirethSanctuary_183: -7709287934853052500
+      Bow_Leg_MirethSanctuary_184: -7607268980301963299
+      Bow_Leg_MirethSanctuary_185: -7355763799536661437
+      Bow_Leg_MirethSanctuary_186: 3289237609654717305
+      Bow_Leg_MirethSanctuary_187: 7105508981558483932
+      Bow_Leg_MirethSanctuary_188: 7208080381035254674
+      Bow_Leg_MirethSanctuary_189: 1131358894754562963
+      Bow_Leg_MirethSanctuary_19: 8820114714287722248
+      Bow_Leg_MirethSanctuary_190: -1718947648215799460
+      Bow_Leg_MirethSanctuary_191: -4790807334666721690
+      Bow_Leg_MirethSanctuary_192: -8073207210744259664
+      Bow_Leg_MirethSanctuary_193: -2753263247235859427
+      Bow_Leg_MirethSanctuary_194: 3470361103623679032
+      Bow_Leg_MirethSanctuary_195: -5588605404237771904
+      Bow_Leg_MirethSanctuary_196: -3169056196949925813
+      Bow_Leg_MirethSanctuary_197: 7037561737231764893
+      Bow_Leg_MirethSanctuary_198: -3489469350910771467
+      Bow_Leg_MirethSanctuary_199: 3052126888988248309
+      Bow_Leg_MirethSanctuary_2: -4010408857166794490
+      Bow_Leg_MirethSanctuary_20: 6278121361687179733
+      Bow_Leg_MirethSanctuary_200: 2367217262685400190
+      Bow_Leg_MirethSanctuary_201: -2152012528436855432
+      Bow_Leg_MirethSanctuary_202: 548802073358377370
+      Bow_Leg_MirethSanctuary_203: -5699287431022907293
+      Bow_Leg_MirethSanctuary_204: -2493383858144727696
+      Bow_Leg_MirethSanctuary_205: -3125439384565979887
+      Bow_Leg_MirethSanctuary_206: -4411749209243085349
+      Bow_Leg_MirethSanctuary_207: -1784263544256787471
+      Bow_Leg_MirethSanctuary_208: 8508975325699809453
+      Bow_Leg_MirethSanctuary_209: 5152245999279906272
+      Bow_Leg_MirethSanctuary_21: -6058369087859555370
+      Bow_Leg_MirethSanctuary_210: -1732009293872007080
+      Bow_Leg_MirethSanctuary_211: 1618872850443648603
+      Bow_Leg_MirethSanctuary_212: -1444948796975892917
+      Bow_Leg_MirethSanctuary_213: 3179795777511198308
+      Bow_Leg_MirethSanctuary_214: 4421557353939127195
+      Bow_Leg_MirethSanctuary_215: -3332027869105546760
+      Bow_Leg_MirethSanctuary_216: 1322662368107692561
+      Bow_Leg_MirethSanctuary_217: 2102142557269748696
+      Bow_Leg_MirethSanctuary_218: 4586680428554040690
+      Bow_Leg_MirethSanctuary_219: -4627740414735528379
+      Bow_Leg_MirethSanctuary_22: -7774288618154508901
+      Bow_Leg_MirethSanctuary_220: -3471749613761741975
+      Bow_Leg_MirethSanctuary_221: 2400400831494938928
+      Bow_Leg_MirethSanctuary_222: 3939560438036284952
+      Bow_Leg_MirethSanctuary_223: -2720190281676280637
+      Bow_Leg_MirethSanctuary_224: -8630800962253079197
+      Bow_Leg_MirethSanctuary_225: -1604572576794269424
+      Bow_Leg_MirethSanctuary_226: -3665299228312928346
+      Bow_Leg_MirethSanctuary_227: 1275905665608653715
+      Bow_Leg_MirethSanctuary_228: 4091196182397406452
+      Bow_Leg_MirethSanctuary_229: -4704528277847716983
+      Bow_Leg_MirethSanctuary_23: -8195973203294512925
+      Bow_Leg_MirethSanctuary_230: -635493492150479459
+      Bow_Leg_MirethSanctuary_231: 4605452680835833024
+      Bow_Leg_MirethSanctuary_232: 6810005513229237330
+      Bow_Leg_MirethSanctuary_233: 7452453504257095162
+      Bow_Leg_MirethSanctuary_234: -4742444794161473767
+      Bow_Leg_MirethSanctuary_235: 688871003615040700
+      Bow_Leg_MirethSanctuary_236: 723183234125964819
+      Bow_Leg_MirethSanctuary_237: -3650528268609513447
+      Bow_Leg_MirethSanctuary_238: -1518854221067451037
+      Bow_Leg_MirethSanctuary_239: -1182713003285183115
+      Bow_Leg_MirethSanctuary_24: -1451114384386367294
+      Bow_Leg_MirethSanctuary_240: -441107265657771558
+      Bow_Leg_MirethSanctuary_241: -9044829140662563004
+      Bow_Leg_MirethSanctuary_242: -2363138745701098656
+      Bow_Leg_MirethSanctuary_243: 157386015647877478
+      Bow_Leg_MirethSanctuary_244: 3420930212749224728
+      Bow_Leg_MirethSanctuary_245: 4150548460372048016
+      Bow_Leg_MirethSanctuary_246: 9060167035601097014
+      Bow_Leg_MirethSanctuary_247: 5480029631878052895
+      Bow_Leg_MirethSanctuary_248: -5820325289657131081
+      Bow_Leg_MirethSanctuary_249: -7255303022054155450
+      Bow_Leg_MirethSanctuary_25: -8712347912706909795
+      Bow_Leg_MirethSanctuary_250: 8630922376057565548
+      Bow_Leg_MirethSanctuary_251: -746299939043356763
+      Bow_Leg_MirethSanctuary_252: 2085939267681427903
+      Bow_Leg_MirethSanctuary_253: 9127562534093044764
+      Bow_Leg_MirethSanctuary_254: -2303263208846893787
+      Bow_Leg_MirethSanctuary_255: -4507262534673999995
+      Bow_Leg_MirethSanctuary_256: 4770181782862903498
+      Bow_Leg_MirethSanctuary_257: 8405936371458381217
+      Bow_Leg_MirethSanctuary_258: 8730590598936900043
+      Bow_Leg_MirethSanctuary_259: -3090514953186319515
+      Bow_Leg_MirethSanctuary_26: 247589069337433600
+      Bow_Leg_MirethSanctuary_260: 9177364496035204608
+      Bow_Leg_MirethSanctuary_261: 5908677091006255950
+      Bow_Leg_MirethSanctuary_262: 3697741647765680046
+      Bow_Leg_MirethSanctuary_263: 1641023998788387746
+      Bow_Leg_MirethSanctuary_264: -7845269231066769946
+      Bow_Leg_MirethSanctuary_265: -1724058921069932637
+      Bow_Leg_MirethSanctuary_266: -8992434352132095746
+      Bow_Leg_MirethSanctuary_267: -5585187959808743680
+      Bow_Leg_MirethSanctuary_268: 1835950359172851464
+      Bow_Leg_MirethSanctuary_269: -4381067006429260096
+      Bow_Leg_MirethSanctuary_27: 2650848611018649783
+      Bow_Leg_MirethSanctuary_270: -7718954359220161448
+      Bow_Leg_MirethSanctuary_271: 8056369141831349493
+      Bow_Leg_MirethSanctuary_272: -3359688467103272716
+      Bow_Leg_MirethSanctuary_273: -3204483613818890788
+      Bow_Leg_MirethSanctuary_274: 3933044878139332432
+      Bow_Leg_MirethSanctuary_275: -6956397580337273831
+      Bow_Leg_MirethSanctuary_276: -8615891142214757963
+      Bow_Leg_MirethSanctuary_277: 116732576141982341
+      Bow_Leg_MirethSanctuary_278: 5537208233692049204
+      Bow_Leg_MirethSanctuary_279: -7771341093070115072
+      Bow_Leg_MirethSanctuary_28: 786682276478773677
+      Bow_Leg_MirethSanctuary_280: -256563293439319068
+      Bow_Leg_MirethSanctuary_281: -526163960664455524
+      Bow_Leg_MirethSanctuary_282: 3262643590956076301
+      Bow_Leg_MirethSanctuary_283: 7734527345344143312
+      Bow_Leg_MirethSanctuary_284: -1318715482378439338
+      Bow_Leg_MirethSanctuary_285: -268395901549843866
+      Bow_Leg_MirethSanctuary_286: 6074540759213644385
+      Bow_Leg_MirethSanctuary_287: -4807654488443026250
+      Bow_Leg_MirethSanctuary_288: -3065368630024743440
+      Bow_Leg_MirethSanctuary_289: 7767227007178360165
+      Bow_Leg_MirethSanctuary_29: -5864636593551613671
+      Bow_Leg_MirethSanctuary_290: 8150460587683242898
+      Bow_Leg_MirethSanctuary_291: 7873699847361681436
+      Bow_Leg_MirethSanctuary_292: -478984414233567010
+      Bow_Leg_MirethSanctuary_293: 5910925647064656183
+      Bow_Leg_MirethSanctuary_294: -2406429326151711701
+      Bow_Leg_MirethSanctuary_295: 1101465663055453283
+      Bow_Leg_MirethSanctuary_296: 2003267282616649940
+      Bow_Leg_MirethSanctuary_297: -4703537341382053987
+      Bow_Leg_MirethSanctuary_298: 7063255057177788272
+      Bow_Leg_MirethSanctuary_299: 2623206206190609978
+      Bow_Leg_MirethSanctuary_3: -3798462847690885014
+      Bow_Leg_MirethSanctuary_30: 323776553393033159
+      Bow_Leg_MirethSanctuary_300: 3251611529497791313
+      Bow_Leg_MirethSanctuary_301: -136170855211418207
+      Bow_Leg_MirethSanctuary_302: -8919842337637348347
+      Bow_Leg_MirethSanctuary_303: 6125156400195301115
+      Bow_Leg_MirethSanctuary_304: -2266829014555351037
+      Bow_Leg_MirethSanctuary_305: 3777039399105482620
+      Bow_Leg_MirethSanctuary_306: -770843237553985141
+      Bow_Leg_MirethSanctuary_307: 5219216892480049005
+      Bow_Leg_MirethSanctuary_308: 5263696336272906669
+      Bow_Leg_MirethSanctuary_309: -935484513075286516
+      Bow_Leg_MirethSanctuary_31: -7126565975829148847
+      Bow_Leg_MirethSanctuary_310: -6392160494446340071
+      Bow_Leg_MirethSanctuary_311: -6682111160275991440
+      Bow_Leg_MirethSanctuary_312: 9026053011028410750
+      Bow_Leg_MirethSanctuary_313: -758199607710240331
+      Bow_Leg_MirethSanctuary_314: -2369374989571270959
+      Bow_Leg_MirethSanctuary_315: -5282034651353665457
+      Bow_Leg_MirethSanctuary_316: -951023042542742958
+      Bow_Leg_MirethSanctuary_317: 5360380449424485221
+      Bow_Leg_MirethSanctuary_318: -6351504569854844217
+      Bow_Leg_MirethSanctuary_319: 4113213111305192330
+      Bow_Leg_MirethSanctuary_32: 2713160566517363092
+      Bow_Leg_MirethSanctuary_320: 1605843892303754631
+      Bow_Leg_MirethSanctuary_321: 5843296956935337277
+      Bow_Leg_MirethSanctuary_322: 6270016366669103921
+      Bow_Leg_MirethSanctuary_323: -579188829578119449
+      Bow_Leg_MirethSanctuary_324: -141139433511823795
+      Bow_Leg_MirethSanctuary_325: -6930275300661474143
+      Bow_Leg_MirethSanctuary_326: -7512186078484482274
+      Bow_Leg_MirethSanctuary_327: -8976292218714578201
+      Bow_Leg_MirethSanctuary_328: 7053187358143607834
+      Bow_Leg_MirethSanctuary_329: 7470355071175755223
+      Bow_Leg_MirethSanctuary_33: -5138922428783211007
+      Bow_Leg_MirethSanctuary_330: -4702166599373597709
+      Bow_Leg_MirethSanctuary_331: -226351119259121077
+      Bow_Leg_MirethSanctuary_332: 8893359513883001685
+      Bow_Leg_MirethSanctuary_333: -2560873594388683149
+      Bow_Leg_MirethSanctuary_334: -58770682742469731
+      Bow_Leg_MirethSanctuary_335: -3314626538856946475
+      Bow_Leg_MirethSanctuary_336: 8640895154091021445
+      Bow_Leg_MirethSanctuary_337: -6568759035280703529
+      Bow_Leg_MirethSanctuary_338: 2831928933252149209
+      Bow_Leg_MirethSanctuary_339: 2973003137992477686
+      Bow_Leg_MirethSanctuary_34: 2000877651796572865
+      Bow_Leg_MirethSanctuary_340: 5551014512345806263
+      Bow_Leg_MirethSanctuary_341: -5831645544648397821
+      Bow_Leg_MirethSanctuary_342: -4712371210197980658
+      Bow_Leg_MirethSanctuary_343: 5542280170799320815
+      Bow_Leg_MirethSanctuary_344: 4783978551809330209
+      Bow_Leg_MirethSanctuary_345: 6505631835937887112
+      Bow_Leg_MirethSanctuary_346: 1902304518666804178
+      Bow_Leg_MirethSanctuary_347: -2673943843993918870
+      Bow_Leg_MirethSanctuary_348: 7362813479800968898
+      Bow_Leg_MirethSanctuary_349: 8790882701207443123
+      Bow_Leg_MirethSanctuary_35: 3352161221866598644
+      Bow_Leg_MirethSanctuary_350: -122797947878934540
+      Bow_Leg_MirethSanctuary_351: 4630026433049526021
+      Bow_Leg_MirethSanctuary_352: -9032650105118905389
+      Bow_Leg_MirethSanctuary_353: -1088305400712380199
+      Bow_Leg_MirethSanctuary_354: -3202047448330095316
+      Bow_Leg_MirethSanctuary_355: -8742808541154798712
+      Bow_Leg_MirethSanctuary_356: -1160617123282831445
+      Bow_Leg_MirethSanctuary_357: 138176465216464138
+      Bow_Leg_MirethSanctuary_358: -3245883123024068970
+      Bow_Leg_MirethSanctuary_359: -6270480077784409671
+      Bow_Leg_MirethSanctuary_36: 5956175773147163293
+      Bow_Leg_MirethSanctuary_360: -2062174347643609073
+      Bow_Leg_MirethSanctuary_361: 887037688719524411
+      Bow_Leg_MirethSanctuary_362: 6887694129237724495
+      Bow_Leg_MirethSanctuary_363: -961470935775473371
+      Bow_Leg_MirethSanctuary_364: -154299607637908022
+      Bow_Leg_MirethSanctuary_365: -3548465826681618376
+      Bow_Leg_MirethSanctuary_366: -4974762278852792009
+      Bow_Leg_MirethSanctuary_367: -3648203817728048274
+      Bow_Leg_MirethSanctuary_368: 8573592420932515114
+      Bow_Leg_MirethSanctuary_369: 7084450928051956679
+      Bow_Leg_MirethSanctuary_37: -3514240687030854606
+      Bow_Leg_MirethSanctuary_370: -2631276926226989708
+      Bow_Leg_MirethSanctuary_371: 4117474796302176994
+      Bow_Leg_MirethSanctuary_372: 7366496855804032935
+      Bow_Leg_MirethSanctuary_373: -1078576976201159866
+      Bow_Leg_MirethSanctuary_374: 2820020021755537008
+      Bow_Leg_MirethSanctuary_375: 5191976465312552752
+      Bow_Leg_MirethSanctuary_376: 3176611750077997917
+      Bow_Leg_MirethSanctuary_377: 124198636912386450
+      Bow_Leg_MirethSanctuary_378: 3961891319279998308
+      Bow_Leg_MirethSanctuary_379: -3282221746385506176
+      Bow_Leg_MirethSanctuary_38: -997899115356273964
+      Bow_Leg_MirethSanctuary_380: -8018284581377522073
+      Bow_Leg_MirethSanctuary_381: 1933996896960543546
+      Bow_Leg_MirethSanctuary_382: -2324909466072873187
+      Bow_Leg_MirethSanctuary_383: -1858473739064089001
+      Bow_Leg_MirethSanctuary_384: 4290886997822128672
+      Bow_Leg_MirethSanctuary_385: 6640387657392058211
+      Bow_Leg_MirethSanctuary_386: 317719508734075290
+      Bow_Leg_MirethSanctuary_387: 5187706115835408879
+      Bow_Leg_MirethSanctuary_388: -149377474790982948
+      Bow_Leg_MirethSanctuary_389: 6367305228808073968
+      Bow_Leg_MirethSanctuary_39: 5779112981917340547
+      Bow_Leg_MirethSanctuary_390: 6628244460113810206
+      Bow_Leg_MirethSanctuary_391: 374415339135064408
+      Bow_Leg_MirethSanctuary_392: 2165180695098738531
+      Bow_Leg_MirethSanctuary_393: -4622224771782314029
+      Bow_Leg_MirethSanctuary_394: 631543005431293560
+      Bow_Leg_MirethSanctuary_395: 5614770869640801069
+      Bow_Leg_MirethSanctuary_396: -4689225080927273932
+      Bow_Leg_MirethSanctuary_397: 7226099944071424089
+      Bow_Leg_MirethSanctuary_398: 274971501898053821
+      Bow_Leg_MirethSanctuary_399: 6970084088410654798
+      Bow_Leg_MirethSanctuary_4: 370163206405356894
+      Bow_Leg_MirethSanctuary_40: 2715750830418394574
+      Bow_Leg_MirethSanctuary_400: -3054195014933500616
+      Bow_Leg_MirethSanctuary_401: 1939388003421281354
+      Bow_Leg_MirethSanctuary_402: 6054523257409599641
+      Bow_Leg_MirethSanctuary_403: 5210426442221726391
+      Bow_Leg_MirethSanctuary_404: -8511014361118790632
+      Bow_Leg_MirethSanctuary_405: -295953835614958782
+      Bow_Leg_MirethSanctuary_406: 881077680928305101
+      Bow_Leg_MirethSanctuary_407: 8492443639775696144
+      Bow_Leg_MirethSanctuary_408: 9143416682913739537
+      Bow_Leg_MirethSanctuary_409: 4028817988624265221
+      Bow_Leg_MirethSanctuary_41: 1456681094076641091
+      Bow_Leg_MirethSanctuary_410: -3566411611721410869
+      Bow_Leg_MirethSanctuary_411: 1184118274504028987
+      Bow_Leg_MirethSanctuary_412: -6828026456645670194
+      Bow_Leg_MirethSanctuary_413: -4034356031007446798
+      Bow_Leg_MirethSanctuary_414: 7055350083919703009
+      Bow_Leg_MirethSanctuary_415: -1088536782779285076
+      Bow_Leg_MirethSanctuary_416: 7813570017778926538
+      Bow_Leg_MirethSanctuary_417: 434689584384172108
+      Bow_Leg_MirethSanctuary_418: 7437212193258391665
+      Bow_Leg_MirethSanctuary_419: 6103025624979891446
+      Bow_Leg_MirethSanctuary_42: -1091485494978832142
+      Bow_Leg_MirethSanctuary_420: -4146876133952937127
+      Bow_Leg_MirethSanctuary_421: -4031424731862953016
+      Bow_Leg_MirethSanctuary_422: 7786509497896111089
+      Bow_Leg_MirethSanctuary_423: -2613230028069046664
+      Bow_Leg_MirethSanctuary_424: -326885188019619149
+      Bow_Leg_MirethSanctuary_425: -9056358849151608944
+      Bow_Leg_MirethSanctuary_426: -3799365047346741825
+      Bow_Leg_MirethSanctuary_427: 1255242272720645625
+      Bow_Leg_MirethSanctuary_428: 4128220282394545307
+      Bow_Leg_MirethSanctuary_429: -2353528887790091059
+      Bow_Leg_MirethSanctuary_43: 4842673018679045436
+      Bow_Leg_MirethSanctuary_430: 228028891529045660
+      Bow_Leg_MirethSanctuary_431: -5148129608284841142
+      Bow_Leg_MirethSanctuary_432: -8083747486654967104
+      Bow_Leg_MirethSanctuary_433: 8334874439316152543
+      Bow_Leg_MirethSanctuary_434: 5419760470809324910
+      Bow_Leg_MirethSanctuary_435: 6643200194340839969
+      Bow_Leg_MirethSanctuary_436: 8545218686468647542
+      Bow_Leg_MirethSanctuary_437: 9008861925705992518
+      Bow_Leg_MirethSanctuary_438: -7041870008851044301
+      Bow_Leg_MirethSanctuary_439: 2397749181004667489
+      Bow_Leg_MirethSanctuary_44: -4190122149326303047
+      Bow_Leg_MirethSanctuary_440: -6257238914259835597
+      Bow_Leg_MirethSanctuary_441: 5784208904107616847
+      Bow_Leg_MirethSanctuary_442: -8318311901070456909
+      Bow_Leg_MirethSanctuary_443: -1408302449555859284
+      Bow_Leg_MirethSanctuary_444: -2520290900022215849
+      Bow_Leg_MirethSanctuary_445: 5722532721103118767
+      Bow_Leg_MirethSanctuary_446: 2823105738187437654
+      Bow_Leg_MirethSanctuary_447: -1831609832167031192
+      Bow_Leg_MirethSanctuary_448: 8883880936945875342
+      Bow_Leg_MirethSanctuary_449: 7820348418640418480
+      Bow_Leg_MirethSanctuary_45: 7336879945090233322
+      Bow_Leg_MirethSanctuary_450: -4278042339188997434
+      Bow_Leg_MirethSanctuary_451: -6558470900871380279
+      Bow_Leg_MirethSanctuary_452: 7054902688307070940
+      Bow_Leg_MirethSanctuary_453: 5283834137357637280
+      Bow_Leg_MirethSanctuary_454: -3696759947214428625
+      Bow_Leg_MirethSanctuary_455: 4649927289753864207
+      Bow_Leg_MirethSanctuary_456: -5111496097606033562
+      Bow_Leg_MirethSanctuary_457: 790255703689271844
+      Bow_Leg_MirethSanctuary_458: -1340151804016395577
+      Bow_Leg_MirethSanctuary_459: 2999799911527024327
+      Bow_Leg_MirethSanctuary_46: -2343362084415361084
+      Bow_Leg_MirethSanctuary_460: -471065112185623489
+      Bow_Leg_MirethSanctuary_461: 1269776774701751543
+      Bow_Leg_MirethSanctuary_462: 504646197269051253
+      Bow_Leg_MirethSanctuary_47: 9102776889775914793
+      Bow_Leg_MirethSanctuary_48: -1206481138651850908
+      Bow_Leg_MirethSanctuary_49: -2092219113648048475
+      Bow_Leg_MirethSanctuary_5: -9159182637824295784
+      Bow_Leg_MirethSanctuary_50: 6891204304230807211
+      Bow_Leg_MirethSanctuary_51: -5225785517279328574
+      Bow_Leg_MirethSanctuary_52: -5850913185177914694
+      Bow_Leg_MirethSanctuary_53: -101787882405615545
+      Bow_Leg_MirethSanctuary_54: -7513907953304819928
+      Bow_Leg_MirethSanctuary_55: -8266851906028452831
+      Bow_Leg_MirethSanctuary_56: -8067036713016770300
+      Bow_Leg_MirethSanctuary_57: 187993976525049170
+      Bow_Leg_MirethSanctuary_58: -316875935175068200
+      Bow_Leg_MirethSanctuary_59: -8734615609286763655
+      Bow_Leg_MirethSanctuary_6: 3338208877735907732
+      Bow_Leg_MirethSanctuary_60: -2652804078169074649
+      Bow_Leg_MirethSanctuary_61: 4225204591415912728
+      Bow_Leg_MirethSanctuary_62: -3147132718317379289
+      Bow_Leg_MirethSanctuary_63: 1776511348977351893
+      Bow_Leg_MirethSanctuary_64: 2203144212390795889
+      Bow_Leg_MirethSanctuary_65: 8201114911146881785
+      Bow_Leg_MirethSanctuary_66: 1892431790587861333
+      Bow_Leg_MirethSanctuary_67: -1701222521515062947
+      Bow_Leg_MirethSanctuary_68: -1791880476192695156
+      Bow_Leg_MirethSanctuary_69: -2686252468750265496
+      Bow_Leg_MirethSanctuary_7: 2880819054360019403
+      Bow_Leg_MirethSanctuary_70: 3556772468140308658
+      Bow_Leg_MirethSanctuary_71: 8169681369750147996
+      Bow_Leg_MirethSanctuary_72: 5190054239627681834
+      Bow_Leg_MirethSanctuary_73: -2425434168360890248
+      Bow_Leg_MirethSanctuary_74: 3207536701687441120
+      Bow_Leg_MirethSanctuary_75: 1919622814349854591
+      Bow_Leg_MirethSanctuary_76: 6627611222090333772
+      Bow_Leg_MirethSanctuary_77: 8835100512846511937
+      Bow_Leg_MirethSanctuary_78: 4783393106080388076
+      Bow_Leg_MirethSanctuary_79: -9097019015617075990
+      Bow_Leg_MirethSanctuary_8: 8562510449595723059
+      Bow_Leg_MirethSanctuary_80: 4154120725796966602
+      Bow_Leg_MirethSanctuary_81: 4813940373683113007
+      Bow_Leg_MirethSanctuary_82: -3814238716509639288
+      Bow_Leg_MirethSanctuary_83: 233137582247420332
+      Bow_Leg_MirethSanctuary_84: -351048980109454643
+      Bow_Leg_MirethSanctuary_85: -2060120586242699140
+      Bow_Leg_MirethSanctuary_86: -6346970662333130540
+      Bow_Leg_MirethSanctuary_87: -4104981728337744476
+      Bow_Leg_MirethSanctuary_88: 6759331290538801573
+      Bow_Leg_MirethSanctuary_89: 7304304784509232969
+      Bow_Leg_MirethSanctuary_9: 5527088661008142007
+      Bow_Leg_MirethSanctuary_90: -3147226010040705427
+      Bow_Leg_MirethSanctuary_91: -1009567888519627273
+      Bow_Leg_MirethSanctuary_92: 2512559234120805465
+      Bow_Leg_MirethSanctuary_93: 8656192441875678696
+      Bow_Leg_MirethSanctuary_94: 8230175571424636947
+      Bow_Leg_MirethSanctuary_95: 6526553834721756553
+      Bow_Leg_MirethSanctuary_96: 613870055959412233
+      Bow_Leg_MirethSanctuary_97: 7390014016281125328
+      Bow_Leg_MirethSanctuary_98: 4695625714839938175
+      Bow_Leg_MirethSanctuary_99: -3434061830118413848
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

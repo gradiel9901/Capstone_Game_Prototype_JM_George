@@ -1,0 +1,5863 @@
+fileFormatVersion: 2
+guid: b6cebeea597fc5e4584403eef551513a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2840600963343482558
+    second: Staff_Leg_DarkExplosion_0
+  - first:
+      213: -5062052029760162532
+    second: Staff_Leg_DarkExplosion_1
+  - first:
+      213: 330441525476484639
+    second: Staff_Leg_DarkExplosion_2
+  - first:
+      213: 4288485526451223000
+    second: Staff_Leg_DarkExplosion_3
+  - first:
+      213: -678370768466123299
+    second: Staff_Leg_DarkExplosion_4
+  - first:
+      213: 524240959256406022
+    second: Staff_Leg_DarkExplosion_5
+  - first:
+      213: 6386986246236991081
+    second: Staff_Leg_DarkExplosion_6
+  - first:
+      213: -6121600687703888074
+    second: Staff_Leg_DarkExplosion_7
+  - first:
+      213: 8240982823942672245
+    second: Staff_Leg_DarkExplosion_8
+  - first:
+      213: -6027239272831228551
+    second: Staff_Leg_DarkExplosion_9
+  - first:
+      213: 6448636624756707262
+    second: Staff_Leg_DarkExplosion_10
+  - first:
+      213: -1242374378213424646
+    second: Staff_Leg_DarkExplosion_11
+  - first:
+      213: 8447735749460479936
+    second: Staff_Leg_DarkExplosion_12
+  - first:
+      213: 6888119365346478642
+    second: Staff_Leg_DarkExplosion_13
+  - first:
+      213: -6099560437668817990
+    second: Staff_Leg_DarkExplosion_14
+  - first:
+      213: 3186082003744738564
+    second: Staff_Leg_DarkExplosion_15
+  - first:
+      213: -4334702418843136855
+    second: Staff_Leg_DarkExplosion_16
+  - first:
+      213: -8492867498467279722
+    second: Staff_Leg_DarkExplosion_17
+  - first:
+      213: -4567492599541290557
+    second: Staff_Leg_DarkExplosion_18
+  - first:
+      213: -5668348748603331808
+    second: Staff_Leg_DarkExplosion_19
+  - first:
+      213: -6046235794919692496
+    second: Staff_Leg_DarkExplosion_20
+  - first:
+      213: -2941992526586541530
+    second: Staff_Leg_DarkExplosion_21
+  - first:
+      213: -2590469591005696187
+    second: Staff_Leg_DarkExplosion_22
+  - first:
+      213: 6279864775321210881
+    second: Staff_Leg_DarkExplosion_23
+  - first:
+      213: -1389319691328565755
+    second: Staff_Leg_DarkExplosion_24
+  - first:
+      213: 2232828415704872826
+    second: Staff_Leg_DarkExplosion_25
+  - first:
+      213: 224315945141215267
+    second: Staff_Leg_DarkExplosion_26
+  - first:
+      213: -1916118296482749669
+    second: Staff_Leg_DarkExplosion_27
+  - first:
+      213: 9155121742292697938
+    second: Staff_Leg_DarkExplosion_28
+  - first:
+      213: 5837611951793757874
+    second: Staff_Leg_DarkExplosion_29
+  - first:
+      213: -8645954269165379541
+    second: Staff_Leg_DarkExplosion_30
+  - first:
+      213: 6758858621511782260
+    second: Staff_Leg_DarkExplosion_31
+  - first:
+      213: 785226018630645407
+    second: Staff_Leg_DarkExplosion_32
+  - first:
+      213: -7102705372760503368
+    second: Staff_Leg_DarkExplosion_33
+  - first:
+      213: -4765778125656027957
+    second: Staff_Leg_DarkExplosion_34
+  - first:
+      213: -8861001480715411208
+    second: Staff_Leg_DarkExplosion_35
+  - first:
+      213: 5075615470965833886
+    second: Staff_Leg_DarkExplosion_36
+  - first:
+      213: 7444592982013303041
+    second: Staff_Leg_DarkExplosion_37
+  - first:
+      213: 8437954648120136078
+    second: Staff_Leg_DarkExplosion_38
+  - first:
+      213: 7573299621467182944
+    second: Staff_Leg_DarkExplosion_39
+  - first:
+      213: 8723927797492389612
+    second: Staff_Leg_DarkExplosion_40
+  - first:
+      213: -2907208482353480556
+    second: Staff_Leg_DarkExplosion_41
+  - first:
+      213: -1317626193091632751
+    second: Staff_Leg_DarkExplosion_42
+  - first:
+      213: -9155362885558164974
+    second: Staff_Leg_DarkExplosion_43
+  - first:
+      213: 1062572605177377877
+    second: Staff_Leg_DarkExplosion_44
+  - first:
+      213: 8567146676037364423
+    second: Staff_Leg_DarkExplosion_45
+  - first:
+      213: -1991455174005366058
+    second: Staff_Leg_DarkExplosion_46
+  - first:
+      213: -6377747903759760300
+    second: Staff_Leg_DarkExplosion_47
+  - first:
+      213: 577460065331576566
+    second: Staff_Leg_DarkExplosion_48
+  - first:
+      213: -8484684504911582709
+    second: Staff_Leg_DarkExplosion_49
+  - first:
+      213: -5119446552477629327
+    second: Staff_Leg_DarkExplosion_50
+  - first:
+      213: -7321334770450799000
+    second: Staff_Leg_DarkExplosion_51
+  - first:
+      213: -9205648639492573542
+    second: Staff_Leg_DarkExplosion_52
+  - first:
+      213: 8723042890430767661
+    second: Staff_Leg_DarkExplosion_53
+  - first:
+      213: -5166293049372459689
+    second: Staff_Leg_DarkExplosion_54
+  - first:
+      213: 9212780211800246085
+    second: Staff_Leg_DarkExplosion_55
+  - first:
+      213: 3167635998556577710
+    second: Staff_Leg_DarkExplosion_56
+  - first:
+      213: 1247094866208620607
+    second: Staff_Leg_DarkExplosion_57
+  - first:
+      213: 2951530054614819940
+    second: Staff_Leg_DarkExplosion_58
+  - first:
+      213: 2373552137377826006
+    second: Staff_Leg_DarkExplosion_59
+  - first:
+      213: -151688914654133706
+    second: Staff_Leg_DarkExplosion_60
+  - first:
+      213: 1496255937021085578
+    second: Staff_Leg_DarkExplosion_61
+  - first:
+      213: 7051885543367834638
+    second: Staff_Leg_DarkExplosion_62
+  - first:
+      213: -535977424500487294
+    second: Staff_Leg_DarkExplosion_63
+  - first:
+      213: 3669858853978675437
+    second: Staff_Leg_DarkExplosion_64
+  - first:
+      213: 4857610590502374041
+    second: Staff_Leg_DarkExplosion_65
+  - first:
+      213: 9042017643265872563
+    second: Staff_Leg_DarkExplosion_66
+  - first:
+      213: -5118673889612840574
+    second: Staff_Leg_DarkExplosion_67
+  - first:
+      213: -7400519859898754878
+    second: Staff_Leg_DarkExplosion_68
+  - first:
+      213: 4094105194121456936
+    second: Staff_Leg_DarkExplosion_69
+  - first:
+      213: 824585336842393271
+    second: Staff_Leg_DarkExplosion_70
+  - first:
+      213: 2180627616810525354
+    second: Staff_Leg_DarkExplosion_71
+  - first:
+      213: -6422796631207055847
+    second: Staff_Leg_DarkExplosion_72
+  - first:
+      213: -7438136744782235030
+    second: Staff_Leg_DarkExplosion_73
+  - first:
+      213: -5089525257177984648
+    second: Staff_Leg_DarkExplosion_74
+  - first:
+      213: -1954496805028980670
+    second: Staff_Leg_DarkExplosion_75
+  - first:
+      213: -1646956754899048842
+    second: Staff_Leg_DarkExplosion_76
+  - first:
+      213: 6912161385030847503
+    second: Staff_Leg_DarkExplosion_77
+  - first:
+      213: 8417114039831080431
+    second: Staff_Leg_DarkExplosion_78
+  - first:
+      213: -1838170494733737422
+    second: Staff_Leg_DarkExplosion_79
+  - first:
+      213: 5903969322923200093
+    second: Staff_Leg_DarkExplosion_80
+  - first:
+      213: 6340309436831688944
+    second: Staff_Leg_DarkExplosion_81
+  - first:
+      213: -7730606983976663518
+    second: Staff_Leg_DarkExplosion_82
+  - first:
+      213: 7239420817830516478
+    second: Staff_Leg_DarkExplosion_83
+  - first:
+      213: 2275815319379307526
+    second: Staff_Leg_DarkExplosion_84
+  - first:
+      213: -7163251321110759849
+    second: Staff_Leg_DarkExplosion_85
+  - first:
+      213: -6384342027893004193
+    second: Staff_Leg_DarkExplosion_86
+  - first:
+      213: -2106459883459009904
+    second: Staff_Leg_DarkExplosion_87
+  - first:
+      213: 5041750127897076070
+    second: Staff_Leg_DarkExplosion_88
+  - first:
+      213: -2425821378893283055
+    second: Staff_Leg_DarkExplosion_89
+  - first:
+      213: -3901087404961945424
+    second: Staff_Leg_DarkExplosion_90
+  - first:
+      213: -3336144234313845423
+    second: Staff_Leg_DarkExplosion_91
+  - first:
+      213: 2568839809766407270
+    second: Staff_Leg_DarkExplosion_92
+  - first:
+      213: 3673585343954153584
+    second: Staff_Leg_DarkExplosion_93
+  - first:
+      213: -1681941481771171400
+    second: Staff_Leg_DarkExplosion_94
+  - first:
+      213: 5964906231735049863
+    second: Staff_Leg_DarkExplosion_95
+  - first:
+      213: 4811497777727624992
+    second: Staff_Leg_DarkExplosion_96
+  - first:
+      213: -1513345405455703568
+    second: Staff_Leg_DarkExplosion_97
+  - first:
+      213: -2098038739475671042
+    second: Staff_Leg_DarkExplosion_98
+  - first:
+      213: -6182557532959964825
+    second: Staff_Leg_DarkExplosion_99
+  - first:
+      213: 5122714333068833737
+    second: Staff_Leg_DarkExplosion_100
+  - first:
+      213: -1179407842285154122
+    second: Staff_Leg_DarkExplosion_101
+  - first:
+      213: -6695736137022876073
+    second: Staff_Leg_DarkExplosion_102
+  - first:
+      213: -4944518382961339038
+    second: Staff_Leg_DarkExplosion_103
+  - first:
+      213: -8993158635406230292
+    second: Staff_Leg_DarkExplosion_104
+  - first:
+      213: -933573265841907899
+    second: Staff_Leg_DarkExplosion_105
+  - first:
+      213: -8361057755367569219
+    second: Staff_Leg_DarkExplosion_106
+  - first:
+      213: -8887469452887313204
+    second: Staff_Leg_DarkExplosion_107
+  - first:
+      213: -3739980046764237840
+    second: Staff_Leg_DarkExplosion_108
+  - first:
+      213: -1661083082814262659
+    second: Staff_Leg_DarkExplosion_109
+  - first:
+      213: -1914826358888813267
+    second: Staff_Leg_DarkExplosion_110
+  - first:
+      213: 1190474753172604126
+    second: Staff_Leg_DarkExplosion_111
+  - first:
+      213: -4526461835424423731
+    second: Staff_Leg_DarkExplosion_112
+  - first:
+      213: -2264172136858354408
+    second: Staff_Leg_DarkExplosion_113
+  - first:
+      213: -767017985210957506
+    second: Staff_Leg_DarkExplosion_114
+  - first:
+      213: 4690872982577957105
+    second: Staff_Leg_DarkExplosion_115
+  - first:
+      213: -8980742572005168184
+    second: Staff_Leg_DarkExplosion_116
+  - first:
+      213: 3469413107906396097
+    second: Staff_Leg_DarkExplosion_117
+  - first:
+      213: -5178349166267253186
+    second: Staff_Leg_DarkExplosion_118
+  - first:
+      213: 1021831756125230580
+    second: Staff_Leg_DarkExplosion_119
+  - first:
+      213: -7687575876167288369
+    second: Staff_Leg_DarkExplosion_120
+  - first:
+      213: 5665700559678438251
+    second: Staff_Leg_DarkExplosion_121
+  - first:
+      213: -6604829279310457497
+    second: Staff_Leg_DarkExplosion_122
+  - first:
+      213: 7259560856960895454
+    second: Staff_Leg_DarkExplosion_123
+  - first:
+      213: 7403629647197822058
+    second: Staff_Leg_DarkExplosion_124
+  - first:
+      213: -2159464229269981110
+    second: Staff_Leg_DarkExplosion_125
+  - first:
+      213: 6263385506961270800
+    second: Staff_Leg_DarkExplosion_126
+  - first:
+      213: 8909978732187009766
+    second: Staff_Leg_DarkExplosion_127
+  - first:
+      213: 7098792382196696337
+    second: Staff_Leg_DarkExplosion_128
+  - first:
+      213: -5159856544917881166
+    second: Staff_Leg_DarkExplosion_129
+  - first:
+      213: 7271044641087219459
+    second: Staff_Leg_DarkExplosion_130
+  - first:
+      213: 5134335568165570642
+    second: Staff_Leg_DarkExplosion_131
+  - first:
+      213: 1254593847209196279
+    second: Staff_Leg_DarkExplosion_132
+  - first:
+      213: -8060229739744354387
+    second: Staff_Leg_DarkExplosion_133
+  - first:
+      213: 3139139729398131513
+    second: Staff_Leg_DarkExplosion_134
+  - first:
+      213: -5438325564506336494
+    second: Staff_Leg_DarkExplosion_135
+  - first:
+      213: -685249907754231297
+    second: Staff_Leg_DarkExplosion_136
+  - first:
+      213: -7641012447938942487
+    second: Staff_Leg_DarkExplosion_137
+  - first:
+      213: -8819332056075421769
+    second: Staff_Leg_DarkExplosion_138
+  - first:
+      213: 5171627942297274680
+    second: Staff_Leg_DarkExplosion_139
+  - first:
+      213: 5184946919756950571
+    second: Staff_Leg_DarkExplosion_140
+  - first:
+      213: -4819211215172190437
+    second: Staff_Leg_DarkExplosion_141
+  - first:
+      213: 4387100465341359146
+    second: Staff_Leg_DarkExplosion_142
+  - first:
+      213: 3114327271445416819
+    second: Staff_Leg_DarkExplosion_143
+  - first:
+      213: 748095430227643932
+    second: Staff_Leg_DarkExplosion_144
+  - first:
+      213: -8331526791471418430
+    second: Staff_Leg_DarkExplosion_145
+  - first:
+      213: 1726375850836355513
+    second: Staff_Leg_DarkExplosion_146
+  - first:
+      213: 5585311387793786197
+    second: Staff_Leg_DarkExplosion_147
+  - first:
+      213: -5104440286308203944
+    second: Staff_Leg_DarkExplosion_148
+  - first:
+      213: 5865157718729705313
+    second: Staff_Leg_DarkExplosion_149
+  - first:
+      213: 7286164961397517137
+    second: Staff_Leg_DarkExplosion_150
+  - first:
+      213: 5013499798052255883
+    second: Staff_Leg_DarkExplosion_151
+  - first:
+      213: 3358287662681898967
+    second: Staff_Leg_DarkExplosion_152
+  - first:
+      213: 7328579005971531840
+    second: Staff_Leg_DarkExplosion_153
+  - first:
+      213: -8158411246979448009
+    second: Staff_Leg_DarkExplosion_154
+  - first:
+      213: -4399012039177083166
+    second: Staff_Leg_DarkExplosion_155
+  - first:
+      213: 6130994270389917297
+    second: Staff_Leg_DarkExplosion_156
+  - first:
+      213: -6169239323168577167
+    second: Staff_Leg_DarkExplosion_157
+  - first:
+      213: -8350031001127842425
+    second: Staff_Leg_DarkExplosion_158
+  - first:
+      213: 4307316963534622602
+    second: Staff_Leg_DarkExplosion_159
+  - first:
+      213: 7243091998975851632
+    second: Staff_Leg_DarkExplosion_160
+  - first:
+      213: -229411167125050760
+    second: Staff_Leg_DarkExplosion_161
+  - first:
+      213: 2487832748128536028
+    second: Staff_Leg_DarkExplosion_162
+  - first:
+      213: 4757124948172650164
+    second: Staff_Leg_DarkExplosion_163
+  - first:
+      213: 8969480251449654200
+    second: Staff_Leg_DarkExplosion_164
+  - first:
+      213: 4657867005441523227
+    second: Staff_Leg_DarkExplosion_165
+  - first:
+      213: 1556382242469366234
+    second: Staff_Leg_DarkExplosion_166
+  - first:
+      213: 5864934367322569981
+    second: Staff_Leg_DarkExplosion_167
+  - first:
+      213: -3734610944728973170
+    second: Staff_Leg_DarkExplosion_168
+  - first:
+      213: -8592106128176681112
+    second: Staff_Leg_DarkExplosion_169
+  - first:
+      213: -4007565352208697280
+    second: Staff_Leg_DarkExplosion_170
+  - first:
+      213: -5366200671259803455
+    second: Staff_Leg_DarkExplosion_171
+  - first:
+      213: 6123224380606903705
+    second: Staff_Leg_DarkExplosion_172
+  - first:
+      213: -2725002408571456541
+    second: Staff_Leg_DarkExplosion_173
+  - first:
+      213: 5164255637292639081
+    second: Staff_Leg_DarkExplosion_174
+  - first:
+      213: 6036240840256038765
+    second: Staff_Leg_DarkExplosion_175
+  - first:
+      213: -2054152831994998104
+    second: Staff_Leg_DarkExplosion_176
+  - first:
+      213: -5340509765267282420
+    second: Staff_Leg_DarkExplosion_177
+  - first:
+      213: 1902045481903883190
+    second: Staff_Leg_DarkExplosion_178
+  - first:
+      213: 4713422516995607731
+    second: Staff_Leg_DarkExplosion_179
+  - first:
+      213: -1371620348942840041
+    second: Staff_Leg_DarkExplosion_180
+  - first:
+      213: -643783870502636300
+    second: Staff_Leg_DarkExplosion_181
+  - first:
+      213: 4075620271420915414
+    second: Staff_Leg_DarkExplosion_182
+  - first:
+      213: 129313851227525504
+    second: Staff_Leg_DarkExplosion_183
+  - first:
+      213: 2352902391959069718
+    second: Staff_Leg_DarkExplosion_184
+  - first:
+      213: 786346034164392963
+    second: Staff_Leg_DarkExplosion_185
+  - first:
+      213: -1168098101824649331
+    second: Staff_Leg_DarkExplosion_186
+  - first:
+      213: 1331090341191491256
+    second: Staff_Leg_DarkExplosion_187
+  - first:
+      213: 5800510192453332809
+    second: Staff_Leg_DarkExplosion_188
+  - first:
+      213: -7579968746241877582
+    second: Staff_Leg_DarkExplosion_189
+  - first:
+      213: 3032564221679298625
+    second: Staff_Leg_DarkExplosion_190
+  - first:
+      213: 5526616011678683931
+    second: Staff_Leg_DarkExplosion_191
+  - first:
+      213: -3809917408118577815
+    second: Staff_Leg_DarkExplosion_192
+  - first:
+      213: 5314319450906476161
+    second: Staff_Leg_DarkExplosion_193
+  - first:
+      213: -6847738880187750721
+    second: Staff_Leg_DarkExplosion_194
+  - first:
+      213: -582023358674846385
+    second: Staff_Leg_DarkExplosion_195
+  - first:
+      213: -7481249221672515002
+    second: Staff_Leg_DarkExplosion_196
+  - first:
+      213: 183602593601750321
+    second: Staff_Leg_DarkExplosion_197
+  - first:
+      213: 4970442497384795411
+    second: Staff_Leg_DarkExplosion_198
+  - first:
+      213: -8288808010811252865
+    second: Staff_Leg_DarkExplosion_199
+  - first:
+      213: -6437068499149537036
+    second: Staff_Leg_DarkExplosion_200
+  - first:
+      213: 3963130535605294849
+    second: Staff_Leg_DarkExplosion_201
+  - first:
+      213: -7011833576141985268
+    second: Staff_Leg_DarkExplosion_202
+  - first:
+      213: 4956688277061751823
+    second: Staff_Leg_DarkExplosion_203
+  - first:
+      213: 8663319411488113630
+    second: Staff_Leg_DarkExplosion_204
+  - first:
+      213: -7337723933272354829
+    second: Staff_Leg_DarkExplosion_205
+  - first:
+      213: -5790783820438100760
+    second: Staff_Leg_DarkExplosion_206
+  - first:
+      213: -4917158512467589330
+    second: Staff_Leg_DarkExplosion_207
+  - first:
+      213: -3743034080284786232
+    second: Staff_Leg_DarkExplosion_208
+  - first:
+      213: -1848578758802103062
+    second: Staff_Leg_DarkExplosion_209
+  - first:
+      213: 8484649746629689766
+    second: Staff_Leg_DarkExplosion_210
+  - first:
+      213: 5147508367515339796
+    second: Staff_Leg_DarkExplosion_211
+  - first:
+      213: 8434628259565982318
+    second: Staff_Leg_DarkExplosion_212
+  - first:
+      213: 968582811103089191
+    second: Staff_Leg_DarkExplosion_213
+  - first:
+      213: -1488428142095652772
+    second: Staff_Leg_DarkExplosion_214
+  - first:
+      213: -6168791863607696839
+    second: Staff_Leg_DarkExplosion_215
+  - first:
+      213: -2268698552148421437
+    second: Staff_Leg_DarkExplosion_216
+  - first:
+      213: -1642287042412818463
+    second: Staff_Leg_DarkExplosion_217
+  - first:
+      213: 9204818363556459956
+    second: Staff_Leg_DarkExplosion_218
+  - first:
+      213: 2927981636573598360
+    second: Staff_Leg_DarkExplosion_219
+  - first:
+      213: 3272020000979408645
+    second: Staff_Leg_DarkExplosion_220
+  - first:
+      213: -1622648454600768781
+    second: Staff_Leg_DarkExplosion_221
+  - first:
+      213: -694409908382526208
+    second: Staff_Leg_DarkExplosion_222
+  - first:
+      213: 1687518373058790315
+    second: Staff_Leg_DarkExplosion_223
+  - first:
+      213: 3010056911749843679
+    second: Staff_Leg_DarkExplosion_224
+  - first:
+      213: -680122660716328312
+    second: Staff_Leg_DarkExplosion_225
+  - first:
+      213: 679016805377724029
+    second: Staff_Leg_DarkExplosion_226
+  - first:
+      213: -524994633849579281
+    second: Staff_Leg_DarkExplosion_227
+  - first:
+      213: -3607541735305794068
+    second: Staff_Leg_DarkExplosion_228
+  - first:
+      213: 711264378647989063
+    second: Staff_Leg_DarkExplosion_229
+  - first:
+      213: -31733973902873618
+    second: Staff_Leg_DarkExplosion_230
+  - first:
+      213: -2450524085157103417
+    second: Staff_Leg_DarkExplosion_231
+  - first:
+      213: -6232322040830817877
+    second: Staff_Leg_DarkExplosion_232
+  - first:
+      213: -2217025146106639409
+    second: Staff_Leg_DarkExplosion_233
+  - first:
+      213: -9050883133457437243
+    second: Staff_Leg_DarkExplosion_234
+  - first:
+      213: -4976709153090033642
+    second: Staff_Leg_DarkExplosion_235
+  - first:
+      213: 5351202205824286709
+    second: Staff_Leg_DarkExplosion_236
+  - first:
+      213: 3517542533823186140
+    second: Staff_Leg_DarkExplosion_237
+  - first:
+      213: 2693236762454471623
+    second: Staff_Leg_DarkExplosion_238
+  - first:
+      213: 3067352242206902827
+    second: Staff_Leg_DarkExplosion_239
+  - first:
+      213: -6876750853148330896
+    second: Staff_Leg_DarkExplosion_240
+  - first:
+      213: -3815942879003340270
+    second: Staff_Leg_DarkExplosion_241
+  - first:
+      213: -8913260809141995874
+    second: Staff_Leg_DarkExplosion_242
+  - first:
+      213: 7836178203042612642
+    second: Staff_Leg_DarkExplosion_243
+  - first:
+      213: -284411685754675170
+    second: Staff_Leg_DarkExplosion_244
+  - first:
+      213: 3235866491432730055
+    second: Staff_Leg_DarkExplosion_245
+  - first:
+      213: 2471405888037056186
+    second: Staff_Leg_DarkExplosion_246
+  - first:
+      213: 4142371490148298043
+    second: Staff_Leg_DarkExplosion_247
+  - first:
+      213: 1802265825379561592
+    second: Staff_Leg_DarkExplosion_248
+  - first:
+      213: 723471486980276976
+    second: Staff_Leg_DarkExplosion_249
+  - first:
+      213: -7598221765118855348
+    second: Staff_Leg_DarkExplosion_250
+  - first:
+      213: 5493808004846162564
+    second: Staff_Leg_DarkExplosion_251
+  - first:
+      213: -5003888241724772375
+    second: Staff_Leg_DarkExplosion_252
+  - first:
+      213: 7424456461084134715
+    second: Staff_Leg_DarkExplosion_253
+  - first:
+      213: 6146789065914091688
+    second: Staff_Leg_DarkExplosion_254
+  - first:
+      213: 1484623868719600298
+    second: Staff_Leg_DarkExplosion_255
+  - first:
+      213: -6122440840963200749
+    second: Staff_Leg_DarkExplosion_256
+  - first:
+      213: -3054225123644302535
+    second: Staff_Leg_DarkExplosion_257
+  - first:
+      213: 8490331667803003126
+    second: Staff_Leg_DarkExplosion_258
+  - first:
+      213: -4182411889628625631
+    second: Staff_Leg_DarkExplosion_259
+  - first:
+      213: -4345029934572139798
+    second: Staff_Leg_DarkExplosion_260
+  - first:
+      213: -4856061180378187093
+    second: Staff_Leg_DarkExplosion_261
+  - first:
+      213: -3605143189881980942
+    second: Staff_Leg_DarkExplosion_262
+  - first:
+      213: -3551364305215916069
+    second: Staff_Leg_DarkExplosion_263
+  - first:
+      213: -6348567126675341193
+    second: Staff_Leg_DarkExplosion_264
+  - first:
+      213: -2721015990797494671
+    second: Staff_Leg_DarkExplosion_265
+  - first:
+      213: 4761945922062559161
+    second: Staff_Leg_DarkExplosion_266
+  - first:
+      213: -7614911850236994944
+    second: Staff_Leg_DarkExplosion_267
+  - first:
+      213: -6453904167897789640
+    second: Staff_Leg_DarkExplosion_268
+  - first:
+      213: -3304753150767867482
+    second: Staff_Leg_DarkExplosion_269
+  - first:
+      213: 8554581751875874808
+    second: Staff_Leg_DarkExplosion_270
+  - first:
+      213: -898058355562478014
+    second: Staff_Leg_DarkExplosion_271
+  - first:
+      213: 1726347808968781723
+    second: Staff_Leg_DarkExplosion_272
+  - first:
+      213: -997930686457776422
+    second: Staff_Leg_DarkExplosion_273
+  - first:
+      213: -4647375685103972855
+    second: Staff_Leg_DarkExplosion_274
+  - first:
+      213: -4875821517414717101
+    second: Staff_Leg_DarkExplosion_275
+  - first:
+      213: 3275496266643401042
+    second: Staff_Leg_DarkExplosion_276
+  - first:
+      213: -4573546718651036397
+    second: Staff_Leg_DarkExplosion_277
+  - first:
+      213: -2936552216373566211
+    second: Staff_Leg_DarkExplosion_278
+  - first:
+      213: -3304468295241742811
+    second: Staff_Leg_DarkExplosion_279
+  - first:
+      213: -475796061905109273
+    second: Staff_Leg_DarkExplosion_280
+  - first:
+      213: 5514374113015738606
+    second: Staff_Leg_DarkExplosion_281
+  - first:
+      213: 2396873253686029620
+    second: Staff_Leg_DarkExplosion_282
+  - first:
+      213: 3686685113986271473
+    second: Staff_Leg_DarkExplosion_283
+  - first:
+      213: 4514982116861666758
+    second: Staff_Leg_DarkExplosion_284
+  - first:
+      213: 4211322393514446226
+    second: Staff_Leg_DarkExplosion_285
+  - first:
+      213: -3910928051375477305
+    second: Staff_Leg_DarkExplosion_286
+  - first:
+      213: -6984667849577558063
+    second: Staff_Leg_DarkExplosion_287
+  - first:
+      213: 932253518611548981
+    second: Staff_Leg_DarkExplosion_288
+  - first:
+      213: -217609647768350631
+    second: Staff_Leg_DarkExplosion_289
+  - first:
+      213: -6232142182258919747
+    second: Staff_Leg_DarkExplosion_290
+  - first:
+      213: -6855669592801193461
+    second: Staff_Leg_DarkExplosion_291
+  - first:
+      213: 8750120344946280945
+    second: Staff_Leg_DarkExplosion_292
+  - first:
+      213: -404109688472016867
+    second: Staff_Leg_DarkExplosion_293
+  - first:
+      213: 4956416356773802593
+    second: Staff_Leg_DarkExplosion_294
+  - first:
+      213: -3479366157898777571
+    second: Staff_Leg_DarkExplosion_295
+  - first:
+      213: -4352068754674244712
+    second: Staff_Leg_DarkExplosion_296
+  - first:
+      213: 1883901818465754170
+    second: Staff_Leg_DarkExplosion_297
+  - first:
+      213: -6402085413612898577
+    second: Staff_Leg_DarkExplosion_298
+  - first:
+      213: 5031857867025464103
+    second: Staff_Leg_DarkExplosion_299
+  - first:
+      213: -3502150099010856595
+    second: Staff_Leg_DarkExplosion_300
+  - first:
+      213: 2064951593405357234
+    second: Staff_Leg_DarkExplosion_301
+  - first:
+      213: 7669936869760757563
+    second: Staff_Leg_DarkExplosion_302
+  - first:
+      213: 7926233804170837796
+    second: Staff_Leg_DarkExplosion_303
+  - first:
+      213: -2779634658575589180
+    second: Staff_Leg_DarkExplosion_304
+  - first:
+      213: -4447168449905792230
+    second: Staff_Leg_DarkExplosion_305
+  - first:
+      213: 3517473851706433227
+    second: Staff_Leg_DarkExplosion_306
+  - first:
+      213: 3405186922367638306
+    second: Staff_Leg_DarkExplosion_307
+  - first:
+      213: 2604446872404677474
+    second: Staff_Leg_DarkExplosion_308
+  - first:
+      213: -8641613865194369651
+    second: Staff_Leg_DarkExplosion_309
+  - first:
+      213: -644260223881749527
+    second: Staff_Leg_DarkExplosion_310
+  - first:
+      213: -1858338257322524002
+    second: Staff_Leg_DarkExplosion_311
+  - first:
+      213: 3810535319210656489
+    second: Staff_Leg_DarkExplosion_312
+  - first:
+      213: -5080046005394732364
+    second: Staff_Leg_DarkExplosion_313
+  - first:
+      213: -924180220480607693
+    second: Staff_Leg_DarkExplosion_314
+  - first:
+      213: 1616618875660274277
+    second: Staff_Leg_DarkExplosion_315
+  - first:
+      213: 9180704422955964559
+    second: Staff_Leg_DarkExplosion_316
+  - first:
+      213: 7408271846480960377
+    second: Staff_Leg_DarkExplosion_317
+  - first:
+      213: 1962717081162813746
+    second: Staff_Leg_DarkExplosion_318
+  - first:
+      213: -3577739479854327333
+    second: Staff_Leg_DarkExplosion_319
+  - first:
+      213: 8079176271540792629
+    second: Staff_Leg_DarkExplosion_320
+  - first:
+      213: 3798234785861603829
+    second: Staff_Leg_DarkExplosion_321
+  - first:
+      213: -4917040555689235698
+    second: Staff_Leg_DarkExplosion_322
+  - first:
+      213: 7482155079371705458
+    second: Staff_Leg_DarkExplosion_323
+  - first:
+      213: -410944736330658706
+    second: Staff_Leg_DarkExplosion_324
+  - first:
+      213: 4322727864708270277
+    second: Staff_Leg_DarkExplosion_325
+  - first:
+      213: 2336725610163705634
+    second: Staff_Leg_DarkExplosion_326
+  - first:
+      213: 5651204982208134510
+    second: Staff_Leg_DarkExplosion_327
+  - first:
+      213: -3746192892015143746
+    second: Staff_Leg_DarkExplosion_328
+  - first:
+      213: 6819962170646074201
+    second: Staff_Leg_DarkExplosion_329
+  - first:
+      213: 7384331696512731969
+    second: Staff_Leg_DarkExplosion_330
+  - first:
+      213: -7949048909702413643
+    second: Staff_Leg_DarkExplosion_331
+  - first:
+      213: -3745199460711891268
+    second: Staff_Leg_DarkExplosion_332
+  - first:
+      213: 2822998055437954820
+    second: Staff_Leg_DarkExplosion_333
+  - first:
+      213: 7848225223722423114
+    second: Staff_Leg_DarkExplosion_334
+  - first:
+      213: -1017926837561013187
+    second: Staff_Leg_DarkExplosion_335
+  - first:
+      213: 7470836265065220689
+    second: Staff_Leg_DarkExplosion_336
+  - first:
+      213: -7021918023663107397
+    second: Staff_Leg_DarkExplosion_337
+  - first:
+      213: 4118287232572401536
+    second: Staff_Leg_DarkExplosion_338
+  - first:
+      213: -7943981197614971757
+    second: Staff_Leg_DarkExplosion_339
+  - first:
+      213: -6599825354382582750
+    second: Staff_Leg_DarkExplosion_340
+  - first:
+      213: 1178485053213206929
+    second: Staff_Leg_DarkExplosion_341
+  - first:
+      213: 2130831674048825349
+    second: Staff_Leg_DarkExplosion_342
+  - first:
+      213: -2017754198212421952
+    second: Staff_Leg_DarkExplosion_343
+  - first:
+      213: -21086454373900179
+    second: Staff_Leg_DarkExplosion_344
+  - first:
+      213: -8139922257291407141
+    second: Staff_Leg_DarkExplosion_345
+  - first:
+      213: 6122144425436659426
+    second: Staff_Leg_DarkExplosion_346
+  - first:
+      213: 4800234821623309741
+    second: Staff_Leg_DarkExplosion_347
+  - first:
+      213: 7781887493192174962
+    second: Staff_Leg_DarkExplosion_348
+  - first:
+      213: 2490192205209435794
+    second: Staff_Leg_DarkExplosion_349
+  - first:
+      213: 2217187992489737251
+    second: Staff_Leg_DarkExplosion_350
+  - first:
+      213: -6479908016345186233
+    second: Staff_Leg_DarkExplosion_351
+  - first:
+      213: 5358739071425217679
+    second: Staff_Leg_DarkExplosion_352
+  - first:
+      213: 7785292627230028321
+    second: Staff_Leg_DarkExplosion_353
+  - first:
+      213: -1462711406986934628
+    second: Staff_Leg_DarkExplosion_354
+  - first:
+      213: 2130209255160081074
+    second: Staff_Leg_DarkExplosion_355
+  - first:
+      213: 1111310599713686794
+    second: Staff_Leg_DarkExplosion_356
+  - first:
+      213: -1681688042689405049
+    second: Staff_Leg_DarkExplosion_357
+  - first:
+      213: 5200050821030328197
+    second: Staff_Leg_DarkExplosion_358
+  - first:
+      213: 1110430449927756384
+    second: Staff_Leg_DarkExplosion_359
+  - first:
+      213: 7039695954428521194
+    second: Staff_Leg_DarkExplosion_360
+  - first:
+      213: -4073220284080521548
+    second: Staff_Leg_DarkExplosion_361
+  - first:
+      213: 3213240983947861050
+    second: Staff_Leg_DarkExplosion_362
+  - first:
+      213: -7413256406504152648
+    second: Staff_Leg_DarkExplosion_363
+  - first:
+      213: 1324096840292152238
+    second: Staff_Leg_DarkExplosion_364
+  - first:
+      213: -6838169665942210713
+    second: Staff_Leg_DarkExplosion_365
+  - first:
+      213: 6859910164700715153
+    second: Staff_Leg_DarkExplosion_366
+  - first:
+      213: 2061196308762546475
+    second: Staff_Leg_DarkExplosion_367
+  - first:
+      213: -3702198216557786334
+    second: Staff_Leg_DarkExplosion_368
+  - first:
+      213: -6478424485717656571
+    second: Staff_Leg_DarkExplosion_369
+  - first:
+      213: 7290386282884051088
+    second: Staff_Leg_DarkExplosion_370
+  - first:
+      213: -7112073631863267789
+    second: Staff_Leg_DarkExplosion_371
+  - first:
+      213: 1176847507453899100
+    second: Staff_Leg_DarkExplosion_372
+  - first:
+      213: 420751274235355456
+    second: Staff_Leg_DarkExplosion_373
+  - first:
+      213: -3679342599620593759
+    second: Staff_Leg_DarkExplosion_374
+  - first:
+      213: 500392160447509256
+    second: Staff_Leg_DarkExplosion_375
+  - first:
+      213: -4410675401640183708
+    second: Staff_Leg_DarkExplosion_376
+  - first:
+      213: 8246368947660277114
+    second: Staff_Leg_DarkExplosion_377
+  - first:
+      213: 3580930771449970747
+    second: Staff_Leg_DarkExplosion_378
+  - first:
+      213: 3519526573071497437
+    second: Staff_Leg_DarkExplosion_379
+  - first:
+      213: 2760210386995856640
+    second: Staff_Leg_DarkExplosion_380
+  - first:
+      213: -8500540576927446595
+    second: Staff_Leg_DarkExplosion_381
+  - first:
+      213: 3726173786062839392
+    second: Staff_Leg_DarkExplosion_382
+  - first:
+      213: -4028251097428690968
+    second: Staff_Leg_DarkExplosion_383
+  - first:
+      213: -8503143322228328130
+    second: Staff_Leg_DarkExplosion_384
+  - first:
+      213: 4900694166006926840
+    second: Staff_Leg_DarkExplosion_385
+  - first:
+      213: -3575443896356778664
+    second: Staff_Leg_DarkExplosion_386
+  - first:
+      213: -1229327274034800295
+    second: Staff_Leg_DarkExplosion_387
+  - first:
+      213: -4683520070412960725
+    second: Staff_Leg_DarkExplosion_388
+  - first:
+      213: 4082988352878427044
+    second: Staff_Leg_DarkExplosion_389
+  - first:
+      213: -1785174869911249048
+    second: Staff_Leg_DarkExplosion_390
+  - first:
+      213: 614545134588171840
+    second: Staff_Leg_DarkExplosion_391
+  - first:
+      213: -5221433390306683784
+    second: Staff_Leg_DarkExplosion_392
+  - first:
+      213: -3624114447422414819
+    second: Staff_Leg_DarkExplosion_393
+  - first:
+      213: 5926314743972397751
+    second: Staff_Leg_DarkExplosion_394
+  - first:
+      213: 1206018317222356227
+    second: Staff_Leg_DarkExplosion_395
+  - first:
+      213: -8637235413709974179
+    second: Staff_Leg_DarkExplosion_396
+  - first:
+      213: 3707707431301528512
+    second: Staff_Leg_DarkExplosion_397
+  - first:
+      213: -2972677645967987194
+    second: Staff_Leg_DarkExplosion_398
+  - first:
+      213: 4612937690994977789
+    second: Staff_Leg_DarkExplosion_399
+  - first:
+      213: -1533285982183632911
+    second: Staff_Leg_DarkExplosion_400
+  - first:
+      213: -3258167068859776735
+    second: Staff_Leg_DarkExplosion_401
+  - first:
+      213: -5412209003718825182
+    second: Staff_Leg_DarkExplosion_402
+  - first:
+      213: -8890807609188219237
+    second: Staff_Leg_DarkExplosion_403
+  - first:
+      213: -4866818269847542076
+    second: Staff_Leg_DarkExplosion_404
+  - first:
+      213: -4131560364542119887
+    second: Staff_Leg_DarkExplosion_405
+  - first:
+      213: -6822472080023868809
+    second: Staff_Leg_DarkExplosion_406
+  - first:
+      213: -392559484570821461
+    second: Staff_Leg_DarkExplosion_407
+  - first:
+      213: -4279927555617349279
+    second: Staff_Leg_DarkExplosion_408
+  - first:
+      213: 3688213435321165736
+    second: Staff_Leg_DarkExplosion_409
+  - first:
+      213: 7873857955054266334
+    second: Staff_Leg_DarkExplosion_410
+  - first:
+      213: -3929159929212112200
+    second: Staff_Leg_DarkExplosion_411
+  - first:
+      213: -6931303262980413208
+    second: Staff_Leg_DarkExplosion_412
+  - first:
+      213: -1816384195046325861
+    second: Staff_Leg_DarkExplosion_413
+  - first:
+      213: -1979799699617211218
+    second: Staff_Leg_DarkExplosion_414
+  - first:
+      213: -5190504645057635935
+    second: Staff_Leg_DarkExplosion_415
+  - first:
+      213: 8440874670093992590
+    second: Staff_Leg_DarkExplosion_416
+  - first:
+      213: -3140111918183131321
+    second: Staff_Leg_DarkExplosion_417
+  - first:
+      213: 6675235397188365581
+    second: Staff_Leg_DarkExplosion_418
+  - first:
+      213: 4362118984456966927
+    second: Staff_Leg_DarkExplosion_419
+  - first:
+      213: -2547378717770045076
+    second: Staff_Leg_DarkExplosion_420
+  - first:
+      213: -1317070364775872262
+    second: Staff_Leg_DarkExplosion_421
+  - first:
+      213: 4314363932859732455
+    second: Staff_Leg_DarkExplosion_422
+  - first:
+      213: 365635544024910801
+    second: Staff_Leg_DarkExplosion_423
+  - first:
+      213: 5807883555413944716
+    second: Staff_Leg_DarkExplosion_424
+  - first:
+      213: 8860229897270640615
+    second: Staff_Leg_DarkExplosion_425
+  - first:
+      213: 5271691646567556281
+    second: Staff_Leg_DarkExplosion_426
+  - first:
+      213: 3362857926041727587
+    second: Staff_Leg_DarkExplosion_427
+  - first:
+      213: -6912879841189594326
+    second: Staff_Leg_DarkExplosion_428
+  - first:
+      213: -4470155581951639055
+    second: Staff_Leg_DarkExplosion_429
+  - first:
+      213: 1298342688320381285
+    second: Staff_Leg_DarkExplosion_430
+  - first:
+      213: -2676709055155658351
+    second: Staff_Leg_DarkExplosion_431
+  - first:
+      213: -6128189099051132187
+    second: Staff_Leg_DarkExplosion_432
+  - first:
+      213: -1101268775720747061
+    second: Staff_Leg_DarkExplosion_433
+  - first:
+      213: -8329900024291193305
+    second: Staff_Leg_DarkExplosion_434
+  - first:
+      213: -4690544688135758779
+    second: Staff_Leg_DarkExplosion_435
+  - first:
+      213: 8696295398943417447
+    second: Staff_Leg_DarkExplosion_436
+  - first:
+      213: -3474628094060995878
+    second: Staff_Leg_DarkExplosion_437
+  - first:
+      213: -7935658817158895632
+    second: Staff_Leg_DarkExplosion_438
+  - first:
+      213: -4773104065483786234
+    second: Staff_Leg_DarkExplosion_439
+  - first:
+      213: -3185005587431060594
+    second: Staff_Leg_DarkExplosion_440
+  - first:
+      213: 9178301137509693297
+    second: Staff_Leg_DarkExplosion_441
+  - first:
+      213: 8760733481586160330
+    second: Staff_Leg_DarkExplosion_442
+  - first:
+      213: 3437590111386800233
+    second: Staff_Leg_DarkExplosion_443
+  - first:
+      213: 7337579130503477542
+    second: Staff_Leg_DarkExplosion_444
+  - first:
+      213: 696735577676604
+    second: Staff_Leg_DarkExplosion_445
+  - first:
+      213: -1639596334027299148
+    second: Staff_Leg_DarkExplosion_446
+  - first:
+      213: 3174675084026505833
+    second: Staff_Leg_DarkExplosion_447
+  - first:
+      213: -8446259457196724623
+    second: Staff_Leg_DarkExplosion_448
+  - first:
+      213: -4353730545594163813
+    second: Staff_Leg_DarkExplosion_449
+  - first:
+      213: -380568485732435269
+    second: Staff_Leg_DarkExplosion_450
+  - first:
+      213: 6992029705622997812
+    second: Staff_Leg_DarkExplosion_451
+  - first:
+      213: -612241914506465658
+    second: Staff_Leg_DarkExplosion_452
+  - first:
+      213: 5840680440830777442
+    second: Staff_Leg_DarkExplosion_453
+  - first:
+      213: 4320887970134779937
+    second: Staff_Leg_DarkExplosion_454
+  - first:
+      213: 6220431572982834922
+    second: Staff_Leg_DarkExplosion_455
+  - first:
+      213: -3246169074568793579
+    second: Staff_Leg_DarkExplosion_456
+  - first:
+      213: -8410874544105533593
+    second: Staff_Leg_DarkExplosion_457
+  - first:
+      213: -2301402412086683582
+    second: Staff_Leg_DarkExplosion_458
+  - first:
+      213: -1210988175548698128
+    second: Staff_Leg_DarkExplosion_459
+  - first:
+      213: -9221045027806846247
+    second: Staff_Leg_DarkExplosion_460
+  - first:
+      213: 5688200598718486317
+    second: Staff_Leg_DarkExplosion_461
+  - first:
+      213: -378430882232364313
+    second: Staff_Leg_DarkExplosion_462
+  - first:
+      213: -715731913177896403
+    second: Staff_Leg_DarkExplosion_463
+  - first:
+      213: 2423363265512392829
+    second: Staff_Leg_DarkExplosion_464
+  - first:
+      213: -5513087757326987440
+    second: Staff_Leg_DarkExplosion_465
+  - first:
+      213: 4882408391550302947
+    second: Staff_Leg_DarkExplosion_466
+  - first:
+      213: -1813693379801405361
+    second: Staff_Leg_DarkExplosion_467
+  - first:
+      213: -7288983828429999933
+    second: Staff_Leg_DarkExplosion_468
+  - first:
+      213: 7614586435439898483
+    second: Staff_Leg_DarkExplosion_469
+  - first:
+      213: 3734261601710705585
+    second: Staff_Leg_DarkExplosion_470
+  - first:
+      213: 6298411054955914740
+    second: Staff_Leg_DarkExplosion_471
+  - first:
+      213: -3299844633626251214
+    second: Staff_Leg_DarkExplosion_472
+  - first:
+      213: 4631011038927866757
+    second: Staff_Leg_DarkExplosion_473
+  - first:
+      213: -7688879190711788362
+    second: Staff_Leg_DarkExplosion_474
+  - first:
+      213: 8038518849598545949
+    second: Staff_Leg_DarkExplosion_475
+  - first:
+      213: -7560501811705229885
+    second: Staff_Leg_DarkExplosion_476
+  - first:
+      213: 3337601089416247937
+    second: Staff_Leg_DarkExplosion_477
+  - first:
+      213: 8417562165236657318
+    second: Staff_Leg_DarkExplosion_478
+  - first:
+      213: -6482001939386747646
+    second: Staff_Leg_DarkExplosion_479
+  - first:
+      213: 5525837178232851781
+    second: Staff_Leg_DarkExplosion_480
+  - first:
+      213: 4799128079743896864
+    second: Staff_Leg_DarkExplosion_481
+  - first:
+      213: 7586087999208309542
+    second: Staff_Leg_DarkExplosion_482
+  - first:
+      213: -5790232083965321958
+    second: Staff_Leg_DarkExplosion_483
+  - first:
+      213: 5725573264538246657
+    second: Staff_Leg_DarkExplosion_484
+  - first:
+      213: 4530076049299699927
+    second: Staff_Leg_DarkExplosion_485
+  - first:
+      213: 2014731495708218469
+    second: Staff_Leg_DarkExplosion_486
+  - first:
+      213: -4891268110051981319
+    second: Staff_Leg_DarkExplosion_487
+  - first:
+      213: -8222778920941853639
+    second: Staff_Leg_DarkExplosion_488
+  - first:
+      213: 1037772126650272344
+    second: Staff_Leg_DarkExplosion_489
+  - first:
+      213: 4085889470956598012
+    second: Staff_Leg_DarkExplosion_490
+  - first:
+      213: -1730270023228225002
+    second: Staff_Leg_DarkExplosion_491
+  - first:
+      213: 4609891651040520922
+    second: Staff_Leg_DarkExplosion_492
+  - first:
+      213: 2362008746156267599
+    second: Staff_Leg_DarkExplosion_493
+  - first:
+      213: -3929231242376317758
+    second: Staff_Leg_DarkExplosion_494
+  - first:
+      213: -9150132333690929744
+    second: Staff_Leg_DarkExplosion_495
+  - first:
+      213: 6236699961447730632
+    second: Staff_Leg_DarkExplosion_496
+  - first:
+      213: 6571752979181818472
+    second: Staff_Leg_DarkExplosion_497
+  - first:
+      213: -7468743668775415190
+    second: Staff_Leg_DarkExplosion_498
+  - first:
+      213: -280717791089018173
+    second: Staff_Leg_DarkExplosion_499
+  - first:
+      213: -1233302709735169437
+    second: Staff_Leg_DarkExplosion_500
+  - first:
+      213: -1219207104692485466
+    second: Staff_Leg_DarkExplosion_501
+  - first:
+      213: -2278069385409130952
+    second: Staff_Leg_DarkExplosion_502
+  - first:
+      213: 380893645830537709
+    second: Staff_Leg_DarkExplosion_503
+  - first:
+      213: -4321666483407574571
+    second: Staff_Leg_DarkExplosion_504
+  - first:
+      213: 6523569495998226092
+    second: Staff_Leg_DarkExplosion_505
+  - first:
+      213: 7146642351992927760
+    second: Staff_Leg_DarkExplosion_506
+  - first:
+      213: 7050093608981502904
+    second: Staff_Leg_DarkExplosion_507
+  - first:
+      213: 6147722929273294529
+    second: Staff_Leg_DarkExplosion_508
+  - first:
+      213: 3403795245429790385
+    second: Staff_Leg_DarkExplosion_509
+  - first:
+      213: 5083628053772989445
+    second: Staff_Leg_DarkExplosion_510
+  - first:
+      213: 388359839887274664
+    second: Staff_Leg_DarkExplosion_511
+  - first:
+      213: -1790748300285779559
+    second: Staff_Leg_DarkExplosion_512
+  - first:
+      213: -5128562108691117943
+    second: Staff_Leg_DarkExplosion_513
+  - first:
+      213: 6716123879456115821
+    second: Staff_Leg_DarkExplosion_514
+  - first:
+      213: -801481734356252224
+    second: Staff_Leg_DarkExplosion_515
+  - first:
+      213: -325468748003951992
+    second: Staff_Leg_DarkExplosion_516
+  - first:
+      213: 2553685382737847302
+    second: Staff_Leg_DarkExplosion_517
+  - first:
+      213: 6707739973914931806
+    second: Staff_Leg_DarkExplosion_518
+  - first:
+      213: -8916658883948448583
+    second: Staff_Leg_DarkExplosion_519
+  - first:
+      213: -4458830576048288122
+    second: Staff_Leg_DarkExplosion_520
+  - first:
+      213: 5547699652074807688
+    second: Staff_Leg_DarkExplosion_521
+  - first:
+      213: -4426642788364495829
+    second: Staff_Leg_DarkExplosion_522
+  - first:
+      213: 4603242247784138509
+    second: Staff_Leg_DarkExplosion_523
+  - first:
+      213: 8562261824474417899
+    second: Staff_Leg_DarkExplosion_524
+  - first:
+      213: 7825073722511717384
+    second: Staff_Leg_DarkExplosion_525
+  - first:
+      213: -4657218007829670907
+    second: Staff_Leg_DarkExplosion_526
+  - first:
+      213: -8763621029371225473
+    second: Staff_Leg_DarkExplosion_527
+  - first:
+      213: -1148477520322946912
+    second: Staff_Leg_DarkExplosion_528
+  - first:
+      213: 7512342127386650237
+    second: Staff_Leg_DarkExplosion_529
+  - first:
+      213: 8026406982940914558
+    second: Staff_Leg_DarkExplosion_530
+  - first:
+      213: -5607231955828834670
+    second: Staff_Leg_DarkExplosion_531
+  - first:
+      213: -378077384130540244
+    second: Staff_Leg_DarkExplosion_532
+  - first:
+      213: -4752074135948898159
+    second: Staff_Leg_DarkExplosion_533
+  - first:
+      213: 2707366258748170904
+    second: Staff_Leg_DarkExplosion_534
+  - first:
+      213: -6944430110375667099
+    second: Staff_Leg_DarkExplosion_535
+  - first:
+      213: 7329847225832676866
+    second: Staff_Leg_DarkExplosion_536
+  - first:
+      213: 8495414655374760450
+    second: Staff_Leg_DarkExplosion_537
+  - first:
+      213: -5253455670385284126
+    second: Staff_Leg_DarkExplosion_538
+  - first:
+      213: -4929589121647545797
+    second: Staff_Leg_DarkExplosion_539
+  - first:
+      213: -5278841656525712010
+    second: Staff_Leg_DarkExplosion_540
+  - first:
+      213: 5572645031653791063
+    second: Staff_Leg_DarkExplosion_541
+  - first:
+      213: -4043842847573962495
+    second: Staff_Leg_DarkExplosion_542
+  - first:
+      213: -8821691231098283326
+    second: Staff_Leg_DarkExplosion_543
+  - first:
+      213: -6458947846496719938
+    second: Staff_Leg_DarkExplosion_544
+  - first:
+      213: 5293983125496240310
+    second: Staff_Leg_DarkExplosion_545
+  - first:
+      213: 3492670292072325362
+    second: Staff_Leg_DarkExplosion_546
+  - first:
+      213: 6892002487480073441
+    second: Staff_Leg_DarkExplosion_547
+  - first:
+      213: 542666444610449368
+    second: Staff_Leg_DarkExplosion_548
+  - first:
+      213: -8124805192253714263
+    second: Staff_Leg_DarkExplosion_549
+  - first:
+      213: 6832429721206065277
+    second: Staff_Leg_DarkExplosion_550
+  - first:
+      213: 4077878191221768298
+    second: Staff_Leg_DarkExplosion_551
+  - first:
+      213: -7055894284147261969
+    second: Staff_Leg_DarkExplosion_552
+  - first:
+      213: 3996043832697473547
+    second: Staff_Leg_DarkExplosion_553
+  - first:
+      213: 8652702227432660614
+    second: Staff_Leg_DarkExplosion_554
+  - first:
+      213: -8042402558566077765
+    second: Staff_Leg_DarkExplosion_555
+  - first:
+      213: 8677026409232942636
+    second: Staff_Leg_DarkExplosion_556
+  - first:
+      213: 6523497959987634258
+    second: Staff_Leg_DarkExplosion_557
+  - first:
+      213: 8971530548212012087
+    second: Staff_Leg_DarkExplosion_558
+  - first:
+      213: -8928971705703205496
+    second: Staff_Leg_DarkExplosion_559
+  - first:
+      213: -3131177083555986744
+    second: Staff_Leg_DarkExplosion_560
+  - first:
+      213: -3868467781615508186
+    second: Staff_Leg_DarkExplosion_561
+  - first:
+      213: 1773508990092927164
+    second: Staff_Leg_DarkExplosion_562
+  - first:
+      213: 8429972929987824664
+    second: Staff_Leg_DarkExplosion_563
+  - first:
+      213: 1247890397294247458
+    second: Staff_Leg_DarkExplosion_564
+  - first:
+      213: -8531558260818299677
+    second: Staff_Leg_DarkExplosion_565
+  - first:
+      213: -8115282054247693838
+    second: Staff_Leg_DarkExplosion_566
+  - first:
+      213: 283839461543785048
+    second: Staff_Leg_DarkExplosion_567
+  - first:
+      213: 8570616999190396551
+    second: Staff_Leg_DarkExplosion_568
+  - first:
+      213: -6412814059650472903
+    second: Staff_Leg_DarkExplosion_569
+  - first:
+      213: 7178519691974910472
+    second: Staff_Leg_DarkExplosion_570
+  - first:
+      213: 2123572659843897268
+    second: Staff_Leg_DarkExplosion_571
+  - first:
+      213: 3521568803519473574
+    second: Staff_Leg_DarkExplosion_572
+  - first:
+      213: -6452320327354212053
+    second: Staff_Leg_DarkExplosion_573
+  - first:
+      213: -1872544533907759931
+    second: Staff_Leg_DarkExplosion_574
+  - first:
+      213: -3258119508227261445
+    second: Staff_Leg_DarkExplosion_575
+  - first:
+      213: -731684444909852124
+    second: Staff_Leg_DarkExplosion_576
+  - first:
+      213: -7143382364720904007
+    second: Staff_Leg_DarkExplosion_577
+  - first:
+      213: -4534214551268663967
+    second: Staff_Leg_DarkExplosion_578
+  - first:
+      213: -6316941092437601787
+    second: Staff_Leg_DarkExplosion_579
+  - first:
+      213: 3018852950592641969
+    second: Staff_Leg_DarkExplosion_580
+  - first:
+      213: 72589550770928316
+    second: Staff_Leg_DarkExplosion_581
+  - first:
+      213: 6773750631670010063
+    second: Staff_Leg_DarkExplosion_582
+  - first:
+      213: 3545599568287546570
+    second: Staff_Leg_DarkExplosion_583
+  - first:
+      213: -8165390031743715787
+    second: Staff_Leg_DarkExplosion_584
+  - first:
+      213: -639631511879040609
+    second: Staff_Leg_DarkExplosion_585
+  - first:
+      213: -7190104525617958041
+    second: Staff_Leg_DarkExplosion_586
+  - first:
+      213: -1253055240173363095
+    second: Staff_Leg_DarkExplosion_587
+  - first:
+      213: 8067172441433808375
+    second: Staff_Leg_DarkExplosion_588
+  - first:
+      213: 6765025755629317162
+    second: Staff_Leg_DarkExplosion_589
+  - first:
+      213: -7872822659449539459
+    second: Staff_Leg_DarkExplosion_590
+  - first:
+      213: 3964516060273195880
+    second: Staff_Leg_DarkExplosion_591
+  - first:
+      213: -6241950617609019720
+    second: Staff_Leg_DarkExplosion_592
+  - first:
+      213: -8665583613893844909
+    second: Staff_Leg_DarkExplosion_593
+  - first:
+      213: 6743492322001925915
+    second: Staff_Leg_DarkExplosion_594
+  - first:
+      213: -5387587279655274822
+    second: Staff_Leg_DarkExplosion_595
+  - first:
+      213: -8008746060556961710
+    second: Staff_Leg_DarkExplosion_596
+  - first:
+      213: 2914684078450482684
+    second: Staff_Leg_DarkExplosion_597
+  - first:
+      213: 134135735392284724
+    second: Staff_Leg_DarkExplosion_598
+  - first:
+      213: 483203663395221665
+    second: Staff_Leg_DarkExplosion_599
+  - first:
+      213: -2479717550773071343
+    second: Staff_Leg_DarkExplosion_600
+  - first:
+      213: 8231848266146033160
+    second: Staff_Leg_DarkExplosion_601
+  - first:
+      213: 7377120696744955625
+    second: Staff_Leg_DarkExplosion_602
+  - first:
+      213: 2600745564089742189
+    second: Staff_Leg_DarkExplosion_603
+  - first:
+      213: -2872672058955851130
+    second: Staff_Leg_DarkExplosion_604
+  - first:
+      213: -5604318987669985656
+    second: Staff_Leg_DarkExplosion_605
+  - first:
+      213: -8214705907786221547
+    second: Staff_Leg_DarkExplosion_606
+  - first:
+      213: -5382088474081966021
+    second: Staff_Leg_DarkExplosion_607
+  - first:
+      213: 8763805442500220130
+    second: Staff_Leg_DarkExplosion_608
+  - first:
+      213: -9101388618969469300
+    second: Staff_Leg_DarkExplosion_609
+  - first:
+      213: 2923197767507075610
+    second: Staff_Leg_DarkExplosion_610
+  - first:
+      213: 4621543246140696107
+    second: Staff_Leg_DarkExplosion_611
+  - first:
+      213: 1540973509668383766
+    second: Staff_Leg_DarkExplosion_612
+  - first:
+      213: 2286334943111845362
+    second: Staff_Leg_DarkExplosion_613
+  - first:
+      213: 6634334075260323831
+    second: Staff_Leg_DarkExplosion_614
+  - first:
+      213: -6756473559525263043
+    second: Staff_Leg_DarkExplosion_615
+  - first:
+      213: 977330717054118595
+    second: Staff_Leg_DarkExplosion_616
+  - first:
+      213: 6460610717974804894
+    second: Staff_Leg_DarkExplosion_617
+  - first:
+      213: -5077649074404449732
+    second: Staff_Leg_DarkExplosion_618
+  - first:
+      213: 7507071520638693400
+    second: Staff_Leg_DarkExplosion_619
+  - first:
+      213: -6627723494095730490
+    second: Staff_Leg_DarkExplosion_620
+  - first:
+      213: -8739549254683416535
+    second: Staff_Leg_DarkExplosion_621
+  - first:
+      213: -1554742972235256691
+    second: Staff_Leg_DarkExplosion_622
+  - first:
+      213: 1329253941927300214
+    second: Staff_Leg_DarkExplosion_623
+  - first:
+      213: 3328918173523855794
+    second: Staff_Leg_DarkExplosion_624
+  - first:
+      213: -1748331173605524840
+    second: Staff_Leg_DarkExplosion_625
+  - first:
+      213: 5633656066035444267
+    second: Staff_Leg_DarkExplosion_626
+  - first:
+      213: -109115908298525519
+    second: Staff_Leg_DarkExplosion_627
+  - first:
+      213: -2488229461430223458
+    second: Staff_Leg_DarkExplosion_628
+  - first:
+      213: -1005763375587336381
+    second: Staff_Leg_DarkExplosion_629
+  - first:
+      213: -648694440772253547
+    second: Staff_Leg_DarkExplosion_630
+  - first:
+      213: -6688421067612418900
+    second: Staff_Leg_DarkExplosion_631
+  - first:
+      213: -2900966131025432886
+    second: Staff_Leg_DarkExplosion_632
+  - first:
+      213: -7666611677944432903
+    second: Staff_Leg_DarkExplosion_633
+  - first:
+      213: 990892079159209717
+    second: Staff_Leg_DarkExplosion_634
+  - first:
+      213: -4234877234405726442
+    second: Staff_Leg_DarkExplosion_635
+  - first:
+      213: -306179908745936966
+    second: Staff_Leg_DarkExplosion_636
+  - first:
+      213: -8491481470333568704
+    second: Staff_Leg_DarkExplosion_637
+  - first:
+      213: -2376668192422224360
+    second: Staff_Leg_DarkExplosion_638
+  - first:
+      213: -3871143301704345758
+    second: Staff_Leg_DarkExplosion_639
+  - first:
+      213: 7602714248694127268
+    second: Staff_Leg_DarkExplosion_640
+  - first:
+      213: 8262051861970456823
+    second: Staff_Leg_DarkExplosion_641
+  - first:
+      213: -6756883636723598411
+    second: Staff_Leg_DarkExplosion_642
+  - first:
+      213: 4449159527775364114
+    second: Staff_Leg_DarkExplosion_643
+  - first:
+      213: 7834774688731480235
+    second: Staff_Leg_DarkExplosion_644
+  - first:
+      213: -7947833728731004691
+    second: Staff_Leg_DarkExplosion_645
+  - first:
+      213: -1227516426216684509
+    second: Staff_Leg_DarkExplosion_646
+  - first:
+      213: -8843375224165649988
+    second: Staff_Leg_DarkExplosion_647
+  - first:
+      213: -6565383517337634079
+    second: Staff_Leg_DarkExplosion_648
+  - first:
+      213: 4326656405314850000
+    second: Staff_Leg_DarkExplosion_649
+  - first:
+      213: 8662242137259338775
+    second: Staff_Leg_DarkExplosion_650
+  - first:
+      213: 6554395308369435851
+    second: Staff_Leg_DarkExplosion_651
+  - first:
+      213: -3979868940854640316
+    second: Staff_Leg_DarkExplosion_652
+  - first:
+      213: -230053874336523929
+    second: Staff_Leg_DarkExplosion_653
+  - first:
+      213: 7851516607219057454
+    second: Staff_Leg_DarkExplosion_654
+  - first:
+      213: 2498599238488733405
+    second: Staff_Leg_DarkExplosion_655
+  - first:
+      213: 8297919514348157727
+    second: Staff_Leg_DarkExplosion_656
+  - first:
+      213: 5926204288555645032
+    second: Staff_Leg_DarkExplosion_657
+  - first:
+      213: 6344470968404570306
+    second: Staff_Leg_DarkExplosion_658
+  - first:
+      213: -637540256691174033
+    second: Staff_Leg_DarkExplosion_659
+  - first:
+      213: -8499525905867837487
+    second: Staff_Leg_DarkExplosion_660
+  - first:
+      213: -7159483017252595242
+    second: Staff_Leg_DarkExplosion_661
+  - first:
+      213: -5296403785937802849
+    second: Staff_Leg_DarkExplosion_662
+  - first:
+      213: 1937807999230073697
+    second: Staff_Leg_DarkExplosion_663
+  - first:
+      213: 3844655631078942930
+    second: Staff_Leg_DarkExplosion_664
+  - first:
+      213: 8535826931849756993
+    second: Staff_Leg_DarkExplosion_665
+  - first:
+      213: 1031892541610830829
+    second: Staff_Leg_DarkExplosion_666
+  - first:
+      213: 7386472934323316206
+    second: Staff_Leg_DarkExplosion_667
+  - first:
+      213: -3796389631287818327
+    second: Staff_Leg_DarkExplosion_668
+  - first:
+      213: -3588066362878396505
+    second: Staff_Leg_DarkExplosion_669
+  - first:
+      213: 4879217260742864070
+    second: Staff_Leg_DarkExplosion_670
+  - first:
+      213: -7324789895448255098
+    second: Staff_Leg_DarkExplosion_671
+  - first:
+      213: 5016402128098296793
+    second: Staff_Leg_DarkExplosion_672
+  - first:
+      213: -5960791639174974819
+    second: Staff_Leg_DarkExplosion_673
+  - first:
+      213: 2255617121567462309
+    second: Staff_Leg_DarkExplosion_674
+  - first:
+      213: -231019576542018566
+    second: Staff_Leg_DarkExplosion_675
+  - first:
+      213: -8423648723787235125
+    second: Staff_Leg_DarkExplosion_676
+  - first:
+      213: 956943469035814584
+    second: Staff_Leg_DarkExplosion_677
+  - first:
+      213: -6122489778159337109
+    second: Staff_Leg_DarkExplosion_678
+  - first:
+      213: -7449647976975400169
+    second: Staff_Leg_DarkExplosion_679
+  - first:
+      213: -7707921287984670364
+    second: Staff_Leg_DarkExplosion_680
+  - first:
+      213: 149363694332332319
+    second: Staff_Leg_DarkExplosion_681
+  - first:
+      213: -2302288270781474570
+    second: Staff_Leg_DarkExplosion_682
+  - first:
+      213: 7060630306268115322
+    second: Staff_Leg_DarkExplosion_683
+  - first:
+      213: -8779078045165386015
+    second: Staff_Leg_DarkExplosion_684
+  - first:
+      213: -8001336448965620899
+    second: Staff_Leg_DarkExplosion_685
+  - first:
+      213: 8143714414922815908
+    second: Staff_Leg_DarkExplosion_686
+  - first:
+      213: -4135180279001227909
+    second: Staff_Leg_DarkExplosion_687
+  - first:
+      213: 9039432833761412429
+    second: Staff_Leg_DarkExplosion_688
+  - first:
+      213: 9171873447424974549
+    second: Staff_Leg_DarkExplosion_689
+  - first:
+      213: -437844639387920782
+    second: Staff_Leg_DarkExplosion_690
+  - first:
+      213: -571674889114534714
+    second: Staff_Leg_DarkExplosion_691
+  - first:
+      213: 3097738007288307392
+    second: Staff_Leg_DarkExplosion_692
+  - first:
+      213: 5208131160947126243
+    second: Staff_Leg_DarkExplosion_693
+  - first:
+      213: -1789989174030636808
+    second: Staff_Leg_DarkExplosion_694
+  - first:
+      213: 6679445312981023846
+    second: Staff_Leg_DarkExplosion_695
+  - first:
+      213: 487356053973381237
+    second: Staff_Leg_DarkExplosion_696
+  - first:
+      213: -7033680197040443621
+    second: Staff_Leg_DarkExplosion_697
+  - first:
+      213: 3494727654677710055
+    second: Staff_Leg_DarkExplosion_698
+  - first:
+      213: 1783864966314507831
+    second: Staff_Leg_DarkExplosion_699
+  - first:
+      213: -2332002411221826863
+    second: Staff_Leg_DarkExplosion_700
+  - first:
+      213: -1521897931492746080
+    second: Staff_Leg_DarkExplosion_701
+  - first:
+      213: 8752194746305823949
+    second: Staff_Leg_DarkExplosion_702
+  - first:
+      213: -8018664200332208855
+    second: Staff_Leg_DarkExplosion_703
+  - first:
+      213: 4569255096482307790
+    second: Staff_Leg_DarkExplosion_704
+  - first:
+      213: -4576664460225752805
+    second: Staff_Leg_DarkExplosion_705
+  - first:
+      213: -2069086178212260710
+    second: Staff_Leg_DarkExplosion_706
+  - first:
+      213: -2754216417027789934
+    second: Staff_Leg_DarkExplosion_707
+  - first:
+      213: 6719117580048735390
+    second: Staff_Leg_DarkExplosion_708
+  - first:
+      213: 7594082144426667
+    second: Staff_Leg_DarkExplosion_709
+  - first:
+      213: 7421718121033272607
+    second: Staff_Leg_DarkExplosion_710
+  - first:
+      213: 5817299126317729024
+    second: Staff_Leg_DarkExplosion_711
+  - first:
+      213: -4848491684845657976
+    second: Staff_Leg_DarkExplosion_712
+  - first:
+      213: 7358886175494919833
+    second: Staff_Leg_DarkExplosion_713
+  - first:
+      213: 3377345001652414091
+    second: Staff_Leg_DarkExplosion_714
+  - first:
+      213: -8503907140327549856
+    second: Staff_Leg_DarkExplosion_715
+  - first:
+      213: 8052186657550682453
+    second: Staff_Leg_DarkExplosion_716
+  - first:
+      213: 7595455116933807357
+    second: Staff_Leg_DarkExplosion_717
+  - first:
+      213: 712676191884630154
+    second: Staff_Leg_DarkExplosion_718
+  - first:
+      213: 4157299332832571783
+    second: Staff_Leg_DarkExplosion_719
+  - first:
+      213: 8339877724563159916
+    second: Staff_Leg_DarkExplosion_720
+  - first:
+      213: -2591983987600769554
+    second: Staff_Leg_DarkExplosion_721
+  - first:
+      213: -5452072210657682920
+    second: Staff_Leg_DarkExplosion_722
+  - first:
+      213: -37822573209328314
+    second: Staff_Leg_DarkExplosion_723
+  - first:
+      213: 6639490346798376047
+    second: Staff_Leg_DarkExplosion_724
+  - first:
+      213: 1004263027020573354
+    second: Staff_Leg_DarkExplosion_725
+  - first:
+      213: -2609430413023755244
+    second: Staff_Leg_DarkExplosion_726
+  - first:
+      213: -2370447812719740006
+    second: Staff_Leg_DarkExplosion_727
+  - first:
+      213: 8299136004822442248
+    second: Staff_Leg_DarkExplosion_728
+  - first:
+      213: -728539452231494447
+    second: Staff_Leg_DarkExplosion_729
+  - first:
+      213: -5643527613351075212
+    second: Staff_Leg_DarkExplosion_730
+  - first:
+      213: 8422557707523200475
+    second: Staff_Leg_DarkExplosion_731
+  - first:
+      213: -5393882178866235076
+    second: Staff_Leg_DarkExplosion_732
+  - first:
+      213: 9054082379740709016
+    second: Staff_Leg_DarkExplosion_733
+  - first:
+      213: -1192288484689280520
+    second: Staff_Leg_DarkExplosion_734
+  - first:
+      213: 2383830842216666772
+    second: Staff_Leg_DarkExplosion_735
+  - first:
+      213: -1318013506838826851
+    second: Staff_Leg_DarkExplosion_736
+  - first:
+      213: 4479127306243556440
+    second: Staff_Leg_DarkExplosion_737
+  - first:
+      213: -3174115374808735949
+    second: Staff_Leg_DarkExplosion_738
+  - first:
+      213: -1040500602711348227
+    second: Staff_Leg_DarkExplosion_739
+  - first:
+      213: -5289824626179333512
+    second: Staff_Leg_DarkExplosion_740
+  - first:
+      213: 6666435593898418512
+    second: Staff_Leg_DarkExplosion_741
+  - first:
+      213: -7188384153129091376
+    second: Staff_Leg_DarkExplosion_742
+  - first:
+      213: -3410240795786883026
+    second: Staff_Leg_DarkExplosion_743
+  - first:
+      213: -527931514706319637
+    second: Staff_Leg_DarkExplosion_744
+  - first:
+      213: -983761584314218773
+    second: Staff_Leg_DarkExplosion_745
+  - first:
+      213: 3487021218221602840
+    second: Staff_Leg_DarkExplosion_746
+  - first:
+      213: -3523759814920673662
+    second: Staff_Leg_DarkExplosion_747
+  - first:
+      213: 3153771097649809882
+    second: Staff_Leg_DarkExplosion_748
+  - first:
+      213: -8176434043021912615
+    second: Staff_Leg_DarkExplosion_749
+  - first:
+      213: -5282526145791223740
+    second: Staff_Leg_DarkExplosion_750
+  - first:
+      213: 8207748428706572320
+    second: Staff_Leg_DarkExplosion_751
+  - first:
+      213: 5564159445368434853
+    second: Staff_Leg_DarkExplosion_752
+  - first:
+      213: 7765544721079793525
+    second: Staff_Leg_DarkExplosion_753
+  - first:
+      213: -7211913714584942881
+    second: Staff_Leg_DarkExplosion_754
+  - first:
+      213: -1305237344720979899
+    second: Staff_Leg_DarkExplosion_755
+  - first:
+      213: 3546055998663889237
+    second: Staff_Leg_DarkExplosion_756
+  - first:
+      213: 118342416260208937
+    second: Staff_Leg_DarkExplosion_757
+  - first:
+      213: 2221888507798881510
+    second: Staff_Leg_DarkExplosion_758
+  - first:
+      213: -1730814226697786278
+    second: Staff_Leg_DarkExplosion_759
+  - first:
+      213: 6724384371273382078
+    second: Staff_Leg_DarkExplosion_760
+  - first:
+      213: 2864068196675998426
+    second: Staff_Leg_DarkExplosion_761
+  - first:
+      213: -6911851385942145289
+    second: Staff_Leg_DarkExplosion_762
+  - first:
+      213: 5046162468460604718
+    second: Staff_Leg_DarkExplosion_763
+  - first:
+      213: 8268655903023964817
+    second: Staff_Leg_DarkExplosion_764
+  - first:
+      213: 443648124438536763
+    second: Staff_Leg_DarkExplosion_765
+  - first:
+      213: 2230692209800467635
+    second: Staff_Leg_DarkExplosion_766
+  - first:
+      213: 8988166000053245323
+    second: Staff_Leg_DarkExplosion_767
+  - first:
+      213: -7597334860510702344
+    second: Staff_Leg_DarkExplosion_768
+  - first:
+      213: 292720004251237528
+    second: Staff_Leg_DarkExplosion_769
+  - first:
+      213: 9155776522001613455
+    second: Staff_Leg_DarkExplosion_770
+  - first:
+      213: 5581287198701331340
+    second: Staff_Leg_DarkExplosion_771
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9e7a1c1e982c2144a28a25f6c192ad2
+      internalID: 1615755946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_001
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67f23d508dd471c419f75e87bb7ffd44
+      internalID: 549004872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_002
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d9bd703603e74b408f065cc27c3441c
+      internalID: 1041386633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_003
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 305812bb0dbb0544389afe6ad7412b81
+      internalID: 1124156181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_004
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c1b79e025410bf4bb0dd1b72d6b73c0
+      internalID: 742501031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_005
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f74c84b57e37a54f852f66cb6dd0604
+      internalID: 660948244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_006
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75b3818b7351eea49a9c5f34c04f2a7f
+      internalID: -1729020339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_007
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c70b89ecf8204c544b7d119c41babacb
+      internalID: -201506525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_008
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19fe18c9e0fb08d4890deb66730bb739
+      internalID: -782793132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_009
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e1bd3724a9e4dd49812a89661ef3fb8
+      internalID: -1674063036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_010
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a17646da1ec1fb24887735cdc2c84188
+      internalID: 241053503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acbeed6bcc811e84099e8ee07505bb94
+      internalID: -909495751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_012
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e13c2ee4ae6f264b873bb3f6e62da0b
+      internalID: 1962198287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_013
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b264c8c1a714ba449881c6cead79df17
+      internalID: 43619874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_014
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a70f7d11f2e8947bf36754f3d0b4e2
+      internalID: 1561280866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_015
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef40c2e69a537e24b84abead24e3a9b7
+      internalID: 1024795690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_016
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 548d31973a40f3a4cbbb8244affe2de3
+      internalID: 944707380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_017
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 804ef7d51c2d62b4fbea2fad93d11ed2
+      internalID: 903377051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_018
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abda33a6eaa4b554e8106ea451e4ad24
+      internalID: 1300904495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_019
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbb5e9b4a9494814eadd004a0ab353be
+      internalID: -185142704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_020
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a3303a62d888d946b40037f55e68cb3
+      internalID: 777990707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_021
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29e4c2df59fb4ee4fa3c4408438cd1c5
+      internalID: -1289986536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 924a8bf062de9a341b892aadc47d8ddf
+      internalID: 698980002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_023
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a24341caca1074583dd912030c28ac
+      internalID: -681169597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_024
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a0e77064bb8400469b880bf0bf58d79
+      internalID: -2287270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_025
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bb3c5d24d23e71478500bff78a1ff29
+      internalID: 242815213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_026
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c586f4846c69514697c2a8385a9f9a5
+      internalID: -1674379049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_027
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90e85da9bc8a4d146bc9ef26ad619fff
+      internalID: -362970998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_028
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 611cdd2ffebcbbf45a9f61655ddf8b19
+      internalID: -1543083795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_029
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da0988d723c4e934d86cf41b93397ce5
+      internalID: -1031772493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_030
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e28b33b830540249adbd715cbb68a95
+      internalID: 858439469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_031
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6522d01101e4b194e968aab924ef5760
+      internalID: 651445770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_032
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b0fca87aa7e9054e8a40be9ec523a37
+      internalID: 1774038611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_033
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0daf75a2028259340a0e952d72e80c49
+      internalID: 1915889207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_034
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da6e5c9e6f5ad2541b3a1bdd531ff834
+      internalID: 2028368047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_035
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 643aaffbfc9fecb4b955a66c2511c2d6
+      internalID: 1945718028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_036
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c9e0fe41eba46b43ae82effb7208efa
+      internalID: 539751665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_037
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab2014b2d46793c4b970b44116cb69c8
+      internalID: -1805808535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_038
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4390e513d51017b44bb8d932e6fe1cef
+      internalID: 2019645107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_039
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4828d3f23ca878f4797e3ab145b2cb53
+      internalID: 277989688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_040
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2b587ee7c7526043937b5fc059d0535
+      internalID: 550148006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_041
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1ae8369a3bfa7242b6c55d7e1317475
+      internalID: -1996445719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_042
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6df2787426238048b371720b76ec001
+      internalID: 297176517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_043
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b8da4dd29caa22438b3f3bec255091c
+      internalID: 1930676450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 315c2bc84f3363c489654f86cbc1cdff
+      internalID: 77438607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_045
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d12bfb19c8fc894993eecab0135367d
+      internalID: -1176861216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_046
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d2bd414a1e1cbb439a119d08265d9e8
+      internalID: -967154758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_047
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 876cdeb6b80cb1740b785d7077df3647
+      internalID: 395720556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_048
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46c111bafcef3d44a9bceed41d1cbfd6
+      internalID: -1464901872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_049
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16c24851ce2054e45bff3cbe084d25cc
+      internalID: 969264344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_050
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec8178113c6841d4caf2959f52602a5d
+      internalID: 577493212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_051
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d769136f37c8f2b4e92ee6494a51f107
+      internalID: 1918082216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_052
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93962b0d28e86e24ebc6d9ac754d4e99
+      internalID: 236015382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_053
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58c9acb5f41702c4bb40257d709b6fe2
+      internalID: -132002514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_054
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4a0583bda15fad47b1a8fb8d3ed4d58
+      internalID: 1862336441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaf871bb621048745a5ad4775fb3ca5d
+      internalID: -799442008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_056
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fce7863aae88454a83617425c95ab8a
+      internalID: -696012493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_057
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14b631a8d444eaa418b8b51ec4b23d2d
+      internalID: 674273473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_058
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d5ae77f6e52a414cb4f1dd15bd61978
+      internalID: -655740587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_059
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6547914378b5a94185fd6f9b273ea58
+      internalID: -1351619573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_060
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c601cdc1ac0f1c74a979e97f5311c3cd
+      internalID: 2125162849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_061
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 885c775f52a717c4099ccee564337c8c
+      internalID: 421374435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_062
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 455526ecd63acae4cb64ad5326593933
+      internalID: 161497591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_063
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55f838c340194d748a2cffd0a1b5fe39
+      internalID: -1529784769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_064
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07615394b5930c04f8871d07080aa293
+      internalID: 1858892256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_065
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90779d3f00d43f241b992463d5d5c0e2
+      internalID: 1638361373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d2ab1c37fa8df04183a7e62e95b72f0
+      internalID: 1241080518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_067
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c070917efaff22a4eb96a1466d1949b8
+      internalID: -786135101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_068
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecc59e938b0a2fc449112c3950489600
+      internalID: 1644000639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_069
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3ecfede8ca61a3498a623a0496fb6e6
+      internalID: -1793678704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_070
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 381d200b6dc60794ba00250ab0399deb
+      internalID: -1159453675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_071
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e11043101a2bfe49976ba2430b4f628
+      internalID: 1736185367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_072
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa027e1e2d1399b498f1a79cbb19b190
+      internalID: 1790428383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_073
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3aa0392aeea87f4e93a557f2991150e
+      internalID: 1953996258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_074
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9301b5b32ae59064e8a0635d0e226885
+      internalID: 855366257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_075
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b846c8f4ba0b69b469b7ee8d7ff55622
+      internalID: -219189075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_076
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ecd190480f3773439d12015a3e970b2
+      internalID: -1263596172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c067958bb85dab408c9777c5623ff7b
+      internalID: -1885791294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_078
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 791981bffc751274e90b6b60a8248daf
+      internalID: 980409864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_079
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06a925da8a85c3d489c64e1824fc4ab9
+      internalID: 759668786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_080
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb7aa61153be5f44b952ecd4bc5f979c
+      internalID: -1945810866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_081
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f4da53545cd16c4dae209404d9282b3
+      internalID: -824153212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_082
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b03c4195efb6274dafac7f2c849b2f9
+      internalID: -1923589065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_083
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aada57fedd74394098ecb6a283cbfdb
+      internalID: 1148448488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_084
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 080579d281b2bba49ba725d8aeb1e4e2
+      internalID: 18168935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_085
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c3934e2610940342bfac8c3ca671a7f
+      internalID: 500869341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_086
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 780f2d8f3a0c9f746ac3d45f2723a1cb
+      internalID: 263925588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_087
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1d9c506282c9684687cec3d7e22e596
+      internalID: 216587394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d42ed1273aaa137479882ab9f5e653bf
+      internalID: 184333326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_089
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 098511132f9e4984b985202833c911aa
+      internalID: -498367842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_090
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b2ac3a79154c2148a6881d0adc66c80
+      internalID: -2049080868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_091
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed545f27693165b4fbb5fea321cb2ba1
+      internalID: -1296226319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_092
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ddaf032ea584bf4494fa9be3b0ac881
+      internalID: 2100804967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_093
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4591459dc09ed9a449491aed9d08af53
+      internalID: -1711801643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_094
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84bf74b6864b0da469eccdbbeb700d60
+      internalID: -1945488928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_095
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10ebd2b687ec3ae49a3031d2ec5f2113
+      internalID: 761973430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_096
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ad5f2a24b5447e46a088b8661acde60
+      internalID: 57597464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_097
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85bdb13095162374da3d1222dabc8b6c
+      internalID: 2041346861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_098
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a426036e2d8e2ff488ec0367bb1f9810
+      internalID: -1653582909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dacef4dfb9ce1644f8c1aeb8d1b257d5
+      internalID: -507670148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_100
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f300431c41af92409d2737a6fd9680c
+      internalID: 5122714333068833737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_101
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f39c269d0194024eaf83404f52a4863
+      internalID: -1179407842285154122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_102
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e133f07ced3e1e4aa49e2c55927a9ea
+      internalID: -6695736137022876073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_103
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9181b8d942a11d14b85861415b1573d4
+      internalID: -4944518382961339038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_104
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c33475676e091d4eb297cbb71eee02f
+      internalID: -8993158635406230292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_105
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ea78d359d95d3b439d495f00ec77153
+      internalID: -933573265841907899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_106
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b6fd7eb79e63674fb2446e05a7e1d93
+      internalID: -8361057755367569219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_107
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76566c958ce4213419650415733c6f87
+      internalID: -8887469452887313204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_108
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaf90f1ab88fafd43ac96fb8c48f7fd7
+      internalID: -3739980046764237840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_109
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 649a82143eb22f847b9d5970758d4c66
+      internalID: -1661083082814262659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dac7c766f1846714e8e22aecbd4b77ba
+      internalID: -1914826358888813267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_111
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1469ad1938f6db4eb63c141e09d61ab
+      internalID: 1190474753172604126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_112
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f244e58e6c5a00d4a9f898ef433ffdfb
+      internalID: -4526461835424423731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_113
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e8b3ee939f77104bb5d9b3e876d9c9c
+      internalID: -2264172136858354408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_DarkExplosion_114
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e1ee653e9146ea4992d1cead0db87ec
+      internalID: -767017985210957506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 37acadaeac45e4a408fbd0fcb95bbbd8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Leg_DarkExplosion_0: -2840600963343482558
+      Staff_Leg_DarkExplosion_000: 1615755946
+      Staff_Leg_DarkExplosion_001: 549004872
+      Staff_Leg_DarkExplosion_002: 1041386633
+      Staff_Leg_DarkExplosion_003: 1124156181
+      Staff_Leg_DarkExplosion_004: 742501031
+      Staff_Leg_DarkExplosion_005: 660948244
+      Staff_Leg_DarkExplosion_006: -1729020339
+      Staff_Leg_DarkExplosion_007: -201506525
+      Staff_Leg_DarkExplosion_008: -782793132
+      Staff_Leg_DarkExplosion_009: -1674063036
+      Staff_Leg_DarkExplosion_010: 241053503
+      Staff_Leg_DarkExplosion_011: -909495751
+      Staff_Leg_DarkExplosion_012: 1962198287
+      Staff_Leg_DarkExplosion_013: 43619874
+      Staff_Leg_DarkExplosion_014: 1561280866
+      Staff_Leg_DarkExplosion_015: 1024795690
+      Staff_Leg_DarkExplosion_016: 944707380
+      Staff_Leg_DarkExplosion_017: 903377051
+      Staff_Leg_DarkExplosion_018: 1300904495
+      Staff_Leg_DarkExplosion_019: -185142704
+      Staff_Leg_DarkExplosion_020: 777990707
+      Staff_Leg_DarkExplosion_021: -1289986536
+      Staff_Leg_DarkExplosion_022: 698980002
+      Staff_Leg_DarkExplosion_023: -681169597
+      Staff_Leg_DarkExplosion_024: -2287270
+      Staff_Leg_DarkExplosion_025: 242815213
+      Staff_Leg_DarkExplosion_026: -1674379049
+      Staff_Leg_DarkExplosion_027: -362970998
+      Staff_Leg_DarkExplosion_028: -1543083795
+      Staff_Leg_DarkExplosion_029: -1031772493
+      Staff_Leg_DarkExplosion_030: 858439469
+      Staff_Leg_DarkExplosion_031: 651445770
+      Staff_Leg_DarkExplosion_032: 1774038611
+      Staff_Leg_DarkExplosion_033: 1915889207
+      Staff_Leg_DarkExplosion_034: 2028368047
+      Staff_Leg_DarkExplosion_035: 1945718028
+      Staff_Leg_DarkExplosion_036: 539751665
+      Staff_Leg_DarkExplosion_037: -1805808535
+      Staff_Leg_DarkExplosion_038: 2019645107
+      Staff_Leg_DarkExplosion_039: 277989688
+      Staff_Leg_DarkExplosion_040: 550148006
+      Staff_Leg_DarkExplosion_041: -1996445719
+      Staff_Leg_DarkExplosion_042: 297176517
+      Staff_Leg_DarkExplosion_043: 1930676450
+      Staff_Leg_DarkExplosion_044: 77438607
+      Staff_Leg_DarkExplosion_045: -1176861216
+      Staff_Leg_DarkExplosion_046: -967154758
+      Staff_Leg_DarkExplosion_047: 395720556
+      Staff_Leg_DarkExplosion_048: -1464901872
+      Staff_Leg_DarkExplosion_049: 969264344
+      Staff_Leg_DarkExplosion_050: 577493212
+      Staff_Leg_DarkExplosion_051: 1918082216
+      Staff_Leg_DarkExplosion_052: 236015382
+      Staff_Leg_DarkExplosion_053: -132002514
+      Staff_Leg_DarkExplosion_054: 1862336441
+      Staff_Leg_DarkExplosion_055: -799442008
+      Staff_Leg_DarkExplosion_056: -696012493
+      Staff_Leg_DarkExplosion_057: 674273473
+      Staff_Leg_DarkExplosion_058: -655740587
+      Staff_Leg_DarkExplosion_059: -1351619573
+      Staff_Leg_DarkExplosion_060: 2125162849
+      Staff_Leg_DarkExplosion_061: 421374435
+      Staff_Leg_DarkExplosion_062: 161497591
+      Staff_Leg_DarkExplosion_063: -1529784769
+      Staff_Leg_DarkExplosion_064: 1858892256
+      Staff_Leg_DarkExplosion_065: 1638361373
+      Staff_Leg_DarkExplosion_066: 1241080518
+      Staff_Leg_DarkExplosion_067: -786135101
+      Staff_Leg_DarkExplosion_068: 1644000639
+      Staff_Leg_DarkExplosion_069: -1793678704
+      Staff_Leg_DarkExplosion_070: -1159453675
+      Staff_Leg_DarkExplosion_071: 1736185367
+      Staff_Leg_DarkExplosion_072: 1790428383
+      Staff_Leg_DarkExplosion_073: 1953996258
+      Staff_Leg_DarkExplosion_074: 855366257
+      Staff_Leg_DarkExplosion_075: -219189075
+      Staff_Leg_DarkExplosion_076: -1263596172
+      Staff_Leg_DarkExplosion_077: -1885791294
+      Staff_Leg_DarkExplosion_078: 980409864
+      Staff_Leg_DarkExplosion_079: 759668786
+      Staff_Leg_DarkExplosion_080: -1945810866
+      Staff_Leg_DarkExplosion_081: -824153212
+      Staff_Leg_DarkExplosion_082: -1923589065
+      Staff_Leg_DarkExplosion_083: 1148448488
+      Staff_Leg_DarkExplosion_084: 18168935
+      Staff_Leg_DarkExplosion_085: 500869341
+      Staff_Leg_DarkExplosion_086: 263925588
+      Staff_Leg_DarkExplosion_087: 216587394
+      Staff_Leg_DarkExplosion_088: 184333326
+      Staff_Leg_DarkExplosion_089: -498367842
+      Staff_Leg_DarkExplosion_090: -2049080868
+      Staff_Leg_DarkExplosion_091: -1296226319
+      Staff_Leg_DarkExplosion_092: 2100804967
+      Staff_Leg_DarkExplosion_093: -1711801643
+      Staff_Leg_DarkExplosion_094: -1945488928
+      Staff_Leg_DarkExplosion_095: 761973430
+      Staff_Leg_DarkExplosion_096: 57597464
+      Staff_Leg_DarkExplosion_097: 2041346861
+      Staff_Leg_DarkExplosion_098: -1653582909
+      Staff_Leg_DarkExplosion_099: -507670148
+      Staff_Leg_DarkExplosion_1: -5062052029760162532
+      Staff_Leg_DarkExplosion_10: 6448636624756707262
+      Staff_Leg_DarkExplosion_100: 5122714333068833737
+      Staff_Leg_DarkExplosion_101: -1179407842285154122
+      Staff_Leg_DarkExplosion_102: -6695736137022876073
+      Staff_Leg_DarkExplosion_103: -4944518382961339038
+      Staff_Leg_DarkExplosion_104: -8993158635406230292
+      Staff_Leg_DarkExplosion_105: -933573265841907899
+      Staff_Leg_DarkExplosion_106: -8361057755367569219
+      Staff_Leg_DarkExplosion_107: -8887469452887313204
+      Staff_Leg_DarkExplosion_108: -3739980046764237840
+      Staff_Leg_DarkExplosion_109: -1661083082814262659
+      Staff_Leg_DarkExplosion_11: -1242374378213424646
+      Staff_Leg_DarkExplosion_110: -1914826358888813267
+      Staff_Leg_DarkExplosion_111: 1190474753172604126
+      Staff_Leg_DarkExplosion_112: -4526461835424423731
+      Staff_Leg_DarkExplosion_113: -2264172136858354408
+      Staff_Leg_DarkExplosion_114: -767017985210957506
+      Staff_Leg_DarkExplosion_115: 4690872982577957105
+      Staff_Leg_DarkExplosion_116: -8980742572005168184
+      Staff_Leg_DarkExplosion_117: 3469413107906396097
+      Staff_Leg_DarkExplosion_118: -5178349166267253186
+      Staff_Leg_DarkExplosion_119: 1021831756125230580
+      Staff_Leg_DarkExplosion_12: 8447735749460479936
+      Staff_Leg_DarkExplosion_120: -7687575876167288369
+      Staff_Leg_DarkExplosion_121: 5665700559678438251
+      Staff_Leg_DarkExplosion_122: -6604829279310457497
+      Staff_Leg_DarkExplosion_123: 7259560856960895454
+      Staff_Leg_DarkExplosion_124: 7403629647197822058
+      Staff_Leg_DarkExplosion_125: -2159464229269981110
+      Staff_Leg_DarkExplosion_126: 6263385506961270800
+      Staff_Leg_DarkExplosion_127: 8909978732187009766
+      Staff_Leg_DarkExplosion_128: 7098792382196696337
+      Staff_Leg_DarkExplosion_129: -5159856544917881166
+      Staff_Leg_DarkExplosion_13: 6888119365346478642
+      Staff_Leg_DarkExplosion_130: 7271044641087219459
+      Staff_Leg_DarkExplosion_131: 5134335568165570642
+      Staff_Leg_DarkExplosion_132: 1254593847209196279
+      Staff_Leg_DarkExplosion_133: -8060229739744354387
+      Staff_Leg_DarkExplosion_134: 3139139729398131513
+      Staff_Leg_DarkExplosion_135: -5438325564506336494
+      Staff_Leg_DarkExplosion_136: -685249907754231297
+      Staff_Leg_DarkExplosion_137: -7641012447938942487
+      Staff_Leg_DarkExplosion_138: -8819332056075421769
+      Staff_Leg_DarkExplosion_139: 5171627942297274680
+      Staff_Leg_DarkExplosion_14: -6099560437668817990
+      Staff_Leg_DarkExplosion_140: 5184946919756950571
+      Staff_Leg_DarkExplosion_141: -4819211215172190437
+      Staff_Leg_DarkExplosion_142: 4387100465341359146
+      Staff_Leg_DarkExplosion_143: 3114327271445416819
+      Staff_Leg_DarkExplosion_144: 748095430227643932
+      Staff_Leg_DarkExplosion_145: -8331526791471418430
+      Staff_Leg_DarkExplosion_146: 1726375850836355513
+      Staff_Leg_DarkExplosion_147: 5585311387793786197
+      Staff_Leg_DarkExplosion_148: -5104440286308203944
+      Staff_Leg_DarkExplosion_149: 5865157718729705313
+      Staff_Leg_DarkExplosion_15: 3186082003744738564
+      Staff_Leg_DarkExplosion_150: 7286164961397517137
+      Staff_Leg_DarkExplosion_151: 5013499798052255883
+      Staff_Leg_DarkExplosion_152: 3358287662681898967
+      Staff_Leg_DarkExplosion_153: 7328579005971531840
+      Staff_Leg_DarkExplosion_154: -8158411246979448009
+      Staff_Leg_DarkExplosion_155: -4399012039177083166
+      Staff_Leg_DarkExplosion_156: 6130994270389917297
+      Staff_Leg_DarkExplosion_157: -6169239323168577167
+      Staff_Leg_DarkExplosion_158: -8350031001127842425
+      Staff_Leg_DarkExplosion_159: 4307316963534622602
+      Staff_Leg_DarkExplosion_16: -4334702418843136855
+      Staff_Leg_DarkExplosion_160: 7243091998975851632
+      Staff_Leg_DarkExplosion_161: -229411167125050760
+      Staff_Leg_DarkExplosion_162: 2487832748128536028
+      Staff_Leg_DarkExplosion_163: 4757124948172650164
+      Staff_Leg_DarkExplosion_164: 8969480251449654200
+      Staff_Leg_DarkExplosion_165: 4657867005441523227
+      Staff_Leg_DarkExplosion_166: 1556382242469366234
+      Staff_Leg_DarkExplosion_167: 5864934367322569981
+      Staff_Leg_DarkExplosion_168: -3734610944728973170
+      Staff_Leg_DarkExplosion_169: -8592106128176681112
+      Staff_Leg_DarkExplosion_17: -8492867498467279722
+      Staff_Leg_DarkExplosion_170: -4007565352208697280
+      Staff_Leg_DarkExplosion_171: -5366200671259803455
+      Staff_Leg_DarkExplosion_172: 6123224380606903705
+      Staff_Leg_DarkExplosion_173: -2725002408571456541
+      Staff_Leg_DarkExplosion_174: 5164255637292639081
+      Staff_Leg_DarkExplosion_175: 6036240840256038765
+      Staff_Leg_DarkExplosion_176: -2054152831994998104
+      Staff_Leg_DarkExplosion_177: -5340509765267282420
+      Staff_Leg_DarkExplosion_178: 1902045481903883190
+      Staff_Leg_DarkExplosion_179: 4713422516995607731
+      Staff_Leg_DarkExplosion_18: -4567492599541290557
+      Staff_Leg_DarkExplosion_180: -1371620348942840041
+      Staff_Leg_DarkExplosion_181: -643783870502636300
+      Staff_Leg_DarkExplosion_182: 4075620271420915414
+      Staff_Leg_DarkExplosion_183: 129313851227525504
+      Staff_Leg_DarkExplosion_184: 2352902391959069718
+      Staff_Leg_DarkExplosion_185: 786346034164392963
+      Staff_Leg_DarkExplosion_186: -1168098101824649331
+      Staff_Leg_DarkExplosion_187: 1331090341191491256
+      Staff_Leg_DarkExplosion_188: 5800510192453332809
+      Staff_Leg_DarkExplosion_189: -7579968746241877582
+      Staff_Leg_DarkExplosion_19: -5668348748603331808
+      Staff_Leg_DarkExplosion_190: 3032564221679298625
+      Staff_Leg_DarkExplosion_191: 5526616011678683931
+      Staff_Leg_DarkExplosion_192: -3809917408118577815
+      Staff_Leg_DarkExplosion_193: 5314319450906476161
+      Staff_Leg_DarkExplosion_194: -6847738880187750721
+      Staff_Leg_DarkExplosion_195: -582023358674846385
+      Staff_Leg_DarkExplosion_196: -7481249221672515002
+      Staff_Leg_DarkExplosion_197: 183602593601750321
+      Staff_Leg_DarkExplosion_198: 4970442497384795411
+      Staff_Leg_DarkExplosion_199: -8288808010811252865
+      Staff_Leg_DarkExplosion_2: 330441525476484639
+      Staff_Leg_DarkExplosion_20: -6046235794919692496
+      Staff_Leg_DarkExplosion_200: -6437068499149537036
+      Staff_Leg_DarkExplosion_201: 3963130535605294849
+      Staff_Leg_DarkExplosion_202: -7011833576141985268
+      Staff_Leg_DarkExplosion_203: 4956688277061751823
+      Staff_Leg_DarkExplosion_204: 8663319411488113630
+      Staff_Leg_DarkExplosion_205: -7337723933272354829
+      Staff_Leg_DarkExplosion_206: -5790783820438100760
+      Staff_Leg_DarkExplosion_207: -4917158512467589330
+      Staff_Leg_DarkExplosion_208: -3743034080284786232
+      Staff_Leg_DarkExplosion_209: -1848578758802103062
+      Staff_Leg_DarkExplosion_21: -2941992526586541530
+      Staff_Leg_DarkExplosion_210: 8484649746629689766
+      Staff_Leg_DarkExplosion_211: 5147508367515339796
+      Staff_Leg_DarkExplosion_212: 8434628259565982318
+      Staff_Leg_DarkExplosion_213: 968582811103089191
+      Staff_Leg_DarkExplosion_214: -1488428142095652772
+      Staff_Leg_DarkExplosion_215: -6168791863607696839
+      Staff_Leg_DarkExplosion_216: -2268698552148421437
+      Staff_Leg_DarkExplosion_217: -1642287042412818463
+      Staff_Leg_DarkExplosion_218: 9204818363556459956
+      Staff_Leg_DarkExplosion_219: 2927981636573598360
+      Staff_Leg_DarkExplosion_22: -2590469591005696187
+      Staff_Leg_DarkExplosion_220: 3272020000979408645
+      Staff_Leg_DarkExplosion_221: -1622648454600768781
+      Staff_Leg_DarkExplosion_222: -694409908382526208
+      Staff_Leg_DarkExplosion_223: 1687518373058790315
+      Staff_Leg_DarkExplosion_224: 3010056911749843679
+      Staff_Leg_DarkExplosion_225: -680122660716328312
+      Staff_Leg_DarkExplosion_226: 679016805377724029
+      Staff_Leg_DarkExplosion_227: -524994633849579281
+      Staff_Leg_DarkExplosion_228: -3607541735305794068
+      Staff_Leg_DarkExplosion_229: 711264378647989063
+      Staff_Leg_DarkExplosion_23: 6279864775321210881
+      Staff_Leg_DarkExplosion_230: -31733973902873618
+      Staff_Leg_DarkExplosion_231: -2450524085157103417
+      Staff_Leg_DarkExplosion_232: -6232322040830817877
+      Staff_Leg_DarkExplosion_233: -2217025146106639409
+      Staff_Leg_DarkExplosion_234: -9050883133457437243
+      Staff_Leg_DarkExplosion_235: -4976709153090033642
+      Staff_Leg_DarkExplosion_236: 5351202205824286709
+      Staff_Leg_DarkExplosion_237: 3517542533823186140
+      Staff_Leg_DarkExplosion_238: 2693236762454471623
+      Staff_Leg_DarkExplosion_239: 3067352242206902827
+      Staff_Leg_DarkExplosion_24: -1389319691328565755
+      Staff_Leg_DarkExplosion_240: -6876750853148330896
+      Staff_Leg_DarkExplosion_241: -3815942879003340270
+      Staff_Leg_DarkExplosion_242: -8913260809141995874
+      Staff_Leg_DarkExplosion_243: 7836178203042612642
+      Staff_Leg_DarkExplosion_244: -284411685754675170
+      Staff_Leg_DarkExplosion_245: 3235866491432730055
+      Staff_Leg_DarkExplosion_246: 2471405888037056186
+      Staff_Leg_DarkExplosion_247: 4142371490148298043
+      Staff_Leg_DarkExplosion_248: 1802265825379561592
+      Staff_Leg_DarkExplosion_249: 723471486980276976
+      Staff_Leg_DarkExplosion_25: 2232828415704872826
+      Staff_Leg_DarkExplosion_250: -7598221765118855348
+      Staff_Leg_DarkExplosion_251: 5493808004846162564
+      Staff_Leg_DarkExplosion_252: -5003888241724772375
+      Staff_Leg_DarkExplosion_253: 7424456461084134715
+      Staff_Leg_DarkExplosion_254: 6146789065914091688
+      Staff_Leg_DarkExplosion_255: 1484623868719600298
+      Staff_Leg_DarkExplosion_256: -6122440840963200749
+      Staff_Leg_DarkExplosion_257: -3054225123644302535
+      Staff_Leg_DarkExplosion_258: 8490331667803003126
+      Staff_Leg_DarkExplosion_259: -4182411889628625631
+      Staff_Leg_DarkExplosion_26: 224315945141215267
+      Staff_Leg_DarkExplosion_260: -4345029934572139798
+      Staff_Leg_DarkExplosion_261: -4856061180378187093
+      Staff_Leg_DarkExplosion_262: -3605143189881980942
+      Staff_Leg_DarkExplosion_263: -3551364305215916069
+      Staff_Leg_DarkExplosion_264: -6348567126675341193
+      Staff_Leg_DarkExplosion_265: -2721015990797494671
+      Staff_Leg_DarkExplosion_266: 4761945922062559161
+      Staff_Leg_DarkExplosion_267: -7614911850236994944
+      Staff_Leg_DarkExplosion_268: -6453904167897789640
+      Staff_Leg_DarkExplosion_269: -3304753150767867482
+      Staff_Leg_DarkExplosion_27: -1916118296482749669
+      Staff_Leg_DarkExplosion_270: 8554581751875874808
+      Staff_Leg_DarkExplosion_271: -898058355562478014
+      Staff_Leg_DarkExplosion_272: 1726347808968781723
+      Staff_Leg_DarkExplosion_273: -997930686457776422
+      Staff_Leg_DarkExplosion_274: -4647375685103972855
+      Staff_Leg_DarkExplosion_275: -4875821517414717101
+      Staff_Leg_DarkExplosion_276: 3275496266643401042
+      Staff_Leg_DarkExplosion_277: -4573546718651036397
+      Staff_Leg_DarkExplosion_278: -2936552216373566211
+      Staff_Leg_DarkExplosion_279: -3304468295241742811
+      Staff_Leg_DarkExplosion_28: 9155121742292697938
+      Staff_Leg_DarkExplosion_280: -475796061905109273
+      Staff_Leg_DarkExplosion_281: 5514374113015738606
+      Staff_Leg_DarkExplosion_282: 2396873253686029620
+      Staff_Leg_DarkExplosion_283: 3686685113986271473
+      Staff_Leg_DarkExplosion_284: 4514982116861666758
+      Staff_Leg_DarkExplosion_285: 4211322393514446226
+      Staff_Leg_DarkExplosion_286: -3910928051375477305
+      Staff_Leg_DarkExplosion_287: -6984667849577558063
+      Staff_Leg_DarkExplosion_288: 932253518611548981
+      Staff_Leg_DarkExplosion_289: -217609647768350631
+      Staff_Leg_DarkExplosion_29: 5837611951793757874
+      Staff_Leg_DarkExplosion_290: -6232142182258919747
+      Staff_Leg_DarkExplosion_291: -6855669592801193461
+      Staff_Leg_DarkExplosion_292: 8750120344946280945
+      Staff_Leg_DarkExplosion_293: -404109688472016867
+      Staff_Leg_DarkExplosion_294: 4956416356773802593
+      Staff_Leg_DarkExplosion_295: -3479366157898777571
+      Staff_Leg_DarkExplosion_296: -4352068754674244712
+      Staff_Leg_DarkExplosion_297: 1883901818465754170
+      Staff_Leg_DarkExplosion_298: -6402085413612898577
+      Staff_Leg_DarkExplosion_299: 5031857867025464103
+      Staff_Leg_DarkExplosion_3: 4288485526451223000
+      Staff_Leg_DarkExplosion_30: -8645954269165379541
+      Staff_Leg_DarkExplosion_300: -3502150099010856595
+      Staff_Leg_DarkExplosion_301: 2064951593405357234
+      Staff_Leg_DarkExplosion_302: 7669936869760757563
+      Staff_Leg_DarkExplosion_303: 7926233804170837796
+      Staff_Leg_DarkExplosion_304: -2779634658575589180
+      Staff_Leg_DarkExplosion_305: -4447168449905792230
+      Staff_Leg_DarkExplosion_306: 3517473851706433227
+      Staff_Leg_DarkExplosion_307: 3405186922367638306
+      Staff_Leg_DarkExplosion_308: 2604446872404677474
+      Staff_Leg_DarkExplosion_309: -8641613865194369651
+      Staff_Leg_DarkExplosion_31: 6758858621511782260
+      Staff_Leg_DarkExplosion_310: -644260223881749527
+      Staff_Leg_DarkExplosion_311: -1858338257322524002
+      Staff_Leg_DarkExplosion_312: 3810535319210656489
+      Staff_Leg_DarkExplosion_313: -5080046005394732364
+      Staff_Leg_DarkExplosion_314: -924180220480607693
+      Staff_Leg_DarkExplosion_315: 1616618875660274277
+      Staff_Leg_DarkExplosion_316: 9180704422955964559
+      Staff_Leg_DarkExplosion_317: 7408271846480960377
+      Staff_Leg_DarkExplosion_318: 1962717081162813746
+      Staff_Leg_DarkExplosion_319: -3577739479854327333
+      Staff_Leg_DarkExplosion_32: 785226018630645407
+      Staff_Leg_DarkExplosion_320: 8079176271540792629
+      Staff_Leg_DarkExplosion_321: 3798234785861603829
+      Staff_Leg_DarkExplosion_322: -4917040555689235698
+      Staff_Leg_DarkExplosion_323: 7482155079371705458
+      Staff_Leg_DarkExplosion_324: -410944736330658706
+      Staff_Leg_DarkExplosion_325: 4322727864708270277
+      Staff_Leg_DarkExplosion_326: 2336725610163705634
+      Staff_Leg_DarkExplosion_327: 5651204982208134510
+      Staff_Leg_DarkExplosion_328: -3746192892015143746
+      Staff_Leg_DarkExplosion_329: 6819962170646074201
+      Staff_Leg_DarkExplosion_33: -7102705372760503368
+      Staff_Leg_DarkExplosion_330: 7384331696512731969
+      Staff_Leg_DarkExplosion_331: -7949048909702413643
+      Staff_Leg_DarkExplosion_332: -3745199460711891268
+      Staff_Leg_DarkExplosion_333: 2822998055437954820
+      Staff_Leg_DarkExplosion_334: 7848225223722423114
+      Staff_Leg_DarkExplosion_335: -1017926837561013187
+      Staff_Leg_DarkExplosion_336: 7470836265065220689
+      Staff_Leg_DarkExplosion_337: -7021918023663107397
+      Staff_Leg_DarkExplosion_338: 4118287232572401536
+      Staff_Leg_DarkExplosion_339: -7943981197614971757
+      Staff_Leg_DarkExplosion_34: -4765778125656027957
+      Staff_Leg_DarkExplosion_340: -6599825354382582750
+      Staff_Leg_DarkExplosion_341: 1178485053213206929
+      Staff_Leg_DarkExplosion_342: 2130831674048825349
+      Staff_Leg_DarkExplosion_343: -2017754198212421952
+      Staff_Leg_DarkExplosion_344: -21086454373900179
+      Staff_Leg_DarkExplosion_345: -8139922257291407141
+      Staff_Leg_DarkExplosion_346: 6122144425436659426
+      Staff_Leg_DarkExplosion_347: 4800234821623309741
+      Staff_Leg_DarkExplosion_348: 7781887493192174962
+      Staff_Leg_DarkExplosion_349: 2490192205209435794
+      Staff_Leg_DarkExplosion_35: -8861001480715411208
+      Staff_Leg_DarkExplosion_350: 2217187992489737251
+      Staff_Leg_DarkExplosion_351: -6479908016345186233
+      Staff_Leg_DarkExplosion_352: 5358739071425217679
+      Staff_Leg_DarkExplosion_353: 7785292627230028321
+      Staff_Leg_DarkExplosion_354: -1462711406986934628
+      Staff_Leg_DarkExplosion_355: 2130209255160081074
+      Staff_Leg_DarkExplosion_356: 1111310599713686794
+      Staff_Leg_DarkExplosion_357: -1681688042689405049
+      Staff_Leg_DarkExplosion_358: 5200050821030328197
+      Staff_Leg_DarkExplosion_359: 1110430449927756384
+      Staff_Leg_DarkExplosion_36: 5075615470965833886
+      Staff_Leg_DarkExplosion_360: 7039695954428521194
+      Staff_Leg_DarkExplosion_361: -4073220284080521548
+      Staff_Leg_DarkExplosion_362: 3213240983947861050
+      Staff_Leg_DarkExplosion_363: -7413256406504152648
+      Staff_Leg_DarkExplosion_364: 1324096840292152238
+      Staff_Leg_DarkExplosion_365: -6838169665942210713
+      Staff_Leg_DarkExplosion_366: 6859910164700715153
+      Staff_Leg_DarkExplosion_367: 2061196308762546475
+      Staff_Leg_DarkExplosion_368: -3702198216557786334
+      Staff_Leg_DarkExplosion_369: -6478424485717656571
+      Staff_Leg_DarkExplosion_37: 7444592982013303041
+      Staff_Leg_DarkExplosion_370: 7290386282884051088
+      Staff_Leg_DarkExplosion_371: -7112073631863267789
+      Staff_Leg_DarkExplosion_372: 1176847507453899100
+      Staff_Leg_DarkExplosion_373: 420751274235355456
+      Staff_Leg_DarkExplosion_374: -3679342599620593759
+      Staff_Leg_DarkExplosion_375: 500392160447509256
+      Staff_Leg_DarkExplosion_376: -4410675401640183708
+      Staff_Leg_DarkExplosion_377: 8246368947660277114
+      Staff_Leg_DarkExplosion_378: 3580930771449970747
+      Staff_Leg_DarkExplosion_379: 3519526573071497437
+      Staff_Leg_DarkExplosion_38: 8437954648120136078
+      Staff_Leg_DarkExplosion_380: 2760210386995856640
+      Staff_Leg_DarkExplosion_381: -8500540576927446595
+      Staff_Leg_DarkExplosion_382: 3726173786062839392
+      Staff_Leg_DarkExplosion_383: -4028251097428690968
+      Staff_Leg_DarkExplosion_384: -8503143322228328130
+      Staff_Leg_DarkExplosion_385: 4900694166006926840
+      Staff_Leg_DarkExplosion_386: -3575443896356778664
+      Staff_Leg_DarkExplosion_387: -1229327274034800295
+      Staff_Leg_DarkExplosion_388: -4683520070412960725
+      Staff_Leg_DarkExplosion_389: 4082988352878427044
+      Staff_Leg_DarkExplosion_39: 7573299621467182944
+      Staff_Leg_DarkExplosion_390: -1785174869911249048
+      Staff_Leg_DarkExplosion_391: 614545134588171840
+      Staff_Leg_DarkExplosion_392: -5221433390306683784
+      Staff_Leg_DarkExplosion_393: -3624114447422414819
+      Staff_Leg_DarkExplosion_394: 5926314743972397751
+      Staff_Leg_DarkExplosion_395: 1206018317222356227
+      Staff_Leg_DarkExplosion_396: -8637235413709974179
+      Staff_Leg_DarkExplosion_397: 3707707431301528512
+      Staff_Leg_DarkExplosion_398: -2972677645967987194
+      Staff_Leg_DarkExplosion_399: 4612937690994977789
+      Staff_Leg_DarkExplosion_4: -678370768466123299
+      Staff_Leg_DarkExplosion_40: 8723927797492389612
+      Staff_Leg_DarkExplosion_400: -1533285982183632911
+      Staff_Leg_DarkExplosion_401: -3258167068859776735
+      Staff_Leg_DarkExplosion_402: -5412209003718825182
+      Staff_Leg_DarkExplosion_403: -8890807609188219237
+      Staff_Leg_DarkExplosion_404: -4866818269847542076
+      Staff_Leg_DarkExplosion_405: -4131560364542119887
+      Staff_Leg_DarkExplosion_406: -6822472080023868809
+      Staff_Leg_DarkExplosion_407: -392559484570821461
+      Staff_Leg_DarkExplosion_408: -4279927555617349279
+      Staff_Leg_DarkExplosion_409: 3688213435321165736
+      Staff_Leg_DarkExplosion_41: -2907208482353480556
+      Staff_Leg_DarkExplosion_410: 7873857955054266334
+      Staff_Leg_DarkExplosion_411: -3929159929212112200
+      Staff_Leg_DarkExplosion_412: -6931303262980413208
+      Staff_Leg_DarkExplosion_413: -1816384195046325861
+      Staff_Leg_DarkExplosion_414: -1979799699617211218
+      Staff_Leg_DarkExplosion_415: -5190504645057635935
+      Staff_Leg_DarkExplosion_416: 8440874670093992590
+      Staff_Leg_DarkExplosion_417: -3140111918183131321
+      Staff_Leg_DarkExplosion_418: 6675235397188365581
+      Staff_Leg_DarkExplosion_419: 4362118984456966927
+      Staff_Leg_DarkExplosion_42: -1317626193091632751
+      Staff_Leg_DarkExplosion_420: -2547378717770045076
+      Staff_Leg_DarkExplosion_421: -1317070364775872262
+      Staff_Leg_DarkExplosion_422: 4314363932859732455
+      Staff_Leg_DarkExplosion_423: 365635544024910801
+      Staff_Leg_DarkExplosion_424: 5807883555413944716
+      Staff_Leg_DarkExplosion_425: 8860229897270640615
+      Staff_Leg_DarkExplosion_426: 5271691646567556281
+      Staff_Leg_DarkExplosion_427: 3362857926041727587
+      Staff_Leg_DarkExplosion_428: -6912879841189594326
+      Staff_Leg_DarkExplosion_429: -4470155581951639055
+      Staff_Leg_DarkExplosion_43: -9155362885558164974
+      Staff_Leg_DarkExplosion_430: 1298342688320381285
+      Staff_Leg_DarkExplosion_431: -2676709055155658351
+      Staff_Leg_DarkExplosion_432: -6128189099051132187
+      Staff_Leg_DarkExplosion_433: -1101268775720747061
+      Staff_Leg_DarkExplosion_434: -8329900024291193305
+      Staff_Leg_DarkExplosion_435: -4690544688135758779
+      Staff_Leg_DarkExplosion_436: 8696295398943417447
+      Staff_Leg_DarkExplosion_437: -3474628094060995878
+      Staff_Leg_DarkExplosion_438: -7935658817158895632
+      Staff_Leg_DarkExplosion_439: -4773104065483786234
+      Staff_Leg_DarkExplosion_44: 1062572605177377877
+      Staff_Leg_DarkExplosion_440: -3185005587431060594
+      Staff_Leg_DarkExplosion_441: 9178301137509693297
+      Staff_Leg_DarkExplosion_442: 8760733481586160330
+      Staff_Leg_DarkExplosion_443: 3437590111386800233
+      Staff_Leg_DarkExplosion_444: 7337579130503477542
+      Staff_Leg_DarkExplosion_445: 696735577676604
+      Staff_Leg_DarkExplosion_446: -1639596334027299148
+      Staff_Leg_DarkExplosion_447: 3174675084026505833
+      Staff_Leg_DarkExplosion_448: -8446259457196724623
+      Staff_Leg_DarkExplosion_449: -4353730545594163813
+      Staff_Leg_DarkExplosion_45: 8567146676037364423
+      Staff_Leg_DarkExplosion_450: -380568485732435269
+      Staff_Leg_DarkExplosion_451: 6992029705622997812
+      Staff_Leg_DarkExplosion_452: -612241914506465658
+      Staff_Leg_DarkExplosion_453: 5840680440830777442
+      Staff_Leg_DarkExplosion_454: 4320887970134779937
+      Staff_Leg_DarkExplosion_455: 6220431572982834922
+      Staff_Leg_DarkExplosion_456: -3246169074568793579
+      Staff_Leg_DarkExplosion_457: -8410874544105533593
+      Staff_Leg_DarkExplosion_458: -2301402412086683582
+      Staff_Leg_DarkExplosion_459: -1210988175548698128
+      Staff_Leg_DarkExplosion_46: -1991455174005366058
+      Staff_Leg_DarkExplosion_460: -9221045027806846247
+      Staff_Leg_DarkExplosion_461: 5688200598718486317
+      Staff_Leg_DarkExplosion_462: -378430882232364313
+      Staff_Leg_DarkExplosion_463: -715731913177896403
+      Staff_Leg_DarkExplosion_464: 2423363265512392829
+      Staff_Leg_DarkExplosion_465: -5513087757326987440
+      Staff_Leg_DarkExplosion_466: 4882408391550302947
+      Staff_Leg_DarkExplosion_467: -1813693379801405361
+      Staff_Leg_DarkExplosion_468: -7288983828429999933
+      Staff_Leg_DarkExplosion_469: 7614586435439898483
+      Staff_Leg_DarkExplosion_47: -6377747903759760300
+      Staff_Leg_DarkExplosion_470: 3734261601710705585
+      Staff_Leg_DarkExplosion_471: 6298411054955914740
+      Staff_Leg_DarkExplosion_472: -3299844633626251214
+      Staff_Leg_DarkExplosion_473: 4631011038927866757
+      Staff_Leg_DarkExplosion_474: -7688879190711788362
+      Staff_Leg_DarkExplosion_475: 8038518849598545949
+      Staff_Leg_DarkExplosion_476: -7560501811705229885
+      Staff_Leg_DarkExplosion_477: 3337601089416247937
+      Staff_Leg_DarkExplosion_478: 8417562165236657318
+      Staff_Leg_DarkExplosion_479: -6482001939386747646
+      Staff_Leg_DarkExplosion_48: 577460065331576566
+      Staff_Leg_DarkExplosion_480: 5525837178232851781
+      Staff_Leg_DarkExplosion_481: 4799128079743896864
+      Staff_Leg_DarkExplosion_482: 7586087999208309542
+      Staff_Leg_DarkExplosion_483: -5790232083965321958
+      Staff_Leg_DarkExplosion_484: 5725573264538246657
+      Staff_Leg_DarkExplosion_485: 4530076049299699927
+      Staff_Leg_DarkExplosion_486: 2014731495708218469
+      Staff_Leg_DarkExplosion_487: -4891268110051981319
+      Staff_Leg_DarkExplosion_488: -8222778920941853639
+      Staff_Leg_DarkExplosion_489: 1037772126650272344
+      Staff_Leg_DarkExplosion_49: -8484684504911582709
+      Staff_Leg_DarkExplosion_490: 4085889470956598012
+      Staff_Leg_DarkExplosion_491: -1730270023228225002
+      Staff_Leg_DarkExplosion_492: 4609891651040520922
+      Staff_Leg_DarkExplosion_493: 2362008746156267599
+      Staff_Leg_DarkExplosion_494: -3929231242376317758
+      Staff_Leg_DarkExplosion_495: -9150132333690929744
+      Staff_Leg_DarkExplosion_496: 6236699961447730632
+      Staff_Leg_DarkExplosion_497: 6571752979181818472
+      Staff_Leg_DarkExplosion_498: -7468743668775415190
+      Staff_Leg_DarkExplosion_499: -280717791089018173
+      Staff_Leg_DarkExplosion_5: 524240959256406022
+      Staff_Leg_DarkExplosion_50: -5119446552477629327
+      Staff_Leg_DarkExplosion_500: -1233302709735169437
+      Staff_Leg_DarkExplosion_501: -1219207104692485466
+      Staff_Leg_DarkExplosion_502: -2278069385409130952
+      Staff_Leg_DarkExplosion_503: 380893645830537709
+      Staff_Leg_DarkExplosion_504: -4321666483407574571
+      Staff_Leg_DarkExplosion_505: 6523569495998226092
+      Staff_Leg_DarkExplosion_506: 7146642351992927760
+      Staff_Leg_DarkExplosion_507: 7050093608981502904
+      Staff_Leg_DarkExplosion_508: 6147722929273294529
+      Staff_Leg_DarkExplosion_509: 3403795245429790385
+      Staff_Leg_DarkExplosion_51: -7321334770450799000
+      Staff_Leg_DarkExplosion_510: 5083628053772989445
+      Staff_Leg_DarkExplosion_511: 388359839887274664
+      Staff_Leg_DarkExplosion_512: -1790748300285779559
+      Staff_Leg_DarkExplosion_513: -5128562108691117943
+      Staff_Leg_DarkExplosion_514: 6716123879456115821
+      Staff_Leg_DarkExplosion_515: -801481734356252224
+      Staff_Leg_DarkExplosion_516: -325468748003951992
+      Staff_Leg_DarkExplosion_517: 2553685382737847302
+      Staff_Leg_DarkExplosion_518: 6707739973914931806
+      Staff_Leg_DarkExplosion_519: -8916658883948448583
+      Staff_Leg_DarkExplosion_52: -9205648639492573542
+      Staff_Leg_DarkExplosion_520: -4458830576048288122
+      Staff_Leg_DarkExplosion_521: 5547699652074807688
+      Staff_Leg_DarkExplosion_522: -4426642788364495829
+      Staff_Leg_DarkExplosion_523: 4603242247784138509
+      Staff_Leg_DarkExplosion_524: 8562261824474417899
+      Staff_Leg_DarkExplosion_525: 7825073722511717384
+      Staff_Leg_DarkExplosion_526: -4657218007829670907
+      Staff_Leg_DarkExplosion_527: -8763621029371225473
+      Staff_Leg_DarkExplosion_528: -1148477520322946912
+      Staff_Leg_DarkExplosion_529: 7512342127386650237
+      Staff_Leg_DarkExplosion_53: 8723042890430767661
+      Staff_Leg_DarkExplosion_530: 8026406982940914558
+      Staff_Leg_DarkExplosion_531: -5607231955828834670
+      Staff_Leg_DarkExplosion_532: -378077384130540244
+      Staff_Leg_DarkExplosion_533: -4752074135948898159
+      Staff_Leg_DarkExplosion_534: 2707366258748170904
+      Staff_Leg_DarkExplosion_535: -6944430110375667099
+      Staff_Leg_DarkExplosion_536: 7329847225832676866
+      Staff_Leg_DarkExplosion_537: 8495414655374760450
+      Staff_Leg_DarkExplosion_538: -5253455670385284126
+      Staff_Leg_DarkExplosion_539: -4929589121647545797
+      Staff_Leg_DarkExplosion_54: -5166293049372459689
+      Staff_Leg_DarkExplosion_540: -5278841656525712010
+      Staff_Leg_DarkExplosion_541: 5572645031653791063
+      Staff_Leg_DarkExplosion_542: -4043842847573962495
+      Staff_Leg_DarkExplosion_543: -8821691231098283326
+      Staff_Leg_DarkExplosion_544: -6458947846496719938
+      Staff_Leg_DarkExplosion_545: 5293983125496240310
+      Staff_Leg_DarkExplosion_546: 3492670292072325362
+      Staff_Leg_DarkExplosion_547: 6892002487480073441
+      Staff_Leg_DarkExplosion_548: 542666444610449368
+      Staff_Leg_DarkExplosion_549: -8124805192253714263
+      Staff_Leg_DarkExplosion_55: 9212780211800246085
+      Staff_Leg_DarkExplosion_550: 6832429721206065277
+      Staff_Leg_DarkExplosion_551: 4077878191221768298
+      Staff_Leg_DarkExplosion_552: -7055894284147261969
+      Staff_Leg_DarkExplosion_553: 3996043832697473547
+      Staff_Leg_DarkExplosion_554: 8652702227432660614
+      Staff_Leg_DarkExplosion_555: -8042402558566077765
+      Staff_Leg_DarkExplosion_556: 8677026409232942636
+      Staff_Leg_DarkExplosion_557: 6523497959987634258
+      Staff_Leg_DarkExplosion_558: 8971530548212012087
+      Staff_Leg_DarkExplosion_559: -8928971705703205496
+      Staff_Leg_DarkExplosion_56: 3167635998556577710
+      Staff_Leg_DarkExplosion_560: -3131177083555986744
+      Staff_Leg_DarkExplosion_561: -3868467781615508186
+      Staff_Leg_DarkExplosion_562: 1773508990092927164
+      Staff_Leg_DarkExplosion_563: 8429972929987824664
+      Staff_Leg_DarkExplosion_564: 1247890397294247458
+      Staff_Leg_DarkExplosion_565: -8531558260818299677
+      Staff_Leg_DarkExplosion_566: -8115282054247693838
+      Staff_Leg_DarkExplosion_567: 283839461543785048
+      Staff_Leg_DarkExplosion_568: 8570616999190396551
+      Staff_Leg_DarkExplosion_569: -6412814059650472903
+      Staff_Leg_DarkExplosion_57: 1247094866208620607
+      Staff_Leg_DarkExplosion_570: 7178519691974910472
+      Staff_Leg_DarkExplosion_571: 2123572659843897268
+      Staff_Leg_DarkExplosion_572: 3521568803519473574
+      Staff_Leg_DarkExplosion_573: -6452320327354212053
+      Staff_Leg_DarkExplosion_574: -1872544533907759931
+      Staff_Leg_DarkExplosion_575: -3258119508227261445
+      Staff_Leg_DarkExplosion_576: -731684444909852124
+      Staff_Leg_DarkExplosion_577: -7143382364720904007
+      Staff_Leg_DarkExplosion_578: -4534214551268663967
+      Staff_Leg_DarkExplosion_579: -6316941092437601787
+      Staff_Leg_DarkExplosion_58: 2951530054614819940
+      Staff_Leg_DarkExplosion_580: 3018852950592641969
+      Staff_Leg_DarkExplosion_581: 72589550770928316
+      Staff_Leg_DarkExplosion_582: 6773750631670010063
+      Staff_Leg_DarkExplosion_583: 3545599568287546570
+      Staff_Leg_DarkExplosion_584: -8165390031743715787
+      Staff_Leg_DarkExplosion_585: -639631511879040609
+      Staff_Leg_DarkExplosion_586: -7190104525617958041
+      Staff_Leg_DarkExplosion_587: -1253055240173363095
+      Staff_Leg_DarkExplosion_588: 8067172441433808375
+      Staff_Leg_DarkExplosion_589: 6765025755629317162
+      Staff_Leg_DarkExplosion_59: 2373552137377826006
+      Staff_Leg_DarkExplosion_590: -7872822659449539459
+      Staff_Leg_DarkExplosion_591: 3964516060273195880
+      Staff_Leg_DarkExplosion_592: -6241950617609019720
+      Staff_Leg_DarkExplosion_593: -8665583613893844909
+      Staff_Leg_DarkExplosion_594: 6743492322001925915
+      Staff_Leg_DarkExplosion_595: -5387587279655274822
+      Staff_Leg_DarkExplosion_596: -8008746060556961710
+      Staff_Leg_DarkExplosion_597: 2914684078450482684
+      Staff_Leg_DarkExplosion_598: 134135735392284724
+      Staff_Leg_DarkExplosion_599: 483203663395221665
+      Staff_Leg_DarkExplosion_6: 6386986246236991081
+      Staff_Leg_DarkExplosion_60: -151688914654133706
+      Staff_Leg_DarkExplosion_600: -2479717550773071343
+      Staff_Leg_DarkExplosion_601: 8231848266146033160
+      Staff_Leg_DarkExplosion_602: 7377120696744955625
+      Staff_Leg_DarkExplosion_603: 2600745564089742189
+      Staff_Leg_DarkExplosion_604: -2872672058955851130
+      Staff_Leg_DarkExplosion_605: -5604318987669985656
+      Staff_Leg_DarkExplosion_606: -8214705907786221547
+      Staff_Leg_DarkExplosion_607: -5382088474081966021
+      Staff_Leg_DarkExplosion_608: 8763805442500220130
+      Staff_Leg_DarkExplosion_609: -9101388618969469300
+      Staff_Leg_DarkExplosion_61: 1496255937021085578
+      Staff_Leg_DarkExplosion_610: 2923197767507075610
+      Staff_Leg_DarkExplosion_611: 4621543246140696107
+      Staff_Leg_DarkExplosion_612: 1540973509668383766
+      Staff_Leg_DarkExplosion_613: 2286334943111845362
+      Staff_Leg_DarkExplosion_614: 6634334075260323831
+      Staff_Leg_DarkExplosion_615: -6756473559525263043
+      Staff_Leg_DarkExplosion_616: 977330717054118595
+      Staff_Leg_DarkExplosion_617: 6460610717974804894
+      Staff_Leg_DarkExplosion_618: -5077649074404449732
+      Staff_Leg_DarkExplosion_619: 7507071520638693400
+      Staff_Leg_DarkExplosion_62: 7051885543367834638
+      Staff_Leg_DarkExplosion_620: -6627723494095730490
+      Staff_Leg_DarkExplosion_621: -8739549254683416535
+      Staff_Leg_DarkExplosion_622: -1554742972235256691
+      Staff_Leg_DarkExplosion_623: 1329253941927300214
+      Staff_Leg_DarkExplosion_624: 3328918173523855794
+      Staff_Leg_DarkExplosion_625: -1748331173605524840
+      Staff_Leg_DarkExplosion_626: 5633656066035444267
+      Staff_Leg_DarkExplosion_627: -109115908298525519
+      Staff_Leg_DarkExplosion_628: -2488229461430223458
+      Staff_Leg_DarkExplosion_629: -1005763375587336381
+      Staff_Leg_DarkExplosion_63: -535977424500487294
+      Staff_Leg_DarkExplosion_630: -648694440772253547
+      Staff_Leg_DarkExplosion_631: -6688421067612418900
+      Staff_Leg_DarkExplosion_632: -2900966131025432886
+      Staff_Leg_DarkExplosion_633: -7666611677944432903
+      Staff_Leg_DarkExplosion_634: 990892079159209717
+      Staff_Leg_DarkExplosion_635: -4234877234405726442
+      Staff_Leg_DarkExplosion_636: -306179908745936966
+      Staff_Leg_DarkExplosion_637: -8491481470333568704
+      Staff_Leg_DarkExplosion_638: -2376668192422224360
+      Staff_Leg_DarkExplosion_639: -3871143301704345758
+      Staff_Leg_DarkExplosion_64: 3669858853978675437
+      Staff_Leg_DarkExplosion_640: 7602714248694127268
+      Staff_Leg_DarkExplosion_641: 8262051861970456823
+      Staff_Leg_DarkExplosion_642: -6756883636723598411
+      Staff_Leg_DarkExplosion_643: 4449159527775364114
+      Staff_Leg_DarkExplosion_644: 7834774688731480235
+      Staff_Leg_DarkExplosion_645: -7947833728731004691
+      Staff_Leg_DarkExplosion_646: -1227516426216684509
+      Staff_Leg_DarkExplosion_647: -8843375224165649988
+      Staff_Leg_DarkExplosion_648: -6565383517337634079
+      Staff_Leg_DarkExplosion_649: 4326656405314850000
+      Staff_Leg_DarkExplosion_65: 4857610590502374041
+      Staff_Leg_DarkExplosion_650: 8662242137259338775
+      Staff_Leg_DarkExplosion_651: 6554395308369435851
+      Staff_Leg_DarkExplosion_652: -3979868940854640316
+      Staff_Leg_DarkExplosion_653: -230053874336523929
+      Staff_Leg_DarkExplosion_654: 7851516607219057454
+      Staff_Leg_DarkExplosion_655: 2498599238488733405
+      Staff_Leg_DarkExplosion_656: 8297919514348157727
+      Staff_Leg_DarkExplosion_657: 5926204288555645032
+      Staff_Leg_DarkExplosion_658: 6344470968404570306
+      Staff_Leg_DarkExplosion_659: -637540256691174033
+      Staff_Leg_DarkExplosion_66: 9042017643265872563
+      Staff_Leg_DarkExplosion_660: -8499525905867837487
+      Staff_Leg_DarkExplosion_661: -7159483017252595242
+      Staff_Leg_DarkExplosion_662: -5296403785937802849
+      Staff_Leg_DarkExplosion_663: 1937807999230073697
+      Staff_Leg_DarkExplosion_664: 3844655631078942930
+      Staff_Leg_DarkExplosion_665: 8535826931849756993
+      Staff_Leg_DarkExplosion_666: 1031892541610830829
+      Staff_Leg_DarkExplosion_667: 7386472934323316206
+      Staff_Leg_DarkExplosion_668: -3796389631287818327
+      Staff_Leg_DarkExplosion_669: -3588066362878396505
+      Staff_Leg_DarkExplosion_67: -5118673889612840574
+      Staff_Leg_DarkExplosion_670: 4879217260742864070
+      Staff_Leg_DarkExplosion_671: -7324789895448255098
+      Staff_Leg_DarkExplosion_672: 5016402128098296793
+      Staff_Leg_DarkExplosion_673: -5960791639174974819
+      Staff_Leg_DarkExplosion_674: 2255617121567462309
+      Staff_Leg_DarkExplosion_675: -231019576542018566
+      Staff_Leg_DarkExplosion_676: -8423648723787235125
+      Staff_Leg_DarkExplosion_677: 956943469035814584
+      Staff_Leg_DarkExplosion_678: -6122489778159337109
+      Staff_Leg_DarkExplosion_679: -7449647976975400169
+      Staff_Leg_DarkExplosion_68: -7400519859898754878
+      Staff_Leg_DarkExplosion_680: -7707921287984670364
+      Staff_Leg_DarkExplosion_681: 149363694332332319
+      Staff_Leg_DarkExplosion_682: -2302288270781474570
+      Staff_Leg_DarkExplosion_683: 7060630306268115322
+      Staff_Leg_DarkExplosion_684: -8779078045165386015
+      Staff_Leg_DarkExplosion_685: -8001336448965620899
+      Staff_Leg_DarkExplosion_686: 8143714414922815908
+      Staff_Leg_DarkExplosion_687: -4135180279001227909
+      Staff_Leg_DarkExplosion_688: 9039432833761412429
+      Staff_Leg_DarkExplosion_689: 9171873447424974549
+      Staff_Leg_DarkExplosion_69: 4094105194121456936
+      Staff_Leg_DarkExplosion_690: -437844639387920782
+      Staff_Leg_DarkExplosion_691: -571674889114534714
+      Staff_Leg_DarkExplosion_692: 3097738007288307392
+      Staff_Leg_DarkExplosion_693: 5208131160947126243
+      Staff_Leg_DarkExplosion_694: -1789989174030636808
+      Staff_Leg_DarkExplosion_695: 6679445312981023846
+      Staff_Leg_DarkExplosion_696: 487356053973381237
+      Staff_Leg_DarkExplosion_697: -7033680197040443621
+      Staff_Leg_DarkExplosion_698: 3494727654677710055
+      Staff_Leg_DarkExplosion_699: 1783864966314507831
+      Staff_Leg_DarkExplosion_7: -6121600687703888074
+      Staff_Leg_DarkExplosion_70: 824585336842393271
+      Staff_Leg_DarkExplosion_700: -2332002411221826863
+      Staff_Leg_DarkExplosion_701: -1521897931492746080
+      Staff_Leg_DarkExplosion_702: 8752194746305823949
+      Staff_Leg_DarkExplosion_703: -8018664200332208855
+      Staff_Leg_DarkExplosion_704: 4569255096482307790
+      Staff_Leg_DarkExplosion_705: -4576664460225752805
+      Staff_Leg_DarkExplosion_706: -2069086178212260710
+      Staff_Leg_DarkExplosion_707: -2754216417027789934
+      Staff_Leg_DarkExplosion_708: 6719117580048735390
+      Staff_Leg_DarkExplosion_709: 7594082144426667
+      Staff_Leg_DarkExplosion_71: 2180627616810525354
+      Staff_Leg_DarkExplosion_710: 7421718121033272607
+      Staff_Leg_DarkExplosion_711: 5817299126317729024
+      Staff_Leg_DarkExplosion_712: -4848491684845657976
+      Staff_Leg_DarkExplosion_713: 7358886175494919833
+      Staff_Leg_DarkExplosion_714: 3377345001652414091
+      Staff_Leg_DarkExplosion_715: -8503907140327549856
+      Staff_Leg_DarkExplosion_716: 8052186657550682453
+      Staff_Leg_DarkExplosion_717: 7595455116933807357
+      Staff_Leg_DarkExplosion_718: 712676191884630154
+      Staff_Leg_DarkExplosion_719: 4157299332832571783
+      Staff_Leg_DarkExplosion_72: -6422796631207055847
+      Staff_Leg_DarkExplosion_720: 8339877724563159916
+      Staff_Leg_DarkExplosion_721: -2591983987600769554
+      Staff_Leg_DarkExplosion_722: -5452072210657682920
+      Staff_Leg_DarkExplosion_723: -37822573209328314
+      Staff_Leg_DarkExplosion_724: 6639490346798376047
+      Staff_Leg_DarkExplosion_725: 1004263027020573354
+      Staff_Leg_DarkExplosion_726: -2609430413023755244
+      Staff_Leg_DarkExplosion_727: -2370447812719740006
+      Staff_Leg_DarkExplosion_728: 8299136004822442248
+      Staff_Leg_DarkExplosion_729: -728539452231494447
+      Staff_Leg_DarkExplosion_73: -7438136744782235030
+      Staff_Leg_DarkExplosion_730: -5643527613351075212
+      Staff_Leg_DarkExplosion_731: 8422557707523200475
+      Staff_Leg_DarkExplosion_732: -5393882178866235076
+      Staff_Leg_DarkExplosion_733: 9054082379740709016
+      Staff_Leg_DarkExplosion_734: -1192288484689280520
+      Staff_Leg_DarkExplosion_735: 2383830842216666772
+      Staff_Leg_DarkExplosion_736: -1318013506838826851
+      Staff_Leg_DarkExplosion_737: 4479127306243556440
+      Staff_Leg_DarkExplosion_738: -3174115374808735949
+      Staff_Leg_DarkExplosion_739: -1040500602711348227
+      Staff_Leg_DarkExplosion_74: -5089525257177984648
+      Staff_Leg_DarkExplosion_740: -5289824626179333512
+      Staff_Leg_DarkExplosion_741: 6666435593898418512
+      Staff_Leg_DarkExplosion_742: -7188384153129091376
+      Staff_Leg_DarkExplosion_743: -3410240795786883026
+      Staff_Leg_DarkExplosion_744: -527931514706319637
+      Staff_Leg_DarkExplosion_745: -983761584314218773
+      Staff_Leg_DarkExplosion_746: 3487021218221602840
+      Staff_Leg_DarkExplosion_747: -3523759814920673662
+      Staff_Leg_DarkExplosion_748: 3153771097649809882
+      Staff_Leg_DarkExplosion_749: -8176434043021912615
+      Staff_Leg_DarkExplosion_75: -1954496805028980670
+      Staff_Leg_DarkExplosion_750: -5282526145791223740
+      Staff_Leg_DarkExplosion_751: 8207748428706572320
+      Staff_Leg_DarkExplosion_752: 5564159445368434853
+      Staff_Leg_DarkExplosion_753: 7765544721079793525
+      Staff_Leg_DarkExplosion_754: -7211913714584942881
+      Staff_Leg_DarkExplosion_755: -1305237344720979899
+      Staff_Leg_DarkExplosion_756: 3546055998663889237
+      Staff_Leg_DarkExplosion_757: 118342416260208937
+      Staff_Leg_DarkExplosion_758: 2221888507798881510
+      Staff_Leg_DarkExplosion_759: -1730814226697786278
+      Staff_Leg_DarkExplosion_76: -1646956754899048842
+      Staff_Leg_DarkExplosion_760: 6724384371273382078
+      Staff_Leg_DarkExplosion_761: 2864068196675998426
+      Staff_Leg_DarkExplosion_762: -6911851385942145289
+      Staff_Leg_DarkExplosion_763: 5046162468460604718
+      Staff_Leg_DarkExplosion_764: 8268655903023964817
+      Staff_Leg_DarkExplosion_765: 443648124438536763
+      Staff_Leg_DarkExplosion_766: 2230692209800467635
+      Staff_Leg_DarkExplosion_767: 8988166000053245323
+      Staff_Leg_DarkExplosion_768: -7597334860510702344
+      Staff_Leg_DarkExplosion_769: 292720004251237528
+      Staff_Leg_DarkExplosion_77: 6912161385030847503
+      Staff_Leg_DarkExplosion_770: 9155776522001613455
+      Staff_Leg_DarkExplosion_771: 5581287198701331340
+      Staff_Leg_DarkExplosion_78: 8417114039831080431
+      Staff_Leg_DarkExplosion_79: -1838170494733737422
+      Staff_Leg_DarkExplosion_8: 8240982823942672245
+      Staff_Leg_DarkExplosion_80: 5903969322923200093
+      Staff_Leg_DarkExplosion_81: 6340309436831688944
+      Staff_Leg_DarkExplosion_82: -7730606983976663518
+      Staff_Leg_DarkExplosion_83: 7239420817830516478
+      Staff_Leg_DarkExplosion_84: 2275815319379307526
+      Staff_Leg_DarkExplosion_85: -7163251321110759849
+      Staff_Leg_DarkExplosion_86: -6384342027893004193
+      Staff_Leg_DarkExplosion_87: -2106459883459009904
+      Staff_Leg_DarkExplosion_88: 5041750127897076070
+      Staff_Leg_DarkExplosion_89: -2425821378893283055
+      Staff_Leg_DarkExplosion_9: -6027239272831228551
+      Staff_Leg_DarkExplosion_90: -3901087404961945424
+      Staff_Leg_DarkExplosion_91: -3336144234313845423
+      Staff_Leg_DarkExplosion_92: 2568839809766407270
+      Staff_Leg_DarkExplosion_93: 3673585343954153584
+      Staff_Leg_DarkExplosion_94: -1681941481771171400
+      Staff_Leg_DarkExplosion_95: 5964906231735049863
+      Staff_Leg_DarkExplosion_96: 4811497777727624992
+      Staff_Leg_DarkExplosion_97: -1513345405455703568
+      Staff_Leg_DarkExplosion_98: -2098038739475671042
+      Staff_Leg_DarkExplosion_99: -6182557532959964825
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2387 @@
+fileFormatVersion: 2
+guid: 0ff6bba84b17dbc40a4b08f651caddf9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8894789749948491231
+    second: Sword_Basic_SkillQ_Cleave_0
+  - first:
+      213: 1932235587560737758
+    second: Sword_Basic_SkillQ_Cleave_1
+  - first:
+      213: 9085571437701386861
+    second: Sword_Basic_SkillQ_Cleave_2
+  - first:
+      213: 9072318294586520069
+    second: Sword_Basic_SkillQ_Cleave_3
+  - first:
+      213: -4868541535408980113
+    second: Sword_Basic_SkillQ_Cleave_4
+  - first:
+      213: 2508339851106660978
+    second: Sword_Basic_SkillQ_Cleave_5
+  - first:
+      213: -1247221771754577238
+    second: Sword_Basic_SkillQ_Cleave_6
+  - first:
+      213: -4082055678602974249
+    second: Sword_Basic_SkillQ_Cleave_7
+  - first:
+      213: -6459361556525882937
+    second: Sword_Basic_SkillQ_Cleave_8
+  - first:
+      213: -4521606343912175997
+    second: Sword_Basic_SkillQ_Cleave_9
+  - first:
+      213: -2383821218302228521
+    second: Sword_Basic_SkillQ_Cleave_10
+  - first:
+      213: 3806577624176895921
+    second: Sword_Basic_SkillQ_Cleave_11
+  - first:
+      213: -8961567461059247504
+    second: Sword_Basic_SkillQ_Cleave_12
+  - first:
+      213: 3828307656517251217
+    second: Sword_Basic_SkillQ_Cleave_13
+  - first:
+      213: -6747288430546495201
+    second: Sword_Basic_SkillQ_Cleave_14
+  - first:
+      213: -8442531881186423691
+    second: Sword_Basic_SkillQ_Cleave_15
+  - first:
+      213: -2395546620896925549
+    second: Sword_Basic_SkillQ_Cleave_16
+  - first:
+      213: -4201207527003049731
+    second: Sword_Basic_SkillQ_Cleave_17
+  - first:
+      213: -3064192615742232384
+    second: Sword_Basic_SkillQ_Cleave_18
+  - first:
+      213: -7678861416830439308
+    second: Sword_Basic_SkillQ_Cleave_19
+  - first:
+      213: 2537200750283226749
+    second: Sword_Basic_SkillQ_Cleave_20
+  - first:
+      213: -5004030652180458082
+    second: Sword_Basic_SkillQ_Cleave_21
+  - first:
+      213: 5864782316935162402
+    second: Sword_Basic_SkillQ_Cleave_22
+  - first:
+      213: -4840453346399371280
+    second: Sword_Basic_SkillQ_Cleave_23
+  - first:
+      213: 8318328833107291780
+    second: Sword_Basic_SkillQ_Cleave_24
+  - first:
+      213: 3753822330359834641
+    second: Sword_Basic_SkillQ_Cleave_25
+  - first:
+      213: -7803150121564426887
+    second: Sword_Basic_SkillQ_Cleave_26
+  - first:
+      213: -7369221640161546738
+    second: Sword_Basic_SkillQ_Cleave_27
+  - first:
+      213: -8686515529613830428
+    second: Sword_Basic_SkillQ_Cleave_28
+  - first:
+      213: -7538212374928155784
+    second: Sword_Basic_SkillQ_Cleave_29
+  - first:
+      213: -7614732790972492204
+    second: Sword_Basic_SkillQ_Cleave_30
+  - first:
+      213: 871554133189348660
+    second: Sword_Basic_SkillQ_Cleave_31
+  - first:
+      213: -5069279330513667326
+    second: Sword_Basic_SkillQ_Cleave_32
+  - first:
+      213: 6072881350618645918
+    second: Sword_Basic_SkillQ_Cleave_33
+  - first:
+      213: -899668555395182118
+    second: Sword_Basic_SkillQ_Cleave_34
+  - first:
+      213: 2834449831302784434
+    second: Sword_Basic_SkillQ_Cleave_35
+  - first:
+      213: -6582084462170171165
+    second: Sword_Basic_SkillQ_Cleave_36
+  - first:
+      213: 6412942430162594656
+    second: Sword_Basic_SkillQ_Cleave_37
+  - first:
+      213: 1057183795609050700
+    second: Sword_Basic_SkillQ_Cleave_38
+  - first:
+      213: -8329026416096460584
+    second: Sword_Basic_SkillQ_Cleave_39
+  - first:
+      213: -2619564482395717469
+    second: Sword_Basic_SkillQ_Cleave_40
+  - first:
+      213: -4249413570058835828
+    second: Sword_Basic_SkillQ_Cleave_41
+  - first:
+      213: -4784930570441103094
+    second: Sword_Basic_SkillQ_Cleave_42
+  - first:
+      213: -888483568447595109
+    second: Sword_Basic_SkillQ_Cleave_43
+  - first:
+      213: 2591080024503976497
+    second: Sword_Basic_SkillQ_Cleave_44
+  - first:
+      213: 529228958025257745
+    second: Sword_Basic_SkillQ_Cleave_45
+  - first:
+      213: 7093615593266285318
+    second: Sword_Basic_SkillQ_Cleave_46
+  - first:
+      213: 73970304345814276
+    second: Sword_Basic_SkillQ_Cleave_47
+  - first:
+      213: -3395082786688024671
+    second: Sword_Basic_SkillQ_Cleave_48
+  - first:
+      213: 6283055213137353968
+    second: Sword_Basic_SkillQ_Cleave_49
+  - first:
+      213: -2000292750116015976
+    second: Sword_Basic_SkillQ_Cleave_50
+  - first:
+      213: -1933760648674807892
+    second: Sword_Basic_SkillQ_Cleave_51
+  - first:
+      213: 355347128860046241
+    second: Sword_Basic_SkillQ_Cleave_52
+  - first:
+      213: -4054283953557105426
+    second: Sword_Basic_SkillQ_Cleave_53
+  - first:
+      213: -777791158045301897
+    second: Sword_Basic_SkillQ_Cleave_54
+  - first:
+      213: 4799364371202671981
+    second: Sword_Basic_SkillQ_Cleave_55
+  - first:
+      213: 8075877775132472844
+    second: Sword_Basic_SkillQ_Cleave_56
+  - first:
+      213: -8580222822166992442
+    second: Sword_Basic_SkillQ_Cleave_57
+  - first:
+      213: -5884706181514783585
+    second: Sword_Basic_SkillQ_Cleave_58
+  - first:
+      213: 5680566296068936047
+    second: Sword_Basic_SkillQ_Cleave_59
+  - first:
+      213: -3342406372425009222
+    second: Sword_Basic_SkillQ_Cleave_60
+  - first:
+      213: -6101838440879067957
+    second: Sword_Basic_SkillQ_Cleave_61
+  - first:
+      213: -7782558261483717271
+    second: Sword_Basic_SkillQ_Cleave_62
+  - first:
+      213: -3551093648824474258
+    second: Sword_Basic_SkillQ_Cleave_63
+  - first:
+      213: -3338635537549697625
+    second: Sword_Basic_SkillQ_Cleave_64
+  - first:
+      213: 2921064787501883608
+    second: Sword_Basic_SkillQ_Cleave_65
+  - first:
+      213: 7585177009812520555
+    second: Sword_Basic_SkillQ_Cleave_66
+  - first:
+      213: 4471597869531583417
+    second: Sword_Basic_SkillQ_Cleave_67
+  - first:
+      213: -4483088172832132454
+    second: Sword_Basic_SkillQ_Cleave_68
+  - first:
+      213: -6491687473852053677
+    second: Sword_Basic_SkillQ_Cleave_69
+  - first:
+      213: 5330345110909692494
+    second: Sword_Basic_SkillQ_Cleave_70
+  - first:
+      213: -7101467348596503705
+    second: Sword_Basic_SkillQ_Cleave_71
+  - first:
+      213: -2426916158378853143
+    second: Sword_Basic_SkillQ_Cleave_72
+  - first:
+      213: 4255157207778162190
+    second: Sword_Basic_SkillQ_Cleave_73
+  - first:
+      213: -768391782040895826
+    second: Sword_Basic_SkillQ_Cleave_74
+  - first:
+      213: 4836362958335552887
+    second: Sword_Basic_SkillQ_Cleave_75
+  - first:
+      213: -8825159970130275231
+    second: Sword_Basic_SkillQ_Cleave_76
+  - first:
+      213: -1443148405046747261
+    second: Sword_Basic_SkillQ_Cleave_77
+  - first:
+      213: -4010928143615843074
+    second: Sword_Basic_SkillQ_Cleave_78
+  - first:
+      213: 810290306154995940
+    second: Sword_Basic_SkillQ_Cleave_79
+  - first:
+      213: 2874956920404019696
+    second: Sword_Basic_SkillQ_Cleave_80
+  - first:
+      213: -7074182963577406560
+    second: Sword_Basic_SkillQ_Cleave_81
+  - first:
+      213: -1062588449896536472
+    second: Sword_Basic_SkillQ_Cleave_82
+  - first:
+      213: -4703723427102133411
+    second: Sword_Basic_SkillQ_Cleave_83
+  - first:
+      213: 5857184476227950029
+    second: Sword_Basic_SkillQ_Cleave_84
+  - first:
+      213: -461976870136055364
+    second: Sword_Basic_SkillQ_Cleave_85
+  - first:
+      213: -3164354121041942922
+    second: Sword_Basic_SkillQ_Cleave_86
+  - first:
+      213: -5427672065688129194
+    second: Sword_Basic_SkillQ_Cleave_87
+  - first:
+      213: 7279990896232080170
+    second: Sword_Basic_SkillQ_Cleave_88
+  - first:
+      213: -2163795107271523007
+    second: Sword_Basic_SkillQ_Cleave_89
+  - first:
+      213: 6891925853938004821
+    second: Sword_Basic_SkillQ_Cleave_90
+  - first:
+      213: 1807151840407106512
+    second: Sword_Basic_SkillQ_Cleave_91
+  - first:
+      213: -1279161467962435310
+    second: Sword_Basic_SkillQ_Cleave_92
+  - first:
+      213: 225389643069148159
+    second: Sword_Basic_SkillQ_Cleave_93
+  - first:
+      213: -7779020230065375274
+    second: Sword_Basic_SkillQ_Cleave_94
+  - first:
+      213: -4366502062788510467
+    second: Sword_Basic_SkillQ_Cleave_95
+  - first:
+      213: 110934437073124192
+    second: Sword_Basic_SkillQ_Cleave_96
+  - first:
+      213: 1977768136579646241
+    second: Sword_Basic_SkillQ_Cleave_97
+  - first:
+      213: -8196947785017242830
+    second: Sword_Basic_SkillQ_Cleave_98
+  - first:
+      213: 3984101650441072012
+    second: Sword_Basic_SkillQ_Cleave_99
+  - first:
+      213: 8722078809301320992
+    second: Sword_Basic_SkillQ_Cleave_100
+  - first:
+      213: 1015977629850558524
+    second: Sword_Basic_SkillQ_Cleave_101
+  - first:
+      213: -1103234731351439755
+    second: Sword_Basic_SkillQ_Cleave_102
+  - first:
+      213: -3017836061224528506
+    second: Sword_Basic_SkillQ_Cleave_103
+  - first:
+      213: 4742483528557827159
+    second: Sword_Basic_SkillQ_Cleave_104
+  - first:
+      213: -7743140898388106927
+    second: Sword_Basic_SkillQ_Cleave_105
+  - first:
+      213: 6483797356930969294
+    second: Sword_Basic_SkillQ_Cleave_106
+  - first:
+      213: 720515718172533562
+    second: Sword_Basic_SkillQ_Cleave_107
+  - first:
+      213: 3167443618042321210
+    second: Sword_Basic_SkillQ_Cleave_108
+  - first:
+      213: -86344443800511926
+    second: Sword_Basic_SkillQ_Cleave_109
+  - first:
+      213: 7586918848469295143
+    second: Sword_Basic_SkillQ_Cleave_110
+  - first:
+      213: 6072485071298733298
+    second: Sword_Basic_SkillQ_Cleave_111
+  - first:
+      213: -6227656932863463320
+    second: Sword_Basic_SkillQ_Cleave_112
+  - first:
+      213: -5450537640234386857
+    second: Sword_Basic_SkillQ_Cleave_113
+  - first:
+      213: -3269965792366440166
+    second: Sword_Basic_SkillQ_Cleave_114
+  - first:
+      213: 3711537244654080531
+    second: Sword_Basic_SkillQ_Cleave_115
+  - first:
+      213: -438332042378704636
+    second: Sword_Basic_SkillQ_Cleave_116
+  - first:
+      213: -8659755260830765713
+    second: Sword_Basic_SkillQ_Cleave_117
+  - first:
+      213: -7979294512633129830
+    second: Sword_Basic_SkillQ_Cleave_118
+  - first:
+      213: -2523712304337868702
+    second: Sword_Basic_SkillQ_Cleave_119
+  - first:
+      213: -3446514540502126233
+    second: Sword_Basic_SkillQ_Cleave_120
+  - first:
+      213: 8066936123948119692
+    second: Sword_Basic_SkillQ_Cleave_121
+  - first:
+      213: -7388784333822747162
+    second: Sword_Basic_SkillQ_Cleave_122
+  - first:
+      213: -7037417812967360523
+    second: Sword_Basic_SkillQ_Cleave_123
+  - first:
+      213: 1718953174739856049
+    second: Sword_Basic_SkillQ_Cleave_124
+  - first:
+      213: 2801793905513612569
+    second: Sword_Basic_SkillQ_Cleave_125
+  - first:
+      213: -7018329548250698220
+    second: Sword_Basic_SkillQ_Cleave_126
+  - first:
+      213: -5570979827327941094
+    second: Sword_Basic_SkillQ_Cleave_127
+  - first:
+      213: -4929168391504984410
+    second: Sword_Basic_SkillQ_Cleave_128
+  - first:
+      213: -6664567136984124654
+    second: Sword_Basic_SkillQ_Cleave_129
+  - first:
+      213: 8173814973297008916
+    second: Sword_Basic_SkillQ_Cleave_130
+  - first:
+      213: -6844099942076773559
+    second: Sword_Basic_SkillQ_Cleave_131
+  - first:
+      213: -3227750762669679526
+    second: Sword_Basic_SkillQ_Cleave_132
+  - first:
+      213: -3100761465732128757
+    second: Sword_Basic_SkillQ_Cleave_133
+  - first:
+      213: -5110478961915275600
+    second: Sword_Basic_SkillQ_Cleave_134
+  - first:
+      213: 6799996265747306151
+    second: Sword_Basic_SkillQ_Cleave_135
+  - first:
+      213: -6168992446767342123
+    second: Sword_Basic_SkillQ_Cleave_136
+  - first:
+      213: 148950547818468634
+    second: Sword_Basic_SkillQ_Cleave_137
+  - first:
+      213: -704151396204152023
+    second: Sword_Basic_SkillQ_Cleave_138
+  - first:
+      213: -8576348878500097913
+    second: Sword_Basic_SkillQ_Cleave_139
+  - first:
+      213: -7453383848584078581
+    second: Sword_Basic_SkillQ_Cleave_140
+  - first:
+      213: 4939727315182263812
+    second: Sword_Basic_SkillQ_Cleave_141
+  - first:
+      213: 7604570492916385559
+    second: Sword_Basic_SkillQ_Cleave_142
+  - first:
+      213: -4264124710966474941
+    second: Sword_Basic_SkillQ_Cleave_143
+  - first:
+      213: -8727027472650426079
+    second: Sword_Basic_SkillQ_Cleave_144
+  - first:
+      213: -5878169010747507040
+    second: Sword_Basic_SkillQ_Cleave_145
+  - first:
+      213: -5776827822339453641
+    second: Sword_Basic_SkillQ_Cleave_146
+  - first:
+      213: -5299322624160655215
+    second: Sword_Basic_SkillQ_Cleave_147
+  - first:
+      213: 7186526659723063882
+    second: Sword_Basic_SkillQ_Cleave_148
+  - first:
+      213: 8283163958520929862
+    second: Sword_Basic_SkillQ_Cleave_149
+  - first:
+      213: 5432344758886542873
+    second: Sword_Basic_SkillQ_Cleave_150
+  - first:
+      213: 1619496931892629682
+    second: Sword_Basic_SkillQ_Cleave_151
+  - first:
+      213: -1352167874164960524
+    second: Sword_Basic_SkillQ_Cleave_152
+  - first:
+      213: 6769218652276064720
+    second: Sword_Basic_SkillQ_Cleave_153
+  - first:
+      213: 7517493498463281737
+    second: Sword_Basic_SkillQ_Cleave_154
+  - first:
+      213: 3911990786434251261
+    second: Sword_Basic_SkillQ_Cleave_155
+  - first:
+      213: 9019870198338237924
+    second: Sword_Basic_SkillQ_Cleave_156
+  - first:
+      213: -1200367464969348202
+    second: Sword_Basic_SkillQ_Cleave_157
+  - first:
+      213: -1554822855317090298
+    second: Sword_Basic_SkillQ_Cleave_158
+  - first:
+      213: -2952418399006435685
+    second: Sword_Basic_SkillQ_Cleave_159
+  - first:
+      213: 4157734360239877878
+    second: Sword_Basic_SkillQ_Cleave_160
+  - first:
+      213: -5982324532112985809
+    second: Sword_Basic_SkillQ_Cleave_161
+  - first:
+      213: 165770783632805862
+    second: Sword_Basic_SkillQ_Cleave_162
+  - first:
+      213: -2050193975888097864
+    second: Sword_Basic_SkillQ_Cleave_163
+  - first:
+      213: 6251687815165716702
+    second: Sword_Basic_SkillQ_Cleave_164
+  - first:
+      213: -8432931161720091969
+    second: Sword_Basic_SkillQ_Cleave_165
+  - first:
+      213: -5709064674346802360
+    second: Sword_Basic_SkillQ_Cleave_166
+  - first:
+      213: -2615344071659799005
+    second: Sword_Basic_SkillQ_Cleave_167
+  - first:
+      213: 4971557694921256505
+    second: Sword_Basic_SkillQ_Cleave_168
+  - first:
+      213: 3736700825702922236
+    second: Sword_Basic_SkillQ_Cleave_169
+  - first:
+      213: -5612716905068381842
+    second: Sword_Basic_SkillQ_Cleave_170
+  - first:
+      213: -7959924282560948782
+    second: Sword_Basic_SkillQ_Cleave_171
+  - first:
+      213: 4448374593538465400
+    second: Sword_Basic_SkillQ_Cleave_172
+  - first:
+      213: -5365157921310476128
+    second: Sword_Basic_SkillQ_Cleave_173
+  - first:
+      213: 4476196409819509128
+    second: Sword_Basic_SkillQ_Cleave_174
+  - first:
+      213: -6582333282511800214
+    second: Sword_Basic_SkillQ_Cleave_175
+  - first:
+      213: -1893048428880240829
+    second: Sword_Basic_SkillQ_Cleave_176
+  - first:
+      213: -3136962322521124232
+    second: Sword_Basic_SkillQ_Cleave_177
+  - first:
+      213: 8962263662528094080
+    second: Sword_Basic_SkillQ_Cleave_178
+  - first:
+      213: 6291184798814832307
+    second: Sword_Basic_SkillQ_Cleave_179
+  - first:
+      213: -1933786886895574595
+    second: Sword_Basic_SkillQ_Cleave_180
+  - first:
+      213: -4405730430218897539
+    second: Sword_Basic_SkillQ_Cleave_181
+  - first:
+      213: 3244095463943972403
+    second: Sword_Basic_SkillQ_Cleave_182
+  - first:
+      213: -1079087943079727577
+    second: Sword_Basic_SkillQ_Cleave_183
+  - first:
+      213: 7066642888428564481
+    second: Sword_Basic_SkillQ_Cleave_184
+  - first:
+      213: -3927575703692933605
+    second: Sword_Basic_SkillQ_Cleave_185
+  - first:
+      213: 849871107875866404
+    second: Sword_Basic_SkillQ_Cleave_186
+  - first:
+      213: -1659864539184866281
+    second: Sword_Basic_SkillQ_Cleave_187
+  - first:
+      213: 8935566076386207576
+    second: Sword_Basic_SkillQ_Cleave_188
+  - first:
+      213: -2028429959396790999
+    second: Sword_Basic_SkillQ_Cleave_189
+  - first:
+      213: -1401573241302703744
+    second: Sword_Basic_SkillQ_Cleave_190
+  - first:
+      213: 8685673797991881314
+    second: Sword_Basic_SkillQ_Cleave_191
+  - first:
+      213: -8050878285178992945
+    second: Sword_Basic_SkillQ_Cleave_192
+  - first:
+      213: 4258577814004373651
+    second: Sword_Basic_SkillQ_Cleave_193
+  - first:
+      213: -2708793110809574075
+    second: Sword_Basic_SkillQ_Cleave_194
+  - first:
+      213: -4651009105690568224
+    second: Sword_Basic_SkillQ_Cleave_195
+  - first:
+      213: 6068479704044616466
+    second: Sword_Basic_SkillQ_Cleave_196
+  - first:
+      213: -1446113995678248980
+    second: Sword_Basic_SkillQ_Cleave_197
+  - first:
+      213: 490671748793483972
+    second: Sword_Basic_SkillQ_Cleave_198
+  - first:
+      213: 3718686935834114657
+    second: Sword_Basic_SkillQ_Cleave_199
+  - first:
+      213: 1844237557069579887
+    second: Sword_Basic_SkillQ_Cleave_200
+  - first:
+      213: 6170533494070201575
+    second: Sword_Basic_SkillQ_Cleave_201
+  - first:
+      213: 1390286622202898043
+    second: Sword_Basic_SkillQ_Cleave_202
+  - first:
+      213: 3502363206374775216
+    second: Sword_Basic_SkillQ_Cleave_203
+  - first:
+      213: -5742575933027806403
+    second: Sword_Basic_SkillQ_Cleave_204
+  - first:
+      213: 4364760107321883249
+    second: Sword_Basic_SkillQ_Cleave_205
+  - first:
+      213: 3226598441802806239
+    second: Sword_Basic_SkillQ_Cleave_206
+  - first:
+      213: 5336891957539677557
+    second: Sword_Basic_SkillQ_Cleave_207
+  - first:
+      213: -2274348705953841340
+    second: Sword_Basic_SkillQ_Cleave_208
+  - first:
+      213: 6741098475065952769
+    second: Sword_Basic_SkillQ_Cleave_209
+  - first:
+      213: 749860467974042757
+    second: Sword_Basic_SkillQ_Cleave_210
+  - first:
+      213: 4032490650962936663
+    second: Sword_Basic_SkillQ_Cleave_211
+  - first:
+      213: -5246470011326506059
+    second: Sword_Basic_SkillQ_Cleave_212
+  - first:
+      213: -1867368288467135419
+    second: Sword_Basic_SkillQ_Cleave_213
+  - first:
+      213: -2117565246681920595
+    second: Sword_Basic_SkillQ_Cleave_214
+  - first:
+      213: 6284832716373353859
+    second: Sword_Basic_SkillQ_Cleave_215
+  - first:
+      213: -6739465191204162936
+    second: Sword_Basic_SkillQ_Cleave_216
+  - first:
+      213: -3247360253908788166
+    second: Sword_Basic_SkillQ_Cleave_217
+  - first:
+      213: 8153129626390741932
+    second: Sword_Basic_SkillQ_Cleave_218
+  - first:
+      213: -666162624643933420
+    second: Sword_Basic_SkillQ_Cleave_219
+  - first:
+      213: -8243116736180239809
+    second: Sword_Basic_SkillQ_Cleave_220
+  - first:
+      213: -7962237175781614658
+    second: Sword_Basic_SkillQ_Cleave_221
+  - first:
+      213: 3286343469312274862
+    second: Sword_Basic_SkillQ_Cleave_222
+  - first:
+      213: -8534911871753270474
+    second: Sword_Basic_SkillQ_Cleave_223
+  - first:
+      213: -2023358416546011307
+    second: Sword_Basic_SkillQ_Cleave_224
+  - first:
+      213: 7298594050980586375
+    second: Sword_Basic_SkillQ_Cleave_225
+  - first:
+      213: -3026767023547781758
+    second: Sword_Basic_SkillQ_Cleave_226
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a32365202e7d7049824e8f7bcc5edf1
+      internalID: 998428742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38f7474924537d34cac8ec5d2f219d3a
+      internalID: 1894391259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aeb26cc87a864f4b8554965f8285748
+      internalID: 1558342768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 057d0dccde6749242a77d7698bedb6a6
+      internalID: -686509689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfd18197ca281c04db94f84abac5c26a
+      internalID: -340346734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67cb901230b1d3e43af9e28ca20615aa
+      internalID: 1527451032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12644c04bce984445b612d41012711af
+      internalID: 234792143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_007
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e7ccb824cd448942bd19a09cc63e39c
+      internalID: 1419571036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_008
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18d1d0dab81a00d40af5a098cc6f2007
+      internalID: -543478694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_009
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 461c1a0e12c6e9f4286f43c550cfca1a
+      internalID: 1177860498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_010
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d3dde724078c7247adf8fdd391f1526
+      internalID: -1132345039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_011
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd01b23805dccf240b60654e67585d1b
+      internalID: 1580546490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f99b881c35adcb49aa5518c8f07649f
+      internalID: 1438037221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04089a7fd8ac5b343acbbe4cad214107
+      internalID: 1599085080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 567d6d4e23bbadc4297af32f96996e7b
+      internalID: -1840685624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c3678c9f18f0e643a8365d08c4f7fdd
+      internalID: -273020672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_016
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d411836753ba2c44eb34d972d74fb17b
+      internalID: -1498480233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_017
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9ffb79b5022c3d49a1d0b58f440d628
+      internalID: -1447736939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6b878792be28ae47a3d4e90b465a891
+      internalID: -839845604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_019
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a8b32728d757d04db706c95bce5d384
+      internalID: 1656530297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_020
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75887c39ec3b7e440a9b0a25ecebfd63
+      internalID: 532399235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_021
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a32e7f72f1dd5a4face8275d994591f
+      internalID: 1863565849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_022
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d68397ef60d0bf49aabdaf90a27263d
+      internalID: 511595364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_023
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f3ad6d37f1b1684d8918f35b5d6e851
+      internalID: -191537888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eaa5e830ecb1db429b3fdcf4b40f9ea
+      internalID: -27542368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_025
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee38d033926f6d04abb0d4cfc1c12136
+      internalID: -922696215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_026
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad93839741e4d214d908886a74928c6f
+      internalID: 1358247024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_027
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc9402228a3b4e5488e536996995aea6
+      internalID: -1603625107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_028
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 259c28ee3cc79f44bbf59677f43edc7f
+      internalID: 643990617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_029
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b948c0b6c56884e48b748f8f287d4c01
+      internalID: -385645935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e18d83944387a3748b77c61456f31b36
+      internalID: -554081681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_031
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f66dc93593fcab49882ab83c4394923
+      internalID: 411969333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_032
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b405147a1ff0714f8c0ee26fad1207f
+      internalID: -1748764496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_033
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b671107710d8edc4583ea7b68eaa8225
+      internalID: 49099295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_034
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5800e39fb06b72041a170355c769b3fe
+      internalID: 1999326971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_035
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 985ed6e32d1256c428540fd3c67b8f4a
+      internalID: -356952631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9ace0c445147f946b4e348eb48d01ee
+      internalID: 1360785063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_037
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7357275e5d1bc724b87a1f0aeda27a2e
+      internalID: 817725303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_038
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c84b50c72d8e1d499ca62ad53129d06
+      internalID: -1778546768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_039
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5757927284c2b224c8fd64d5bcfc82af
+      internalID: 1614210462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_040
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab9afd3696ead2d4db6f33fdbc326144
+      internalID: -1895965135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_041
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbc6e89d0c406e643aef2575651c4b66
+      internalID: 2137324728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3906c49173ac99648a8249533faabbda
+      internalID: 1954608571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_043
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7983563b738e4404e9325edd199d27b2
+      internalID: 315020507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_044
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef6868c3dfdc609418413d615f03d2c9
+      internalID: 771621939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_045
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd0035f046050ea40a99fe09d1f29093
+      internalID: -1844169230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_046
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b14fbaba33fe92149a9596d229171d99
+      internalID: 1640093763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_047
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e017908f5ce7444c9bcaec63234b2e2
+      internalID: -1557391433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da821ec6a1c814b4ba5e06086ce67e83
+      internalID: -411006294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_049
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e524a0b2d1a8ac54b805a31a11b5b0d6
+      internalID: -1698352107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_050
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c3d3d38858068249bac9db5e6ca2d68
+      internalID: 1920041964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_051
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64a5424ff7d7eb64cadf0eb7f8251065
+      internalID: -660941358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_052
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd9057954e7c4dd4bb93d6e4c74a30ba
+      internalID: -651414133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_053
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8f077d2ff640a642871901c4fb8c2c0
+      internalID: -998677323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c6c34d23b11c8743ac091d924c9e929
+      internalID: 646055161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_055
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fd2323c15017f64a9d085aaaf787e09
+      internalID: -688902415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_056
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd2e9d17b6e88b14e82ef602f369615b
+      internalID: 2074212910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillQ_Cleave_057
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f786b58ce48d7904faa6aaab3efc0410
+      internalID: -55210275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fe51ea70b9f68c14aa6d518454ca9d63
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Basic_SkillQ_Cleave_0: 8894789749948491231
+      Sword_Basic_SkillQ_Cleave_000: 998428742
+      Sword_Basic_SkillQ_Cleave_001: 1894391259
+      Sword_Basic_SkillQ_Cleave_002: 1558342768
+      Sword_Basic_SkillQ_Cleave_003: -686509689
+      Sword_Basic_SkillQ_Cleave_004: -340346734
+      Sword_Basic_SkillQ_Cleave_005: 1527451032
+      Sword_Basic_SkillQ_Cleave_006: 234792143
+      Sword_Basic_SkillQ_Cleave_007: 1419571036
+      Sword_Basic_SkillQ_Cleave_008: -543478694
+      Sword_Basic_SkillQ_Cleave_009: 1177860498
+      Sword_Basic_SkillQ_Cleave_010: -1132345039
+      Sword_Basic_SkillQ_Cleave_011: 1580546490
+      Sword_Basic_SkillQ_Cleave_012: 1438037221
+      Sword_Basic_SkillQ_Cleave_013: 1599085080
+      Sword_Basic_SkillQ_Cleave_014: -1840685624
+      Sword_Basic_SkillQ_Cleave_015: -273020672
+      Sword_Basic_SkillQ_Cleave_016: -1498480233
+      Sword_Basic_SkillQ_Cleave_017: -1447736939
+      Sword_Basic_SkillQ_Cleave_018: -839845604
+      Sword_Basic_SkillQ_Cleave_019: 1656530297
+      Sword_Basic_SkillQ_Cleave_020: 532399235
+      Sword_Basic_SkillQ_Cleave_021: 1863565849
+      Sword_Basic_SkillQ_Cleave_022: 511595364
+      Sword_Basic_SkillQ_Cleave_023: -191537888
+      Sword_Basic_SkillQ_Cleave_024: -27542368
+      Sword_Basic_SkillQ_Cleave_025: -922696215
+      Sword_Basic_SkillQ_Cleave_026: 1358247024
+      Sword_Basic_SkillQ_Cleave_027: -1603625107
+      Sword_Basic_SkillQ_Cleave_028: 643990617
+      Sword_Basic_SkillQ_Cleave_029: -385645935
+      Sword_Basic_SkillQ_Cleave_030: -554081681
+      Sword_Basic_SkillQ_Cleave_031: 411969333
+      Sword_Basic_SkillQ_Cleave_032: -1748764496
+      Sword_Basic_SkillQ_Cleave_033: 49099295
+      Sword_Basic_SkillQ_Cleave_034: 1999326971
+      Sword_Basic_SkillQ_Cleave_035: -356952631
+      Sword_Basic_SkillQ_Cleave_036: 1360785063
+      Sword_Basic_SkillQ_Cleave_037: 817725303
+      Sword_Basic_SkillQ_Cleave_038: -1778546768
+      Sword_Basic_SkillQ_Cleave_039: 1614210462
+      Sword_Basic_SkillQ_Cleave_040: -1895965135
+      Sword_Basic_SkillQ_Cleave_041: 2137324728
+      Sword_Basic_SkillQ_Cleave_042: 1954608571
+      Sword_Basic_SkillQ_Cleave_043: 315020507
+      Sword_Basic_SkillQ_Cleave_044: 771621939
+      Sword_Basic_SkillQ_Cleave_045: -1844169230
+      Sword_Basic_SkillQ_Cleave_046: 1640093763
+      Sword_Basic_SkillQ_Cleave_047: -1557391433
+      Sword_Basic_SkillQ_Cleave_048: -411006294
+      Sword_Basic_SkillQ_Cleave_049: -1698352107
+      Sword_Basic_SkillQ_Cleave_050: 1920041964
+      Sword_Basic_SkillQ_Cleave_051: -660941358
+      Sword_Basic_SkillQ_Cleave_052: -651414133
+      Sword_Basic_SkillQ_Cleave_053: -998677323
+      Sword_Basic_SkillQ_Cleave_054: 646055161
+      Sword_Basic_SkillQ_Cleave_055: -688902415
+      Sword_Basic_SkillQ_Cleave_056: 2074212910
+      Sword_Basic_SkillQ_Cleave_057: -55210275
+      Sword_Basic_SkillQ_Cleave_1: 1932235587560737758
+      Sword_Basic_SkillQ_Cleave_10: -2383821218302228521
+      Sword_Basic_SkillQ_Cleave_100: 8722078809301320992
+      Sword_Basic_SkillQ_Cleave_101: 1015977629850558524
+      Sword_Basic_SkillQ_Cleave_102: -1103234731351439755
+      Sword_Basic_SkillQ_Cleave_103: -3017836061224528506
+      Sword_Basic_SkillQ_Cleave_104: 4742483528557827159
+      Sword_Basic_SkillQ_Cleave_105: -7743140898388106927
+      Sword_Basic_SkillQ_Cleave_106: 6483797356930969294
+      Sword_Basic_SkillQ_Cleave_107: 720515718172533562
+      Sword_Basic_SkillQ_Cleave_108: 3167443618042321210
+      Sword_Basic_SkillQ_Cleave_109: -86344443800511926
+      Sword_Basic_SkillQ_Cleave_11: 3806577624176895921
+      Sword_Basic_SkillQ_Cleave_110: 7586918848469295143
+      Sword_Basic_SkillQ_Cleave_111: 6072485071298733298
+      Sword_Basic_SkillQ_Cleave_112: -6227656932863463320
+      Sword_Basic_SkillQ_Cleave_113: -5450537640234386857
+      Sword_Basic_SkillQ_Cleave_114: -3269965792366440166
+      Sword_Basic_SkillQ_Cleave_115: 3711537244654080531
+      Sword_Basic_SkillQ_Cleave_116: -438332042378704636
+      Sword_Basic_SkillQ_Cleave_117: -8659755260830765713
+      Sword_Basic_SkillQ_Cleave_118: -7979294512633129830
+      Sword_Basic_SkillQ_Cleave_119: -2523712304337868702
+      Sword_Basic_SkillQ_Cleave_12: -8961567461059247504
+      Sword_Basic_SkillQ_Cleave_120: -3446514540502126233
+      Sword_Basic_SkillQ_Cleave_121: 8066936123948119692
+      Sword_Basic_SkillQ_Cleave_122: -7388784333822747162
+      Sword_Basic_SkillQ_Cleave_123: -7037417812967360523
+      Sword_Basic_SkillQ_Cleave_124: 1718953174739856049
+      Sword_Basic_SkillQ_Cleave_125: 2801793905513612569
+      Sword_Basic_SkillQ_Cleave_126: -7018329548250698220
+      Sword_Basic_SkillQ_Cleave_127: -5570979827327941094
+      Sword_Basic_SkillQ_Cleave_128: -4929168391504984410
+      Sword_Basic_SkillQ_Cleave_129: -6664567136984124654
+      Sword_Basic_SkillQ_Cleave_13: 3828307656517251217
+      Sword_Basic_SkillQ_Cleave_130: 8173814973297008916
+      Sword_Basic_SkillQ_Cleave_131: -6844099942076773559
+      Sword_Basic_SkillQ_Cleave_132: -3227750762669679526
+      Sword_Basic_SkillQ_Cleave_133: -3100761465732128757
+      Sword_Basic_SkillQ_Cleave_134: -5110478961915275600
+      Sword_Basic_SkillQ_Cleave_135: 6799996265747306151
+      Sword_Basic_SkillQ_Cleave_136: -6168992446767342123
+      Sword_Basic_SkillQ_Cleave_137: 148950547818468634
+      Sword_Basic_SkillQ_Cleave_138: -704151396204152023
+      Sword_Basic_SkillQ_Cleave_139: -8576348878500097913
+      Sword_Basic_SkillQ_Cleave_14: -6747288430546495201
+      Sword_Basic_SkillQ_Cleave_140: -7453383848584078581
+      Sword_Basic_SkillQ_Cleave_141: 4939727315182263812
+      Sword_Basic_SkillQ_Cleave_142: 7604570492916385559
+      Sword_Basic_SkillQ_Cleave_143: -4264124710966474941
+      Sword_Basic_SkillQ_Cleave_144: -8727027472650426079
+      Sword_Basic_SkillQ_Cleave_145: -5878169010747507040
+      Sword_Basic_SkillQ_Cleave_146: -5776827822339453641
+      Sword_Basic_SkillQ_Cleave_147: -5299322624160655215
+      Sword_Basic_SkillQ_Cleave_148: 7186526659723063882
+      Sword_Basic_SkillQ_Cleave_149: 8283163958520929862
+      Sword_Basic_SkillQ_Cleave_15: -8442531881186423691
+      Sword_Basic_SkillQ_Cleave_150: 5432344758886542873
+      Sword_Basic_SkillQ_Cleave_151: 1619496931892629682
+      Sword_Basic_SkillQ_Cleave_152: -1352167874164960524
+      Sword_Basic_SkillQ_Cleave_153: 6769218652276064720
+      Sword_Basic_SkillQ_Cleave_154: 7517493498463281737
+      Sword_Basic_SkillQ_Cleave_155: 3911990786434251261
+      Sword_Basic_SkillQ_Cleave_156: 9019870198338237924
+      Sword_Basic_SkillQ_Cleave_157: -1200367464969348202
+      Sword_Basic_SkillQ_Cleave_158: -1554822855317090298
+      Sword_Basic_SkillQ_Cleave_159: -2952418399006435685
+      Sword_Basic_SkillQ_Cleave_16: -2395546620896925549
+      Sword_Basic_SkillQ_Cleave_160: 4157734360239877878
+      Sword_Basic_SkillQ_Cleave_161: -5982324532112985809
+      Sword_Basic_SkillQ_Cleave_162: 165770783632805862
+      Sword_Basic_SkillQ_Cleave_163: -2050193975888097864
+      Sword_Basic_SkillQ_Cleave_164: 6251687815165716702
+      Sword_Basic_SkillQ_Cleave_165: -8432931161720091969
+      Sword_Basic_SkillQ_Cleave_166: -5709064674346802360
+      Sword_Basic_SkillQ_Cleave_167: -2615344071659799005
+      Sword_Basic_SkillQ_Cleave_168: 4971557694921256505
+      Sword_Basic_SkillQ_Cleave_169: 3736700825702922236
+      Sword_Basic_SkillQ_Cleave_17: -4201207527003049731
+      Sword_Basic_SkillQ_Cleave_170: -5612716905068381842
+      Sword_Basic_SkillQ_Cleave_171: -7959924282560948782
+      Sword_Basic_SkillQ_Cleave_172: 4448374593538465400
+      Sword_Basic_SkillQ_Cleave_173: -5365157921310476128
+      Sword_Basic_SkillQ_Cleave_174: 4476196409819509128
+      Sword_Basic_SkillQ_Cleave_175: -6582333282511800214
+      Sword_Basic_SkillQ_Cleave_176: -1893048428880240829
+      Sword_Basic_SkillQ_Cleave_177: -3136962322521124232
+      Sword_Basic_SkillQ_Cleave_178: 8962263662528094080
+      Sword_Basic_SkillQ_Cleave_179: 6291184798814832307
+      Sword_Basic_SkillQ_Cleave_18: -3064192615742232384
+      Sword_Basic_SkillQ_Cleave_180: -1933786886895574595
+      Sword_Basic_SkillQ_Cleave_181: -4405730430218897539
+      Sword_Basic_SkillQ_Cleave_182: 3244095463943972403
+      Sword_Basic_SkillQ_Cleave_183: -1079087943079727577
+      Sword_Basic_SkillQ_Cleave_184: 7066642888428564481
+      Sword_Basic_SkillQ_Cleave_185: -3927575703692933605
+      Sword_Basic_SkillQ_Cleave_186: 849871107875866404
+      Sword_Basic_SkillQ_Cleave_187: -1659864539184866281
+      Sword_Basic_SkillQ_Cleave_188: 8935566076386207576
+      Sword_Basic_SkillQ_Cleave_189: -2028429959396790999
+      Sword_Basic_SkillQ_Cleave_19: -7678861416830439308
+      Sword_Basic_SkillQ_Cleave_190: -1401573241302703744
+      Sword_Basic_SkillQ_Cleave_191: 8685673797991881314
+      Sword_Basic_SkillQ_Cleave_192: -8050878285178992945
+      Sword_Basic_SkillQ_Cleave_193: 4258577814004373651
+      Sword_Basic_SkillQ_Cleave_194: -2708793110809574075
+      Sword_Basic_SkillQ_Cleave_195: -4651009105690568224
+      Sword_Basic_SkillQ_Cleave_196: 6068479704044616466
+      Sword_Basic_SkillQ_Cleave_197: -1446113995678248980
+      Sword_Basic_SkillQ_Cleave_198: 490671748793483972
+      Sword_Basic_SkillQ_Cleave_199: 3718686935834114657
+      Sword_Basic_SkillQ_Cleave_2: 9085571437701386861
+      Sword_Basic_SkillQ_Cleave_20: 2537200750283226749
+      Sword_Basic_SkillQ_Cleave_200: 1844237557069579887
+      Sword_Basic_SkillQ_Cleave_201: 6170533494070201575
+      Sword_Basic_SkillQ_Cleave_202: 1390286622202898043
+      Sword_Basic_SkillQ_Cleave_203: 3502363206374775216
+      Sword_Basic_SkillQ_Cleave_204: -5742575933027806403
+      Sword_Basic_SkillQ_Cleave_205: 4364760107321883249
+      Sword_Basic_SkillQ_Cleave_206: 3226598441802806239
+      Sword_Basic_SkillQ_Cleave_207: 5336891957539677557
+      Sword_Basic_SkillQ_Cleave_208: -2274348705953841340
+      Sword_Basic_SkillQ_Cleave_209: 6741098475065952769
+      Sword_Basic_SkillQ_Cleave_21: -5004030652180458082
+      Sword_Basic_SkillQ_Cleave_210: 749860467974042757
+      Sword_Basic_SkillQ_Cleave_211: 4032490650962936663
+      Sword_Basic_SkillQ_Cleave_212: -5246470011326506059
+      Sword_Basic_SkillQ_Cleave_213: -1867368288467135419
+      Sword_Basic_SkillQ_Cleave_214: -2117565246681920595
+      Sword_Basic_SkillQ_Cleave_215: 6284832716373353859
+      Sword_Basic_SkillQ_Cleave_216: -6739465191204162936
+      Sword_Basic_SkillQ_Cleave_217: -3247360253908788166
+      Sword_Basic_SkillQ_Cleave_218: 8153129626390741932
+      Sword_Basic_SkillQ_Cleave_219: -666162624643933420
+      Sword_Basic_SkillQ_Cleave_22: 5864782316935162402
+      Sword_Basic_SkillQ_Cleave_220: -8243116736180239809
+      Sword_Basic_SkillQ_Cleave_221: -7962237175781614658
+      Sword_Basic_SkillQ_Cleave_222: 3286343469312274862
+      Sword_Basic_SkillQ_Cleave_223: -8534911871753270474
+      Sword_Basic_SkillQ_Cleave_224: -2023358416546011307
+      Sword_Basic_SkillQ_Cleave_225: 7298594050980586375
+      Sword_Basic_SkillQ_Cleave_226: -3026767023547781758
+      Sword_Basic_SkillQ_Cleave_23: -4840453346399371280
+      Sword_Basic_SkillQ_Cleave_24: 8318328833107291780
+      Sword_Basic_SkillQ_Cleave_25: 3753822330359834641
+      Sword_Basic_SkillQ_Cleave_26: -7803150121564426887
+      Sword_Basic_SkillQ_Cleave_27: -7369221640161546738
+      Sword_Basic_SkillQ_Cleave_28: -8686515529613830428
+      Sword_Basic_SkillQ_Cleave_29: -7538212374928155784
+      Sword_Basic_SkillQ_Cleave_3: 9072318294586520069
+      Sword_Basic_SkillQ_Cleave_30: -7614732790972492204
+      Sword_Basic_SkillQ_Cleave_31: 871554133189348660
+      Sword_Basic_SkillQ_Cleave_32: -5069279330513667326
+      Sword_Basic_SkillQ_Cleave_33: 6072881350618645918
+      Sword_Basic_SkillQ_Cleave_34: -899668555395182118
+      Sword_Basic_SkillQ_Cleave_35: 2834449831302784434
+      Sword_Basic_SkillQ_Cleave_36: -6582084462170171165
+      Sword_Basic_SkillQ_Cleave_37: 6412942430162594656
+      Sword_Basic_SkillQ_Cleave_38: 1057183795609050700
+      Sword_Basic_SkillQ_Cleave_39: -8329026416096460584
+      Sword_Basic_SkillQ_Cleave_4: -4868541535408980113
+      Sword_Basic_SkillQ_Cleave_40: -2619564482395717469
+      Sword_Basic_SkillQ_Cleave_41: -4249413570058835828
+      Sword_Basic_SkillQ_Cleave_42: -4784930570441103094
+      Sword_Basic_SkillQ_Cleave_43: -888483568447595109
+      Sword_Basic_SkillQ_Cleave_44: 2591080024503976497
+      Sword_Basic_SkillQ_Cleave_45: 529228958025257745
+      Sword_Basic_SkillQ_Cleave_46: 7093615593266285318
+      Sword_Basic_SkillQ_Cleave_47: 73970304345814276
+      Sword_Basic_SkillQ_Cleave_48: -3395082786688024671
+      Sword_Basic_SkillQ_Cleave_49: 6283055213137353968
+      Sword_Basic_SkillQ_Cleave_5: 2508339851106660978
+      Sword_Basic_SkillQ_Cleave_50: -2000292750116015976
+      Sword_Basic_SkillQ_Cleave_51: -1933760648674807892
+      Sword_Basic_SkillQ_Cleave_52: 355347128860046241
+      Sword_Basic_SkillQ_Cleave_53: -4054283953557105426
+      Sword_Basic_SkillQ_Cleave_54: -777791158045301897
+      Sword_Basic_SkillQ_Cleave_55: 4799364371202671981
+      Sword_Basic_SkillQ_Cleave_56: 8075877775132472844
+      Sword_Basic_SkillQ_Cleave_57: -8580222822166992442
+      Sword_Basic_SkillQ_Cleave_58: -5884706181514783585
+      Sword_Basic_SkillQ_Cleave_59: 5680566296068936047
+      Sword_Basic_SkillQ_Cleave_6: -1247221771754577238
+      Sword_Basic_SkillQ_Cleave_60: -3342406372425009222
+      Sword_Basic_SkillQ_Cleave_61: -6101838440879067957
+      Sword_Basic_SkillQ_Cleave_62: -7782558261483717271
+      Sword_Basic_SkillQ_Cleave_63: -3551093648824474258
+      Sword_Basic_SkillQ_Cleave_64: -3338635537549697625
+      Sword_Basic_SkillQ_Cleave_65: 2921064787501883608
+      Sword_Basic_SkillQ_Cleave_66: 7585177009812520555
+      Sword_Basic_SkillQ_Cleave_67: 4471597869531583417
+      Sword_Basic_SkillQ_Cleave_68: -4483088172832132454
+      Sword_Basic_SkillQ_Cleave_69: -6491687473852053677
+      Sword_Basic_SkillQ_Cleave_7: -4082055678602974249
+      Sword_Basic_SkillQ_Cleave_70: 5330345110909692494
+      Sword_Basic_SkillQ_Cleave_71: -7101467348596503705
+      Sword_Basic_SkillQ_Cleave_72: -2426916158378853143
+      Sword_Basic_SkillQ_Cleave_73: 4255157207778162190
+      Sword_Basic_SkillQ_Cleave_74: -768391782040895826
+      Sword_Basic_SkillQ_Cleave_75: 4836362958335552887
+      Sword_Basic_SkillQ_Cleave_76: -8825159970130275231
+      Sword_Basic_SkillQ_Cleave_77: -1443148405046747261
+      Sword_Basic_SkillQ_Cleave_78: -4010928143615843074
+      Sword_Basic_SkillQ_Cleave_79: 810290306154995940
+      Sword_Basic_SkillQ_Cleave_8: -6459361556525882937
+      Sword_Basic_SkillQ_Cleave_80: 2874956920404019696
+      Sword_Basic_SkillQ_Cleave_81: -7074182963577406560
+      Sword_Basic_SkillQ_Cleave_82: -1062588449896536472
+      Sword_Basic_SkillQ_Cleave_83: -4703723427102133411
+      Sword_Basic_SkillQ_Cleave_84: 5857184476227950029
+      Sword_Basic_SkillQ_Cleave_85: -461976870136055364
+      Sword_Basic_SkillQ_Cleave_86: -3164354121041942922
+      Sword_Basic_SkillQ_Cleave_87: -5427672065688129194
+      Sword_Basic_SkillQ_Cleave_88: 7279990896232080170
+      Sword_Basic_SkillQ_Cleave_89: -2163795107271523007
+      Sword_Basic_SkillQ_Cleave_9: -4521606343912175997
+      Sword_Basic_SkillQ_Cleave_90: 6891925853938004821
+      Sword_Basic_SkillQ_Cleave_91: 1807151840407106512
+      Sword_Basic_SkillQ_Cleave_92: -1279161467962435310
+      Sword_Basic_SkillQ_Cleave_93: 225389643069148159
+      Sword_Basic_SkillQ_Cleave_94: -7779020230065375274
+      Sword_Basic_SkillQ_Cleave_95: -4366502062788510467
+      Sword_Basic_SkillQ_Cleave_96: 110934437073124192
+      Sword_Basic_SkillQ_Cleave_97: 1977768136579646241
+      Sword_Basic_SkillQ_Cleave_98: -8196947785017242830
+      Sword_Basic_SkillQ_Cleave_99: 3984101650441072012
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3000 @@
+fileFormatVersion: 2
+guid: 545a0b57dc0b9174da3a7bdf186bea8f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4790437455253188355
+    second: Bow_Epic_ExorciseSmite_0
+  - first:
+      213: 4281175064236322421
+    second: Bow_Epic_ExorciseSmite_1
+  - first:
+      213: -1305533901825600242
+    second: Bow_Epic_ExorciseSmite_2
+  - first:
+      213: 6968229854062401401
+    second: Bow_Epic_ExorciseSmite_3
+  - first:
+      213: 1089472386678058426
+    second: Bow_Epic_ExorciseSmite_4
+  - first:
+      213: -7068607172886475673
+    second: Bow_Epic_ExorciseSmite_5
+  - first:
+      213: 3953767485968692853
+    second: Bow_Epic_ExorciseSmite_6
+  - first:
+      213: -7620418950037847627
+    second: Bow_Epic_ExorciseSmite_7
+  - first:
+      213: 5971752023364880760
+    second: Bow_Epic_ExorciseSmite_8
+  - first:
+      213: 1565912210228943327
+    second: Bow_Epic_ExorciseSmite_9
+  - first:
+      213: 5952285009571128431
+    second: Bow_Epic_ExorciseSmite_10
+  - first:
+      213: 4833059492562945205
+    second: Bow_Epic_ExorciseSmite_11
+  - first:
+      213: -7671332691547881812
+    second: Bow_Epic_ExorciseSmite_12
+  - first:
+      213: 2172580142534863020
+    second: Bow_Epic_ExorciseSmite_13
+  - first:
+      213: 2856267226789786066
+    second: Bow_Epic_ExorciseSmite_14
+  - first:
+      213: 308798740829502305
+    second: Bow_Epic_ExorciseSmite_15
+  - first:
+      213: 6527024748455361221
+    second: Bow_Epic_ExorciseSmite_16
+  - first:
+      213: 4713041028918871157
+    second: Bow_Epic_ExorciseSmite_17
+  - first:
+      213: -5795647257964541204
+    second: Bow_Epic_ExorciseSmite_18
+  - first:
+      213: -5125004931627087735
+    second: Bow_Epic_ExorciseSmite_19
+  - first:
+      213: 6817323222781025730
+    second: Bow_Epic_ExorciseSmite_20
+  - first:
+      213: -3858174462267356146
+    second: Bow_Epic_ExorciseSmite_21
+  - first:
+      213: 952531413511260936
+    second: Bow_Epic_ExorciseSmite_22
+  - first:
+      213: 8534904593579024228
+    second: Bow_Epic_ExorciseSmite_23
+  - first:
+      213: 4326546659622670670
+    second: Bow_Epic_ExorciseSmite_24
+  - first:
+      213: 7958069684577610257
+    second: Bow_Epic_ExorciseSmite_25
+  - first:
+      213: 1364254232194876182
+    second: Bow_Epic_ExorciseSmite_26
+  - first:
+      213: 2630349262461147835
+    second: Bow_Epic_ExorciseSmite_27
+  - first:
+      213: -8792947668240317334
+    second: Bow_Epic_ExorciseSmite_28
+  - first:
+      213: -5049268611898353541
+    second: Bow_Epic_ExorciseSmite_29
+  - first:
+      213: -1617112063621330423
+    second: Bow_Epic_ExorciseSmite_30
+  - first:
+      213: 1016533962765937577
+    second: Bow_Epic_ExorciseSmite_31
+  - first:
+      213: 5849100232312662736
+    second: Bow_Epic_ExorciseSmite_32
+  - first:
+      213: -5910260723275977037
+    second: Bow_Epic_ExorciseSmite_33
+  - first:
+      213: 3260483623267822837
+    second: Bow_Epic_ExorciseSmite_34
+  - first:
+      213: 4167461934989822205
+    second: Bow_Epic_ExorciseSmite_35
+  - first:
+      213: -9102404118012680182
+    second: Bow_Epic_ExorciseSmite_36
+  - first:
+      213: -1454771803446094742
+    second: Bow_Epic_ExorciseSmite_37
+  - first:
+      213: 7638544594962230877
+    second: Bow_Epic_ExorciseSmite_38
+  - first:
+      213: -6887864249601358362
+    second: Bow_Epic_ExorciseSmite_39
+  - first:
+      213: -857752485924434095
+    second: Bow_Epic_ExorciseSmite_40
+  - first:
+      213: -4420812989557428544
+    second: Bow_Epic_ExorciseSmite_41
+  - first:
+      213: -3031414819327644538
+    second: Bow_Epic_ExorciseSmite_42
+  - first:
+      213: 5500311848709129404
+    second: Bow_Epic_ExorciseSmite_43
+  - first:
+      213: 4332682187274084720
+    second: Bow_Epic_ExorciseSmite_44
+  - first:
+      213: -6922629678422667196
+    second: Bow_Epic_ExorciseSmite_45
+  - first:
+      213: 2425201742508780119
+    second: Bow_Epic_ExorciseSmite_46
+  - first:
+      213: -7987328599090067825
+    second: Bow_Epic_ExorciseSmite_47
+  - first:
+      213: -5900526482781464217
+    second: Bow_Epic_ExorciseSmite_48
+  - first:
+      213: -2602130840402569122
+    second: Bow_Epic_ExorciseSmite_49
+  - first:
+      213: -1928823743050062979
+    second: Bow_Epic_ExorciseSmite_50
+  - first:
+      213: 311691106649233744
+    second: Bow_Epic_ExorciseSmite_51
+  - first:
+      213: 3546800811427752473
+    second: Bow_Epic_ExorciseSmite_52
+  - first:
+      213: 2669482902216237476
+    second: Bow_Epic_ExorciseSmite_53
+  - first:
+      213: -8815333552883651137
+    second: Bow_Epic_ExorciseSmite_54
+  - first:
+      213: -1021160067247092065
+    second: Bow_Epic_ExorciseSmite_55
+  - first:
+      213: -933833890663088238
+    second: Bow_Epic_ExorciseSmite_56
+  - first:
+      213: -2559352506296964025
+    second: Bow_Epic_ExorciseSmite_57
+  - first:
+      213: -1541148399537686778
+    second: Bow_Epic_ExorciseSmite_58
+  - first:
+      213: -8221599107907425508
+    second: Bow_Epic_ExorciseSmite_59
+  - first:
+      213: 160709933897039807
+    second: Bow_Epic_ExorciseSmite_60
+  - first:
+      213: 415980216474879166
+    second: Bow_Epic_ExorciseSmite_61
+  - first:
+      213: 1996911345421619242
+    second: Bow_Epic_ExorciseSmite_62
+  - first:
+      213: 8564535557406903300
+    second: Bow_Epic_ExorciseSmite_63
+  - first:
+      213: 3359884478019294709
+    second: Bow_Epic_ExorciseSmite_64
+  - first:
+      213: 4551148107975364430
+    second: Bow_Epic_ExorciseSmite_65
+  - first:
+      213: -3441146960149306588
+    second: Bow_Epic_ExorciseSmite_66
+  - first:
+      213: -172534173805839328
+    second: Bow_Epic_ExorciseSmite_67
+  - first:
+      213: 3415749392471113501
+    second: Bow_Epic_ExorciseSmite_68
+  - first:
+      213: -2614877099006419015
+    second: Bow_Epic_ExorciseSmite_69
+  - first:
+      213: 4906546213656566494
+    second: Bow_Epic_ExorciseSmite_70
+  - first:
+      213: 724103271673177957
+    second: Bow_Epic_ExorciseSmite_71
+  - first:
+      213: -4194818696663000282
+    second: Bow_Epic_ExorciseSmite_72
+  - first:
+      213: 8994075050889332590
+    second: Bow_Epic_ExorciseSmite_73
+  - first:
+      213: 5557452469997563465
+    second: Bow_Epic_ExorciseSmite_74
+  - first:
+      213: 5961120259988055851
+    second: Bow_Epic_ExorciseSmite_75
+  - first:
+      213: 5251042394449761514
+    second: Bow_Epic_ExorciseSmite_76
+  - first:
+      213: -172206552999361321
+    second: Bow_Epic_ExorciseSmite_77
+  - first:
+      213: -3191090980579473051
+    second: Bow_Epic_ExorciseSmite_78
+  - first:
+      213: 8039450302037036223
+    second: Bow_Epic_ExorciseSmite_79
+  - first:
+      213: -2402793325110088801
+    second: Bow_Epic_ExorciseSmite_80
+  - first:
+      213: -981623327179412559
+    second: Bow_Epic_ExorciseSmite_81
+  - first:
+      213: 2884928978027455278
+    second: Bow_Epic_ExorciseSmite_82
+  - first:
+      213: -8098439071855506598
+    second: Bow_Epic_ExorciseSmite_83
+  - first:
+      213: 2170502266651275826
+    second: Bow_Epic_ExorciseSmite_84
+  - first:
+      213: -3014369965206062177
+    second: Bow_Epic_ExorciseSmite_85
+  - first:
+      213: 2789058666315554660
+    second: Bow_Epic_ExorciseSmite_86
+  - first:
+      213: -1186931863127025593
+    second: Bow_Epic_ExorciseSmite_87
+  - first:
+      213: -4735362616776247636
+    second: Bow_Epic_ExorciseSmite_88
+  - first:
+      213: 8862469627303696254
+    second: Bow_Epic_ExorciseSmite_89
+  - first:
+      213: 4917939137112542523
+    second: Bow_Epic_ExorciseSmite_90
+  - first:
+      213: 4406654464626436985
+    second: Bow_Epic_ExorciseSmite_91
+  - first:
+      213: 3367867921315940069
+    second: Bow_Epic_ExorciseSmite_92
+  - first:
+      213: 848222528338857803
+    second: Bow_Epic_ExorciseSmite_93
+  - first:
+      213: 7755051663228263127
+    second: Bow_Epic_ExorciseSmite_94
+  - first:
+      213: 5546588238994478142
+    second: Bow_Epic_ExorciseSmite_95
+  - first:
+      213: -5665692569251583738
+    second: Bow_Epic_ExorciseSmite_96
+  - first:
+      213: -1164359026871350446
+    second: Bow_Epic_ExorciseSmite_97
+  - first:
+      213: -5861697757719057698
+    second: Bow_Epic_ExorciseSmite_98
+  - first:
+      213: -3985460396535251874
+    second: Bow_Epic_ExorciseSmite_99
+  - first:
+      213: 5347874566327540798
+    second: Bow_Epic_ExorciseSmite_100
+  - first:
+      213: 2790290958643305556
+    second: Bow_Epic_ExorciseSmite_101
+  - first:
+      213: -6230001018768649181
+    second: Bow_Epic_ExorciseSmite_102
+  - first:
+      213: -3412393316624747850
+    second: Bow_Epic_ExorciseSmite_103
+  - first:
+      213: -7481565722700333992
+    second: Bow_Epic_ExorciseSmite_104
+  - first:
+      213: 2902123040513722240
+    second: Bow_Epic_ExorciseSmite_105
+  - first:
+      213: -5974141425713705127
+    second: Bow_Epic_ExorciseSmite_106
+  - first:
+      213: 4207917350555613303
+    second: Bow_Epic_ExorciseSmite_107
+  - first:
+      213: -4715484250969259839
+    second: Bow_Epic_ExorciseSmite_108
+  - first:
+      213: 1746338913860447422
+    second: Bow_Epic_ExorciseSmite_109
+  - first:
+      213: -6907493574171524704
+    second: Bow_Epic_ExorciseSmite_110
+  - first:
+      213: 7141752337970588719
+    second: Bow_Epic_ExorciseSmite_111
+  - first:
+      213: -4028897252594514941
+    second: Bow_Epic_ExorciseSmite_112
+  - first:
+      213: -5198350645983342503
+    second: Bow_Epic_ExorciseSmite_113
+  - first:
+      213: 3770061705795368210
+    second: Bow_Epic_ExorciseSmite_114
+  - first:
+      213: 6946147331715991868
+    second: Bow_Epic_ExorciseSmite_115
+  - first:
+      213: 7321123230620511900
+    second: Bow_Epic_ExorciseSmite_116
+  - first:
+      213: 4392770550646557475
+    second: Bow_Epic_ExorciseSmite_117
+  - first:
+      213: 8296476227500226147
+    second: Bow_Epic_ExorciseSmite_118
+  - first:
+      213: 8472227610434368493
+    second: Bow_Epic_ExorciseSmite_119
+  - first:
+      213: 570482903091786923
+    second: Bow_Epic_ExorciseSmite_120
+  - first:
+      213: 4053861491235846499
+    second: Bow_Epic_ExorciseSmite_121
+  - first:
+      213: 1734611689910232832
+    second: Bow_Epic_ExorciseSmite_122
+  - first:
+      213: 3251330261205631807
+    second: Bow_Epic_ExorciseSmite_123
+  - first:
+      213: 2456181118273743395
+    second: Bow_Epic_ExorciseSmite_124
+  - first:
+      213: -4415452294322907905
+    second: Bow_Epic_ExorciseSmite_125
+  - first:
+      213: -2964083937673671017
+    second: Bow_Epic_ExorciseSmite_126
+  - first:
+      213: -8210789934836160483
+    second: Bow_Epic_ExorciseSmite_127
+  - first:
+      213: -5985734773195627141
+    second: Bow_Epic_ExorciseSmite_128
+  - first:
+      213: -5684703145578549747
+    second: Bow_Epic_ExorciseSmite_129
+  - first:
+      213: -1995606144723399779
+    second: Bow_Epic_ExorciseSmite_130
+  - first:
+      213: -8131309349606882371
+    second: Bow_Epic_ExorciseSmite_131
+  - first:
+      213: -3779249430460338437
+    second: Bow_Epic_ExorciseSmite_132
+  - first:
+      213: -6795476879069918185
+    second: Bow_Epic_ExorciseSmite_133
+  - first:
+      213: 5938153964183183942
+    second: Bow_Epic_ExorciseSmite_134
+  - first:
+      213: 5467452470834567786
+    second: Bow_Epic_ExorciseSmite_135
+  - first:
+      213: -5009236330470012872
+    second: Bow_Epic_ExorciseSmite_136
+  - first:
+      213: 8386218519686987421
+    second: Bow_Epic_ExorciseSmite_137
+  - first:
+      213: 6990131754658497262
+    second: Bow_Epic_ExorciseSmite_138
+  - first:
+      213: 7850069763515879439
+    second: Bow_Epic_ExorciseSmite_139
+  - first:
+      213: 5730821099874573091
+    second: Bow_Epic_ExorciseSmite_140
+  - first:
+      213: -5662804934413007480
+    second: Bow_Epic_ExorciseSmite_141
+  - first:
+      213: -8009428450654521184
+    second: Bow_Epic_ExorciseSmite_142
+  - first:
+      213: 1261663909933055094
+    second: Bow_Epic_ExorciseSmite_143
+  - first:
+      213: 9084335307544492187
+    second: Bow_Epic_ExorciseSmite_144
+  - first:
+      213: 9150955582644376610
+    second: Bow_Epic_ExorciseSmite_145
+  - first:
+      213: 8896197430920064803
+    second: Bow_Epic_ExorciseSmite_146
+  - first:
+      213: -6995248464647900461
+    second: Bow_Epic_ExorciseSmite_147
+  - first:
+      213: 8124035645407306658
+    second: Bow_Epic_ExorciseSmite_148
+  - first:
+      213: -4246505843906295904
+    second: Bow_Epic_ExorciseSmite_149
+  - first:
+      213: 2126963518457990810
+    second: Bow_Epic_ExorciseSmite_150
+  - first:
+      213: -7659189027095205810
+    second: Bow_Epic_ExorciseSmite_151
+  - first:
+      213: 6282508132316726043
+    second: Bow_Epic_ExorciseSmite_152
+  - first:
+      213: 2058887525273693680
+    second: Bow_Epic_ExorciseSmite_153
+  - first:
+      213: -8154839705859466579
+    second: Bow_Epic_ExorciseSmite_154
+  - first:
+      213: -4783829051053443963
+    second: Bow_Epic_ExorciseSmite_155
+  - first:
+      213: -719849509274846457
+    second: Bow_Epic_ExorciseSmite_156
+  - first:
+      213: -4113296078842478055
+    second: Bow_Epic_ExorciseSmite_157
+  - first:
+      213: -283828471392585997
+    second: Bow_Epic_ExorciseSmite_158
+  - first:
+      213: -6830565338258472061
+    second: Bow_Epic_ExorciseSmite_159
+  - first:
+      213: 151149471916373566
+    second: Bow_Epic_ExorciseSmite_160
+  - first:
+      213: 4663818025760229333
+    second: Bow_Epic_ExorciseSmite_161
+  - first:
+      213: 5864331267135793647
+    second: Bow_Epic_ExorciseSmite_162
+  - first:
+      213: -9029960057130665991
+    second: Bow_Epic_ExorciseSmite_163
+  - first:
+      213: 6831297251604457173
+    second: Bow_Epic_ExorciseSmite_164
+  - first:
+      213: -6440615687352619234
+    second: Bow_Epic_ExorciseSmite_165
+  - first:
+      213: -6329460226482331907
+    second: Bow_Epic_ExorciseSmite_166
+  - first:
+      213: 1154369033718178422
+    second: Bow_Epic_ExorciseSmite_167
+  - first:
+      213: -1493146961277733588
+    second: Bow_Epic_ExorciseSmite_168
+  - first:
+      213: -127124013156559443
+    second: Bow_Epic_ExorciseSmite_169
+  - first:
+      213: 8643679089455938803
+    second: Bow_Epic_ExorciseSmite_170
+  - first:
+      213: 7740841448533438700
+    second: Bow_Epic_ExorciseSmite_171
+  - first:
+      213: 622282102483511651
+    second: Bow_Epic_ExorciseSmite_172
+  - first:
+      213: 4115197194224997893
+    second: Bow_Epic_ExorciseSmite_173
+  - first:
+      213: 1260499216124635255
+    second: Bow_Epic_ExorciseSmite_174
+  - first:
+      213: -4630092630377197595
+    second: Bow_Epic_ExorciseSmite_175
+  - first:
+      213: -3535441020057898094
+    second: Bow_Epic_ExorciseSmite_176
+  - first:
+      213: -3165846219939203726
+    second: Bow_Epic_ExorciseSmite_177
+  - first:
+      213: 1187658345343068964
+    second: Bow_Epic_ExorciseSmite_178
+  - first:
+      213: -7754734251764917128
+    second: Bow_Epic_ExorciseSmite_179
+  - first:
+      213: 3693187239482215574
+    second: Bow_Epic_ExorciseSmite_180
+  - first:
+      213: -4063178433260812601
+    second: Bow_Epic_ExorciseSmite_181
+  - first:
+      213: -3075168494372242850
+    second: Bow_Epic_ExorciseSmite_182
+  - first:
+      213: -4941290806873932858
+    second: Bow_Epic_ExorciseSmite_183
+  - first:
+      213: -7159248310999636569
+    second: Bow_Epic_ExorciseSmite_184
+  - first:
+      213: -8249707984258600414
+    second: Bow_Epic_ExorciseSmite_185
+  - first:
+      213: -1411517444273016175
+    second: Bow_Epic_ExorciseSmite_186
+  - first:
+      213: 2320784133335244563
+    second: Bow_Epic_ExorciseSmite_187
+  - first:
+      213: -1814845779473415313
+    second: Bow_Epic_ExorciseSmite_188
+  - first:
+      213: 2177796724725086557
+    second: Bow_Epic_ExorciseSmite_189
+  - first:
+      213: -7766135957613245267
+    second: Bow_Epic_ExorciseSmite_190
+  - first:
+      213: -8424404571434069737
+    second: Bow_Epic_ExorciseSmite_191
+  - first:
+      213: -2822492887443319804
+    second: Bow_Epic_ExorciseSmite_192
+  - first:
+      213: -8925275293240905960
+    second: Bow_Epic_ExorciseSmite_193
+  - first:
+      213: -4317195652764934533
+    second: Bow_Epic_ExorciseSmite_194
+  - first:
+      213: 6343075483961873371
+    second: Bow_Epic_ExorciseSmite_195
+  - first:
+      213: 7729777310224701415
+    second: Bow_Epic_ExorciseSmite_196
+  - first:
+      213: -7360869133530512529
+    second: Bow_Epic_ExorciseSmite_197
+  - first:
+      213: 1908301629920895512
+    second: Bow_Epic_ExorciseSmite_198
+  - first:
+      213: 7979775278400344280
+    second: Bow_Epic_ExorciseSmite_199
+  - first:
+      213: 7879318635034672248
+    second: Bow_Epic_ExorciseSmite_200
+  - first:
+      213: 525079393965404519
+    second: Bow_Epic_ExorciseSmite_201
+  - first:
+      213: 4036832602660494694
+    second: Bow_Epic_ExorciseSmite_202
+  - first:
+      213: 4213830440285265236
+    second: Bow_Epic_ExorciseSmite_203
+  - first:
+      213: -49146651758852643
+    second: Bow_Epic_ExorciseSmite_204
+  - first:
+      213: 8636518474991974500
+    second: Bow_Epic_ExorciseSmite_205
+  - first:
+      213: 5649403632088129764
+    second: Bow_Epic_ExorciseSmite_206
+  - first:
+      213: 591005340910540789
+    second: Bow_Epic_ExorciseSmite_207
+  - first:
+      213: 3780714274263733737
+    second: Bow_Epic_ExorciseSmite_208
+  - first:
+      213: -1855922906593101574
+    second: Bow_Epic_ExorciseSmite_209
+  - first:
+      213: 1366103443746492575
+    second: Bow_Epic_ExorciseSmite_210
+  - first:
+      213: -809335265078264350
+    second: Bow_Epic_ExorciseSmite_211
+  - first:
+      213: 6127408011302253934
+    second: Bow_Epic_ExorciseSmite_212
+  - first:
+      213: -2451605368937494855
+    second: Bow_Epic_ExorciseSmite_213
+  - first:
+      213: -862740912648325014
+    second: Bow_Epic_ExorciseSmite_214
+  - first:
+      213: 1868164386372597236
+    second: Bow_Epic_ExorciseSmite_215
+  - first:
+      213: -326332026725795829
+    second: Bow_Epic_ExorciseSmite_216
+  - first:
+      213: -2460577251963651962
+    second: Bow_Epic_ExorciseSmite_217
+  - first:
+      213: -2557761080849505930
+    second: Bow_Epic_ExorciseSmite_218
+  - first:
+      213: -1947376730780803927
+    second: Bow_Epic_ExorciseSmite_219
+  - first:
+      213: 1417309127856922799
+    second: Bow_Epic_ExorciseSmite_220
+  - first:
+      213: 2851465547770263376
+    second: Bow_Epic_ExorciseSmite_221
+  - first:
+      213: -4263695349929965661
+    second: Bow_Epic_ExorciseSmite_222
+  - first:
+      213: -7407922483305653122
+    second: Bow_Epic_ExorciseSmite_223
+  - first:
+      213: -8289668623621277813
+    second: Bow_Epic_ExorciseSmite_224
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd70f6cbfe5738243ad68824c49d87ce
+      internalID: 134172856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_001
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c75fd724cb69b143af7af8535e785f1
+      internalID: 739019661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_002
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c22c6ade53ca4740a0a318e91c3ea86
+      internalID: -672985481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_003
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e7999babed8f6548a97d81d621edfe1
+      internalID: 922485637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_004
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e58062d3f248fc546a0b08f64c1ca4f8
+      internalID: -954858733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_005
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 469ba38b313f8ab4d9519f726a8bb15d
+      internalID: 777119784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_006
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6170bbe5930be0140b886a0dc1b119b4
+      internalID: -516286253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_007
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af4264c597188814f9d85198fb3bba94
+      internalID: 1858289327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_008
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1584
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cda573c4162d4640ab1d56e80948cb1
+      internalID: 20553174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bfd2046933e51c4dbdb4dd022f3488a
+      internalID: 1503938572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_010
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 069824007c0d5a64798fb22730ceace5
+      internalID: -416006401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_011
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c8153c6e2cc8444d931b4151844102b
+      internalID: 836293735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_012
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ddacf02d42f1504390dc757425c9ad9
+      internalID: 1410807434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_013
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d77b26bf0de55641b67291c66768c64
+      internalID: -756967916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_014
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d6e645a026b58a4085355f258b1e9a7
+      internalID: 800180021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_015
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55c3a5bf4f35004aa8c8471e7c4cd58
+      internalID: 279250999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_016
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 790ac0423769fde419b47af424907f34
+      internalID: -80931561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_017
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1408
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c224db8fb4a41fa45a5c610870fc77f0
+      internalID: -461118639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d7bab7f35e318f4eb31f408f26f3253
+      internalID: 1143237511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_019
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73b450c6efd92824db2b0caa4e1c9244
+      internalID: -1493379976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_020
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 637cee9c65fff3b49b3962d6e0b6858e
+      internalID: 1550971187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_021
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 605d5b0fc410af94f8ac083ee3580176
+      internalID: -1171641809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_022
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc95e313c1de38b4489b60d5d9a77add
+      internalID: 953279158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_023
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ad2848d9374914ca9d03253ab04a36
+      internalID: 74435486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_024
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cddad34f96144c418909dbe2e4d88f6
+      internalID: -1018916748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_025
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f23df4764aa39454cba365fddc24e8a3
+      internalID: -1275686602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_026
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1232
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f36e56ada936a094ba0bfb2193316da1
+      internalID: -1307870177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00deb10ec2c144449a6d4e919563b8fc
+      internalID: -1828833208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_028
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73fd245eedb5b5241896c9a5611248a2
+      internalID: -162665658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_029
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84af089b2574a434b94942c3bd0ec595
+      internalID: -253083570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_030
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2753b4b270119e0469665c74dd1326c7
+      internalID: -26484178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_031
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e58f4573f5d3db4d9632e992420fee0
+      internalID: 307494422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_032
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20235ff12dd4566479b22ce74ecdd9b5
+      internalID: 712719831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_033
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ae97e40959145c4b856b3129edc9038
+      internalID: -800319926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_034
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5e26fa898c14f243bae4809c780167a
+      internalID: -1269118283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_035
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1056
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e8faf9f73b57f4382c8ba32f1f47cd
+      internalID: 154438970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b62e7ffb26982624593a6b070b1ca722
+      internalID: -67879492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_037
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 256d10da8b6ec2f4698e7e7717a72db7
+      internalID: -207552067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_038
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6612e15d1d65f3f4596e6dbee47af5dc
+      internalID: -1649444384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_039
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3316ae6476beb2f4e89eea237277e800
+      internalID: -2005800447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_040
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5469b211f51f5344d88129934186bc1f
+      internalID: -1324410533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_041
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa9fbb6ae1c7b5c459e60d3a440aaf17
+      internalID: 717291393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_042
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c38e2818cd22d44988287123dcfd67f
+      internalID: -815838074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_043
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0936a700c7495494686e9cba13ee625b
+      internalID: 287671875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_044
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 880
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0203da2bf98c15a43916e56865282abf
+      internalID: 1919721206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d246e79e2c1d83a4baaaf21844b60255
+      internalID: 1469701648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_046
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f345730f22d1ca4db959f80065fe144
+      internalID: 144512863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_047
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3b9a3b4d5ef6ab45b489e9dca996de7
+      internalID: 1028675425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_048
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a0d37f5c78e94943be855aa79ca2122
+      internalID: -221025215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_049
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98061bb2a4d392741866414be7372590
+      internalID: 226381556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_050
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c75cf82da482d3c4f9f14c3ccdffdf24
+      internalID: 689925825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_051
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53e8337be258fde4ea0ec5070a44460b
+      internalID: 467160761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_052
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3c60c7d789589f4b9cfda6ca8d4133f
+      internalID: 439923769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_053
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 704
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 884dacb0eb22fc54ebd992d2a5605d3a
+      internalID: 157219130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d47a29ea9aa71bc4bb53148e19418092
+      internalID: -1205926354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_055
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bbad5c8e54d18541bc24d39e046e4ad
+      internalID: -2092621522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_056
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf238010e28dc843b4ae46ca5645e91
+      internalID: -1042659386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_057
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0c451974a05d9f4c8a254689caeb83e
+      internalID: -1633213528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_058
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a67f4e6d6d31db46b1b68f22b7a3c04
+      internalID: -1641674310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_059
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4215401bd73f7534a96f672ed01743cd
+      internalID: -570025522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_060
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf6da489b4df00e43950ae2c69d307da
+      internalID: 2076080413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_061
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ed24307ab8336a4a9e0cdd446671363
+      internalID: 536765430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_062
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 528
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8fdaa63d4c5e03439bebd722ebad441
+      internalID: -1952793341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3709b8143bc39947a6f245cebed395a
+      internalID: -880717912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_064
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75616f9513fd4864ba5ac04928029a40
+      internalID: 1081696871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_065
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b9459bcf02b843419e2351870f02ed1
+      internalID: -1648338864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_066
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cee51ff2c231ca45b4c30a4404894ad
+      internalID: 2035083019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_067
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efe8a0d84292b3244886e256f0bee929
+      internalID: -374595383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_068
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc64741101e87c4da25a0ef1849db14
+      internalID: -427900697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_069
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64aa4d2efa9563b4ab9a309647a40cf8
+      internalID: -1815150753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_070
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3627b646373d3bb44aa0879b1a170007
+      internalID: 5470305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_071
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 352
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7e491d2781fb5b4a8703cc2d83ca527
+      internalID: 1208199195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ab76ccd2d17c35428f4d66d96b8a2f5
+      internalID: 638382913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_073
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 149e7b13830ecc14eb6ea0d54df42b4e
+      internalID: 2105665367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_074
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b26076d2094bdc49be9fbf6121ce877
+      internalID: -27924420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_075
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98f6743abcfdb0e459cef74167c29689
+      internalID: -1649932959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_076
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1377f771513f7194fadb74abf38efb5b
+      internalID: -411240316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_077
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0da6db1bc369e7b4b8009e1dd7ac542f
+      internalID: -815459530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_078
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0cd72ef8c561fb4ebf2f143bdad02bc
+      internalID: 1218339689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_079
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fc90a9f03b1a4541a7ba497b627237c
+      internalID: -545651328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_080
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 176
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4363a4c184063341a196afdc1c58730
+      internalID: -439986798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_081
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ae8076858163e64584feebe40c87a48
+      internalID: 244126992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_082
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab33a9860d06b7f4aa2cff190e26edaf
+      internalID: 861000112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_083
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3701d92fea1fad142a2682e579bca8a9
+      internalID: -1208804404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_ExorciseSmite_084
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 224
+        height: 176
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1590909}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22293d48d448a18469f730af4226abfd
+      internalID: 771730269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e4efe08ee5fb3d14287ebb6652c9c82d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Epic_ExorciseSmite_0: 4790437455253188355
+      Bow_Epic_ExorciseSmite_000: 134172856
+      Bow_Epic_ExorciseSmite_001: 739019661
+      Bow_Epic_ExorciseSmite_002: -672985481
+      Bow_Epic_ExorciseSmite_003: 922485637
+      Bow_Epic_ExorciseSmite_004: -954858733
+      Bow_Epic_ExorciseSmite_005: 777119784
+      Bow_Epic_ExorciseSmite_006: -516286253
+      Bow_Epic_ExorciseSmite_007: 1858289327
+      Bow_Epic_ExorciseSmite_008: 20553174
+      Bow_Epic_ExorciseSmite_009: 1503938572
+      Bow_Epic_ExorciseSmite_010: -416006401
+      Bow_Epic_ExorciseSmite_011: 836293735
+      Bow_Epic_ExorciseSmite_012: 1410807434
+      Bow_Epic_ExorciseSmite_013: -756967916
+      Bow_Epic_ExorciseSmite_014: 800180021
+      Bow_Epic_ExorciseSmite_015: 279250999
+      Bow_Epic_ExorciseSmite_016: -80931561
+      Bow_Epic_ExorciseSmite_017: -461118639
+      Bow_Epic_ExorciseSmite_018: 1143237511
+      Bow_Epic_ExorciseSmite_019: -1493379976
+      Bow_Epic_ExorciseSmite_020: 1550971187
+      Bow_Epic_ExorciseSmite_021: -1171641809
+      Bow_Epic_ExorciseSmite_022: 953279158
+      Bow_Epic_ExorciseSmite_023: 74435486
+      Bow_Epic_ExorciseSmite_024: -1018916748
+      Bow_Epic_ExorciseSmite_025: -1275686602
+      Bow_Epic_ExorciseSmite_026: -1307870177
+      Bow_Epic_ExorciseSmite_027: -1828833208
+      Bow_Epic_ExorciseSmite_028: -162665658
+      Bow_Epic_ExorciseSmite_029: -253083570
+      Bow_Epic_ExorciseSmite_030: -26484178
+      Bow_Epic_ExorciseSmite_031: 307494422
+      Bow_Epic_ExorciseSmite_032: 712719831
+      Bow_Epic_ExorciseSmite_033: -800319926
+      Bow_Epic_ExorciseSmite_034: -1269118283
+      Bow_Epic_ExorciseSmite_035: 154438970
+      Bow_Epic_ExorciseSmite_036: -67879492
+      Bow_Epic_ExorciseSmite_037: -207552067
+      Bow_Epic_ExorciseSmite_038: -1649444384
+      Bow_Epic_ExorciseSmite_039: -2005800447
+      Bow_Epic_ExorciseSmite_040: -1324410533
+      Bow_Epic_ExorciseSmite_041: 717291393
+      Bow_Epic_ExorciseSmite_042: -815838074
+      Bow_Epic_ExorciseSmite_043: 287671875
+      Bow_Epic_ExorciseSmite_044: 1919721206
+      Bow_Epic_ExorciseSmite_045: 1469701648
+      Bow_Epic_ExorciseSmite_046: 144512863
+      Bow_Epic_ExorciseSmite_047: 1028675425
+      Bow_Epic_ExorciseSmite_048: -221025215
+      Bow_Epic_ExorciseSmite_049: 226381556
+      Bow_Epic_ExorciseSmite_050: 689925825
+      Bow_Epic_ExorciseSmite_051: 467160761
+      Bow_Epic_ExorciseSmite_052: 439923769
+      Bow_Epic_ExorciseSmite_053: 157219130
+      Bow_Epic_ExorciseSmite_054: -1205926354
+      Bow_Epic_ExorciseSmite_055: -2092621522
+      Bow_Epic_ExorciseSmite_056: -1042659386
+      Bow_Epic_ExorciseSmite_057: -1633213528
+      Bow_Epic_ExorciseSmite_058: -1641674310
+      Bow_Epic_ExorciseSmite_059: -570025522
+      Bow_Epic_ExorciseSmite_060: 2076080413
+      Bow_Epic_ExorciseSmite_061: 536765430
+      Bow_Epic_ExorciseSmite_062: -1952793341
+      Bow_Epic_ExorciseSmite_063: -880717912
+      Bow_Epic_ExorciseSmite_064: 1081696871
+      Bow_Epic_ExorciseSmite_065: -1648338864
+      Bow_Epic_ExorciseSmite_066: 2035083019
+      Bow_Epic_ExorciseSmite_067: -374595383
+      Bow_Epic_ExorciseSmite_068: -427900697
+      Bow_Epic_ExorciseSmite_069: -1815150753
+      Bow_Epic_ExorciseSmite_070: 5470305
+      Bow_Epic_ExorciseSmite_071: 1208199195
+      Bow_Epic_ExorciseSmite_072: 638382913
+      Bow_Epic_ExorciseSmite_073: 2105665367
+      Bow_Epic_ExorciseSmite_074: -27924420
+      Bow_Epic_ExorciseSmite_075: -1649932959
+      Bow_Epic_ExorciseSmite_076: -411240316
+      Bow_Epic_ExorciseSmite_077: -815459530
+      Bow_Epic_ExorciseSmite_078: 1218339689
+      Bow_Epic_ExorciseSmite_079: -545651328
+      Bow_Epic_ExorciseSmite_080: -439986798
+      Bow_Epic_ExorciseSmite_081: 244126992
+      Bow_Epic_ExorciseSmite_082: 861000112
+      Bow_Epic_ExorciseSmite_083: -1208804404
+      Bow_Epic_ExorciseSmite_084: 771730269
+      Bow_Epic_ExorciseSmite_1: 4281175064236322421
+      Bow_Epic_ExorciseSmite_10: 5952285009571128431
+      Bow_Epic_ExorciseSmite_100: 5347874566327540798
+      Bow_Epic_ExorciseSmite_101: 2790290958643305556
+      Bow_Epic_ExorciseSmite_102: -6230001018768649181
+      Bow_Epic_ExorciseSmite_103: -3412393316624747850
+      Bow_Epic_ExorciseSmite_104: -7481565722700333992
+      Bow_Epic_ExorciseSmite_105: 2902123040513722240
+      Bow_Epic_ExorciseSmite_106: -5974141425713705127
+      Bow_Epic_ExorciseSmite_107: 4207917350555613303
+      Bow_Epic_ExorciseSmite_108: -4715484250969259839
+      Bow_Epic_ExorciseSmite_109: 1746338913860447422
+      Bow_Epic_ExorciseSmite_11: 4833059492562945205
+      Bow_Epic_ExorciseSmite_110: -6907493574171524704
+      Bow_Epic_ExorciseSmite_111: 7141752337970588719
+      Bow_Epic_ExorciseSmite_112: -4028897252594514941
+      Bow_Epic_ExorciseSmite_113: -5198350645983342503
+      Bow_Epic_ExorciseSmite_114: 3770061705795368210
+      Bow_Epic_ExorciseSmite_115: 6946147331715991868
+      Bow_Epic_ExorciseSmite_116: 7321123230620511900
+      Bow_Epic_ExorciseSmite_117: 4392770550646557475
+      Bow_Epic_ExorciseSmite_118: 8296476227500226147
+      Bow_Epic_ExorciseSmite_119: 8472227610434368493
+      Bow_Epic_ExorciseSmite_12: -7671332691547881812
+      Bow_Epic_ExorciseSmite_120: 570482903091786923
+      Bow_Epic_ExorciseSmite_121: 4053861491235846499
+      Bow_Epic_ExorciseSmite_122: 1734611689910232832
+      Bow_Epic_ExorciseSmite_123: 3251330261205631807
+      Bow_Epic_ExorciseSmite_124: 2456181118273743395
+      Bow_Epic_ExorciseSmite_125: -4415452294322907905
+      Bow_Epic_ExorciseSmite_126: -2964083937673671017
+      Bow_Epic_ExorciseSmite_127: -8210789934836160483
+      Bow_Epic_ExorciseSmite_128: -5985734773195627141
+      Bow_Epic_ExorciseSmite_129: -5684703145578549747
+      Bow_Epic_ExorciseSmite_13: 2172580142534863020
+      Bow_Epic_ExorciseSmite_130: -1995606144723399779
+      Bow_Epic_ExorciseSmite_131: -8131309349606882371
+      Bow_Epic_ExorciseSmite_132: -3779249430460338437
+      Bow_Epic_ExorciseSmite_133: -6795476879069918185
+      Bow_Epic_ExorciseSmite_134: 5938153964183183942
+      Bow_Epic_ExorciseSmite_135: 5467452470834567786
+      Bow_Epic_ExorciseSmite_136: -5009236330470012872
+      Bow_Epic_ExorciseSmite_137: 8386218519686987421
+      Bow_Epic_ExorciseSmite_138: 6990131754658497262
+      Bow_Epic_ExorciseSmite_139: 7850069763515879439
+      Bow_Epic_ExorciseSmite_14: 2856267226789786066
+      Bow_Epic_ExorciseSmite_140: 5730821099874573091
+      Bow_Epic_ExorciseSmite_141: -5662804934413007480
+      Bow_Epic_ExorciseSmite_142: -8009428450654521184
+      Bow_Epic_ExorciseSmite_143: 1261663909933055094
+      Bow_Epic_ExorciseSmite_144: 9084335307544492187
+      Bow_Epic_ExorciseSmite_145: 9150955582644376610
+      Bow_Epic_ExorciseSmite_146: 8896197430920064803
+      Bow_Epic_ExorciseSmite_147: -6995248464647900461
+      Bow_Epic_ExorciseSmite_148: 8124035645407306658
+      Bow_Epic_ExorciseSmite_149: -4246505843906295904
+      Bow_Epic_ExorciseSmite_15: 308798740829502305
+      Bow_Epic_ExorciseSmite_150: 2126963518457990810
+      Bow_Epic_ExorciseSmite_151: -7659189027095205810
+      Bow_Epic_ExorciseSmite_152: 6282508132316726043
+      Bow_Epic_ExorciseSmite_153: 2058887525273693680
+      Bow_Epic_ExorciseSmite_154: -8154839705859466579
+      Bow_Epic_ExorciseSmite_155: -4783829051053443963
+      Bow_Epic_ExorciseSmite_156: -719849509274846457
+      Bow_Epic_ExorciseSmite_157: -4113296078842478055
+      Bow_Epic_ExorciseSmite_158: -283828471392585997
+      Bow_Epic_ExorciseSmite_159: -6830565338258472061
+      Bow_Epic_ExorciseSmite_16: 6527024748455361221
+      Bow_Epic_ExorciseSmite_160: 151149471916373566
+      Bow_Epic_ExorciseSmite_161: 4663818025760229333
+      Bow_Epic_ExorciseSmite_162: 5864331267135793647
+      Bow_Epic_ExorciseSmite_163: -9029960057130665991
+      Bow_Epic_ExorciseSmite_164: 6831297251604457173
+      Bow_Epic_ExorciseSmite_165: -6440615687352619234
+      Bow_Epic_ExorciseSmite_166: -6329460226482331907
+      Bow_Epic_ExorciseSmite_167: 1154369033718178422
+      Bow_Epic_ExorciseSmite_168: -1493146961277733588
+      Bow_Epic_ExorciseSmite_169: -127124013156559443
+      Bow_Epic_ExorciseSmite_17: 4713041028918871157
+      Bow_Epic_ExorciseSmite_170: 8643679089455938803
+      Bow_Epic_ExorciseSmite_171: 7740841448533438700
+      Bow_Epic_ExorciseSmite_172: 622282102483511651
+      Bow_Epic_ExorciseSmite_173: 4115197194224997893
+      Bow_Epic_ExorciseSmite_174: 1260499216124635255
+      Bow_Epic_ExorciseSmite_175: -4630092630377197595
+      Bow_Epic_ExorciseSmite_176: -3535441020057898094
+      Bow_Epic_ExorciseSmite_177: -3165846219939203726
+      Bow_Epic_ExorciseSmite_178: 1187658345343068964
+      Bow_Epic_ExorciseSmite_179: -7754734251764917128
+      Bow_Epic_ExorciseSmite_18: -5795647257964541204
+      Bow_Epic_ExorciseSmite_180: 3693187239482215574
+      Bow_Epic_ExorciseSmite_181: -4063178433260812601
+      Bow_Epic_ExorciseSmite_182: -3075168494372242850
+      Bow_Epic_ExorciseSmite_183: -4941290806873932858
+      Bow_Epic_ExorciseSmite_184: -7159248310999636569
+      Bow_Epic_ExorciseSmite_185: -8249707984258600414
+      Bow_Epic_ExorciseSmite_186: -1411517444273016175
+      Bow_Epic_ExorciseSmite_187: 2320784133335244563
+      Bow_Epic_ExorciseSmite_188: -1814845779473415313
+      Bow_Epic_ExorciseSmite_189: 2177796724725086557
+      Bow_Epic_ExorciseSmite_19: -5125004931627087735
+      Bow_Epic_ExorciseSmite_190: -7766135957613245267
+      Bow_Epic_ExorciseSmite_191: -8424404571434069737
+      Bow_Epic_ExorciseSmite_192: -2822492887443319804
+      Bow_Epic_ExorciseSmite_193: -8925275293240905960
+      Bow_Epic_ExorciseSmite_194: -4317195652764934533
+      Bow_Epic_ExorciseSmite_195: 6343075483961873371
+      Bow_Epic_ExorciseSmite_196: 7729777310224701415
+      Bow_Epic_ExorciseSmite_197: -7360869133530512529
+      Bow_Epic_ExorciseSmite_198: 1908301629920895512
+      Bow_Epic_ExorciseSmite_199: 7979775278400344280
+      Bow_Epic_ExorciseSmite_2: -1305533901825600242
+      Bow_Epic_ExorciseSmite_20: 6817323222781025730
+      Bow_Epic_ExorciseSmite_200: 7879318635034672248
+      Bow_Epic_ExorciseSmite_201: 525079393965404519
+      Bow_Epic_ExorciseSmite_202: 4036832602660494694
+      Bow_Epic_ExorciseSmite_203: 4213830440285265236
+      Bow_Epic_ExorciseSmite_204: -49146651758852643
+      Bow_Epic_ExorciseSmite_205: 8636518474991974500
+      Bow_Epic_ExorciseSmite_206: 5649403632088129764
+      Bow_Epic_ExorciseSmite_207: 591005340910540789
+      Bow_Epic_ExorciseSmite_208: 3780714274263733737
+      Bow_Epic_ExorciseSmite_209: -1855922906593101574
+      Bow_Epic_ExorciseSmite_21: -3858174462267356146
+      Bow_Epic_ExorciseSmite_210: 1366103443746492575
+      Bow_Epic_ExorciseSmite_211: -809335265078264350
+      Bow_Epic_ExorciseSmite_212: 6127408011302253934
+      Bow_Epic_ExorciseSmite_213: -2451605368937494855
+      Bow_Epic_ExorciseSmite_214: -862740912648325014
+      Bow_Epic_ExorciseSmite_215: 1868164386372597236
+      Bow_Epic_ExorciseSmite_216: -326332026725795829
+      Bow_Epic_ExorciseSmite_217: -2460577251963651962
+      Bow_Epic_ExorciseSmite_218: -2557761080849505930
+      Bow_Epic_ExorciseSmite_219: -1947376730780803927
+      Bow_Epic_ExorciseSmite_22: 952531413511260936
+      Bow_Epic_ExorciseSmite_220: 1417309127856922799
+      Bow_Epic_ExorciseSmite_221: 2851465547770263376
+      Bow_Epic_ExorciseSmite_222: -4263695349929965661
+      Bow_Epic_ExorciseSmite_223: -7407922483305653122
+      Bow_Epic_ExorciseSmite_224: -8289668623621277813
+      Bow_Epic_ExorciseSmite_23: 8534904593579024228
+      Bow_Epic_ExorciseSmite_24: 4326546659622670670
+      Bow_Epic_ExorciseSmite_25: 7958069684577610257
+      Bow_Epic_ExorciseSmite_26: 1364254232194876182
+      Bow_Epic_ExorciseSmite_27: 2630349262461147835
+      Bow_Epic_ExorciseSmite_28: -8792947668240317334
+      Bow_Epic_ExorciseSmite_29: -5049268611898353541
+      Bow_Epic_ExorciseSmite_3: 6968229854062401401
+      Bow_Epic_ExorciseSmite_30: -1617112063621330423
+      Bow_Epic_ExorciseSmite_31: 1016533962765937577
+      Bow_Epic_ExorciseSmite_32: 5849100232312662736
+      Bow_Epic_ExorciseSmite_33: -5910260723275977037
+      Bow_Epic_ExorciseSmite_34: 3260483623267822837
+      Bow_Epic_ExorciseSmite_35: 4167461934989822205
+      Bow_Epic_ExorciseSmite_36: -9102404118012680182
+      Bow_Epic_ExorciseSmite_37: -1454771803446094742
+      Bow_Epic_ExorciseSmite_38: 7638544594962230877
+      Bow_Epic_ExorciseSmite_39: -6887864249601358362
+      Bow_Epic_ExorciseSmite_4: 1089472386678058426
+      Bow_Epic_ExorciseSmite_40: -857752485924434095
+      Bow_Epic_ExorciseSmite_41: -4420812989557428544
+      Bow_Epic_ExorciseSmite_42: -3031414819327644538
+      Bow_Epic_ExorciseSmite_43: 5500311848709129404
+      Bow_Epic_ExorciseSmite_44: 4332682187274084720
+      Bow_Epic_ExorciseSmite_45: -6922629678422667196
+      Bow_Epic_ExorciseSmite_46: 2425201742508780119
+      Bow_Epic_ExorciseSmite_47: -7987328599090067825
+      Bow_Epic_ExorciseSmite_48: -5900526482781464217
+      Bow_Epic_ExorciseSmite_49: -2602130840402569122
+      Bow_Epic_ExorciseSmite_5: -7068607172886475673
+      Bow_Epic_ExorciseSmite_50: -1928823743050062979
+      Bow_Epic_ExorciseSmite_51: 311691106649233744
+      Bow_Epic_ExorciseSmite_52: 3546800811427752473
+      Bow_Epic_ExorciseSmite_53: 2669482902216237476
+      Bow_Epic_ExorciseSmite_54: -8815333552883651137
+      Bow_Epic_ExorciseSmite_55: -1021160067247092065
+      Bow_Epic_ExorciseSmite_56: -933833890663088238
+      Bow_Epic_ExorciseSmite_57: -2559352506296964025
+      Bow_Epic_ExorciseSmite_58: -1541148399537686778
+      Bow_Epic_ExorciseSmite_59: -8221599107907425508
+      Bow_Epic_ExorciseSmite_6: 3953767485968692853
+      Bow_Epic_ExorciseSmite_60: 160709933897039807
+      Bow_Epic_ExorciseSmite_61: 415980216474879166
+      Bow_Epic_ExorciseSmite_62: 1996911345421619242
+      Bow_Epic_ExorciseSmite_63: 8564535557406903300
+      Bow_Epic_ExorciseSmite_64: 3359884478019294709
+      Bow_Epic_ExorciseSmite_65: 4551148107975364430
+      Bow_Epic_ExorciseSmite_66: -3441146960149306588
+      Bow_Epic_ExorciseSmite_67: -172534173805839328
+      Bow_Epic_ExorciseSmite_68: 3415749392471113501
+      Bow_Epic_ExorciseSmite_69: -2614877099006419015
+      Bow_Epic_ExorciseSmite_7: -7620418950037847627
+      Bow_Epic_ExorciseSmite_70: 4906546213656566494
+      Bow_Epic_ExorciseSmite_71: 724103271673177957
+      Bow_Epic_ExorciseSmite_72: -4194818696663000282
+      Bow_Epic_ExorciseSmite_73: 8994075050889332590
+      Bow_Epic_ExorciseSmite_74: 5557452469997563465
+      Bow_Epic_ExorciseSmite_75: 5961120259988055851
+      Bow_Epic_ExorciseSmite_76: 5251042394449761514
+      Bow_Epic_ExorciseSmite_77: -172206552999361321
+      Bow_Epic_ExorciseSmite_78: -3191090980579473051
+      Bow_Epic_ExorciseSmite_79: 8039450302037036223
+      Bow_Epic_ExorciseSmite_8: 5971752023364880760
+      Bow_Epic_ExorciseSmite_80: -2402793325110088801
+      Bow_Epic_ExorciseSmite_81: -981623327179412559
+      Bow_Epic_ExorciseSmite_82: 2884928978027455278
+      Bow_Epic_ExorciseSmite_83: -8098439071855506598
+      Bow_Epic_ExorciseSmite_84: 2170502266651275826
+      Bow_Epic_ExorciseSmite_85: -3014369965206062177
+      Bow_Epic_ExorciseSmite_86: 2789058666315554660
+      Bow_Epic_ExorciseSmite_87: -1186931863127025593
+      Bow_Epic_ExorciseSmite_88: -4735362616776247636
+      Bow_Epic_ExorciseSmite_89: 8862469627303696254
+      Bow_Epic_ExorciseSmite_9: 1565912210228943327
+      Bow_Epic_ExorciseSmite_90: 4917939137112542523
+      Bow_Epic_ExorciseSmite_91: 4406654464626436985
+      Bow_Epic_ExorciseSmite_92: 3367867921315940069
+      Bow_Epic_ExorciseSmite_93: 848222528338857803
+      Bow_Epic_ExorciseSmite_94: 7755051663228263127
+      Bow_Epic_ExorciseSmite_95: 5546588238994478142
+      Bow_Epic_ExorciseSmite_96: -5665692569251583738
+      Bow_Epic_ExorciseSmite_97: -1164359026871350446
+      Bow_Epic_ExorciseSmite_98: -5861697757719057698
+      Bow_Epic_ExorciseSmite_99: -3985460396535251874
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,4023 @@
+fileFormatVersion: 2
+guid: d3394d822dc8f724b9c49ea0fe215bed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2337429403565080009
+    second: Bow_Epic_DemonSigil_0
+  - first:
+      213: 1691368852823582083
+    second: Bow_Epic_DemonSigil_1
+  - first:
+      213: 6455508356227946313
+    second: Bow_Epic_DemonSigil_2
+  - first:
+      213: -435930137506647929
+    second: Bow_Epic_DemonSigil_3
+  - first:
+      213: -8774768933837247099
+    second: Bow_Epic_DemonSigil_4
+  - first:
+      213: 3371593816932620798
+    second: Bow_Epic_DemonSigil_5
+  - first:
+      213: 4439317436903513158
+    second: Bow_Epic_DemonSigil_6
+  - first:
+      213: 5057126630961978668
+    second: Bow_Epic_DemonSigil_7
+  - first:
+      213: -1311877402526286354
+    second: Bow_Epic_DemonSigil_8
+  - first:
+      213: -8945992487496380952
+    second: Bow_Epic_DemonSigil_9
+  - first:
+      213: 8085189919797552699
+    second: Bow_Epic_DemonSigil_10
+  - first:
+      213: -7204110015398198370
+    second: Bow_Epic_DemonSigil_11
+  - first:
+      213: -187696420822670908
+    second: Bow_Epic_DemonSigil_12
+  - first:
+      213: -7353210026502663099
+    second: Bow_Epic_DemonSigil_13
+  - first:
+      213: -7367119389272356072
+    second: Bow_Epic_DemonSigil_14
+  - first:
+      213: 2661481918909663997
+    second: Bow_Epic_DemonSigil_15
+  - first:
+      213: 8469998809419330771
+    second: Bow_Epic_DemonSigil_16
+  - first:
+      213: -8226635058761168912
+    second: Bow_Epic_DemonSigil_17
+  - first:
+      213: -136711587044782744
+    second: Bow_Epic_DemonSigil_18
+  - first:
+      213: 3923324084737021063
+    second: Bow_Epic_DemonSigil_19
+  - first:
+      213: -3827950586520522880
+    second: Bow_Epic_DemonSigil_20
+  - first:
+      213: -4402583978464680243
+    second: Bow_Epic_DemonSigil_21
+  - first:
+      213: -2812840623606892033
+    second: Bow_Epic_DemonSigil_22
+  - first:
+      213: 8054868846394828472
+    second: Bow_Epic_DemonSigil_23
+  - first:
+      213: -4655949685274258512
+    second: Bow_Epic_DemonSigil_24
+  - first:
+      213: 2310446801343999382
+    second: Bow_Epic_DemonSigil_25
+  - first:
+      213: -2149997290080822069
+    second: Bow_Epic_DemonSigil_26
+  - first:
+      213: 866890138990798834
+    second: Bow_Epic_DemonSigil_27
+  - first:
+      213: 2764705100469609161
+    second: Bow_Epic_DemonSigil_28
+  - first:
+      213: -6866681384113165236
+    second: Bow_Epic_DemonSigil_29
+  - first:
+      213: 1881977989705682548
+    second: Bow_Epic_DemonSigil_30
+  - first:
+      213: -6319805976341132263
+    second: Bow_Epic_DemonSigil_31
+  - first:
+      213: -471672204835997497
+    second: Bow_Epic_DemonSigil_32
+  - first:
+      213: 4783424535836393303
+    second: Bow_Epic_DemonSigil_33
+  - first:
+      213: 7902828945815009946
+    second: Bow_Epic_DemonSigil_34
+  - first:
+      213: 5995315601603895835
+    second: Bow_Epic_DemonSigil_35
+  - first:
+      213: 1678716571691326036
+    second: Bow_Epic_DemonSigil_36
+  - first:
+      213: -3891100791341748970
+    second: Bow_Epic_DemonSigil_37
+  - first:
+      213: 1332791304009241433
+    second: Bow_Epic_DemonSigil_38
+  - first:
+      213: -6406243151893039155
+    second: Bow_Epic_DemonSigil_39
+  - first:
+      213: 7760873371798319158
+    second: Bow_Epic_DemonSigil_40
+  - first:
+      213: -6542562144141302704
+    second: Bow_Epic_DemonSigil_41
+  - first:
+      213: 7470652457926854134
+    second: Bow_Epic_DemonSigil_42
+  - first:
+      213: 3498539572223053307
+    second: Bow_Epic_DemonSigil_43
+  - first:
+      213: -1338117532141423078
+    second: Bow_Epic_DemonSigil_44
+  - first:
+      213: 5874034556950927872
+    second: Bow_Epic_DemonSigil_45
+  - first:
+      213: 1852871291344729789
+    second: Bow_Epic_DemonSigil_46
+  - first:
+      213: -8101433518445560787
+    second: Bow_Epic_DemonSigil_47
+  - first:
+      213: -8457759777051970576
+    second: Bow_Epic_DemonSigil_48
+  - first:
+      213: 865026997824332515
+    second: Bow_Epic_DemonSigil_49
+  - first:
+      213: -7443200532241040999
+    second: Bow_Epic_DemonSigil_50
+  - first:
+      213: -765000300771625855
+    second: Bow_Epic_DemonSigil_51
+  - first:
+      213: -2728353010215165529
+    second: Bow_Epic_DemonSigil_52
+  - first:
+      213: -780013606821538786
+    second: Bow_Epic_DemonSigil_53
+  - first:
+      213: 952024626197217881
+    second: Bow_Epic_DemonSigil_54
+  - first:
+      213: -7835348083802372405
+    second: Bow_Epic_DemonSigil_55
+  - first:
+      213: -6378637467689352294
+    second: Bow_Epic_DemonSigil_56
+  - first:
+      213: 7968049955863004231
+    second: Bow_Epic_DemonSigil_57
+  - first:
+      213: 6752078817420380348
+    second: Bow_Epic_DemonSigil_58
+  - first:
+      213: -47405042794944711
+    second: Bow_Epic_DemonSigil_59
+  - first:
+      213: -797339308455037133
+    second: Bow_Epic_DemonSigil_60
+  - first:
+      213: -3516092668163243327
+    second: Bow_Epic_DemonSigil_61
+  - first:
+      213: -4861998540312656184
+    second: Bow_Epic_DemonSigil_62
+  - first:
+      213: 4136903788328373311
+    second: Bow_Epic_DemonSigil_63
+  - first:
+      213: 8504048784692131711
+    second: Bow_Epic_DemonSigil_64
+  - first:
+      213: 5825945706514377377
+    second: Bow_Epic_DemonSigil_65
+  - first:
+      213: -5307576426621627758
+    second: Bow_Epic_DemonSigil_66
+  - first:
+      213: 6795858033073206547
+    second: Bow_Epic_DemonSigil_67
+  - first:
+      213: -2338872794865401119
+    second: Bow_Epic_DemonSigil_68
+  - first:
+      213: -131212516543404458
+    second: Bow_Epic_DemonSigil_69
+  - first:
+      213: 2565890007318065852
+    second: Bow_Epic_DemonSigil_70
+  - first:
+      213: 1714156190288593412
+    second: Bow_Epic_DemonSigil_71
+  - first:
+      213: -4220804598227165723
+    second: Bow_Epic_DemonSigil_72
+  - first:
+      213: -919589009030221855
+    second: Bow_Epic_DemonSigil_73
+  - first:
+      213: 2665727420540579393
+    second: Bow_Epic_DemonSigil_74
+  - first:
+      213: 3587337823122518347
+    second: Bow_Epic_DemonSigil_75
+  - first:
+      213: -4721372331020447185
+    second: Bow_Epic_DemonSigil_76
+  - first:
+      213: -6134597013130756633
+    second: Bow_Epic_DemonSigil_77
+  - first:
+      213: -7114883025777327851
+    second: Bow_Epic_DemonSigil_78
+  - first:
+      213: 8753403573737963244
+    second: Bow_Epic_DemonSigil_79
+  - first:
+      213: -7584363915686228400
+    second: Bow_Epic_DemonSigil_80
+  - first:
+      213: -4143053181038606835
+    second: Bow_Epic_DemonSigil_81
+  - first:
+      213: -6597979951087227330
+    second: Bow_Epic_DemonSigil_82
+  - first:
+      213: 3478225460603119772
+    second: Bow_Epic_DemonSigil_83
+  - first:
+      213: 8237565079327605666
+    second: Bow_Epic_DemonSigil_84
+  - first:
+      213: 5632580128627178459
+    second: Bow_Epic_DemonSigil_85
+  - first:
+      213: 1710876183780301216
+    second: Bow_Epic_DemonSigil_86
+  - first:
+      213: -168436445989008201
+    second: Bow_Epic_DemonSigil_87
+  - first:
+      213: 3149837207057154332
+    second: Bow_Epic_DemonSigil_88
+  - first:
+      213: 4918037967610865301
+    second: Bow_Epic_DemonSigil_89
+  - first:
+      213: -1924638787056333236
+    second: Bow_Epic_DemonSigil_90
+  - first:
+      213: 5382738143084295
+    second: Bow_Epic_DemonSigil_91
+  - first:
+      213: -3722267614105465956
+    second: Bow_Epic_DemonSigil_92
+  - first:
+      213: -5056440271797471806
+    second: Bow_Epic_DemonSigil_93
+  - first:
+      213: 6921911823571053869
+    second: Bow_Epic_DemonSigil_94
+  - first:
+      213: 5886487373537303446
+    second: Bow_Epic_DemonSigil_95
+  - first:
+      213: -6211409874815821247
+    second: Bow_Epic_DemonSigil_96
+  - first:
+      213: -9165045385003932656
+    second: Bow_Epic_DemonSigil_97
+  - first:
+      213: -4265465754107362321
+    second: Bow_Epic_DemonSigil_98
+  - first:
+      213: 1108217340631595117
+    second: Bow_Epic_DemonSigil_99
+  - first:
+      213: 2972005961536009221
+    second: Bow_Epic_DemonSigil_100
+  - first:
+      213: 8376572906886931506
+    second: Bow_Epic_DemonSigil_101
+  - first:
+      213: 8686196845236543674
+    second: Bow_Epic_DemonSigil_102
+  - first:
+      213: 1002589155275130283
+    second: Bow_Epic_DemonSigil_103
+  - first:
+      213: 2285001601458508416
+    second: Bow_Epic_DemonSigil_104
+  - first:
+      213: 5253145699953434844
+    second: Bow_Epic_DemonSigil_105
+  - first:
+      213: 6391826286589196281
+    second: Bow_Epic_DemonSigil_106
+  - first:
+      213: -1353069624959657748
+    second: Bow_Epic_DemonSigil_107
+  - first:
+      213: -932776882612729649
+    second: Bow_Epic_DemonSigil_108
+  - first:
+      213: 399644562716140011
+    second: Bow_Epic_DemonSigil_109
+  - first:
+      213: -5469329436364980887
+    second: Bow_Epic_DemonSigil_110
+  - first:
+      213: 5031636814636492271
+    second: Bow_Epic_DemonSigil_111
+  - first:
+      213: -2595565975971708629
+    second: Bow_Epic_DemonSigil_112
+  - first:
+      213: -4400765945095986701
+    second: Bow_Epic_DemonSigil_113
+  - first:
+      213: -436635181567470480
+    second: Bow_Epic_DemonSigil_114
+  - first:
+      213: 5388109212560716771
+    second: Bow_Epic_DemonSigil_115
+  - first:
+      213: 8181436343809758297
+    second: Bow_Epic_DemonSigil_116
+  - first:
+      213: 5197267021870144046
+    second: Bow_Epic_DemonSigil_117
+  - first:
+      213: 5498427454293698369
+    second: Bow_Epic_DemonSigil_118
+  - first:
+      213: -6800733374017978604
+    second: Bow_Epic_DemonSigil_119
+  - first:
+      213: 1292341103268253638
+    second: Bow_Epic_DemonSigil_120
+  - first:
+      213: -5192446576362692565
+    second: Bow_Epic_DemonSigil_121
+  - first:
+      213: 3159010869582258084
+    second: Bow_Epic_DemonSigil_122
+  - first:
+      213: -2765376811546542464
+    second: Bow_Epic_DemonSigil_123
+  - first:
+      213: 3553591392755152928
+    second: Bow_Epic_DemonSigil_124
+  - first:
+      213: -3228518165725874216
+    second: Bow_Epic_DemonSigil_125
+  - first:
+      213: 8983553431763042990
+    second: Bow_Epic_DemonSigil_126
+  - first:
+      213: -6234568617690088429
+    second: Bow_Epic_DemonSigil_127
+  - first:
+      213: 1535140592958416148
+    second: Bow_Epic_DemonSigil_128
+  - first:
+      213: 2633683224967824277
+    second: Bow_Epic_DemonSigil_129
+  - first:
+      213: -892569055496920566
+    second: Bow_Epic_DemonSigil_130
+  - first:
+      213: 2527853844272316576
+    second: Bow_Epic_DemonSigil_131
+  - first:
+      213: 1432817980716115257
+    second: Bow_Epic_DemonSigil_132
+  - first:
+      213: -6489971902863036935
+    second: Bow_Epic_DemonSigil_133
+  - first:
+      213: -6756625824858648024
+    second: Bow_Epic_DemonSigil_134
+  - first:
+      213: -2868240602987624441
+    second: Bow_Epic_DemonSigil_135
+  - first:
+      213: 7820071875734526515
+    second: Bow_Epic_DemonSigil_136
+  - first:
+      213: 2708318749014218942
+    second: Bow_Epic_DemonSigil_137
+  - first:
+      213: 3585250819974681452
+    second: Bow_Epic_DemonSigil_138
+  - first:
+      213: 3456851171800115882
+    second: Bow_Epic_DemonSigil_139
+  - first:
+      213: 5589249940669201652
+    second: Bow_Epic_DemonSigil_140
+  - first:
+      213: -7518311295453929842
+    second: Bow_Epic_DemonSigil_141
+  - first:
+      213: -557485805224142495
+    second: Bow_Epic_DemonSigil_142
+  - first:
+      213: -9090872696216308859
+    second: Bow_Epic_DemonSigil_143
+  - first:
+      213: 8770538154793869011
+    second: Bow_Epic_DemonSigil_144
+  - first:
+      213: -4334137464503795052
+    second: Bow_Epic_DemonSigil_145
+  - first:
+      213: 4612307805838539871
+    second: Bow_Epic_DemonSigil_146
+  - first:
+      213: -8125528240034033011
+    second: Bow_Epic_DemonSigil_147
+  - first:
+      213: -1540926634978576279
+    second: Bow_Epic_DemonSigil_148
+  - first:
+      213: -89461870263180063
+    second: Bow_Epic_DemonSigil_149
+  - first:
+      213: -2686969533919904512
+    second: Bow_Epic_DemonSigil_150
+  - first:
+      213: 19761435140291478
+    second: Bow_Epic_DemonSigil_151
+  - first:
+      213: -8606588149702854313
+    second: Bow_Epic_DemonSigil_152
+  - first:
+      213: 4367239476576332272
+    second: Bow_Epic_DemonSigil_153
+  - first:
+      213: 2578772519329217575
+    second: Bow_Epic_DemonSigil_154
+  - first:
+      213: 295198838933431384
+    second: Bow_Epic_DemonSigil_155
+  - first:
+      213: 1038445796760143245
+    second: Bow_Epic_DemonSigil_156
+  - first:
+      213: -6241298390559077575
+    second: Bow_Epic_DemonSigil_157
+  - first:
+      213: -1546271536359554701
+    second: Bow_Epic_DemonSigil_158
+  - first:
+      213: 6240907575583564327
+    second: Bow_Epic_DemonSigil_159
+  - first:
+      213: -7911675611151548193
+    second: Bow_Epic_DemonSigil_160
+  - first:
+      213: 4515396306311197996
+    second: Bow_Epic_DemonSigil_161
+  - first:
+      213: -8424088418622262461
+    second: Bow_Epic_DemonSigil_162
+  - first:
+      213: 6234246602627945150
+    second: Bow_Epic_DemonSigil_163
+  - first:
+      213: 6167844964659471301
+    second: Bow_Epic_DemonSigil_164
+  - first:
+      213: 5549185994479963705
+    second: Bow_Epic_DemonSigil_165
+  - first:
+      213: -8316253704117079384
+    second: Bow_Epic_DemonSigil_166
+  - first:
+      213: -7116253321301251028
+    second: Bow_Epic_DemonSigil_167
+  - first:
+      213: -6546728246038862450
+    second: Bow_Epic_DemonSigil_168
+  - first:
+      213: -2983355460237376661
+    second: Bow_Epic_DemonSigil_169
+  - first:
+      213: -5610946561713093385
+    second: Bow_Epic_DemonSigil_170
+  - first:
+      213: -2925770354943779345
+    second: Bow_Epic_DemonSigil_171
+  - first:
+      213: 3865634047002890462
+    second: Bow_Epic_DemonSigil_172
+  - first:
+      213: -7601454810694875595
+    second: Bow_Epic_DemonSigil_173
+  - first:
+      213: -7710813308422487655
+    second: Bow_Epic_DemonSigil_174
+  - first:
+      213: 5133228463492427062
+    second: Bow_Epic_DemonSigil_175
+  - first:
+      213: 2636524101896076804
+    second: Bow_Epic_DemonSigil_176
+  - first:
+      213: 2051297714679671830
+    second: Bow_Epic_DemonSigil_177
+  - first:
+      213: 8129704915231108207
+    second: Bow_Epic_DemonSigil_178
+  - first:
+      213: 6484607743746168521
+    second: Bow_Epic_DemonSigil_179
+  - first:
+      213: -6857061779403330714
+    second: Bow_Epic_DemonSigil_180
+  - first:
+      213: 8404493079730620400
+    second: Bow_Epic_DemonSigil_181
+  - first:
+      213: 6210389272909889329
+    second: Bow_Epic_DemonSigil_182
+  - first:
+      213: -5714464882789081680
+    second: Bow_Epic_DemonSigil_183
+  - first:
+      213: 2729925677262785529
+    second: Bow_Epic_DemonSigil_184
+  - first:
+      213: 8353488864476870536
+    second: Bow_Epic_DemonSigil_185
+  - first:
+      213: -870375293629750530
+    second: Bow_Epic_DemonSigil_186
+  - first:
+      213: 6470254178007465522
+    second: Bow_Epic_DemonSigil_187
+  - first:
+      213: -1160549795260901304
+    second: Bow_Epic_DemonSigil_188
+  - first:
+      213: -651598182210307402
+    second: Bow_Epic_DemonSigil_189
+  - first:
+      213: -168668726522722321
+    second: Bow_Epic_DemonSigil_190
+  - first:
+      213: -1627753430217325536
+    second: Bow_Epic_DemonSigil_191
+  - first:
+      213: -7336028364427054996
+    second: Bow_Epic_DemonSigil_192
+  - first:
+      213: -8020345568792630950
+    second: Bow_Epic_DemonSigil_193
+  - first:
+      213: -8462415822037906548
+    second: Bow_Epic_DemonSigil_194
+  - first:
+      213: 7346835568948176176
+    second: Bow_Epic_DemonSigil_195
+  - first:
+      213: -8423245069214417445
+    second: Bow_Epic_DemonSigil_196
+  - first:
+      213: -8220001031937709753
+    second: Bow_Epic_DemonSigil_197
+  - first:
+      213: 4907607152422654779
+    second: Bow_Epic_DemonSigil_198
+  - first:
+      213: -3991649227517566472
+    second: Bow_Epic_DemonSigil_199
+  - first:
+      213: 3836562759831063394
+    second: Bow_Epic_DemonSigil_200
+  - first:
+      213: -6036179998206458002
+    second: Bow_Epic_DemonSigil_201
+  - first:
+      213: 8929897321457325301
+    second: Bow_Epic_DemonSigil_202
+  - first:
+      213: -619913485047726432
+    second: Bow_Epic_DemonSigil_203
+  - first:
+      213: 8098237926365735366
+    second: Bow_Epic_DemonSigil_204
+  - first:
+      213: 7311626716745301671
+    second: Bow_Epic_DemonSigil_205
+  - first:
+      213: 351654944704145031
+    second: Bow_Epic_DemonSigil_206
+  - first:
+      213: 1314701063336322280
+    second: Bow_Epic_DemonSigil_207
+  - first:
+      213: 270853331886276298
+    second: Bow_Epic_DemonSigil_208
+  - first:
+      213: -1942644645775975224
+    second: Bow_Epic_DemonSigil_209
+  - first:
+      213: -4872371283922755739
+    second: Bow_Epic_DemonSigil_210
+  - first:
+      213: 8543743180564963767
+    second: Bow_Epic_DemonSigil_211
+  - first:
+      213: -4239644524076768934
+    second: Bow_Epic_DemonSigil_212
+  - first:
+      213: 698639315681337227
+    second: Bow_Epic_DemonSigil_213
+  - first:
+      213: 8172547329925139803
+    second: Bow_Epic_DemonSigil_214
+  - first:
+      213: -1948477464513929035
+    second: Bow_Epic_DemonSigil_215
+  - first:
+      213: 8565950909855805389
+    second: Bow_Epic_DemonSigil_216
+  - first:
+      213: 4088736266265160259
+    second: Bow_Epic_DemonSigil_217
+  - first:
+      213: -9034332610747765186
+    second: Bow_Epic_DemonSigil_218
+  - first:
+      213: 83798329429458153
+    second: Bow_Epic_DemonSigil_219
+  - first:
+      213: -6225305108303652044
+    second: Bow_Epic_DemonSigil_220
+  - first:
+      213: -1827264292586237762
+    second: Bow_Epic_DemonSigil_221
+  - first:
+      213: 4897379609765289737
+    second: Bow_Epic_DemonSigil_222
+  - first:
+      213: 3248872097171804220
+    second: Bow_Epic_DemonSigil_223
+  - first:
+      213: -8110159222372278100
+    second: Bow_Epic_DemonSigil_224
+  - first:
+      213: 2434431521287213597
+    second: Bow_Epic_DemonSigil_225
+  - first:
+      213: 5222768281677302575
+    second: Bow_Epic_DemonSigil_226
+  - first:
+      213: 5337886839886843757
+    second: Bow_Epic_DemonSigil_227
+  - first:
+      213: 2728039941053861456
+    second: Bow_Epic_DemonSigil_228
+  - first:
+      213: 3510865435811320416
+    second: Bow_Epic_DemonSigil_229
+  - first:
+      213: 3337662594699637911
+    second: Bow_Epic_DemonSigil_230
+  - first:
+      213: 2390510725571582658
+    second: Bow_Epic_DemonSigil_231
+  - first:
+      213: 3772963452939632504
+    second: Bow_Epic_DemonSigil_232
+  - first:
+      213: -5404515189073728159
+    second: Bow_Epic_DemonSigil_233
+  - first:
+      213: -6577676773125474180
+    second: Bow_Epic_DemonSigil_234
+  - first:
+      213: -862574298930588157
+    second: Bow_Epic_DemonSigil_235
+  - first:
+      213: -2559866871738311043
+    second: Bow_Epic_DemonSigil_236
+  - first:
+      213: -4171929581900850619
+    second: Bow_Epic_DemonSigil_237
+  - first:
+      213: 2004082382154771700
+    second: Bow_Epic_DemonSigil_238
+  - first:
+      213: 6176487224779383168
+    second: Bow_Epic_DemonSigil_239
+  - first:
+      213: -7110654852706742329
+    second: Bow_Epic_DemonSigil_240
+  - first:
+      213: 8276851962014823160
+    second: Bow_Epic_DemonSigil_241
+  - first:
+      213: 2995819750388583307
+    second: Bow_Epic_DemonSigil_242
+  - first:
+      213: 5583581555458197180
+    second: Bow_Epic_DemonSigil_243
+  - first:
+      213: -8564413416488277112
+    second: Bow_Epic_DemonSigil_244
+  - first:
+      213: 788351841243789241
+    second: Bow_Epic_DemonSigil_245
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98e186f0b81159045911ab4f4d7a33d5
+      internalID: 1312473219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_001
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 138cb6d9d5792db4b83afe63e8a54b46
+      internalID: -1437092191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_002
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e130a79bfe3357649a5992f653bc84a3
+      internalID: 1033603705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_003
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24e4a09580b342c439df3b6369b5072e
+      internalID: 1552278131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_004
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a750cfa434f14bb44b426c65968b02d5
+      internalID: 703861788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_005
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bede220319ac3694298a3f6062f5e3ac
+      internalID: 1525377218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_006
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8bb6d791bb86cd4f9170212b83604de
+      internalID: -63424939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_007
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb6787c385564bf4fb94bcb56e110eca
+      internalID: -850555677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_008
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61e28b210d8dbfa4c994de2a1c600bde
+      internalID: -1154249181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_009
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84fff2e5fc8670842a7c288c181d07ba
+      internalID: -599554748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed04c526bc56ef54699b9d61ddb36aa8
+      internalID: -272476050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_011
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2f79fa593f66e7479a536da2f5926d9
+      internalID: -1271499860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_012
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbab287cf89d36f44b80f3f76b029693
+      internalID: 267961793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_013
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b298ed109f13946b0eed7ddb4f505c
+      internalID: -285345495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_014
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87ac98ed5e06a7d4c89974bb67ea109a
+      internalID: 1218542887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_015
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b876c0e84c3fd74a8a2f1fab846fc07
+      internalID: -1206855820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_016
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d48e87c3db85740b33ff5e1633f6ae
+      internalID: -1563739454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_017
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1511fe67edd1632418934e049965876b
+      internalID: 1568951223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_018
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6532272649f295446a5a6b828f68228f
+      internalID: 1775633516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_019
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f793e4c9e48aa244b8070f828c167be
+      internalID: 1590448145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc0a119e37a17494f80fe5e57dc16cfc
+      internalID: -660567637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_021
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 887b0c5a530153943a78584a5378bffc
+      internalID: 915457895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_022
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6df44c50fba82b4191054d28dc3c46f
+      internalID: -1244073103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_023
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbfbbe2b68f54904f99145f22a139920
+      internalID: 1451889755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_024
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01e8b18f71ae8a54580c655f796c3d00
+      internalID: 1323044881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_025
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14728acc670cbb04fb5a662344ff72c5
+      internalID: 236764932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_026
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 029165e62a9ca6747bbf078af58fdf6e
+      internalID: 1521388822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_027
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f07a94b58db9fe48b2e6b5c4224aec9
+      internalID: -1968937227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_028
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b064835fcf735347a490e7250e99449
+      internalID: -782221492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_029
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 253adad1290f9e7448f120ea16e47c53
+      internalID: 577865549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34aa48ebce79811479a8a8d6d5c721ac
+      internalID: 155785445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_031
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6336c26037eb6604cb4313463ff90473
+      internalID: 1626848034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_032
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 120f50fc0c279524a967d68ba38638e1
+      internalID: -78518451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_033
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d273d98e5b4de0a4e9b3c7b459c7c837
+      internalID: 855307327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_034
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df963ab3f6f2a0a44997059383dab4fd
+      internalID: 718993434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_035
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa6237dda7202e44c87806427cc543c9
+      internalID: 1467591666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_036
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b206e57c9b48caf42b2b28d662dca4e8
+      internalID: 153160090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_037
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eb7cffd9deda904fb9d0cfcaa49aa64
+      internalID: 1272197419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_038
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76ed6979bf4ecda41a5ae98855fec9e1
+      internalID: -167591240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_039
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60bb967a32b1c51479a841a4dbe8dd2f
+      internalID: -607118917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b3efcab5bb3bb14cbfefdcee1c02797
+      internalID: 1020661750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_041
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad3d83f20c926664e8208a7f7cf7b9ae
+      internalID: 739872019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_042
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e963fbc822d93314cb23216e1d0913e2
+      internalID: -855882599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_043
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3ab9685b8a8a9f499b2186865478708
+      internalID: -1030594405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_044
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6a7d79c5bf2af54d808fb46d2e400d1
+      internalID: -732706315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_045
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1abe19a045d0c78488e09a4e35518bd1
+      internalID: 2106572826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_046
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd2ac37272ce78547a065c8f5c0af437
+      internalID: 193543245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_047
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8db2b882fe14994e818a5bd91e9dd31
+      internalID: 1048214258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_048
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56ebc428f58dc1f4ea2956088188eeaa
+      internalID: -2138526544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_049
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f776a5bd415d52c44ba1158433799f42
+      internalID: -1429974800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91bf4e4b22359d5469970df17a430ff9
+      internalID: -1897762322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_051
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83fb8848aa52dbd479d9b4fece615a07
+      internalID: -299082795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_052
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67d927ade82b07f49be977345a80d258
+      internalID: -1002738352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_053
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c43af029cc3ed3d43a9b4bedfee1180d
+      internalID: -657669448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_054
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc49cda797cd3da4da3723e8c521558f
+      internalID: 89235919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_055
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e155ef4dd95d1984d8d7de6bf3282dbb
+      internalID: -752173291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_056
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ad37979f15fd704dbe91de9759c7ad3
+      internalID: 430957691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_057
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9671863b737f6364e8d60601bd542eb3
+      internalID: -104868161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_058
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d447dc7c6c568e4e95e713dfb09ef3b
+      internalID: -1974350609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_059
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 526ba95511adc0e469a05b4a854e38aa
+      internalID: -1164975434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccacee49b41624643bd6273f9509c2fb
+      internalID: -1409690527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_061
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef267f209e8e974fa24328ad228b2bf
+      internalID: 1950384339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_062
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc2436182dbfa604890d498178842d78
+      internalID: -2054594070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_063
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec069cde0dc331748a6a37cb42168abe
+      internalID: -751425494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_064
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45445c262d48d534292681e73828c607
+      internalID: -1640357857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_065
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1505239fc0167ef40b2c46f22a6b8dcd
+      internalID: -1103455829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_066
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0580df25520a0d448896b4cf30f86428
+      internalID: -269807898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_067
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2fd9b5675f9b8744bfd7a61b01b6883
+      internalID: 1570120074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_068
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9d85363ad34d494fab69a198233df70
+      internalID: -1664843147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_069
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee7f23e5af25b804a8807af1a736ef97
+      internalID: 1065084548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3131209a4cb421e44aea66a81cd3bab1
+      internalID: 1519313110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_071
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 345a9e1e1193db04ca990173ed829495
+      internalID: 741778548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_072
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54182d11b40a9f940a80e83a814c6fb4
+      internalID: 173954530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_073
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d8046733e9d6c946be18d11eb32d55c
+      internalID: -1002724521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_074
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b02f541ef21d35498dcf52dad2909e6
+      internalID: 200632681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_075
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d206ccd57bb00a42947f25a294f6cf4
+      internalID: -405576576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_076
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 873f140606019e647a8cc9a67b7fdb00
+      internalID: 1298046084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_077
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af0de28e7939e84c88886c3e49d3f3e
+      internalID: -1296074575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_078
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3274ac395b93cc40bd197585db22ee8
+      internalID: 1116844543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_079
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62b00552fa7cb584f928a067b205b5a8
+      internalID: 1627580161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0751a3624a6a51f45a904ebcced6d762
+      internalID: -2005970367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_081
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34935866b2b0dc54c916de458ae7545f
+      internalID: 131733864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_082
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b00370841c6860f4bacc72f571e14ce5
+      internalID: -1326110034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_083
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d93a702c0de5f9341be3b41b86543ce0
+      internalID: -562161860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_084
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8792b94c61e3a554eb188506b4972342
+      internalID: -239257053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_085
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e3a0f24395ea648bdd7456edad4fee
+      internalID: -685501466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_086
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f26116f7be2c5048a1c810a2eb59a63
+      internalID: 1158733339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_087
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 745ccda0a18c92e46af259f65f821180
+      internalID: -1172254374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_088
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6be923b6b59d39941b3623f8ac309eb3
+      internalID: -551333606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_089
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f19db5e54daa904985749ff9499e8f6
+      internalID: 1623472718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d044d3d5f11c7264d931db08b43c6edc
+      internalID: -302688756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_091
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72fc441dedd5ff04c9d574dfabb29aa7
+      internalID: 2119253603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_092
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb82b668f5f0ffb4da47db8e036a3e5f
+      internalID: -1245627347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_093
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795dcb7b92896f5428b9c0a876f72e61
+      internalID: -214042657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_094
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20e0cb617f8fc944ca1bd051e4faef65
+      internalID: -1394979537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_095
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93c14486b598c5547be6ed2705fa8c5c
+      internalID: -1530170227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_096
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09fc394968350bc4ca06d307b6947e60
+      internalID: -1359711839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_097
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85a4791ebe354414ca6c2c76c04157bd
+      internalID: 1805596435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_098
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f165b96539457104dad11e02df60a1ec
+      internalID: -918306764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_099
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82d0e64e950b56641b3b0309525734ab
+      internalID: 1831736857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9568c835406263145bcd4e2843441050
+      internalID: 2972005961536009221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_101
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b84ba2188643cf4cbf20200fe464118
+      internalID: 8376572906886931506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_102
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 617b18efeb55dce4f9865f30aed79321
+      internalID: 8686196845236543674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_103
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97958d6f1a12f314097e16f23a06ff86
+      internalID: 1002589155275130283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_104
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36ee01f20af1d964a8e5169019291fe9
+      internalID: 2285001601458508416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_105
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d75b0299e371804c8aaea8ff24fb1d1
+      internalID: 5253145699953434844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_106
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34591fac668fbd64fb3afe4f559d96a5
+      internalID: 6391826286589196281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_107
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acb195e8f76f8a241b5a45f0f47af914
+      internalID: -1353069624959657748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_108
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e074b6ae7fa3bd4aabb21dd3cc74496
+      internalID: -932776882612729649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_109
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43d5550c6cb1e6f438bdd86e46b124bc
+      internalID: 399644562716140011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 904c8e492be39a0419833b401f7c643c
+      internalID: -5469329436364980887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_111
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48200a534fb50684fbfbf23a98306479
+      internalID: 5031636814636492271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_112
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b66dbc6b162127e42a3936b76666f747
+      internalID: -2595565975971708629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_113
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5739092bb6c5ff846b423a0ab3eb75e7
+      internalID: -4400765945095986701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_114
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93cdcdafe442b3845a1445f8f337bf6f
+      internalID: -436635181567470480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_115
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bfb1a81023638d4f92adf24153b7a03
+      internalID: 5388109212560716771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_116
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b4ed7b57792ed47ac6ece0321bf2ba
+      internalID: 8181436343809758297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_117
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc403f87b0e0c4046be38c7b5deec6fb
+      internalID: 5197267021870144046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_118
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 346cea14efd1a7846a51d7c913e8f9ec
+      internalID: 5498427454293698369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_119
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd532d492bf06a3418034f79bba4e517
+      internalID: -6800733374017978604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49aa92d5f193ae14881822aa419de3b3
+      internalID: 1292341103268253638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_121
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55c6dd88f707bc24e91f6f856f86ce53
+      internalID: -5192446576362692565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_122
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3acc2997963120742a11a6906d4007bf
+      internalID: 3159010869582258084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_123
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15de59dd9cd399a408cea9e35e32ae63
+      internalID: -2765376811546542464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_124
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 319c238dfd0badd48b1e268ca769a5be
+      internalID: 3553591392755152928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_125
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04648a8daa12377408b8ed6b687aa399
+      internalID: -3228518165725874216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_DemonSigil_126
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 702274cce588c814b9a9abf793384c9c
+      internalID: 8983553431763042990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d749c400e98beba4085f41e21342b847
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Epic_DemonSigil_0: 2337429403565080009
+      Bow_Epic_DemonSigil_000: 1312473219
+      Bow_Epic_DemonSigil_001: -1437092191
+      Bow_Epic_DemonSigil_002: 1033603705
+      Bow_Epic_DemonSigil_003: 1552278131
+      Bow_Epic_DemonSigil_004: 703861788
+      Bow_Epic_DemonSigil_005: 1525377218
+      Bow_Epic_DemonSigil_006: -63424939
+      Bow_Epic_DemonSigil_007: -850555677
+      Bow_Epic_DemonSigil_008: -1154249181
+      Bow_Epic_DemonSigil_009: -599554748
+      Bow_Epic_DemonSigil_010: -272476050
+      Bow_Epic_DemonSigil_011: -1271499860
+      Bow_Epic_DemonSigil_012: 267961793
+      Bow_Epic_DemonSigil_013: -285345495
+      Bow_Epic_DemonSigil_014: 1218542887
+      Bow_Epic_DemonSigil_015: -1206855820
+      Bow_Epic_DemonSigil_016: -1563739454
+      Bow_Epic_DemonSigil_017: 1568951223
+      Bow_Epic_DemonSigil_018: 1775633516
+      Bow_Epic_DemonSigil_019: 1590448145
+      Bow_Epic_DemonSigil_020: -660567637
+      Bow_Epic_DemonSigil_021: 915457895
+      Bow_Epic_DemonSigil_022: -1244073103
+      Bow_Epic_DemonSigil_023: 1451889755
+      Bow_Epic_DemonSigil_024: 1323044881
+      Bow_Epic_DemonSigil_025: 236764932
+      Bow_Epic_DemonSigil_026: 1521388822
+      Bow_Epic_DemonSigil_027: -1968937227
+      Bow_Epic_DemonSigil_028: -782221492
+      Bow_Epic_DemonSigil_029: 577865549
+      Bow_Epic_DemonSigil_030: 155785445
+      Bow_Epic_DemonSigil_031: 1626848034
+      Bow_Epic_DemonSigil_032: -78518451
+      Bow_Epic_DemonSigil_033: 855307327
+      Bow_Epic_DemonSigil_034: 718993434
+      Bow_Epic_DemonSigil_035: 1467591666
+      Bow_Epic_DemonSigil_036: 153160090
+      Bow_Epic_DemonSigil_037: 1272197419
+      Bow_Epic_DemonSigil_038: -167591240
+      Bow_Epic_DemonSigil_039: -607118917
+      Bow_Epic_DemonSigil_040: 1020661750
+      Bow_Epic_DemonSigil_041: 739872019
+      Bow_Epic_DemonSigil_042: -855882599
+      Bow_Epic_DemonSigil_043: -1030594405
+      Bow_Epic_DemonSigil_044: -732706315
+      Bow_Epic_DemonSigil_045: 2106572826
+      Bow_Epic_DemonSigil_046: 193543245
+      Bow_Epic_DemonSigil_047: 1048214258
+      Bow_Epic_DemonSigil_048: -2138526544
+      Bow_Epic_DemonSigil_049: -1429974800
+      Bow_Epic_DemonSigil_050: -1897762322
+      Bow_Epic_DemonSigil_051: -299082795
+      Bow_Epic_DemonSigil_052: -1002738352
+      Bow_Epic_DemonSigil_053: -657669448
+      Bow_Epic_DemonSigil_054: 89235919
+      Bow_Epic_DemonSigil_055: -752173291
+      Bow_Epic_DemonSigil_056: 430957691
+      Bow_Epic_DemonSigil_057: -104868161
+      Bow_Epic_DemonSigil_058: -1974350609
+      Bow_Epic_DemonSigil_059: -1164975434
+      Bow_Epic_DemonSigil_060: -1409690527
+      Bow_Epic_DemonSigil_061: 1950384339
+      Bow_Epic_DemonSigil_062: -2054594070
+      Bow_Epic_DemonSigil_063: -751425494
+      Bow_Epic_DemonSigil_064: -1640357857
+      Bow_Epic_DemonSigil_065: -1103455829
+      Bow_Epic_DemonSigil_066: -269807898
+      Bow_Epic_DemonSigil_067: 1570120074
+      Bow_Epic_DemonSigil_068: -1664843147
+      Bow_Epic_DemonSigil_069: 1065084548
+      Bow_Epic_DemonSigil_070: 1519313110
+      Bow_Epic_DemonSigil_071: 741778548
+      Bow_Epic_DemonSigil_072: 173954530
+      Bow_Epic_DemonSigil_073: -1002724521
+      Bow_Epic_DemonSigil_074: 200632681
+      Bow_Epic_DemonSigil_075: -405576576
+      Bow_Epic_DemonSigil_076: 1298046084
+      Bow_Epic_DemonSigil_077: -1296074575
+      Bow_Epic_DemonSigil_078: 1116844543
+      Bow_Epic_DemonSigil_079: 1627580161
+      Bow_Epic_DemonSigil_080: -2005970367
+      Bow_Epic_DemonSigil_081: 131733864
+      Bow_Epic_DemonSigil_082: -1326110034
+      Bow_Epic_DemonSigil_083: -562161860
+      Bow_Epic_DemonSigil_084: -239257053
+      Bow_Epic_DemonSigil_085: -685501466
+      Bow_Epic_DemonSigil_086: 1158733339
+      Bow_Epic_DemonSigil_087: -1172254374
+      Bow_Epic_DemonSigil_088: -551333606
+      Bow_Epic_DemonSigil_089: 1623472718
+      Bow_Epic_DemonSigil_090: -302688756
+      Bow_Epic_DemonSigil_091: 2119253603
+      Bow_Epic_DemonSigil_092: -1245627347
+      Bow_Epic_DemonSigil_093: -214042657
+      Bow_Epic_DemonSigil_094: -1394979537
+      Bow_Epic_DemonSigil_095: -1530170227
+      Bow_Epic_DemonSigil_096: -1359711839
+      Bow_Epic_DemonSigil_097: 1805596435
+      Bow_Epic_DemonSigil_098: -918306764
+      Bow_Epic_DemonSigil_099: 1831736857
+      Bow_Epic_DemonSigil_1: 1691368852823582083
+      Bow_Epic_DemonSigil_10: 8085189919797552699
+      Bow_Epic_DemonSigil_100: 2972005961536009221
+      Bow_Epic_DemonSigil_101: 8376572906886931506
+      Bow_Epic_DemonSigil_102: 8686196845236543674
+      Bow_Epic_DemonSigil_103: 1002589155275130283
+      Bow_Epic_DemonSigil_104: 2285001601458508416
+      Bow_Epic_DemonSigil_105: 5253145699953434844
+      Bow_Epic_DemonSigil_106: 6391826286589196281
+      Bow_Epic_DemonSigil_107: -1353069624959657748
+      Bow_Epic_DemonSigil_108: -932776882612729649
+      Bow_Epic_DemonSigil_109: 399644562716140011
+      Bow_Epic_DemonSigil_11: -7204110015398198370
+      Bow_Epic_DemonSigil_110: -5469329436364980887
+      Bow_Epic_DemonSigil_111: 5031636814636492271
+      Bow_Epic_DemonSigil_112: -2595565975971708629
+      Bow_Epic_DemonSigil_113: -4400765945095986701
+      Bow_Epic_DemonSigil_114: -436635181567470480
+      Bow_Epic_DemonSigil_115: 5388109212560716771
+      Bow_Epic_DemonSigil_116: 8181436343809758297
+      Bow_Epic_DemonSigil_117: 5197267021870144046
+      Bow_Epic_DemonSigil_118: 5498427454293698369
+      Bow_Epic_DemonSigil_119: -6800733374017978604
+      Bow_Epic_DemonSigil_12: -187696420822670908
+      Bow_Epic_DemonSigil_120: 1292341103268253638
+      Bow_Epic_DemonSigil_121: -5192446576362692565
+      Bow_Epic_DemonSigil_122: 3159010869582258084
+      Bow_Epic_DemonSigil_123: -2765376811546542464
+      Bow_Epic_DemonSigil_124: 3553591392755152928
+      Bow_Epic_DemonSigil_125: -3228518165725874216
+      Bow_Epic_DemonSigil_126: 8983553431763042990
+      Bow_Epic_DemonSigil_127: -6234568617690088429
+      Bow_Epic_DemonSigil_128: 1535140592958416148
+      Bow_Epic_DemonSigil_129: 2633683224967824277
+      Bow_Epic_DemonSigil_13: -7353210026502663099
+      Bow_Epic_DemonSigil_130: -892569055496920566
+      Bow_Epic_DemonSigil_131: 2527853844272316576
+      Bow_Epic_DemonSigil_132: 1432817980716115257
+      Bow_Epic_DemonSigil_133: -6489971902863036935
+      Bow_Epic_DemonSigil_134: -6756625824858648024
+      Bow_Epic_DemonSigil_135: -2868240602987624441
+      Bow_Epic_DemonSigil_136: 7820071875734526515
+      Bow_Epic_DemonSigil_137: 2708318749014218942
+      Bow_Epic_DemonSigil_138: 3585250819974681452
+      Bow_Epic_DemonSigil_139: 3456851171800115882
+      Bow_Epic_DemonSigil_14: -7367119389272356072
+      Bow_Epic_DemonSigil_140: 5589249940669201652
+      Bow_Epic_DemonSigil_141: -7518311295453929842
+      Bow_Epic_DemonSigil_142: -557485805224142495
+      Bow_Epic_DemonSigil_143: -9090872696216308859
+      Bow_Epic_DemonSigil_144: 8770538154793869011
+      Bow_Epic_DemonSigil_145: -4334137464503795052
+      Bow_Epic_DemonSigil_146: 4612307805838539871
+      Bow_Epic_DemonSigil_147: -8125528240034033011
+      Bow_Epic_DemonSigil_148: -1540926634978576279
+      Bow_Epic_DemonSigil_149: -89461870263180063
+      Bow_Epic_DemonSigil_15: 2661481918909663997
+      Bow_Epic_DemonSigil_150: -2686969533919904512
+      Bow_Epic_DemonSigil_151: 19761435140291478
+      Bow_Epic_DemonSigil_152: -8606588149702854313
+      Bow_Epic_DemonSigil_153: 4367239476576332272
+      Bow_Epic_DemonSigil_154: 2578772519329217575
+      Bow_Epic_DemonSigil_155: 295198838933431384
+      Bow_Epic_DemonSigil_156: 1038445796760143245
+      Bow_Epic_DemonSigil_157: -6241298390559077575
+      Bow_Epic_DemonSigil_158: -1546271536359554701
+      Bow_Epic_DemonSigil_159: 6240907575583564327
+      Bow_Epic_DemonSigil_16: 8469998809419330771
+      Bow_Epic_DemonSigil_160: -7911675611151548193
+      Bow_Epic_DemonSigil_161: 4515396306311197996
+      Bow_Epic_DemonSigil_162: -8424088418622262461
+      Bow_Epic_DemonSigil_163: 6234246602627945150
+      Bow_Epic_DemonSigil_164: 6167844964659471301
+      Bow_Epic_DemonSigil_165: 5549185994479963705
+      Bow_Epic_DemonSigil_166: -8316253704117079384
+      Bow_Epic_DemonSigil_167: -7116253321301251028
+      Bow_Epic_DemonSigil_168: -6546728246038862450
+      Bow_Epic_DemonSigil_169: -2983355460237376661
+      Bow_Epic_DemonSigil_17: -8226635058761168912
+      Bow_Epic_DemonSigil_170: -5610946561713093385
+      Bow_Epic_DemonSigil_171: -2925770354943779345
+      Bow_Epic_DemonSigil_172: 3865634047002890462
+      Bow_Epic_DemonSigil_173: -7601454810694875595
+      Bow_Epic_DemonSigil_174: -7710813308422487655
+      Bow_Epic_DemonSigil_175: 5133228463492427062
+      Bow_Epic_DemonSigil_176: 2636524101896076804
+      Bow_Epic_DemonSigil_177: 2051297714679671830
+      Bow_Epic_DemonSigil_178: 8129704915231108207
+      Bow_Epic_DemonSigil_179: 6484607743746168521
+      Bow_Epic_DemonSigil_18: -136711587044782744
+      Bow_Epic_DemonSigil_180: -6857061779403330714
+      Bow_Epic_DemonSigil_181: 8404493079730620400
+      Bow_Epic_DemonSigil_182: 6210389272909889329
+      Bow_Epic_DemonSigil_183: -5714464882789081680
+      Bow_Epic_DemonSigil_184: 2729925677262785529
+      Bow_Epic_DemonSigil_185: 8353488864476870536
+      Bow_Epic_DemonSigil_186: -870375293629750530
+      Bow_Epic_DemonSigil_187: 6470254178007465522
+      Bow_Epic_DemonSigil_188: -1160549795260901304
+      Bow_Epic_DemonSigil_189: -651598182210307402
+      Bow_Epic_DemonSigil_19: 3923324084737021063
+      Bow_Epic_DemonSigil_190: -168668726522722321
+      Bow_Epic_DemonSigil_191: -1627753430217325536
+      Bow_Epic_DemonSigil_192: -7336028364427054996
+      Bow_Epic_DemonSigil_193: -8020345568792630950
+      Bow_Epic_DemonSigil_194: -8462415822037906548
+      Bow_Epic_DemonSigil_195: 7346835568948176176
+      Bow_Epic_DemonSigil_196: -8423245069214417445
+      Bow_Epic_DemonSigil_197: -8220001031937709753
+      Bow_Epic_DemonSigil_198: 4907607152422654779
+      Bow_Epic_DemonSigil_199: -3991649227517566472
+      Bow_Epic_DemonSigil_2: 6455508356227946313
+      Bow_Epic_DemonSigil_20: -3827950586520522880
+      Bow_Epic_DemonSigil_200: 3836562759831063394
+      Bow_Epic_DemonSigil_201: -6036179998206458002
+      Bow_Epic_DemonSigil_202: 8929897321457325301
+      Bow_Epic_DemonSigil_203: -619913485047726432
+      Bow_Epic_DemonSigil_204: 8098237926365735366
+      Bow_Epic_DemonSigil_205: 7311626716745301671
+      Bow_Epic_DemonSigil_206: 351654944704145031
+      Bow_Epic_DemonSigil_207: 1314701063336322280
+      Bow_Epic_DemonSigil_208: 270853331886276298
+      Bow_Epic_DemonSigil_209: -1942644645775975224
+      Bow_Epic_DemonSigil_21: -4402583978464680243
+      Bow_Epic_DemonSigil_210: -4872371283922755739
+      Bow_Epic_DemonSigil_211: 8543743180564963767
+      Bow_Epic_DemonSigil_212: -4239644524076768934
+      Bow_Epic_DemonSigil_213: 698639315681337227
+      Bow_Epic_DemonSigil_214: 8172547329925139803
+      Bow_Epic_DemonSigil_215: -1948477464513929035
+      Bow_Epic_DemonSigil_216: 8565950909855805389
+      Bow_Epic_DemonSigil_217: 4088736266265160259
+      Bow_Epic_DemonSigil_218: -9034332610747765186
+      Bow_Epic_DemonSigil_219: 83798329429458153
+      Bow_Epic_DemonSigil_22: -2812840623606892033
+      Bow_Epic_DemonSigil_220: -6225305108303652044
+      Bow_Epic_DemonSigil_221: -1827264292586237762
+      Bow_Epic_DemonSigil_222: 4897379609765289737
+      Bow_Epic_DemonSigil_223: 3248872097171804220
+      Bow_Epic_DemonSigil_224: -8110159222372278100
+      Bow_Epic_DemonSigil_225: 2434431521287213597
+      Bow_Epic_DemonSigil_226: 5222768281677302575
+      Bow_Epic_DemonSigil_227: 5337886839886843757
+      Bow_Epic_DemonSigil_228: 2728039941053861456
+      Bow_Epic_DemonSigil_229: 3510865435811320416
+      Bow_Epic_DemonSigil_23: 8054868846394828472
+      Bow_Epic_DemonSigil_230: 3337662594699637911
+      Bow_Epic_DemonSigil_231: 2390510725571582658
+      Bow_Epic_DemonSigil_232: 3772963452939632504
+      Bow_Epic_DemonSigil_233: -5404515189073728159
+      Bow_Epic_DemonSigil_234: -6577676773125474180
+      Bow_Epic_DemonSigil_235: -862574298930588157
+      Bow_Epic_DemonSigil_236: -2559866871738311043
+      Bow_Epic_DemonSigil_237: -4171929581900850619
+      Bow_Epic_DemonSigil_238: 2004082382154771700
+      Bow_Epic_DemonSigil_239: 6176487224779383168
+      Bow_Epic_DemonSigil_24: -4655949685274258512
+      Bow_Epic_DemonSigil_240: -7110654852706742329
+      Bow_Epic_DemonSigil_241: 8276851962014823160
+      Bow_Epic_DemonSigil_242: 2995819750388583307
+      Bow_Epic_DemonSigil_243: 5583581555458197180
+      Bow_Epic_DemonSigil_244: -8564413416488277112
+      Bow_Epic_DemonSigil_245: 788351841243789241
+      Bow_Epic_DemonSigil_25: 2310446801343999382
+      Bow_Epic_DemonSigil_26: -2149997290080822069
+      Bow_Epic_DemonSigil_27: 866890138990798834
+      Bow_Epic_DemonSigil_28: 2764705100469609161
+      Bow_Epic_DemonSigil_29: -6866681384113165236
+      Bow_Epic_DemonSigil_3: -435930137506647929
+      Bow_Epic_DemonSigil_30: 1881977989705682548
+      Bow_Epic_DemonSigil_31: -6319805976341132263
+      Bow_Epic_DemonSigil_32: -471672204835997497
+      Bow_Epic_DemonSigil_33: 4783424535836393303
+      Bow_Epic_DemonSigil_34: 7902828945815009946
+      Bow_Epic_DemonSigil_35: 5995315601603895835
+      Bow_Epic_DemonSigil_36: 1678716571691326036
+      Bow_Epic_DemonSigil_37: -3891100791341748970
+      Bow_Epic_DemonSigil_38: 1332791304009241433
+      Bow_Epic_DemonSigil_39: -6406243151893039155
+      Bow_Epic_DemonSigil_4: -8774768933837247099
+      Bow_Epic_DemonSigil_40: 7760873371798319158
+      Bow_Epic_DemonSigil_41: -6542562144141302704
+      Bow_Epic_DemonSigil_42: 7470652457926854134
+      Bow_Epic_DemonSigil_43: 3498539572223053307
+      Bow_Epic_DemonSigil_44: -1338117532141423078
+      Bow_Epic_DemonSigil_45: 5874034556950927872
+      Bow_Epic_DemonSigil_46: 1852871291344729789
+      Bow_Epic_DemonSigil_47: -8101433518445560787
+      Bow_Epic_DemonSigil_48: -8457759777051970576
+      Bow_Epic_DemonSigil_49: 865026997824332515
+      Bow_Epic_DemonSigil_5: 3371593816932620798
+      Bow_Epic_DemonSigil_50: -7443200532241040999
+      Bow_Epic_DemonSigil_51: -765000300771625855
+      Bow_Epic_DemonSigil_52: -2728353010215165529
+      Bow_Epic_DemonSigil_53: -780013606821538786
+      Bow_Epic_DemonSigil_54: 952024626197217881
+      Bow_Epic_DemonSigil_55: -7835348083802372405
+      Bow_Epic_DemonSigil_56: -6378637467689352294
+      Bow_Epic_DemonSigil_57: 7968049955863004231
+      Bow_Epic_DemonSigil_58: 6752078817420380348
+      Bow_Epic_DemonSigil_59: -47405042794944711
+      Bow_Epic_DemonSigil_6: 4439317436903513158
+      Bow_Epic_DemonSigil_60: -797339308455037133
+      Bow_Epic_DemonSigil_61: -3516092668163243327
+      Bow_Epic_DemonSigil_62: -4861998540312656184
+      Bow_Epic_DemonSigil_63: 4136903788328373311
+      Bow_Epic_DemonSigil_64: 8504048784692131711
+      Bow_Epic_DemonSigil_65: 5825945706514377377
+      Bow_Epic_DemonSigil_66: -5307576426621627758
+      Bow_Epic_DemonSigil_67: 6795858033073206547
+      Bow_Epic_DemonSigil_68: -2338872794865401119
+      Bow_Epic_DemonSigil_69: -131212516543404458
+      Bow_Epic_DemonSigil_7: 5057126630961978668
+      Bow_Epic_DemonSigil_70: 2565890007318065852
+      Bow_Epic_DemonSigil_71: 1714156190288593412
+      Bow_Epic_DemonSigil_72: -4220804598227165723
+      Bow_Epic_DemonSigil_73: -919589009030221855
+      Bow_Epic_DemonSigil_74: 2665727420540579393
+      Bow_Epic_DemonSigil_75: 3587337823122518347
+      Bow_Epic_DemonSigil_76: -4721372331020447185
+      Bow_Epic_DemonSigil_77: -6134597013130756633
+      Bow_Epic_DemonSigil_78: -7114883025777327851
+      Bow_Epic_DemonSigil_79: 8753403573737963244
+      Bow_Epic_DemonSigil_8: -1311877402526286354
+      Bow_Epic_DemonSigil_80: -7584363915686228400
+      Bow_Epic_DemonSigil_81: -4143053181038606835
+      Bow_Epic_DemonSigil_82: -6597979951087227330
+      Bow_Epic_DemonSigil_83: 3478225460603119772
+      Bow_Epic_DemonSigil_84: 8237565079327605666
+      Bow_Epic_DemonSigil_85: 5632580128627178459
+      Bow_Epic_DemonSigil_86: 1710876183780301216
+      Bow_Epic_DemonSigil_87: -168436445989008201
+      Bow_Epic_DemonSigil_88: 3149837207057154332
+      Bow_Epic_DemonSigil_89: 4918037967610865301
+      Bow_Epic_DemonSigil_9: -8945992487496380952
+      Bow_Epic_DemonSigil_90: -1924638787056333236
+      Bow_Epic_DemonSigil_91: 5382738143084295
+      Bow_Epic_DemonSigil_92: -3722267614105465956
+      Bow_Epic_DemonSigil_93: -5056440271797471806
+      Bow_Epic_DemonSigil_94: 6921911823571053869
+      Bow_Epic_DemonSigil_95: 5886487373537303446
+      Bow_Epic_DemonSigil_96: -6211409874815821247
+      Bow_Epic_DemonSigil_97: -9165045385003932656
+      Bow_Epic_DemonSigil_98: -4265465754107362321
+      Bow_Epic_DemonSigil_99: 1108217340631595117
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,5863 @@
+fileFormatVersion: 2
+guid: e4a2d2d40bd5143408b405f692085b57
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4665819738765587764
+    second: Bow_Leg_BloodExplosion_0
+  - first:
+      213: 8436063487087984545
+    second: Bow_Leg_BloodExplosion_1
+  - first:
+      213: -6903560446050985931
+    second: Bow_Leg_BloodExplosion_2
+  - first:
+      213: 48565066178152429
+    second: Bow_Leg_BloodExplosion_3
+  - first:
+      213: -5188126001997951646
+    second: Bow_Leg_BloodExplosion_4
+  - first:
+      213: -517310337005963553
+    second: Bow_Leg_BloodExplosion_5
+  - first:
+      213: 643277555276281967
+    second: Bow_Leg_BloodExplosion_6
+  - first:
+      213: 4654288253344283012
+    second: Bow_Leg_BloodExplosion_7
+  - first:
+      213: 7825070942892062792
+    second: Bow_Leg_BloodExplosion_8
+  - first:
+      213: -19137231288522499
+    second: Bow_Leg_BloodExplosion_9
+  - first:
+      213: 9123220939743454142
+    second: Bow_Leg_BloodExplosion_10
+  - first:
+      213: -3843342814944354134
+    second: Bow_Leg_BloodExplosion_11
+  - first:
+      213: -2370810638910721129
+    second: Bow_Leg_BloodExplosion_12
+  - first:
+      213: -32294291314588693
+    second: Bow_Leg_BloodExplosion_13
+  - first:
+      213: -1505929670110623865
+    second: Bow_Leg_BloodExplosion_14
+  - first:
+      213: -2365928098652381309
+    second: Bow_Leg_BloodExplosion_15
+  - first:
+      213: 5747963784441719477
+    second: Bow_Leg_BloodExplosion_16
+  - first:
+      213: -8940113884234497287
+    second: Bow_Leg_BloodExplosion_17
+  - first:
+      213: -2698128668327914241
+    second: Bow_Leg_BloodExplosion_18
+  - first:
+      213: 1401888552328503435
+    second: Bow_Leg_BloodExplosion_19
+  - first:
+      213: 3675244030806917276
+    second: Bow_Leg_BloodExplosion_20
+  - first:
+      213: -5434129843257259191
+    second: Bow_Leg_BloodExplosion_21
+  - first:
+      213: -330498472198512874
+    second: Bow_Leg_BloodExplosion_22
+  - first:
+      213: -6968542506092547426
+    second: Bow_Leg_BloodExplosion_23
+  - first:
+      213: 5966025424306319437
+    second: Bow_Leg_BloodExplosion_24
+  - first:
+      213: -4060496905682170208
+    second: Bow_Leg_BloodExplosion_25
+  - first:
+      213: -1226256560122069169
+    second: Bow_Leg_BloodExplosion_26
+  - first:
+      213: -2666073814368591435
+    second: Bow_Leg_BloodExplosion_27
+  - first:
+      213: -2004359807015098449
+    second: Bow_Leg_BloodExplosion_28
+  - first:
+      213: -758959676588026582
+    second: Bow_Leg_BloodExplosion_29
+  - first:
+      213: -2151532335926879530
+    second: Bow_Leg_BloodExplosion_30
+  - first:
+      213: 1804727864244595447
+    second: Bow_Leg_BloodExplosion_31
+  - first:
+      213: -5932254032871929892
+    second: Bow_Leg_BloodExplosion_32
+  - first:
+      213: 379852905135847880
+    second: Bow_Leg_BloodExplosion_33
+  - first:
+      213: 7165004242113764967
+    second: Bow_Leg_BloodExplosion_34
+  - first:
+      213: -199493477255842921
+    second: Bow_Leg_BloodExplosion_35
+  - first:
+      213: 8070401727245325102
+    second: Bow_Leg_BloodExplosion_36
+  - first:
+      213: -1554989819235479209
+    second: Bow_Leg_BloodExplosion_37
+  - first:
+      213: 3064542603137960252
+    second: Bow_Leg_BloodExplosion_38
+  - first:
+      213: 7236663287524080195
+    second: Bow_Leg_BloodExplosion_39
+  - first:
+      213: -4100202120751448427
+    second: Bow_Leg_BloodExplosion_40
+  - first:
+      213: 2354892431373035576
+    second: Bow_Leg_BloodExplosion_41
+  - first:
+      213: -8782553272953360885
+    second: Bow_Leg_BloodExplosion_42
+  - first:
+      213: 7024879732719692986
+    second: Bow_Leg_BloodExplosion_43
+  - first:
+      213: -2790061923373465908
+    second: Bow_Leg_BloodExplosion_44
+  - first:
+      213: -8233236196997603850
+    second: Bow_Leg_BloodExplosion_45
+  - first:
+      213: -7241775576906895653
+    second: Bow_Leg_BloodExplosion_46
+  - first:
+      213: -7987641440317451774
+    second: Bow_Leg_BloodExplosion_47
+  - first:
+      213: -2460499116556069893
+    second: Bow_Leg_BloodExplosion_48
+  - first:
+      213: -8841673111843440228
+    second: Bow_Leg_BloodExplosion_49
+  - first:
+      213: -5575558615812931059
+    second: Bow_Leg_BloodExplosion_50
+  - first:
+      213: -2293848587982542919
+    second: Bow_Leg_BloodExplosion_51
+  - first:
+      213: 138479428386886708
+    second: Bow_Leg_BloodExplosion_52
+  - first:
+      213: 8970642970235757982
+    second: Bow_Leg_BloodExplosion_53
+  - first:
+      213: 139392799955659830
+    second: Bow_Leg_BloodExplosion_54
+  - first:
+      213: -6236935416470372463
+    second: Bow_Leg_BloodExplosion_55
+  - first:
+      213: 3119633235761149970
+    second: Bow_Leg_BloodExplosion_56
+  - first:
+      213: -78760054615058051
+    second: Bow_Leg_BloodExplosion_57
+  - first:
+      213: -2907152977107004150
+    second: Bow_Leg_BloodExplosion_58
+  - first:
+      213: -8240996575063937240
+    second: Bow_Leg_BloodExplosion_59
+  - first:
+      213: 8329168596858065334
+    second: Bow_Leg_BloodExplosion_60
+  - first:
+      213: -2489747058082972234
+    second: Bow_Leg_BloodExplosion_61
+  - first:
+      213: 5322380776380544559
+    second: Bow_Leg_BloodExplosion_62
+  - first:
+      213: -42038566057466388
+    second: Bow_Leg_BloodExplosion_63
+  - first:
+      213: 1681359139039387687
+    second: Bow_Leg_BloodExplosion_64
+  - first:
+      213: -4730430606334989498
+    second: Bow_Leg_BloodExplosion_65
+  - first:
+      213: 1951543661735252122
+    second: Bow_Leg_BloodExplosion_66
+  - first:
+      213: 7975675392857361008
+    second: Bow_Leg_BloodExplosion_67
+  - first:
+      213: -6085944229454433639
+    second: Bow_Leg_BloodExplosion_68
+  - first:
+      213: -1972811618742827744
+    second: Bow_Leg_BloodExplosion_69
+  - first:
+      213: -5200110559325313903
+    second: Bow_Leg_BloodExplosion_70
+  - first:
+      213: -4673075035134053951
+    second: Bow_Leg_BloodExplosion_71
+  - first:
+      213: 4086344692496757262
+    second: Bow_Leg_BloodExplosion_72
+  - first:
+      213: 734894981639938398
+    second: Bow_Leg_BloodExplosion_73
+  - first:
+      213: -8004590970617701054
+    second: Bow_Leg_BloodExplosion_74
+  - first:
+      213: -4850070451915540898
+    second: Bow_Leg_BloodExplosion_75
+  - first:
+      213: 256479317053458331
+    second: Bow_Leg_BloodExplosion_76
+  - first:
+      213: 3029032695795267289
+    second: Bow_Leg_BloodExplosion_77
+  - first:
+      213: -2388418872264683483
+    second: Bow_Leg_BloodExplosion_78
+  - first:
+      213: -296697802678269388
+    second: Bow_Leg_BloodExplosion_79
+  - first:
+      213: 5351582813140529892
+    second: Bow_Leg_BloodExplosion_80
+  - first:
+      213: 96187569674553848
+    second: Bow_Leg_BloodExplosion_81
+  - first:
+      213: 6552594009660932458
+    second: Bow_Leg_BloodExplosion_82
+  - first:
+      213: 6428573126860813258
+    second: Bow_Leg_BloodExplosion_83
+  - first:
+      213: -5984389213491019775
+    second: Bow_Leg_BloodExplosion_84
+  - first:
+      213: 4396064491359255516
+    second: Bow_Leg_BloodExplosion_85
+  - first:
+      213: 7834087906211687973
+    second: Bow_Leg_BloodExplosion_86
+  - first:
+      213: 6893722781047326772
+    second: Bow_Leg_BloodExplosion_87
+  - first:
+      213: 8292804980430037734
+    second: Bow_Leg_BloodExplosion_88
+  - first:
+      213: 6165639305412108471
+    second: Bow_Leg_BloodExplosion_89
+  - first:
+      213: -6566545609938595107
+    second: Bow_Leg_BloodExplosion_90
+  - first:
+      213: -504803718046737626
+    second: Bow_Leg_BloodExplosion_91
+  - first:
+      213: 5073849280140815286
+    second: Bow_Leg_BloodExplosion_92
+  - first:
+      213: -8761766429531063068
+    second: Bow_Leg_BloodExplosion_93
+  - first:
+      213: -4363499150003300258
+    second: Bow_Leg_BloodExplosion_94
+  - first:
+      213: 4686646349904465215
+    second: Bow_Leg_BloodExplosion_95
+  - first:
+      213: -4710165988859765851
+    second: Bow_Leg_BloodExplosion_96
+  - first:
+      213: 1985446601283340814
+    second: Bow_Leg_BloodExplosion_97
+  - first:
+      213: 1781486764147562615
+    second: Bow_Leg_BloodExplosion_98
+  - first:
+      213: 3894755643525867438
+    second: Bow_Leg_BloodExplosion_99
+  - first:
+      213: 7533075045199310829
+    second: Bow_Leg_BloodExplosion_100
+  - first:
+      213: -7285048771172284771
+    second: Bow_Leg_BloodExplosion_101
+  - first:
+      213: -6212225556118625400
+    second: Bow_Leg_BloodExplosion_102
+  - first:
+      213: 7671741942236796888
+    second: Bow_Leg_BloodExplosion_103
+  - first:
+      213: 5072299394978749883
+    second: Bow_Leg_BloodExplosion_104
+  - first:
+      213: -6592314956174522484
+    second: Bow_Leg_BloodExplosion_105
+  - first:
+      213: 2601009091965075398
+    second: Bow_Leg_BloodExplosion_106
+  - first:
+      213: 5466660092602905372
+    second: Bow_Leg_BloodExplosion_107
+  - first:
+      213: -6885204810111607462
+    second: Bow_Leg_BloodExplosion_108
+  - first:
+      213: 2822129257005477530
+    second: Bow_Leg_BloodExplosion_109
+  - first:
+      213: -7596600667702026702
+    second: Bow_Leg_BloodExplosion_110
+  - first:
+      213: -1678052762618345630
+    second: Bow_Leg_BloodExplosion_111
+  - first:
+      213: 7062275694847945045
+    second: Bow_Leg_BloodExplosion_112
+  - first:
+      213: 1410398668575545788
+    second: Bow_Leg_BloodExplosion_113
+  - first:
+      213: 6258865617428964771
+    second: Bow_Leg_BloodExplosion_114
+  - first:
+      213: -3491227354756967925
+    second: Bow_Leg_BloodExplosion_115
+  - first:
+      213: -331516637312832966
+    second: Bow_Leg_BloodExplosion_116
+  - first:
+      213: 3999239380656347134
+    second: Bow_Leg_BloodExplosion_117
+  - first:
+      213: -2789426651562390380
+    second: Bow_Leg_BloodExplosion_118
+  - first:
+      213: -6377061413434904156
+    second: Bow_Leg_BloodExplosion_119
+  - first:
+      213: 876813191668239917
+    second: Bow_Leg_BloodExplosion_120
+  - first:
+      213: 2943592231434560719
+    second: Bow_Leg_BloodExplosion_121
+  - first:
+      213: 367376992727316894
+    second: Bow_Leg_BloodExplosion_122
+  - first:
+      213: -318461578459610533
+    second: Bow_Leg_BloodExplosion_123
+  - first:
+      213: -5879006992853003327
+    second: Bow_Leg_BloodExplosion_124
+  - first:
+      213: 5114452662495997080
+    second: Bow_Leg_BloodExplosion_125
+  - first:
+      213: 2683714602995957557
+    second: Bow_Leg_BloodExplosion_126
+  - first:
+      213: -7066155357426170800
+    second: Bow_Leg_BloodExplosion_127
+  - first:
+      213: 1268031476982280641
+    second: Bow_Leg_BloodExplosion_128
+  - first:
+      213: 7500145441477741983
+    second: Bow_Leg_BloodExplosion_129
+  - first:
+      213: 7708452442308457069
+    second: Bow_Leg_BloodExplosion_130
+  - first:
+      213: 529134499168621528
+    second: Bow_Leg_BloodExplosion_131
+  - first:
+      213: 8672945503238984837
+    second: Bow_Leg_BloodExplosion_132
+  - first:
+      213: 738639530641360349
+    second: Bow_Leg_BloodExplosion_133
+  - first:
+      213: 3909053371878250710
+    second: Bow_Leg_BloodExplosion_134
+  - first:
+      213: -6750231776025725364
+    second: Bow_Leg_BloodExplosion_135
+  - first:
+      213: -4117982331915213404
+    second: Bow_Leg_BloodExplosion_136
+  - first:
+      213: -1508383865422914095
+    second: Bow_Leg_BloodExplosion_137
+  - first:
+      213: 6543202126540079883
+    second: Bow_Leg_BloodExplosion_138
+  - first:
+      213: 4870552084504972397
+    second: Bow_Leg_BloodExplosion_139
+  - first:
+      213: 3529053233057741996
+    second: Bow_Leg_BloodExplosion_140
+  - first:
+      213: -3331001985042677974
+    second: Bow_Leg_BloodExplosion_141
+  - first:
+      213: 2847883755506386813
+    second: Bow_Leg_BloodExplosion_142
+  - first:
+      213: -1047417326087708115
+    second: Bow_Leg_BloodExplosion_143
+  - first:
+      213: -2946763125374145975
+    second: Bow_Leg_BloodExplosion_144
+  - first:
+      213: -7348816318854941993
+    second: Bow_Leg_BloodExplosion_145
+  - first:
+      213: 8716751280662263193
+    second: Bow_Leg_BloodExplosion_146
+  - first:
+      213: 1335975267297004547
+    second: Bow_Leg_BloodExplosion_147
+  - first:
+      213: 1889742659924157368
+    second: Bow_Leg_BloodExplosion_148
+  - first:
+      213: -1921432372749633723
+    second: Bow_Leg_BloodExplosion_149
+  - first:
+      213: 7165886520508797981
+    second: Bow_Leg_BloodExplosion_150
+  - first:
+      213: 4094879339400032142
+    second: Bow_Leg_BloodExplosion_151
+  - first:
+      213: -5414927466344586336
+    second: Bow_Leg_BloodExplosion_152
+  - first:
+      213: -9143845839270126761
+    second: Bow_Leg_BloodExplosion_153
+  - first:
+      213: 8606691894733175847
+    second: Bow_Leg_BloodExplosion_154
+  - first:
+      213: 1316954130471480984
+    second: Bow_Leg_BloodExplosion_155
+  - first:
+      213: 9203515582990582477
+    second: Bow_Leg_BloodExplosion_156
+  - first:
+      213: -7952069626497096429
+    second: Bow_Leg_BloodExplosion_157
+  - first:
+      213: 2940299943587688546
+    second: Bow_Leg_BloodExplosion_158
+  - first:
+      213: 1040767121044985506
+    second: Bow_Leg_BloodExplosion_159
+  - first:
+      213: -6060156739197804556
+    second: Bow_Leg_BloodExplosion_160
+  - first:
+      213: -1432157705219277948
+    second: Bow_Leg_BloodExplosion_161
+  - first:
+      213: 2621860680690540451
+    second: Bow_Leg_BloodExplosion_162
+  - first:
+      213: -1863981447561141529
+    second: Bow_Leg_BloodExplosion_163
+  - first:
+      213: -5035672746279333439
+    second: Bow_Leg_BloodExplosion_164
+  - first:
+      213: 6405986204285268079
+    second: Bow_Leg_BloodExplosion_165
+  - first:
+      213: -9082798317202120325
+    second: Bow_Leg_BloodExplosion_166
+  - first:
+      213: 7762274745610062384
+    second: Bow_Leg_BloodExplosion_167
+  - first:
+      213: -8302548611697792770
+    second: Bow_Leg_BloodExplosion_168
+  - first:
+      213: -3140446392282515571
+    second: Bow_Leg_BloodExplosion_169
+  - first:
+      213: 2134263523784830381
+    second: Bow_Leg_BloodExplosion_170
+  - first:
+      213: 1390135967015688719
+    second: Bow_Leg_BloodExplosion_171
+  - first:
+      213: -4286985653109704759
+    second: Bow_Leg_BloodExplosion_172
+  - first:
+      213: -3213781557980494777
+    second: Bow_Leg_BloodExplosion_173
+  - first:
+      213: 7264364995561775869
+    second: Bow_Leg_BloodExplosion_174
+  - first:
+      213: -6055121975718224784
+    second: Bow_Leg_BloodExplosion_175
+  - first:
+      213: 561462992127526246
+    second: Bow_Leg_BloodExplosion_176
+  - first:
+      213: -6423459844863292951
+    second: Bow_Leg_BloodExplosion_177
+  - first:
+      213: -215694687489310601
+    second: Bow_Leg_BloodExplosion_178
+  - first:
+      213: 5285193600869851854
+    second: Bow_Leg_BloodExplosion_179
+  - first:
+      213: -7792691647194412421
+    second: Bow_Leg_BloodExplosion_180
+  - first:
+      213: 8370856938323752151
+    second: Bow_Leg_BloodExplosion_181
+  - first:
+      213: 2823835981663420545
+    second: Bow_Leg_BloodExplosion_182
+  - first:
+      213: 8527395268708433736
+    second: Bow_Leg_BloodExplosion_183
+  - first:
+      213: -763090942697670702
+    second: Bow_Leg_BloodExplosion_184
+  - first:
+      213: -5063226665196391620
+    second: Bow_Leg_BloodExplosion_185
+  - first:
+      213: 216113684229153193
+    second: Bow_Leg_BloodExplosion_186
+  - first:
+      213: -6831835530621073929
+    second: Bow_Leg_BloodExplosion_187
+  - first:
+      213: -6679472897995312558
+    second: Bow_Leg_BloodExplosion_188
+  - first:
+      213: 714511470232342558
+    second: Bow_Leg_BloodExplosion_189
+  - first:
+      213: -9116725412656199820
+    second: Bow_Leg_BloodExplosion_190
+  - first:
+      213: -3848096392629924476
+    second: Bow_Leg_BloodExplosion_191
+  - first:
+      213: 7047201094882511473
+    second: Bow_Leg_BloodExplosion_192
+  - first:
+      213: 6641231096198372252
+    second: Bow_Leg_BloodExplosion_193
+  - first:
+      213: -338173819215471326
+    second: Bow_Leg_BloodExplosion_194
+  - first:
+      213: 934937160845413086
+    second: Bow_Leg_BloodExplosion_195
+  - first:
+      213: 7805932793691329236
+    second: Bow_Leg_BloodExplosion_196
+  - first:
+      213: 166967482779429483
+    second: Bow_Leg_BloodExplosion_197
+  - first:
+      213: -8223327753503701264
+    second: Bow_Leg_BloodExplosion_198
+  - first:
+      213: -4833902095700799682
+    second: Bow_Leg_BloodExplosion_199
+  - first:
+      213: -5602562277136875457
+    second: Bow_Leg_BloodExplosion_200
+  - first:
+      213: -8534017628426118131
+    second: Bow_Leg_BloodExplosion_201
+  - first:
+      213: -3746118156855443827
+    second: Bow_Leg_BloodExplosion_202
+  - first:
+      213: 2169237004255184216
+    second: Bow_Leg_BloodExplosion_203
+  - first:
+      213: 119410788951706586
+    second: Bow_Leg_BloodExplosion_204
+  - first:
+      213: 4766859561257794977
+    second: Bow_Leg_BloodExplosion_205
+  - first:
+      213: -4801089637181590123
+    second: Bow_Leg_BloodExplosion_206
+  - first:
+      213: 4697790964372032703
+    second: Bow_Leg_BloodExplosion_207
+  - first:
+      213: 992065640104078170
+    second: Bow_Leg_BloodExplosion_208
+  - first:
+      213: 6422171774907264003
+    second: Bow_Leg_BloodExplosion_209
+  - first:
+      213: 6068524513705751015
+    second: Bow_Leg_BloodExplosion_210
+  - first:
+      213: 6239216508150398330
+    second: Bow_Leg_BloodExplosion_211
+  - first:
+      213: -3446859185233370705
+    second: Bow_Leg_BloodExplosion_212
+  - first:
+      213: 4033242376106714704
+    second: Bow_Leg_BloodExplosion_213
+  - first:
+      213: 2466576874659389741
+    second: Bow_Leg_BloodExplosion_214
+  - first:
+      213: 2387871859560089519
+    second: Bow_Leg_BloodExplosion_215
+  - first:
+      213: -4792986293148696008
+    second: Bow_Leg_BloodExplosion_216
+  - first:
+      213: -384330233846304254
+    second: Bow_Leg_BloodExplosion_217
+  - first:
+      213: -962211476352706568
+    second: Bow_Leg_BloodExplosion_218
+  - first:
+      213: -2462000664479059730
+    second: Bow_Leg_BloodExplosion_219
+  - first:
+      213: 8926574241596420977
+    second: Bow_Leg_BloodExplosion_220
+  - first:
+      213: 8498637045894556458
+    second: Bow_Leg_BloodExplosion_221
+  - first:
+      213: 7358003918326382443
+    second: Bow_Leg_BloodExplosion_222
+  - first:
+      213: -7942637658325183888
+    second: Bow_Leg_BloodExplosion_223
+  - first:
+      213: 8447838410166730184
+    second: Bow_Leg_BloodExplosion_224
+  - first:
+      213: -3436535388861333653
+    second: Bow_Leg_BloodExplosion_225
+  - first:
+      213: -1246579420477940146
+    second: Bow_Leg_BloodExplosion_226
+  - first:
+      213: 3483460111206877770
+    second: Bow_Leg_BloodExplosion_227
+  - first:
+      213: 5634737181685321995
+    second: Bow_Leg_BloodExplosion_228
+  - first:
+      213: 7842880188170372519
+    second: Bow_Leg_BloodExplosion_229
+  - first:
+      213: -6764374295257710898
+    second: Bow_Leg_BloodExplosion_230
+  - first:
+      213: 3474002791224602505
+    second: Bow_Leg_BloodExplosion_231
+  - first:
+      213: -5097503005036683524
+    second: Bow_Leg_BloodExplosion_232
+  - first:
+      213: -2465471462750803150
+    second: Bow_Leg_BloodExplosion_233
+  - first:
+      213: -6378467252545312657
+    second: Bow_Leg_BloodExplosion_234
+  - first:
+      213: -1502916739298885368
+    second: Bow_Leg_BloodExplosion_235
+  - first:
+      213: -6956667987686781802
+    second: Bow_Leg_BloodExplosion_236
+  - first:
+      213: -216034252873416533
+    second: Bow_Leg_BloodExplosion_237
+  - first:
+      213: 4580947620146399718
+    second: Bow_Leg_BloodExplosion_238
+  - first:
+      213: 2228741899861889838
+    second: Bow_Leg_BloodExplosion_239
+  - first:
+      213: 2757977247717107180
+    second: Bow_Leg_BloodExplosion_240
+  - first:
+      213: 4325814008914073162
+    second: Bow_Leg_BloodExplosion_241
+  - first:
+      213: -7112544081310444826
+    second: Bow_Leg_BloodExplosion_242
+  - first:
+      213: -5333255965784805331
+    second: Bow_Leg_BloodExplosion_243
+  - first:
+      213: 2981881794308469984
+    second: Bow_Leg_BloodExplosion_244
+  - first:
+      213: 886888148393297017
+    second: Bow_Leg_BloodExplosion_245
+  - first:
+      213: -2417985693265747389
+    second: Bow_Leg_BloodExplosion_246
+  - first:
+      213: 678529068795618494
+    second: Bow_Leg_BloodExplosion_247
+  - first:
+      213: 8511455736812648352
+    second: Bow_Leg_BloodExplosion_248
+  - first:
+      213: -3535076266181683646
+    second: Bow_Leg_BloodExplosion_249
+  - first:
+      213: -2669164403123906597
+    second: Bow_Leg_BloodExplosion_250
+  - first:
+      213: -1262802432676255343
+    second: Bow_Leg_BloodExplosion_251
+  - first:
+      213: -3341028809949954670
+    second: Bow_Leg_BloodExplosion_252
+  - first:
+      213: -6751091117995531116
+    second: Bow_Leg_BloodExplosion_253
+  - first:
+      213: -2094311767134906953
+    second: Bow_Leg_BloodExplosion_254
+  - first:
+      213: -6212041800836116604
+    second: Bow_Leg_BloodExplosion_255
+  - first:
+      213: -8629975055755909342
+    second: Bow_Leg_BloodExplosion_256
+  - first:
+      213: -8846011208872935451
+    second: Bow_Leg_BloodExplosion_257
+  - first:
+      213: -9038845471170121566
+    second: Bow_Leg_BloodExplosion_258
+  - first:
+      213: 4713197297337848207
+    second: Bow_Leg_BloodExplosion_259
+  - first:
+      213: 5914932310231732466
+    second: Bow_Leg_BloodExplosion_260
+  - first:
+      213: 991232843622220766
+    second: Bow_Leg_BloodExplosion_261
+  - first:
+      213: -4456433429526775366
+    second: Bow_Leg_BloodExplosion_262
+  - first:
+      213: 2973234001700147840
+    second: Bow_Leg_BloodExplosion_263
+  - first:
+      213: 874601088424282771
+    second: Bow_Leg_BloodExplosion_264
+  - first:
+      213: -1121458899907317441
+    second: Bow_Leg_BloodExplosion_265
+  - first:
+      213: -2173826493029163591
+    second: Bow_Leg_BloodExplosion_266
+  - first:
+      213: -4952810854839961536
+    second: Bow_Leg_BloodExplosion_267
+  - first:
+      213: 4738033434772096078
+    second: Bow_Leg_BloodExplosion_268
+  - first:
+      213: -9152845113626887530
+    second: Bow_Leg_BloodExplosion_269
+  - first:
+      213: 3640510265952123478
+    second: Bow_Leg_BloodExplosion_270
+  - first:
+      213: 5350011254753570962
+    second: Bow_Leg_BloodExplosion_271
+  - first:
+      213: 4375085429967265503
+    second: Bow_Leg_BloodExplosion_272
+  - first:
+      213: 1186408026845235987
+    second: Bow_Leg_BloodExplosion_273
+  - first:
+      213: -1535698309690706122
+    second: Bow_Leg_BloodExplosion_274
+  - first:
+      213: -1437917790522555859
+    second: Bow_Leg_BloodExplosion_275
+  - first:
+      213: 7205365657794859201
+    second: Bow_Leg_BloodExplosion_276
+  - first:
+      213: 1223817878163590941
+    second: Bow_Leg_BloodExplosion_277
+  - first:
+      213: 1828101374449581918
+    second: Bow_Leg_BloodExplosion_278
+  - first:
+      213: -3473595611682401315
+    second: Bow_Leg_BloodExplosion_279
+  - first:
+      213: 3127199186983167170
+    second: Bow_Leg_BloodExplosion_280
+  - first:
+      213: -5879905637317147798
+    second: Bow_Leg_BloodExplosion_281
+  - first:
+      213: -5848184871443752354
+    second: Bow_Leg_BloodExplosion_282
+  - first:
+      213: -4136130456657016542
+    second: Bow_Leg_BloodExplosion_283
+  - first:
+      213: -3709382420478857274
+    second: Bow_Leg_BloodExplosion_284
+  - first:
+      213: 7505113448450319720
+    second: Bow_Leg_BloodExplosion_285
+  - first:
+      213: -2776107579450278843
+    second: Bow_Leg_BloodExplosion_286
+  - first:
+      213: -4728716992015949702
+    second: Bow_Leg_BloodExplosion_287
+  - first:
+      213: 449900454099541141
+    second: Bow_Leg_BloodExplosion_288
+  - first:
+      213: -5673691483114219789
+    second: Bow_Leg_BloodExplosion_289
+  - first:
+      213: 6313780702694385512
+    second: Bow_Leg_BloodExplosion_290
+  - first:
+      213: -3434492982523106497
+    second: Bow_Leg_BloodExplosion_291
+  - first:
+      213: 5695707176713873035
+    second: Bow_Leg_BloodExplosion_292
+  - first:
+      213: -4345816587203544906
+    second: Bow_Leg_BloodExplosion_293
+  - first:
+      213: 9186996788317245731
+    second: Bow_Leg_BloodExplosion_294
+  - first:
+      213: -969559953047589610
+    second: Bow_Leg_BloodExplosion_295
+  - first:
+      213: 2386978835938665430
+    second: Bow_Leg_BloodExplosion_296
+  - first:
+      213: -6935108115540963632
+    second: Bow_Leg_BloodExplosion_297
+  - first:
+      213: 8134502177875477142
+    second: Bow_Leg_BloodExplosion_298
+  - first:
+      213: 3069921566025518727
+    second: Bow_Leg_BloodExplosion_299
+  - first:
+      213: 7318284846183226191
+    second: Bow_Leg_BloodExplosion_300
+  - first:
+      213: -3408230523948858425
+    second: Bow_Leg_BloodExplosion_301
+  - first:
+      213: 9197782355458681873
+    second: Bow_Leg_BloodExplosion_302
+  - first:
+      213: 6316034235526325443
+    second: Bow_Leg_BloodExplosion_303
+  - first:
+      213: 2249222424450974929
+    second: Bow_Leg_BloodExplosion_304
+  - first:
+      213: 7863771016828607473
+    second: Bow_Leg_BloodExplosion_305
+  - first:
+      213: 3622688576491742879
+    second: Bow_Leg_BloodExplosion_306
+  - first:
+      213: 8664063618728790692
+    second: Bow_Leg_BloodExplosion_307
+  - first:
+      213: -501585391651715680
+    second: Bow_Leg_BloodExplosion_308
+  - first:
+      213: -4210616253908238646
+    second: Bow_Leg_BloodExplosion_309
+  - first:
+      213: 6703168630599841703
+    second: Bow_Leg_BloodExplosion_310
+  - first:
+      213: 4477149136968719362
+    second: Bow_Leg_BloodExplosion_311
+  - first:
+      213: 7315961970126714318
+    second: Bow_Leg_BloodExplosion_312
+  - first:
+      213: -5142433569675406584
+    second: Bow_Leg_BloodExplosion_313
+  - first:
+      213: 6746925479796133235
+    second: Bow_Leg_BloodExplosion_314
+  - first:
+      213: -3909261580948013170
+    second: Bow_Leg_BloodExplosion_315
+  - first:
+      213: -8311015808671813805
+    second: Bow_Leg_BloodExplosion_316
+  - first:
+      213: 5770627530520429987
+    second: Bow_Leg_BloodExplosion_317
+  - first:
+      213: -250221631897131462
+    second: Bow_Leg_BloodExplosion_318
+  - first:
+      213: -6312458817713796320
+    second: Bow_Leg_BloodExplosion_319
+  - first:
+      213: -7070395682375459606
+    second: Bow_Leg_BloodExplosion_320
+  - first:
+      213: 290568505746846913
+    second: Bow_Leg_BloodExplosion_321
+  - first:
+      213: 1236744771267044374
+    second: Bow_Leg_BloodExplosion_322
+  - first:
+      213: 34354784334198023
+    second: Bow_Leg_BloodExplosion_323
+  - first:
+      213: 3789605813454277303
+    second: Bow_Leg_BloodExplosion_324
+  - first:
+      213: -6179952321136119847
+    second: Bow_Leg_BloodExplosion_325
+  - first:
+      213: 8099650043521924217
+    second: Bow_Leg_BloodExplosion_326
+  - first:
+      213: -8237718742684430269
+    second: Bow_Leg_BloodExplosion_327
+  - first:
+      213: 993417420717137356
+    second: Bow_Leg_BloodExplosion_328
+  - first:
+      213: 7106075075721549789
+    second: Bow_Leg_BloodExplosion_329
+  - first:
+      213: -2862839797050071245
+    second: Bow_Leg_BloodExplosion_330
+  - first:
+      213: 697808720251810244
+    second: Bow_Leg_BloodExplosion_331
+  - first:
+      213: -7696022317590336142
+    second: Bow_Leg_BloodExplosion_332
+  - first:
+      213: -9196116018087748054
+    second: Bow_Leg_BloodExplosion_333
+  - first:
+      213: -5498275373153421423
+    second: Bow_Leg_BloodExplosion_334
+  - first:
+      213: 7740407904052702570
+    second: Bow_Leg_BloodExplosion_335
+  - first:
+      213: -2097391261977853641
+    second: Bow_Leg_BloodExplosion_336
+  - first:
+      213: -4334324019531956470
+    second: Bow_Leg_BloodExplosion_337
+  - first:
+      213: -4517097916580758132
+    second: Bow_Leg_BloodExplosion_338
+  - first:
+      213: -4755803199418448545
+    second: Bow_Leg_BloodExplosion_339
+  - first:
+      213: -3655704347120877159
+    second: Bow_Leg_BloodExplosion_340
+  - first:
+      213: 8590342151097177734
+    second: Bow_Leg_BloodExplosion_341
+  - first:
+      213: 2357190728534608714
+    second: Bow_Leg_BloodExplosion_342
+  - first:
+      213: 2177817022113739230
+    second: Bow_Leg_BloodExplosion_343
+  - first:
+      213: -1436750817032451621
+    second: Bow_Leg_BloodExplosion_344
+  - first:
+      213: -6770799735910780792
+    second: Bow_Leg_BloodExplosion_345
+  - first:
+      213: 7497103464152313440
+    second: Bow_Leg_BloodExplosion_346
+  - first:
+      213: 4077882867419588422
+    second: Bow_Leg_BloodExplosion_347
+  - first:
+      213: -2794744518378171490
+    second: Bow_Leg_BloodExplosion_348
+  - first:
+      213: 5189673371436446899
+    second: Bow_Leg_BloodExplosion_349
+  - first:
+      213: 6213401127790310235
+    second: Bow_Leg_BloodExplosion_350
+  - first:
+      213: 8461290824964889102
+    second: Bow_Leg_BloodExplosion_351
+  - first:
+      213: -834263372607030351
+    second: Bow_Leg_BloodExplosion_352
+  - first:
+      213: 8325288226424762374
+    second: Bow_Leg_BloodExplosion_353
+  - first:
+      213: -5268998820176885434
+    second: Bow_Leg_BloodExplosion_354
+  - first:
+      213: 1491611703689151055
+    second: Bow_Leg_BloodExplosion_355
+  - first:
+      213: -4519356281705441042
+    second: Bow_Leg_BloodExplosion_356
+  - first:
+      213: -8711283616141981446
+    second: Bow_Leg_BloodExplosion_357
+  - first:
+      213: -3438729377861882824
+    second: Bow_Leg_BloodExplosion_358
+  - first:
+      213: -5717724513458634554
+    second: Bow_Leg_BloodExplosion_359
+  - first:
+      213: 4208642315519054241
+    second: Bow_Leg_BloodExplosion_360
+  - first:
+      213: -6712924350471497061
+    second: Bow_Leg_BloodExplosion_361
+  - first:
+      213: 999977789685742167
+    second: Bow_Leg_BloodExplosion_362
+  - first:
+      213: -178171824624950518
+    second: Bow_Leg_BloodExplosion_363
+  - first:
+      213: 12797135186249816
+    second: Bow_Leg_BloodExplosion_364
+  - first:
+      213: -2938115790174970085
+    second: Bow_Leg_BloodExplosion_365
+  - first:
+      213: 4128384847776864003
+    second: Bow_Leg_BloodExplosion_366
+  - first:
+      213: 8901587877363331838
+    second: Bow_Leg_BloodExplosion_367
+  - first:
+      213: -2635206318317253174
+    second: Bow_Leg_BloodExplosion_368
+  - first:
+      213: 1824678507189003875
+    second: Bow_Leg_BloodExplosion_369
+  - first:
+      213: 8019817511814583563
+    second: Bow_Leg_BloodExplosion_370
+  - first:
+      213: 843344711311701151
+    second: Bow_Leg_BloodExplosion_371
+  - first:
+      213: -8454917123200122391
+    second: Bow_Leg_BloodExplosion_372
+  - first:
+      213: 4041419916784517428
+    second: Bow_Leg_BloodExplosion_373
+  - first:
+      213: -8645648216321017910
+    second: Bow_Leg_BloodExplosion_374
+  - first:
+      213: 4191572459202063386
+    second: Bow_Leg_BloodExplosion_375
+  - first:
+      213: -7472010042226839771
+    second: Bow_Leg_BloodExplosion_376
+  - first:
+      213: 1154744591682063247
+    second: Bow_Leg_BloodExplosion_377
+  - first:
+      213: 1347934980732321554
+    second: Bow_Leg_BloodExplosion_378
+  - first:
+      213: 4408401632715015633
+    second: Bow_Leg_BloodExplosion_379
+  - first:
+      213: 4102225031122194769
+    second: Bow_Leg_BloodExplosion_380
+  - first:
+      213: -1585097427378188940
+    second: Bow_Leg_BloodExplosion_381
+  - first:
+      213: 4549426555634023312
+    second: Bow_Leg_BloodExplosion_382
+  - first:
+      213: 7228666852751388088
+    second: Bow_Leg_BloodExplosion_383
+  - first:
+      213: -6126335049106235453
+    second: Bow_Leg_BloodExplosion_384
+  - first:
+      213: -5983655179370363845
+    second: Bow_Leg_BloodExplosion_385
+  - first:
+      213: -3480547889713448992
+    second: Bow_Leg_BloodExplosion_386
+  - first:
+      213: -8790049466284884892
+    second: Bow_Leg_BloodExplosion_387
+  - first:
+      213: -7028908730690752634
+    second: Bow_Leg_BloodExplosion_388
+  - first:
+      213: 7070960426682174902
+    second: Bow_Leg_BloodExplosion_389
+  - first:
+      213: -8463579199143514483
+    second: Bow_Leg_BloodExplosion_390
+  - first:
+      213: -1134179910799387966
+    second: Bow_Leg_BloodExplosion_391
+  - first:
+      213: 5402075967580107008
+    second: Bow_Leg_BloodExplosion_392
+  - first:
+      213: 855018523969823508
+    second: Bow_Leg_BloodExplosion_393
+  - first:
+      213: 2101685457699069959
+    second: Bow_Leg_BloodExplosion_394
+  - first:
+      213: 5819109437104096174
+    second: Bow_Leg_BloodExplosion_395
+  - first:
+      213: 8582779259790793265
+    second: Bow_Leg_BloodExplosion_396
+  - first:
+      213: -2726030557512030109
+    second: Bow_Leg_BloodExplosion_397
+  - first:
+      213: 2646088418115260935
+    second: Bow_Leg_BloodExplosion_398
+  - first:
+      213: -6300239121997903545
+    second: Bow_Leg_BloodExplosion_399
+  - first:
+      213: -6449376776707528084
+    second: Bow_Leg_BloodExplosion_400
+  - first:
+      213: 5990396235601400305
+    second: Bow_Leg_BloodExplosion_401
+  - first:
+      213: 8953397230029212964
+    second: Bow_Leg_BloodExplosion_402
+  - first:
+      213: -7139687033868108208
+    second: Bow_Leg_BloodExplosion_403
+  - first:
+      213: 8343082602946879982
+    second: Bow_Leg_BloodExplosion_404
+  - first:
+      213: 551855228859448111
+    second: Bow_Leg_BloodExplosion_405
+  - first:
+      213: 235673953580521324
+    second: Bow_Leg_BloodExplosion_406
+  - first:
+      213: -5762068298022386548
+    second: Bow_Leg_BloodExplosion_407
+  - first:
+      213: 2836443687829622912
+    second: Bow_Leg_BloodExplosion_408
+  - first:
+      213: 7999964538678879
+    second: Bow_Leg_BloodExplosion_409
+  - first:
+      213: 861502944766895416
+    second: Bow_Leg_BloodExplosion_410
+  - first:
+      213: -8815317633566518894
+    second: Bow_Leg_BloodExplosion_411
+  - first:
+      213: 9044245348965501300
+    second: Bow_Leg_BloodExplosion_412
+  - first:
+      213: -7982836415457314521
+    second: Bow_Leg_BloodExplosion_413
+  - first:
+      213: 3867816703057864960
+    second: Bow_Leg_BloodExplosion_414
+  - first:
+      213: 2607206176703708063
+    second: Bow_Leg_BloodExplosion_415
+  - first:
+      213: 1584946059731985017
+    second: Bow_Leg_BloodExplosion_416
+  - first:
+      213: 8153064019396508282
+    second: Bow_Leg_BloodExplosion_417
+  - first:
+      213: 410905415770602052
+    second: Bow_Leg_BloodExplosion_418
+  - first:
+      213: 991400797056940067
+    second: Bow_Leg_BloodExplosion_419
+  - first:
+      213: -7599529414461998780
+    second: Bow_Leg_BloodExplosion_420
+  - first:
+      213: -2492453794737045998
+    second: Bow_Leg_BloodExplosion_421
+  - first:
+      213: -3009205561429957549
+    second: Bow_Leg_BloodExplosion_422
+  - first:
+      213: 733806874151286597
+    second: Bow_Leg_BloodExplosion_423
+  - first:
+      213: -5868676010588757660
+    second: Bow_Leg_BloodExplosion_424
+  - first:
+      213: 2907458054531539748
+    second: Bow_Leg_BloodExplosion_425
+  - first:
+      213: 4320261246923364972
+    second: Bow_Leg_BloodExplosion_426
+  - first:
+      213: -2000547645686310106
+    second: Bow_Leg_BloodExplosion_427
+  - first:
+      213: 2828224798223823940
+    second: Bow_Leg_BloodExplosion_428
+  - first:
+      213: -2009097611268742334
+    second: Bow_Leg_BloodExplosion_429
+  - first:
+      213: -1785825158239963087
+    second: Bow_Leg_BloodExplosion_430
+  - first:
+      213: -3355771302182727846
+    second: Bow_Leg_BloodExplosion_431
+  - first:
+      213: -7349219917287075524
+    second: Bow_Leg_BloodExplosion_432
+  - first:
+      213: -1516813110163218774
+    second: Bow_Leg_BloodExplosion_433
+  - first:
+      213: 6896450317701190386
+    second: Bow_Leg_BloodExplosion_434
+  - first:
+      213: 4408321208839834210
+    second: Bow_Leg_BloodExplosion_435
+  - first:
+      213: 8111363706737327505
+    second: Bow_Leg_BloodExplosion_436
+  - first:
+      213: 76696659549232095
+    second: Bow_Leg_BloodExplosion_437
+  - first:
+      213: -2533697252265634816
+    second: Bow_Leg_BloodExplosion_438
+  - first:
+      213: -3821147890513790092
+    second: Bow_Leg_BloodExplosion_439
+  - first:
+      213: -3569195264218148097
+    second: Bow_Leg_BloodExplosion_440
+  - first:
+      213: -3025755168169003569
+    second: Bow_Leg_BloodExplosion_441
+  - first:
+      213: -4291568227307395242
+    second: Bow_Leg_BloodExplosion_442
+  - first:
+      213: -4046188575688763342
+    second: Bow_Leg_BloodExplosion_443
+  - first:
+      213: -6993059167543915099
+    second: Bow_Leg_BloodExplosion_444
+  - first:
+      213: -2453399167506732708
+    second: Bow_Leg_BloodExplosion_445
+  - first:
+      213: -6942529675280768911
+    second: Bow_Leg_BloodExplosion_446
+  - first:
+      213: 8673204442170450604
+    second: Bow_Leg_BloodExplosion_447
+  - first:
+      213: -8537632402812149358
+    second: Bow_Leg_BloodExplosion_448
+  - first:
+      213: -575972737045453844
+    second: Bow_Leg_BloodExplosion_449
+  - first:
+      213: -6433097847552076375
+    second: Bow_Leg_BloodExplosion_450
+  - first:
+      213: -8711103460966350212
+    second: Bow_Leg_BloodExplosion_451
+  - first:
+      213: 3956283506801557782
+    second: Bow_Leg_BloodExplosion_452
+  - first:
+      213: 319590429623499271
+    second: Bow_Leg_BloodExplosion_453
+  - first:
+      213: -7553256963657831781
+    second: Bow_Leg_BloodExplosion_454
+  - first:
+      213: -1778910033479310170
+    second: Bow_Leg_BloodExplosion_455
+  - first:
+      213: -1717046405936236308
+    second: Bow_Leg_BloodExplosion_456
+  - first:
+      213: -8206211614616781571
+    second: Bow_Leg_BloodExplosion_457
+  - first:
+      213: -4961772730403780480
+    second: Bow_Leg_BloodExplosion_458
+  - first:
+      213: -4338717843351489511
+    second: Bow_Leg_BloodExplosion_459
+  - first:
+      213: 6018136840527194290
+    second: Bow_Leg_BloodExplosion_460
+  - first:
+      213: 3605249587622360747
+    second: Bow_Leg_BloodExplosion_461
+  - first:
+      213: -790569410488964581
+    second: Bow_Leg_BloodExplosion_462
+  - first:
+      213: 6475534402648478532
+    second: Bow_Leg_BloodExplosion_463
+  - first:
+      213: 40911007300217539
+    second: Bow_Leg_BloodExplosion_464
+  - first:
+      213: 1175539528371729688
+    second: Bow_Leg_BloodExplosion_465
+  - first:
+      213: -1936076707616683017
+    second: Bow_Leg_BloodExplosion_466
+  - first:
+      213: 5782463356535285127
+    second: Bow_Leg_BloodExplosion_467
+  - first:
+      213: -4408258688663476122
+    second: Bow_Leg_BloodExplosion_468
+  - first:
+      213: 2246925361101040252
+    second: Bow_Leg_BloodExplosion_469
+  - first:
+      213: -9107905293323924964
+    second: Bow_Leg_BloodExplosion_470
+  - first:
+      213: -3861187992878714352
+    second: Bow_Leg_BloodExplosion_471
+  - first:
+      213: 1934994453273319873
+    second: Bow_Leg_BloodExplosion_472
+  - first:
+      213: -1453694737017922876
+    second: Bow_Leg_BloodExplosion_473
+  - first:
+      213: 7730680479997950750
+    second: Bow_Leg_BloodExplosion_474
+  - first:
+      213: 5933420172425340822
+    second: Bow_Leg_BloodExplosion_475
+  - first:
+      213: 4730318053161085661
+    second: Bow_Leg_BloodExplosion_476
+  - first:
+      213: -2736806501799138883
+    second: Bow_Leg_BloodExplosion_477
+  - first:
+      213: 2658294567444353773
+    second: Bow_Leg_BloodExplosion_478
+  - first:
+      213: -614974804433776902
+    second: Bow_Leg_BloodExplosion_479
+  - first:
+      213: 5780378415574903465
+    second: Bow_Leg_BloodExplosion_480
+  - first:
+      213: 3986446325570393345
+    second: Bow_Leg_BloodExplosion_481
+  - first:
+      213: 8716236125971968528
+    second: Bow_Leg_BloodExplosion_482
+  - first:
+      213: -6618246894762282471
+    second: Bow_Leg_BloodExplosion_483
+  - first:
+      213: 7326584516924203922
+    second: Bow_Leg_BloodExplosion_484
+  - first:
+      213: 2492147639147706453
+    second: Bow_Leg_BloodExplosion_485
+  - first:
+      213: -9214825913826864114
+    second: Bow_Leg_BloodExplosion_486
+  - first:
+      213: 6987299186529880097
+    second: Bow_Leg_BloodExplosion_487
+  - first:
+      213: -7768695259667322680
+    second: Bow_Leg_BloodExplosion_488
+  - first:
+      213: 7311298918333929298
+    second: Bow_Leg_BloodExplosion_489
+  - first:
+      213: 5348587469162315655
+    second: Bow_Leg_BloodExplosion_490
+  - first:
+      213: -7137154563625231687
+    second: Bow_Leg_BloodExplosion_491
+  - first:
+      213: 335461662566977939
+    second: Bow_Leg_BloodExplosion_492
+  - first:
+      213: 8157334887873668542
+    second: Bow_Leg_BloodExplosion_493
+  - first:
+      213: -2444235639630171311
+    second: Bow_Leg_BloodExplosion_494
+  - first:
+      213: 7248413972479561039
+    second: Bow_Leg_BloodExplosion_495
+  - first:
+      213: 3711254183544371860
+    second: Bow_Leg_BloodExplosion_496
+  - first:
+      213: -4483732590858608993
+    second: Bow_Leg_BloodExplosion_497
+  - first:
+      213: -2497773112055257714
+    second: Bow_Leg_BloodExplosion_498
+  - first:
+      213: -6832206360791036741
+    second: Bow_Leg_BloodExplosion_499
+  - first:
+      213: -5836790802046386006
+    second: Bow_Leg_BloodExplosion_500
+  - first:
+      213: 5595814081546227471
+    second: Bow_Leg_BloodExplosion_501
+  - first:
+      213: -8223717464144916233
+    second: Bow_Leg_BloodExplosion_502
+  - first:
+      213: -8284098064235003464
+    second: Bow_Leg_BloodExplosion_503
+  - first:
+      213: -9046460502512058335
+    second: Bow_Leg_BloodExplosion_504
+  - first:
+      213: -5581523875519417808
+    second: Bow_Leg_BloodExplosion_505
+  - first:
+      213: 8738594338734906192
+    second: Bow_Leg_BloodExplosion_506
+  - first:
+      213: 8074404971105875987
+    second: Bow_Leg_BloodExplosion_507
+  - first:
+      213: 5338973593983043159
+    second: Bow_Leg_BloodExplosion_508
+  - first:
+      213: -3827348832146681613
+    second: Bow_Leg_BloodExplosion_509
+  - first:
+      213: -2679010513680224795
+    second: Bow_Leg_BloodExplosion_510
+  - first:
+      213: -6377485201120593973
+    second: Bow_Leg_BloodExplosion_511
+  - first:
+      213: 3326582250759689737
+    second: Bow_Leg_BloodExplosion_512
+  - first:
+      213: 766368716399593758
+    second: Bow_Leg_BloodExplosion_513
+  - first:
+      213: 6735000870258572168
+    second: Bow_Leg_BloodExplosion_514
+  - first:
+      213: -7604670374901060319
+    second: Bow_Leg_BloodExplosion_515
+  - first:
+      213: -1265321721330878437
+    second: Bow_Leg_BloodExplosion_516
+  - first:
+      213: -8659897854534118430
+    second: Bow_Leg_BloodExplosion_517
+  - first:
+      213: 6437085340651463787
+    second: Bow_Leg_BloodExplosion_518
+  - first:
+      213: -6523922043567501766
+    second: Bow_Leg_BloodExplosion_519
+  - first:
+      213: 888919234891256499
+    second: Bow_Leg_BloodExplosion_520
+  - first:
+      213: -5256865439414468435
+    second: Bow_Leg_BloodExplosion_521
+  - first:
+      213: -9151519725008775178
+    second: Bow_Leg_BloodExplosion_522
+  - first:
+      213: -7674538971807103461
+    second: Bow_Leg_BloodExplosion_523
+  - first:
+      213: -5891146019143337847
+    second: Bow_Leg_BloodExplosion_524
+  - first:
+      213: 6829296076166838160
+    second: Bow_Leg_BloodExplosion_525
+  - first:
+      213: 1762480289476303986
+    second: Bow_Leg_BloodExplosion_526
+  - first:
+      213: 345901107185394953
+    second: Bow_Leg_BloodExplosion_527
+  - first:
+      213: 5112338143796049702
+    second: Bow_Leg_BloodExplosion_528
+  - first:
+      213: 2797712985532850197
+    second: Bow_Leg_BloodExplosion_529
+  - first:
+      213: 2819459518783121668
+    second: Bow_Leg_BloodExplosion_530
+  - first:
+      213: -5728265067895456941
+    second: Bow_Leg_BloodExplosion_531
+  - first:
+      213: -7896581560315546827
+    second: Bow_Leg_BloodExplosion_532
+  - first:
+      213: 7947716945276474074
+    second: Bow_Leg_BloodExplosion_533
+  - first:
+      213: -4059668113185321755
+    second: Bow_Leg_BloodExplosion_534
+  - first:
+      213: -1668992943380380243
+    second: Bow_Leg_BloodExplosion_535
+  - first:
+      213: -2560730372008514290
+    second: Bow_Leg_BloodExplosion_536
+  - first:
+      213: -7176191137935969725
+    second: Bow_Leg_BloodExplosion_537
+  - first:
+      213: 7958855479125759551
+    second: Bow_Leg_BloodExplosion_538
+  - first:
+      213: 5051427504488631144
+    second: Bow_Leg_BloodExplosion_539
+  - first:
+      213: 2886799220174750127
+    second: Bow_Leg_BloodExplosion_540
+  - first:
+      213: 2861112125137356725
+    second: Bow_Leg_BloodExplosion_541
+  - first:
+      213: -7487121745032979856
+    second: Bow_Leg_BloodExplosion_542
+  - first:
+      213: -582247910198458921
+    second: Bow_Leg_BloodExplosion_543
+  - first:
+      213: 7421699256529149735
+    second: Bow_Leg_BloodExplosion_544
+  - first:
+      213: -5258914144153570413
+    second: Bow_Leg_BloodExplosion_545
+  - first:
+      213: -5258058865481429522
+    second: Bow_Leg_BloodExplosion_546
+  - first:
+      213: -496807459740422267
+    second: Bow_Leg_BloodExplosion_547
+  - first:
+      213: 6919347332198324201
+    second: Bow_Leg_BloodExplosion_548
+  - first:
+      213: 3528104097220488806
+    second: Bow_Leg_BloodExplosion_549
+  - first:
+      213: -1117580202011377986
+    second: Bow_Leg_BloodExplosion_550
+  - first:
+      213: -4038550363961038268
+    second: Bow_Leg_BloodExplosion_551
+  - first:
+      213: 4508429928555458965
+    second: Bow_Leg_BloodExplosion_552
+  - first:
+      213: -8914670623557379533
+    second: Bow_Leg_BloodExplosion_553
+  - first:
+      213: 8049699087770025717
+    second: Bow_Leg_BloodExplosion_554
+  - first:
+      213: 35342577100281145
+    second: Bow_Leg_BloodExplosion_555
+  - first:
+      213: 9204459850602581027
+    second: Bow_Leg_BloodExplosion_556
+  - first:
+      213: 711894015747426673
+    second: Bow_Leg_BloodExplosion_557
+  - first:
+      213: -1185638357605036199
+    second: Bow_Leg_BloodExplosion_558
+  - first:
+      213: 1556093118358700257
+    second: Bow_Leg_BloodExplosion_559
+  - first:
+      213: -257494404232886295
+    second: Bow_Leg_BloodExplosion_560
+  - first:
+      213: 4621312471167345392
+    second: Bow_Leg_BloodExplosion_561
+  - first:
+      213: 6319959980078166651
+    second: Bow_Leg_BloodExplosion_562
+  - first:
+      213: -4842884569259526260
+    second: Bow_Leg_BloodExplosion_563
+  - first:
+      213: 5333695496285536085
+    second: Bow_Leg_BloodExplosion_564
+  - first:
+      213: 4652451876626037294
+    second: Bow_Leg_BloodExplosion_565
+  - first:
+      213: 1269176676411139861
+    second: Bow_Leg_BloodExplosion_566
+  - first:
+      213: 7643404819042046328
+    second: Bow_Leg_BloodExplosion_567
+  - first:
+      213: -2649188079632447037
+    second: Bow_Leg_BloodExplosion_568
+  - first:
+      213: 8512733970324743294
+    second: Bow_Leg_BloodExplosion_569
+  - first:
+      213: -2243681082964310842
+    second: Bow_Leg_BloodExplosion_570
+  - first:
+      213: 3693279578348426047
+    second: Bow_Leg_BloodExplosion_571
+  - first:
+      213: 4969687498595103253
+    second: Bow_Leg_BloodExplosion_572
+  - first:
+      213: -2704596114878108714
+    second: Bow_Leg_BloodExplosion_573
+  - first:
+      213: -6622070626688837891
+    second: Bow_Leg_BloodExplosion_574
+  - first:
+      213: 8224255763045003666
+    second: Bow_Leg_BloodExplosion_575
+  - first:
+      213: 1072348229774060093
+    second: Bow_Leg_BloodExplosion_576
+  - first:
+      213: 6799206879717552814
+    second: Bow_Leg_BloodExplosion_577
+  - first:
+      213: 8643979742408903529
+    second: Bow_Leg_BloodExplosion_578
+  - first:
+      213: 7987577312732121735
+    second: Bow_Leg_BloodExplosion_579
+  - first:
+      213: -1872019787752747774
+    second: Bow_Leg_BloodExplosion_580
+  - first:
+      213: 8619130457337493498
+    second: Bow_Leg_BloodExplosion_581
+  - first:
+      213: 2341772877390642990
+    second: Bow_Leg_BloodExplosion_582
+  - first:
+      213: -5311341224995234416
+    second: Bow_Leg_BloodExplosion_583
+  - first:
+      213: -435899739480976768
+    second: Bow_Leg_BloodExplosion_584
+  - first:
+      213: -2465435565819569458
+    second: Bow_Leg_BloodExplosion_585
+  - first:
+      213: 2408990284529441850
+    second: Bow_Leg_BloodExplosion_586
+  - first:
+      213: -887730329658137483
+    second: Bow_Leg_BloodExplosion_587
+  - first:
+      213: -9013422600447340431
+    second: Bow_Leg_BloodExplosion_588
+  - first:
+      213: -8471344310554490482
+    second: Bow_Leg_BloodExplosion_589
+  - first:
+      213: -6826370555685853452
+    second: Bow_Leg_BloodExplosion_590
+  - first:
+      213: 3691229472090637402
+    second: Bow_Leg_BloodExplosion_591
+  - first:
+      213: 3180603488935066771
+    second: Bow_Leg_BloodExplosion_592
+  - first:
+      213: 2750237028206114924
+    second: Bow_Leg_BloodExplosion_593
+  - first:
+      213: 3001080978400412968
+    second: Bow_Leg_BloodExplosion_594
+  - first:
+      213: -8466102193313382277
+    second: Bow_Leg_BloodExplosion_595
+  - first:
+      213: 8007828969353762395
+    second: Bow_Leg_BloodExplosion_596
+  - first:
+      213: 585224820394330299
+    second: Bow_Leg_BloodExplosion_597
+  - first:
+      213: -686522537377772397
+    second: Bow_Leg_BloodExplosion_598
+  - first:
+      213: 5536137741427838121
+    second: Bow_Leg_BloodExplosion_599
+  - first:
+      213: -1812965430524491408
+    second: Bow_Leg_BloodExplosion_600
+  - first:
+      213: -5146683537792353252
+    second: Bow_Leg_BloodExplosion_601
+  - first:
+      213: 648481375085199157
+    second: Bow_Leg_BloodExplosion_602
+  - first:
+      213: -542726215004814870
+    second: Bow_Leg_BloodExplosion_603
+  - first:
+      213: -1997649628370179429
+    second: Bow_Leg_BloodExplosion_604
+  - first:
+      213: 3764373735728322337
+    second: Bow_Leg_BloodExplosion_605
+  - first:
+      213: -3216235636114110124
+    second: Bow_Leg_BloodExplosion_606
+  - first:
+      213: 7515258091648116785
+    second: Bow_Leg_BloodExplosion_607
+  - first:
+      213: 5809596867654884995
+    second: Bow_Leg_BloodExplosion_608
+  - first:
+      213: -8114148780355248990
+    second: Bow_Leg_BloodExplosion_609
+  - first:
+      213: -7558810692535018854
+    second: Bow_Leg_BloodExplosion_610
+  - first:
+      213: 7494877176491045789
+    second: Bow_Leg_BloodExplosion_611
+  - first:
+      213: 8851624480044811159
+    second: Bow_Leg_BloodExplosion_612
+  - first:
+      213: -7099645537841106772
+    second: Bow_Leg_BloodExplosion_613
+  - first:
+      213: -2756851495609518342
+    second: Bow_Leg_BloodExplosion_614
+  - first:
+      213: -890278961692155853
+    second: Bow_Leg_BloodExplosion_615
+  - first:
+      213: 4877778616432412651
+    second: Bow_Leg_BloodExplosion_616
+  - first:
+      213: 8775201864127463594
+    second: Bow_Leg_BloodExplosion_617
+  - first:
+      213: 8679540671401256513
+    second: Bow_Leg_BloodExplosion_618
+  - first:
+      213: -2966544945495670432
+    second: Bow_Leg_BloodExplosion_619
+  - first:
+      213: -450710022014267975
+    second: Bow_Leg_BloodExplosion_620
+  - first:
+      213: -2267161998725033214
+    second: Bow_Leg_BloodExplosion_621
+  - first:
+      213: -2615592876995617927
+    second: Bow_Leg_BloodExplosion_622
+  - first:
+      213: -7071825023101329908
+    second: Bow_Leg_BloodExplosion_623
+  - first:
+      213: -8931942466686568919
+    second: Bow_Leg_BloodExplosion_624
+  - first:
+      213: 2900256010822519060
+    second: Bow_Leg_BloodExplosion_625
+  - first:
+      213: 5050952513688750724
+    second: Bow_Leg_BloodExplosion_626
+  - first:
+      213: -8559514592548439283
+    second: Bow_Leg_BloodExplosion_627
+  - first:
+      213: 1237897335115911254
+    second: Bow_Leg_BloodExplosion_628
+  - first:
+      213: 1886848456574963531
+    second: Bow_Leg_BloodExplosion_629
+  - first:
+      213: 4923935281961832895
+    second: Bow_Leg_BloodExplosion_630
+  - first:
+      213: -2446599556033191987
+    second: Bow_Leg_BloodExplosion_631
+  - first:
+      213: -1160731927594377422
+    second: Bow_Leg_BloodExplosion_632
+  - first:
+      213: 9086527007695876419
+    second: Bow_Leg_BloodExplosion_633
+  - first:
+      213: 574116840492164730
+    second: Bow_Leg_BloodExplosion_634
+  - first:
+      213: -7757944188858316270
+    second: Bow_Leg_BloodExplosion_635
+  - first:
+      213: 1404103247252312673
+    second: Bow_Leg_BloodExplosion_636
+  - first:
+      213: 4423820617308209438
+    second: Bow_Leg_BloodExplosion_637
+  - first:
+      213: 7774375734336109240
+    second: Bow_Leg_BloodExplosion_638
+  - first:
+      213: 7782430236021853740
+    second: Bow_Leg_BloodExplosion_639
+  - first:
+      213: 696305113763292659
+    second: Bow_Leg_BloodExplosion_640
+  - first:
+      213: 8869017756966338892
+    second: Bow_Leg_BloodExplosion_641
+  - first:
+      213: 4608413742581392454
+    second: Bow_Leg_BloodExplosion_642
+  - first:
+      213: 4292536188126421043
+    second: Bow_Leg_BloodExplosion_643
+  - first:
+      213: -3947183742137557554
+    second: Bow_Leg_BloodExplosion_644
+  - first:
+      213: -1195808515936382993
+    second: Bow_Leg_BloodExplosion_645
+  - first:
+      213: -7540467747945520297
+    second: Bow_Leg_BloodExplosion_646
+  - first:
+      213: 7449736114870241973
+    second: Bow_Leg_BloodExplosion_647
+  - first:
+      213: -2427201258280041068
+    second: Bow_Leg_BloodExplosion_648
+  - first:
+      213: 6760947611192850661
+    second: Bow_Leg_BloodExplosion_649
+  - first:
+      213: -3320388444609275942
+    second: Bow_Leg_BloodExplosion_650
+  - first:
+      213: 3790435053708946880
+    second: Bow_Leg_BloodExplosion_651
+  - first:
+      213: -7745277663430739848
+    second: Bow_Leg_BloodExplosion_652
+  - first:
+      213: -2995847748321852879
+    second: Bow_Leg_BloodExplosion_653
+  - first:
+      213: 1562411197848965939
+    second: Bow_Leg_BloodExplosion_654
+  - first:
+      213: 1311283346874728375
+    second: Bow_Leg_BloodExplosion_655
+  - first:
+      213: -5742876947994780178
+    second: Bow_Leg_BloodExplosion_656
+  - first:
+      213: -4171600063831224767
+    second: Bow_Leg_BloodExplosion_657
+  - first:
+      213: -600056862622863385
+    second: Bow_Leg_BloodExplosion_658
+  - first:
+      213: 570842800728685118
+    second: Bow_Leg_BloodExplosion_659
+  - first:
+      213: 8003802876328207825
+    second: Bow_Leg_BloodExplosion_660
+  - first:
+      213: 7369722175670046734
+    second: Bow_Leg_BloodExplosion_661
+  - first:
+      213: 2596946616004515907
+    second: Bow_Leg_BloodExplosion_662
+  - first:
+      213: 7145949680720811817
+    second: Bow_Leg_BloodExplosion_663
+  - first:
+      213: -3537350677099056478
+    second: Bow_Leg_BloodExplosion_664
+  - first:
+      213: 4589804678972640085
+    second: Bow_Leg_BloodExplosion_665
+  - first:
+      213: 4588062733997861117
+    second: Bow_Leg_BloodExplosion_666
+  - first:
+      213: -2899833256554855374
+    second: Bow_Leg_BloodExplosion_667
+  - first:
+      213: -8767272673691211817
+    second: Bow_Leg_BloodExplosion_668
+  - first:
+      213: 3616643221195708886
+    second: Bow_Leg_BloodExplosion_669
+  - first:
+      213: 2996560546466713115
+    second: Bow_Leg_BloodExplosion_670
+  - first:
+      213: 4213907378067526161
+    second: Bow_Leg_BloodExplosion_671
+  - first:
+      213: -7304856526803835825
+    second: Bow_Leg_BloodExplosion_672
+  - first:
+      213: 6757658239835643578
+    second: Bow_Leg_BloodExplosion_673
+  - first:
+      213: -4550717629739627370
+    second: Bow_Leg_BloodExplosion_674
+  - first:
+      213: 2775611547775448510
+    second: Bow_Leg_BloodExplosion_675
+  - first:
+      213: 4543046442311516439
+    second: Bow_Leg_BloodExplosion_676
+  - first:
+      213: -9016720100400894588
+    second: Bow_Leg_BloodExplosion_677
+  - first:
+      213: -8666079597357110142
+    second: Bow_Leg_BloodExplosion_678
+  - first:
+      213: 6071551718001712288
+    second: Bow_Leg_BloodExplosion_679
+  - first:
+      213: 8000401855322745743
+    second: Bow_Leg_BloodExplosion_680
+  - first:
+      213: -1359707129467419520
+    second: Bow_Leg_BloodExplosion_681
+  - first:
+      213: -3177345795514261877
+    second: Bow_Leg_BloodExplosion_682
+  - first:
+      213: 8207287373922374092
+    second: Bow_Leg_BloodExplosion_683
+  - first:
+      213: 5795876651891348669
+    second: Bow_Leg_BloodExplosion_684
+  - first:
+      213: 8892447664516014750
+    second: Bow_Leg_BloodExplosion_685
+  - first:
+      213: -3768701790427790860
+    second: Bow_Leg_BloodExplosion_686
+  - first:
+      213: 7938865956165433548
+    second: Bow_Leg_BloodExplosion_687
+  - first:
+      213: -1891148229807256380
+    second: Bow_Leg_BloodExplosion_688
+  - first:
+      213: -3354953789056588257
+    second: Bow_Leg_BloodExplosion_689
+  - first:
+      213: -659336871512812223
+    second: Bow_Leg_BloodExplosion_690
+  - first:
+      213: 6603669429802495375
+    second: Bow_Leg_BloodExplosion_691
+  - first:
+      213: -2755778600979310243
+    second: Bow_Leg_BloodExplosion_692
+  - first:
+      213: 4441154690619121889
+    second: Bow_Leg_BloodExplosion_693
+  - first:
+      213: 6060102268363461083
+    second: Bow_Leg_BloodExplosion_694
+  - first:
+      213: -3630252195121703795
+    second: Bow_Leg_BloodExplosion_695
+  - first:
+      213: -2328383281251101105
+    second: Bow_Leg_BloodExplosion_696
+  - first:
+      213: -425288354573086652
+    second: Bow_Leg_BloodExplosion_697
+  - first:
+      213: 2323451955425111986
+    second: Bow_Leg_BloodExplosion_698
+  - first:
+      213: -6162589354099926844
+    second: Bow_Leg_BloodExplosion_699
+  - first:
+      213: -6460712346621528271
+    second: Bow_Leg_BloodExplosion_700
+  - first:
+      213: 6484728344725706608
+    second: Bow_Leg_BloodExplosion_701
+  - first:
+      213: 8790849128285416561
+    second: Bow_Leg_BloodExplosion_702
+  - first:
+      213: 1611170195779244666
+    second: Bow_Leg_BloodExplosion_703
+  - first:
+      213: -6446701914133262459
+    second: Bow_Leg_BloodExplosion_704
+  - first:
+      213: -2075168905513367276
+    second: Bow_Leg_BloodExplosion_705
+  - first:
+      213: 5346227502628458515
+    second: Bow_Leg_BloodExplosion_706
+  - first:
+      213: 5354000678068341163
+    second: Bow_Leg_BloodExplosion_707
+  - first:
+      213: -9210423090383985234
+    second: Bow_Leg_BloodExplosion_708
+  - first:
+      213: 5028596062727845739
+    second: Bow_Leg_BloodExplosion_709
+  - first:
+      213: 6724766010023550813
+    second: Bow_Leg_BloodExplosion_710
+  - first:
+      213: 7349066910475681111
+    second: Bow_Leg_BloodExplosion_711
+  - first:
+      213: 6566289060891221494
+    second: Bow_Leg_BloodExplosion_712
+  - first:
+      213: 8954012133783260838
+    second: Bow_Leg_BloodExplosion_713
+  - first:
+      213: 7235530410590373959
+    second: Bow_Leg_BloodExplosion_714
+  - first:
+      213: -8459774812945976218
+    second: Bow_Leg_BloodExplosion_715
+  - first:
+      213: 4904522778855177314
+    second: Bow_Leg_BloodExplosion_716
+  - first:
+      213: -8612589080061056338
+    second: Bow_Leg_BloodExplosion_717
+  - first:
+      213: 6306077168836507511
+    second: Bow_Leg_BloodExplosion_718
+  - first:
+      213: -1469312054604345407
+    second: Bow_Leg_BloodExplosion_719
+  - first:
+      213: -7663275987067659556
+    second: Bow_Leg_BloodExplosion_720
+  - first:
+      213: -6350009109619409658
+    second: Bow_Leg_BloodExplosion_721
+  - first:
+      213: -2535683871682299482
+    second: Bow_Leg_BloodExplosion_722
+  - first:
+      213: 7298120509943034645
+    second: Bow_Leg_BloodExplosion_723
+  - first:
+      213: 6690766974169416815
+    second: Bow_Leg_BloodExplosion_724
+  - first:
+      213: 1607529676803535701
+    second: Bow_Leg_BloodExplosion_725
+  - first:
+      213: -4751602526969321282
+    second: Bow_Leg_BloodExplosion_726
+  - first:
+      213: -6316464727294874586
+    second: Bow_Leg_BloodExplosion_727
+  - first:
+      213: 4553292026634904097
+    second: Bow_Leg_BloodExplosion_728
+  - first:
+      213: -6807611000692069659
+    second: Bow_Leg_BloodExplosion_729
+  - first:
+      213: -4085535699010655702
+    second: Bow_Leg_BloodExplosion_730
+  - first:
+      213: 4439597234874637277
+    second: Bow_Leg_BloodExplosion_731
+  - first:
+      213: -8109205539454122971
+    second: Bow_Leg_BloodExplosion_732
+  - first:
+      213: -6000876308734170338
+    second: Bow_Leg_BloodExplosion_733
+  - first:
+      213: 7100851846772109589
+    second: Bow_Leg_BloodExplosion_734
+  - first:
+      213: -5888796316578995539
+    second: Bow_Leg_BloodExplosion_735
+  - first:
+      213: 4196192329573079951
+    second: Bow_Leg_BloodExplosion_736
+  - first:
+      213: -6715434275099278015
+    second: Bow_Leg_BloodExplosion_737
+  - first:
+      213: -6955247383623171590
+    second: Bow_Leg_BloodExplosion_738
+  - first:
+      213: -3312536001993033526
+    second: Bow_Leg_BloodExplosion_739
+  - first:
+      213: -486500617264604860
+    second: Bow_Leg_BloodExplosion_740
+  - first:
+      213: -4039548570251278951
+    second: Bow_Leg_BloodExplosion_741
+  - first:
+      213: -5003943169681160667
+    second: Bow_Leg_BloodExplosion_742
+  - first:
+      213: 7634746981117654672
+    second: Bow_Leg_BloodExplosion_743
+  - first:
+      213: 4202022625646905813
+    second: Bow_Leg_BloodExplosion_744
+  - first:
+      213: -4488463445107461082
+    second: Bow_Leg_BloodExplosion_745
+  - first:
+      213: -365527842804928411
+    second: Bow_Leg_BloodExplosion_746
+  - first:
+      213: -8150051853177573335
+    second: Bow_Leg_BloodExplosion_747
+  - first:
+      213: -575546937332491076
+    second: Bow_Leg_BloodExplosion_748
+  - first:
+      213: 8126132071366668156
+    second: Bow_Leg_BloodExplosion_749
+  - first:
+      213: -863184111493554369
+    second: Bow_Leg_BloodExplosion_750
+  - first:
+      213: 9040215406001744349
+    second: Bow_Leg_BloodExplosion_751
+  - first:
+      213: 7114515708379678777
+    second: Bow_Leg_BloodExplosion_752
+  - first:
+      213: 6482367286346740384
+    second: Bow_Leg_BloodExplosion_753
+  - first:
+      213: -1406568872135527207
+    second: Bow_Leg_BloodExplosion_754
+  - first:
+      213: 592962244727112418
+    second: Bow_Leg_BloodExplosion_755
+  - first:
+      213: -8864175096948819318
+    second: Bow_Leg_BloodExplosion_756
+  - first:
+      213: -5543566662965529722
+    second: Bow_Leg_BloodExplosion_757
+  - first:
+      213: -7115330871228134702
+    second: Bow_Leg_BloodExplosion_758
+  - first:
+      213: 7842839016170528814
+    second: Bow_Leg_BloodExplosion_759
+  - first:
+      213: 2390243167211081058
+    second: Bow_Leg_BloodExplosion_760
+  - first:
+      213: 7155701241730546869
+    second: Bow_Leg_BloodExplosion_761
+  - first:
+      213: -4945224884484662793
+    second: Bow_Leg_BloodExplosion_762
+  - first:
+      213: -6348292139260114102
+    second: Bow_Leg_BloodExplosion_763
+  - first:
+      213: 5208584338130864603
+    second: Bow_Leg_BloodExplosion_764
+  - first:
+      213: 9101546126421506683
+    second: Bow_Leg_BloodExplosion_765
+  - first:
+      213: 2564390813069854783
+    second: Bow_Leg_BloodExplosion_766
+  - first:
+      213: -4061765404180214975
+    second: Bow_Leg_BloodExplosion_767
+  - first:
+      213: 8016593560293406848
+    second: Bow_Leg_BloodExplosion_768
+  - first:
+      213: -6034896799550993806
+    second: Bow_Leg_BloodExplosion_769
+  - first:
+      213: 6876886571967384830
+    second: Bow_Leg_BloodExplosion_770
+  - first:
+      213: -1154436625372156488
+    second: Bow_Leg_BloodExplosion_771
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed4bc3198027dcf4c843e1cc02f127d6
+      internalID: -1343746030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_001
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db02c57ff8e1ed14a87eb3641a23beae
+      internalID: 895274405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_002
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f13bab166a86b074da1df325a864bf4a
+      internalID: 1938131942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_003
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e19de51d260b5fb4a868b2698fca4516
+      internalID: 1369360510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_004
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7672bfa65197c8b4b98ff24e5624ec9e
+      internalID: -838422260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_005
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6556de0393babab4fbcd854a1e708e2c
+      internalID: -285635115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_006
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6c42038ef50ad844b2345d51504d5dd
+      internalID: 525826205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_007
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaa726b94ca9de14b90b87d9100534a3
+      internalID: 1422539184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_008
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93610bb0c7d397745869fb6a943aca9e
+      internalID: 404801801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_009
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0470835f61094064c9c4225216a5a37c
+      internalID: 69832123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_010
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6103eba2f876c2c42a8e52ef0e2386ce
+      internalID: 1399462675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0670b07ef6b6d7342a3959fb180cb1d9
+      internalID: 1571746028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_012
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98022af1ba545fa4fba969e76db77e90
+      internalID: 328335091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_013
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c23f717060376ac49bb4cb1789eb174f
+      internalID: -910694185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_014
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52c6f7f11c32ef94bbdcfe9a6b367805
+      internalID: 1778347241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_015
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f82df90b0eeade24bb656dbbdd258213
+      internalID: 1678617873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_016
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f7345dbce14b0e4b921db78efa7a8c7
+      internalID: 303811125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_017
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fecd88e3560c93b4bb5374a69afb4e6d
+      internalID: 1790692120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_018
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c28ebb5fbe720c245882e27b6110d5e6
+      internalID: -1773718528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_019
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07284fc4d3abec946b0c06d37c89799c
+      internalID: 1635360724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_020
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f1f4e38b0ccf4f4cb4464e2b3cc0760
+      internalID: -1955675020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_021
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed14ef47cc0876b48be745ce7e2bc5ad
+      internalID: -198482027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23575a8d58232c44ab779f3c96f895c0
+      internalID: -1314424500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_023
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f941fc344f72db143b8a6647cdf535b4
+      internalID: 2042848180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_024
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8b2ea37ba655704499a54db8a7c62a9
+      internalID: 1637769348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_025
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df5ecb21b329ad14b95a6fceb7d92728
+      internalID: 1502392342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_026
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36afa3ddc2e9a58458f59aee01a22b4b
+      internalID: -286465358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_027
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72bf9f3e8c3a873448a8021d44f36194
+      internalID: 1039484723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_028
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe889467f4a60c2478e2e49bd6d093b4
+      internalID: 1918277842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_029
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e03257fae233a77449150ca054d4436c
+      internalID: -466232711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_030
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81cec4e47b44c9d45b6404c8a612ed9e
+      internalID: -771182700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_031
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62c52cf339a669e438c2b76efa352163
+      internalID: -914875587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_032
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b99550f591f8eb49b01d7e7fd7467de
+      internalID: 2046064610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_033
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eebc0dc70bed1754285b7c151e767f9a
+      internalID: 902434845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_034
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eed219719acfbc4d91c8e8d5998f172
+      internalID: 1427730568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_035
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 385efce9614aca14ea238bfabe49ea62
+      internalID: 982407516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_036
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 435bf6f29a0ab5c4bac26f17dbc40227
+      internalID: -219537881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_037
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f24f131073c8d244902095955d0f3d6
+      internalID: -1070426897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_038
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ae9ad97bc5a147498271cb62dff10ef
+      internalID: 375110272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_039
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61957fe4659dead4180c6b6df7e4e52c
+      internalID: -230416662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_040
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c414ed5bb2ca54988d8475830e6447
+      internalID: -624537965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_041
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b202699d20e9874289ebcb152292e21
+      internalID: -559451692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_042
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb21a2ac5d4c8834f9cc78880af8c530
+      internalID: -1670296974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_043
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4814434dec89d524192396f1d844e788
+      internalID: -1679798198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390fe93c2396333469340938f880a17f
+      internalID: 431344420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_045
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c8a4b0630944b44c888c1aa3d5e64ef
+      internalID: -2119298335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_046
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b618122d31b8874aa9164c5d7d6188d
+      internalID: -1062109602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_047
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23be0ca96bbffd14f86183fb08ccd8ee
+      internalID: -636899929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_048
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fd3263e3e2aa6340b021a470944b50b
+      internalID: 1347681940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_049
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0b3d8843d5ac2545995f1ed33b07e63
+      internalID: -426213560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_050
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de0b2ea795ceb0445aae0ab872795430
+      internalID: -819331562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_051
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b96d36f4d9615a4994c658116b0420d
+      internalID: -1540708088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_052
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f65011689fcce240a44ed0e6b60d3e1
+      internalID: -875159862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_053
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6edacfbdb9773f40a5c57eda929f2a1
+      internalID: 1294237848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_054
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8f3dfdde4f32394286ce8bc7952a213
+      internalID: -1170583739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dabe81b200720a54b99dede75ffa3b1b
+      internalID: 2060758563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_056
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5b7f8fcd3ff7b24683da414c7c69ec7
+      internalID: 1677178461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_057
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5214e9a522193e4e8fbfe4a3a295778
+      internalID: -156014436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_058
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32b055cce94895d47864c0a712b34fe4
+      internalID: 104503611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_059
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 533601221338be4428e195d521f7bd9e
+      internalID: -1593927032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_060
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce5505a62a2d1c14faa0d3f87a674787
+      internalID: 1541442418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_061
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3fd081b395312d4283d5bf208e673cf
+      internalID: -1261289251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_062
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bae6791f086f1a4a96f92c535ccfc60
+      internalID: 300290627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_063
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3b51c540cf6bee4297dc344890f4d24
+      internalID: 378159539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_064
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aef6187bf510d444682e367446aec715
+      internalID: 1219975159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_065
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9948d375430b834badb6ede1730b003
+      internalID: 28887040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86a3933ee2084a94e90d8f9506d2e986
+      internalID: -429015920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_067
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3430f54ceebb94540b7845ee5ab39c38
+      internalID: -1857229916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_068
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c24a2585034db1640a9f00109bf9c889
+      internalID: -1513318475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_069
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99f94f9cab832a34a94d65de952ea385
+      internalID: 870143500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_070
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ef42f523390d3c4fbc82de5bc4295d8
+      internalID: -319364533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_071
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35565a5d56e526c40932586d91bbaa97
+      internalID: -1956674581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_072
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58cab8d5fcee947459ebc67a4a8c5362
+      internalID: 1730820707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_073
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a46e438a0df28f449a1dce7c7181d603
+      internalID: -740609296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_074
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 142981bae4b4f0848b7fd4e29a697476
+      internalID: -1945590982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_075
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8d19f07f5bfd1b4ea72fe71349adb58
+      internalID: 761042789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_076
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 486d91d0847ed6b42ab7168233a2b447
+      internalID: -2037644123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 169920ae11b4b4f40ba0b6184a140b69
+      internalID: 1495570792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_078
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6f6265f9554f164d9821f48333ebfa6
+      internalID: -1274889062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_079
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c9846374d350d1458a1b45d72d9d507
+      internalID: 751852137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_080
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a3d2991ea9cf294a8165fabc5433c89
+      internalID: 1785239684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_081
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c349da2741efd184da75e9025796e43a
+      internalID: -2005114012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_082
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17ceef8e83f9cb546a7b9e62d12e4900
+      internalID: -1786910298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_083
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da5b4cd7124e46342b3fd0bcf544c4d0
+      internalID: -69005075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_084
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9605f9ee02eb9a640974951f28b45362
+      internalID: 657386991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_085
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b948f641017d6e40878d046b72d2ec3
+      internalID: 678166422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_086
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d81b81499aa97c440943085d8e731e37
+      internalID: -1052921928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_087
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d8fd976527790b459fe625796489040
+      internalID: 1337679104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6020b8ff080e6fb409cd16937b296d29
+      internalID: -1750203367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_089
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c8689df15c098541aff4bff92b19881
+      internalID: -850827986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_090
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 904f0b3631709c044b0f30e1a364358b
+      internalID: 360567912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_091
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55792c7c4fb7d6c43ac3b0ea948a89ee
+      internalID: -87571821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_092
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2ee0391b25bc1445a7f05a95d1487ff
+      internalID: 728122748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_093
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b158cee5643406240bb129978967278f
+      internalID: 49067625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_094
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b1b0b66bb872843a84bf856a106284
+      internalID: -845316592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_095
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f577d79adbedbe0448e15766f6139710
+      internalID: 206828549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_096
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dc23f78dda1f104e80d8e289850ad02
+      internalID: -458144314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_097
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e812b782d6ed5d14b8a03f2d957aac83
+      internalID: 6981853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_098
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e38ee2fb4e5ce5e47b4f79cb797a18ce
+      internalID: -2029923938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6236b146a9c62ff45a69e1b70b33e8b9
+      internalID: -1476725379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_100
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeea7b99bc7bc1641ba368a9a8c35441
+      internalID: 7533075045199310829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_101
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d89172873f3cecc49b832e63b1628593
+      internalID: -7285048771172284771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_102
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e91488447a55fa43990f25ee20ab838
+      internalID: -6212225556118625400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_103
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38ace9d908962c6439b39aaa5bcc8e82
+      internalID: 7671741942236796888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_104
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1cae3f718c708e4a90c041bfcf153c2
+      internalID: 5072299394978749883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_105
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91edbbe4317a4f04e9200f73e0bebbac
+      internalID: -6592314956174522484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_106
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3209b686bd91934d8ba7084267b87f0
+      internalID: 2601009091965075398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_107
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89cf8f10ad698d44e8faa15f49a38b91
+      internalID: 5466660092602905372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_108
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e10c5b1ddd7907b488bdc2457b9f0114
+      internalID: -6885204810111607462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_109
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de9b11693bfca4741a0482a70ba8aeeb
+      internalID: 2822129257005477530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44240fbc042605d418994287395a0e7c
+      internalID: -7596600667702026702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_111
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ac1c90467eaac2418faec813b5893cf
+      internalID: -1678052762618345630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_112
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eb8c87972c64394eac590cd504e3e59
+      internalID: 7062275694847945045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_113
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1f4af3ac8425184e8188a62664276b0
+      internalID: 1410398668575545788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodExplosion_114
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b5e21ee845743941a8c86df5503186f
+      internalID: 6258865617428964771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 91a2b518cb8e9894782b0c9c5af53d35
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Leg_BloodExplosion_0: -4665819738765587764
+      Bow_Leg_BloodExplosion_000: -1343746030
+      Bow_Leg_BloodExplosion_001: 895274405
+      Bow_Leg_BloodExplosion_002: 1938131942
+      Bow_Leg_BloodExplosion_003: 1369360510
+      Bow_Leg_BloodExplosion_004: -838422260
+      Bow_Leg_BloodExplosion_005: -285635115
+      Bow_Leg_BloodExplosion_006: 525826205
+      Bow_Leg_BloodExplosion_007: 1422539184
+      Bow_Leg_BloodExplosion_008: 404801801
+      Bow_Leg_BloodExplosion_009: 69832123
+      Bow_Leg_BloodExplosion_010: 1399462675
+      Bow_Leg_BloodExplosion_011: 1571746028
+      Bow_Leg_BloodExplosion_012: 328335091
+      Bow_Leg_BloodExplosion_013: -910694185
+      Bow_Leg_BloodExplosion_014: 1778347241
+      Bow_Leg_BloodExplosion_015: 1678617873
+      Bow_Leg_BloodExplosion_016: 303811125
+      Bow_Leg_BloodExplosion_017: 1790692120
+      Bow_Leg_BloodExplosion_018: -1773718528
+      Bow_Leg_BloodExplosion_019: 1635360724
+      Bow_Leg_BloodExplosion_020: -1955675020
+      Bow_Leg_BloodExplosion_021: -198482027
+      Bow_Leg_BloodExplosion_022: -1314424500
+      Bow_Leg_BloodExplosion_023: 2042848180
+      Bow_Leg_BloodExplosion_024: 1637769348
+      Bow_Leg_BloodExplosion_025: 1502392342
+      Bow_Leg_BloodExplosion_026: -286465358
+      Bow_Leg_BloodExplosion_027: 1039484723
+      Bow_Leg_BloodExplosion_028: 1918277842
+      Bow_Leg_BloodExplosion_029: -466232711
+      Bow_Leg_BloodExplosion_030: -771182700
+      Bow_Leg_BloodExplosion_031: -914875587
+      Bow_Leg_BloodExplosion_032: 2046064610
+      Bow_Leg_BloodExplosion_033: 902434845
+      Bow_Leg_BloodExplosion_034: 1427730568
+      Bow_Leg_BloodExplosion_035: 982407516
+      Bow_Leg_BloodExplosion_036: -219537881
+      Bow_Leg_BloodExplosion_037: -1070426897
+      Bow_Leg_BloodExplosion_038: 375110272
+      Bow_Leg_BloodExplosion_039: -230416662
+      Bow_Leg_BloodExplosion_040: -624537965
+      Bow_Leg_BloodExplosion_041: -559451692
+      Bow_Leg_BloodExplosion_042: -1670296974
+      Bow_Leg_BloodExplosion_043: -1679798198
+      Bow_Leg_BloodExplosion_044: 431344420
+      Bow_Leg_BloodExplosion_045: -2119298335
+      Bow_Leg_BloodExplosion_046: -1062109602
+      Bow_Leg_BloodExplosion_047: -636899929
+      Bow_Leg_BloodExplosion_048: 1347681940
+      Bow_Leg_BloodExplosion_049: -426213560
+      Bow_Leg_BloodExplosion_050: -819331562
+      Bow_Leg_BloodExplosion_051: -1540708088
+      Bow_Leg_BloodExplosion_052: -875159862
+      Bow_Leg_BloodExplosion_053: 1294237848
+      Bow_Leg_BloodExplosion_054: -1170583739
+      Bow_Leg_BloodExplosion_055: 2060758563
+      Bow_Leg_BloodExplosion_056: 1677178461
+      Bow_Leg_BloodExplosion_057: -156014436
+      Bow_Leg_BloodExplosion_058: 104503611
+      Bow_Leg_BloodExplosion_059: -1593927032
+      Bow_Leg_BloodExplosion_060: 1541442418
+      Bow_Leg_BloodExplosion_061: -1261289251
+      Bow_Leg_BloodExplosion_062: 300290627
+      Bow_Leg_BloodExplosion_063: 378159539
+      Bow_Leg_BloodExplosion_064: 1219975159
+      Bow_Leg_BloodExplosion_065: 28887040
+      Bow_Leg_BloodExplosion_066: -429015920
+      Bow_Leg_BloodExplosion_067: -1857229916
+      Bow_Leg_BloodExplosion_068: -1513318475
+      Bow_Leg_BloodExplosion_069: 870143500
+      Bow_Leg_BloodExplosion_070: -319364533
+      Bow_Leg_BloodExplosion_071: -1956674581
+      Bow_Leg_BloodExplosion_072: 1730820707
+      Bow_Leg_BloodExplosion_073: -740609296
+      Bow_Leg_BloodExplosion_074: -1945590982
+      Bow_Leg_BloodExplosion_075: 761042789
+      Bow_Leg_BloodExplosion_076: -2037644123
+      Bow_Leg_BloodExplosion_077: 1495570792
+      Bow_Leg_BloodExplosion_078: -1274889062
+      Bow_Leg_BloodExplosion_079: 751852137
+      Bow_Leg_BloodExplosion_080: 1785239684
+      Bow_Leg_BloodExplosion_081: -2005114012
+      Bow_Leg_BloodExplosion_082: -1786910298
+      Bow_Leg_BloodExplosion_083: -69005075
+      Bow_Leg_BloodExplosion_084: 657386991
+      Bow_Leg_BloodExplosion_085: 678166422
+      Bow_Leg_BloodExplosion_086: -1052921928
+      Bow_Leg_BloodExplosion_087: 1337679104
+      Bow_Leg_BloodExplosion_088: -1750203367
+      Bow_Leg_BloodExplosion_089: -850827986
+      Bow_Leg_BloodExplosion_090: 360567912
+      Bow_Leg_BloodExplosion_091: -87571821
+      Bow_Leg_BloodExplosion_092: 728122748
+      Bow_Leg_BloodExplosion_093: 49067625
+      Bow_Leg_BloodExplosion_094: -845316592
+      Bow_Leg_BloodExplosion_095: 206828549
+      Bow_Leg_BloodExplosion_096: -458144314
+      Bow_Leg_BloodExplosion_097: 6981853
+      Bow_Leg_BloodExplosion_098: -2029923938
+      Bow_Leg_BloodExplosion_099: -1476725379
+      Bow_Leg_BloodExplosion_1: 8436063487087984545
+      Bow_Leg_BloodExplosion_10: 9123220939743454142
+      Bow_Leg_BloodExplosion_100: 7533075045199310829
+      Bow_Leg_BloodExplosion_101: -7285048771172284771
+      Bow_Leg_BloodExplosion_102: -6212225556118625400
+      Bow_Leg_BloodExplosion_103: 7671741942236796888
+      Bow_Leg_BloodExplosion_104: 5072299394978749883
+      Bow_Leg_BloodExplosion_105: -6592314956174522484
+      Bow_Leg_BloodExplosion_106: 2601009091965075398
+      Bow_Leg_BloodExplosion_107: 5466660092602905372
+      Bow_Leg_BloodExplosion_108: -6885204810111607462
+      Bow_Leg_BloodExplosion_109: 2822129257005477530
+      Bow_Leg_BloodExplosion_11: -3843342814944354134
+      Bow_Leg_BloodExplosion_110: -7596600667702026702
+      Bow_Leg_BloodExplosion_111: -1678052762618345630
+      Bow_Leg_BloodExplosion_112: 7062275694847945045
+      Bow_Leg_BloodExplosion_113: 1410398668575545788
+      Bow_Leg_BloodExplosion_114: 6258865617428964771
+      Bow_Leg_BloodExplosion_115: -3491227354756967925
+      Bow_Leg_BloodExplosion_116: -331516637312832966
+      Bow_Leg_BloodExplosion_117: 3999239380656347134
+      Bow_Leg_BloodExplosion_118: -2789426651562390380
+      Bow_Leg_BloodExplosion_119: -6377061413434904156
+      Bow_Leg_BloodExplosion_12: -2370810638910721129
+      Bow_Leg_BloodExplosion_120: 876813191668239917
+      Bow_Leg_BloodExplosion_121: 2943592231434560719
+      Bow_Leg_BloodExplosion_122: 367376992727316894
+      Bow_Leg_BloodExplosion_123: -318461578459610533
+      Bow_Leg_BloodExplosion_124: -5879006992853003327
+      Bow_Leg_BloodExplosion_125: 5114452662495997080
+      Bow_Leg_BloodExplosion_126: 2683714602995957557
+      Bow_Leg_BloodExplosion_127: -7066155357426170800
+      Bow_Leg_BloodExplosion_128: 1268031476982280641
+      Bow_Leg_BloodExplosion_129: 7500145441477741983
+      Bow_Leg_BloodExplosion_13: -32294291314588693
+      Bow_Leg_BloodExplosion_130: 7708452442308457069
+      Bow_Leg_BloodExplosion_131: 529134499168621528
+      Bow_Leg_BloodExplosion_132: 8672945503238984837
+      Bow_Leg_BloodExplosion_133: 738639530641360349
+      Bow_Leg_BloodExplosion_134: 3909053371878250710
+      Bow_Leg_BloodExplosion_135: -6750231776025725364
+      Bow_Leg_BloodExplosion_136: -4117982331915213404
+      Bow_Leg_BloodExplosion_137: -1508383865422914095
+      Bow_Leg_BloodExplosion_138: 6543202126540079883
+      Bow_Leg_BloodExplosion_139: 4870552084504972397
+      Bow_Leg_BloodExplosion_14: -1505929670110623865
+      Bow_Leg_BloodExplosion_140: 3529053233057741996
+      Bow_Leg_BloodExplosion_141: -3331001985042677974
+      Bow_Leg_BloodExplosion_142: 2847883755506386813
+      Bow_Leg_BloodExplosion_143: -1047417326087708115
+      Bow_Leg_BloodExplosion_144: -2946763125374145975
+      Bow_Leg_BloodExplosion_145: -7348816318854941993
+      Bow_Leg_BloodExplosion_146: 8716751280662263193
+      Bow_Leg_BloodExplosion_147: 1335975267297004547
+      Bow_Leg_BloodExplosion_148: 1889742659924157368
+      Bow_Leg_BloodExplosion_149: -1921432372749633723
+      Bow_Leg_BloodExplosion_15: -2365928098652381309
+      Bow_Leg_BloodExplosion_150: 7165886520508797981
+      Bow_Leg_BloodExplosion_151: 4094879339400032142
+      Bow_Leg_BloodExplosion_152: -5414927466344586336
+      Bow_Leg_BloodExplosion_153: -9143845839270126761
+      Bow_Leg_BloodExplosion_154: 8606691894733175847
+      Bow_Leg_BloodExplosion_155: 1316954130471480984
+      Bow_Leg_BloodExplosion_156: 9203515582990582477
+      Bow_Leg_BloodExplosion_157: -7952069626497096429
+      Bow_Leg_BloodExplosion_158: 2940299943587688546
+      Bow_Leg_BloodExplosion_159: 1040767121044985506
+      Bow_Leg_BloodExplosion_16: 5747963784441719477
+      Bow_Leg_BloodExplosion_160: -6060156739197804556
+      Bow_Leg_BloodExplosion_161: -1432157705219277948
+      Bow_Leg_BloodExplosion_162: 2621860680690540451
+      Bow_Leg_BloodExplosion_163: -1863981447561141529
+      Bow_Leg_BloodExplosion_164: -5035672746279333439
+      Bow_Leg_BloodExplosion_165: 6405986204285268079
+      Bow_Leg_BloodExplosion_166: -9082798317202120325
+      Bow_Leg_BloodExplosion_167: 7762274745610062384
+      Bow_Leg_BloodExplosion_168: -8302548611697792770
+      Bow_Leg_BloodExplosion_169: -3140446392282515571
+      Bow_Leg_BloodExplosion_17: -8940113884234497287
+      Bow_Leg_BloodExplosion_170: 2134263523784830381
+      Bow_Leg_BloodExplosion_171: 1390135967015688719
+      Bow_Leg_BloodExplosion_172: -4286985653109704759
+      Bow_Leg_BloodExplosion_173: -3213781557980494777
+      Bow_Leg_BloodExplosion_174: 7264364995561775869
+      Bow_Leg_BloodExplosion_175: -6055121975718224784
+      Bow_Leg_BloodExplosion_176: 561462992127526246
+      Bow_Leg_BloodExplosion_177: -6423459844863292951
+      Bow_Leg_BloodExplosion_178: -215694687489310601
+      Bow_Leg_BloodExplosion_179: 5285193600869851854
+      Bow_Leg_BloodExplosion_18: -2698128668327914241
+      Bow_Leg_BloodExplosion_180: -7792691647194412421
+      Bow_Leg_BloodExplosion_181: 8370856938323752151
+      Bow_Leg_BloodExplosion_182: 2823835981663420545
+      Bow_Leg_BloodExplosion_183: 8527395268708433736
+      Bow_Leg_BloodExplosion_184: -763090942697670702
+      Bow_Leg_BloodExplosion_185: -5063226665196391620
+      Bow_Leg_BloodExplosion_186: 216113684229153193
+      Bow_Leg_BloodExplosion_187: -6831835530621073929
+      Bow_Leg_BloodExplosion_188: -6679472897995312558
+      Bow_Leg_BloodExplosion_189: 714511470232342558
+      Bow_Leg_BloodExplosion_19: 1401888552328503435
+      Bow_Leg_BloodExplosion_190: -9116725412656199820
+      Bow_Leg_BloodExplosion_191: -3848096392629924476
+      Bow_Leg_BloodExplosion_192: 7047201094882511473
+      Bow_Leg_BloodExplosion_193: 6641231096198372252
+      Bow_Leg_BloodExplosion_194: -338173819215471326
+      Bow_Leg_BloodExplosion_195: 934937160845413086
+      Bow_Leg_BloodExplosion_196: 7805932793691329236
+      Bow_Leg_BloodExplosion_197: 166967482779429483
+      Bow_Leg_BloodExplosion_198: -8223327753503701264
+      Bow_Leg_BloodExplosion_199: -4833902095700799682
+      Bow_Leg_BloodExplosion_2: -6903560446050985931
+      Bow_Leg_BloodExplosion_20: 3675244030806917276
+      Bow_Leg_BloodExplosion_200: -5602562277136875457
+      Bow_Leg_BloodExplosion_201: -8534017628426118131
+      Bow_Leg_BloodExplosion_202: -3746118156855443827
+      Bow_Leg_BloodExplosion_203: 2169237004255184216
+      Bow_Leg_BloodExplosion_204: 119410788951706586
+      Bow_Leg_BloodExplosion_205: 4766859561257794977
+      Bow_Leg_BloodExplosion_206: -4801089637181590123
+      Bow_Leg_BloodExplosion_207: 4697790964372032703
+      Bow_Leg_BloodExplosion_208: 992065640104078170
+      Bow_Leg_BloodExplosion_209: 6422171774907264003
+      Bow_Leg_BloodExplosion_21: -5434129843257259191
+      Bow_Leg_BloodExplosion_210: 6068524513705751015
+      Bow_Leg_BloodExplosion_211: 6239216508150398330
+      Bow_Leg_BloodExplosion_212: -3446859185233370705
+      Bow_Leg_BloodExplosion_213: 4033242376106714704
+      Bow_Leg_BloodExplosion_214: 2466576874659389741
+      Bow_Leg_BloodExplosion_215: 2387871859560089519
+      Bow_Leg_BloodExplosion_216: -4792986293148696008
+      Bow_Leg_BloodExplosion_217: -384330233846304254
+      Bow_Leg_BloodExplosion_218: -962211476352706568
+      Bow_Leg_BloodExplosion_219: -2462000664479059730
+      Bow_Leg_BloodExplosion_22: -330498472198512874
+      Bow_Leg_BloodExplosion_220: 8926574241596420977
+      Bow_Leg_BloodExplosion_221: 8498637045894556458
+      Bow_Leg_BloodExplosion_222: 7358003918326382443
+      Bow_Leg_BloodExplosion_223: -7942637658325183888
+      Bow_Leg_BloodExplosion_224: 8447838410166730184
+      Bow_Leg_BloodExplosion_225: -3436535388861333653
+      Bow_Leg_BloodExplosion_226: -1246579420477940146
+      Bow_Leg_BloodExplosion_227: 3483460111206877770
+      Bow_Leg_BloodExplosion_228: 5634737181685321995
+      Bow_Leg_BloodExplosion_229: 7842880188170372519
+      Bow_Leg_BloodExplosion_23: -6968542506092547426
+      Bow_Leg_BloodExplosion_230: -6764374295257710898
+      Bow_Leg_BloodExplosion_231: 3474002791224602505
+      Bow_Leg_BloodExplosion_232: -5097503005036683524
+      Bow_Leg_BloodExplosion_233: -2465471462750803150
+      Bow_Leg_BloodExplosion_234: -6378467252545312657
+      Bow_Leg_BloodExplosion_235: -1502916739298885368
+      Bow_Leg_BloodExplosion_236: -6956667987686781802
+      Bow_Leg_BloodExplosion_237: -216034252873416533
+      Bow_Leg_BloodExplosion_238: 4580947620146399718
+      Bow_Leg_BloodExplosion_239: 2228741899861889838
+      Bow_Leg_BloodExplosion_24: 5966025424306319437
+      Bow_Leg_BloodExplosion_240: 2757977247717107180
+      Bow_Leg_BloodExplosion_241: 4325814008914073162
+      Bow_Leg_BloodExplosion_242: -7112544081310444826
+      Bow_Leg_BloodExplosion_243: -5333255965784805331
+      Bow_Leg_BloodExplosion_244: 2981881794308469984
+      Bow_Leg_BloodExplosion_245: 886888148393297017
+      Bow_Leg_BloodExplosion_246: -2417985693265747389
+      Bow_Leg_BloodExplosion_247: 678529068795618494
+      Bow_Leg_BloodExplosion_248: 8511455736812648352
+      Bow_Leg_BloodExplosion_249: -3535076266181683646
+      Bow_Leg_BloodExplosion_25: -4060496905682170208
+      Bow_Leg_BloodExplosion_250: -2669164403123906597
+      Bow_Leg_BloodExplosion_251: -1262802432676255343
+      Bow_Leg_BloodExplosion_252: -3341028809949954670
+      Bow_Leg_BloodExplosion_253: -6751091117995531116
+      Bow_Leg_BloodExplosion_254: -2094311767134906953
+      Bow_Leg_BloodExplosion_255: -6212041800836116604
+      Bow_Leg_BloodExplosion_256: -8629975055755909342
+      Bow_Leg_BloodExplosion_257: -8846011208872935451
+      Bow_Leg_BloodExplosion_258: -9038845471170121566
+      Bow_Leg_BloodExplosion_259: 4713197297337848207
+      Bow_Leg_BloodExplosion_26: -1226256560122069169
+      Bow_Leg_BloodExplosion_260: 5914932310231732466
+      Bow_Leg_BloodExplosion_261: 991232843622220766
+      Bow_Leg_BloodExplosion_262: -4456433429526775366
+      Bow_Leg_BloodExplosion_263: 2973234001700147840
+      Bow_Leg_BloodExplosion_264: 874601088424282771
+      Bow_Leg_BloodExplosion_265: -1121458899907317441
+      Bow_Leg_BloodExplosion_266: -2173826493029163591
+      Bow_Leg_BloodExplosion_267: -4952810854839961536
+      Bow_Leg_BloodExplosion_268: 4738033434772096078
+      Bow_Leg_BloodExplosion_269: -9152845113626887530
+      Bow_Leg_BloodExplosion_27: -2666073814368591435
+      Bow_Leg_BloodExplosion_270: 3640510265952123478
+      Bow_Leg_BloodExplosion_271: 5350011254753570962
+      Bow_Leg_BloodExplosion_272: 4375085429967265503
+      Bow_Leg_BloodExplosion_273: 1186408026845235987
+      Bow_Leg_BloodExplosion_274: -1535698309690706122
+      Bow_Leg_BloodExplosion_275: -1437917790522555859
+      Bow_Leg_BloodExplosion_276: 7205365657794859201
+      Bow_Leg_BloodExplosion_277: 1223817878163590941
+      Bow_Leg_BloodExplosion_278: 1828101374449581918
+      Bow_Leg_BloodExplosion_279: -3473595611682401315
+      Bow_Leg_BloodExplosion_28: -2004359807015098449
+      Bow_Leg_BloodExplosion_280: 3127199186983167170
+      Bow_Leg_BloodExplosion_281: -5879905637317147798
+      Bow_Leg_BloodExplosion_282: -5848184871443752354
+      Bow_Leg_BloodExplosion_283: -4136130456657016542
+      Bow_Leg_BloodExplosion_284: -3709382420478857274
+      Bow_Leg_BloodExplosion_285: 7505113448450319720
+      Bow_Leg_BloodExplosion_286: -2776107579450278843
+      Bow_Leg_BloodExplosion_287: -4728716992015949702
+      Bow_Leg_BloodExplosion_288: 449900454099541141
+      Bow_Leg_BloodExplosion_289: -5673691483114219789
+      Bow_Leg_BloodExplosion_29: -758959676588026582
+      Bow_Leg_BloodExplosion_290: 6313780702694385512
+      Bow_Leg_BloodExplosion_291: -3434492982523106497
+      Bow_Leg_BloodExplosion_292: 5695707176713873035
+      Bow_Leg_BloodExplosion_293: -4345816587203544906
+      Bow_Leg_BloodExplosion_294: 9186996788317245731
+      Bow_Leg_BloodExplosion_295: -969559953047589610
+      Bow_Leg_BloodExplosion_296: 2386978835938665430
+      Bow_Leg_BloodExplosion_297: -6935108115540963632
+      Bow_Leg_BloodExplosion_298: 8134502177875477142
+      Bow_Leg_BloodExplosion_299: 3069921566025518727
+      Bow_Leg_BloodExplosion_3: 48565066178152429
+      Bow_Leg_BloodExplosion_30: -2151532335926879530
+      Bow_Leg_BloodExplosion_300: 7318284846183226191
+      Bow_Leg_BloodExplosion_301: -3408230523948858425
+      Bow_Leg_BloodExplosion_302: 9197782355458681873
+      Bow_Leg_BloodExplosion_303: 6316034235526325443
+      Bow_Leg_BloodExplosion_304: 2249222424450974929
+      Bow_Leg_BloodExplosion_305: 7863771016828607473
+      Bow_Leg_BloodExplosion_306: 3622688576491742879
+      Bow_Leg_BloodExplosion_307: 8664063618728790692
+      Bow_Leg_BloodExplosion_308: -501585391651715680
+      Bow_Leg_BloodExplosion_309: -4210616253908238646
+      Bow_Leg_BloodExplosion_31: 1804727864244595447
+      Bow_Leg_BloodExplosion_310: 6703168630599841703
+      Bow_Leg_BloodExplosion_311: 4477149136968719362
+      Bow_Leg_BloodExplosion_312: 7315961970126714318
+      Bow_Leg_BloodExplosion_313: -5142433569675406584
+      Bow_Leg_BloodExplosion_314: 6746925479796133235
+      Bow_Leg_BloodExplosion_315: -3909261580948013170
+      Bow_Leg_BloodExplosion_316: -8311015808671813805
+      Bow_Leg_BloodExplosion_317: 5770627530520429987
+      Bow_Leg_BloodExplosion_318: -250221631897131462
+      Bow_Leg_BloodExplosion_319: -6312458817713796320
+      Bow_Leg_BloodExplosion_32: -5932254032871929892
+      Bow_Leg_BloodExplosion_320: -7070395682375459606
+      Bow_Leg_BloodExplosion_321: 290568505746846913
+      Bow_Leg_BloodExplosion_322: 1236744771267044374
+      Bow_Leg_BloodExplosion_323: 34354784334198023
+      Bow_Leg_BloodExplosion_324: 3789605813454277303
+      Bow_Leg_BloodExplosion_325: -6179952321136119847
+      Bow_Leg_BloodExplosion_326: 8099650043521924217
+      Bow_Leg_BloodExplosion_327: -8237718742684430269
+      Bow_Leg_BloodExplosion_328: 993417420717137356
+      Bow_Leg_BloodExplosion_329: 7106075075721549789
+      Bow_Leg_BloodExplosion_33: 379852905135847880
+      Bow_Leg_BloodExplosion_330: -2862839797050071245
+      Bow_Leg_BloodExplosion_331: 697808720251810244
+      Bow_Leg_BloodExplosion_332: -7696022317590336142
+      Bow_Leg_BloodExplosion_333: -9196116018087748054
+      Bow_Leg_BloodExplosion_334: -5498275373153421423
+      Bow_Leg_BloodExplosion_335: 7740407904052702570
+      Bow_Leg_BloodExplosion_336: -2097391261977853641
+      Bow_Leg_BloodExplosion_337: -4334324019531956470
+      Bow_Leg_BloodExplosion_338: -4517097916580758132
+      Bow_Leg_BloodExplosion_339: -4755803199418448545
+      Bow_Leg_BloodExplosion_34: 7165004242113764967
+      Bow_Leg_BloodExplosion_340: -3655704347120877159
+      Bow_Leg_BloodExplosion_341: 8590342151097177734
+      Bow_Leg_BloodExplosion_342: 2357190728534608714
+      Bow_Leg_BloodExplosion_343: 2177817022113739230
+      Bow_Leg_BloodExplosion_344: -1436750817032451621
+      Bow_Leg_BloodExplosion_345: -6770799735910780792
+      Bow_Leg_BloodExplosion_346: 7497103464152313440
+      Bow_Leg_BloodExplosion_347: 4077882867419588422
+      Bow_Leg_BloodExplosion_348: -2794744518378171490
+      Bow_Leg_BloodExplosion_349: 5189673371436446899
+      Bow_Leg_BloodExplosion_35: -199493477255842921
+      Bow_Leg_BloodExplosion_350: 6213401127790310235
+      Bow_Leg_BloodExplosion_351: 8461290824964889102
+      Bow_Leg_BloodExplosion_352: -834263372607030351
+      Bow_Leg_BloodExplosion_353: 8325288226424762374
+      Bow_Leg_BloodExplosion_354: -5268998820176885434
+      Bow_Leg_BloodExplosion_355: 1491611703689151055
+      Bow_Leg_BloodExplosion_356: -4519356281705441042
+      Bow_Leg_BloodExplosion_357: -8711283616141981446
+      Bow_Leg_BloodExplosion_358: -3438729377861882824
+      Bow_Leg_BloodExplosion_359: -5717724513458634554
+      Bow_Leg_BloodExplosion_36: 8070401727245325102
+      Bow_Leg_BloodExplosion_360: 4208642315519054241
+      Bow_Leg_BloodExplosion_361: -6712924350471497061
+      Bow_Leg_BloodExplosion_362: 999977789685742167
+      Bow_Leg_BloodExplosion_363: -178171824624950518
+      Bow_Leg_BloodExplosion_364: 12797135186249816
+      Bow_Leg_BloodExplosion_365: -2938115790174970085
+      Bow_Leg_BloodExplosion_366: 4128384847776864003
+      Bow_Leg_BloodExplosion_367: 8901587877363331838
+      Bow_Leg_BloodExplosion_368: -2635206318317253174
+      Bow_Leg_BloodExplosion_369: 1824678507189003875
+      Bow_Leg_BloodExplosion_37: -1554989819235479209
+      Bow_Leg_BloodExplosion_370: 8019817511814583563
+      Bow_Leg_BloodExplosion_371: 843344711311701151
+      Bow_Leg_BloodExplosion_372: -8454917123200122391
+      Bow_Leg_BloodExplosion_373: 4041419916784517428
+      Bow_Leg_BloodExplosion_374: -8645648216321017910
+      Bow_Leg_BloodExplosion_375: 4191572459202063386
+      Bow_Leg_BloodExplosion_376: -7472010042226839771
+      Bow_Leg_BloodExplosion_377: 1154744591682063247
+      Bow_Leg_BloodExplosion_378: 1347934980732321554
+      Bow_Leg_BloodExplosion_379: 4408401632715015633
+      Bow_Leg_BloodExplosion_38: 3064542603137960252
+      Bow_Leg_BloodExplosion_380: 4102225031122194769
+      Bow_Leg_BloodExplosion_381: -1585097427378188940
+      Bow_Leg_BloodExplosion_382: 4549426555634023312
+      Bow_Leg_BloodExplosion_383: 7228666852751388088
+      Bow_Leg_BloodExplosion_384: -6126335049106235453
+      Bow_Leg_BloodExplosion_385: -5983655179370363845
+      Bow_Leg_BloodExplosion_386: -3480547889713448992
+      Bow_Leg_BloodExplosion_387: -8790049466284884892
+      Bow_Leg_BloodExplosion_388: -7028908730690752634
+      Bow_Leg_BloodExplosion_389: 7070960426682174902
+      Bow_Leg_BloodExplosion_39: 7236663287524080195
+      Bow_Leg_BloodExplosion_390: -8463579199143514483
+      Bow_Leg_BloodExplosion_391: -1134179910799387966
+      Bow_Leg_BloodExplosion_392: 5402075967580107008
+      Bow_Leg_BloodExplosion_393: 855018523969823508
+      Bow_Leg_BloodExplosion_394: 2101685457699069959
+      Bow_Leg_BloodExplosion_395: 5819109437104096174
+      Bow_Leg_BloodExplosion_396: 8582779259790793265
+      Bow_Leg_BloodExplosion_397: -2726030557512030109
+      Bow_Leg_BloodExplosion_398: 2646088418115260935
+      Bow_Leg_BloodExplosion_399: -6300239121997903545
+      Bow_Leg_BloodExplosion_4: -5188126001997951646
+      Bow_Leg_BloodExplosion_40: -4100202120751448427
+      Bow_Leg_BloodExplosion_400: -6449376776707528084
+      Bow_Leg_BloodExplosion_401: 5990396235601400305
+      Bow_Leg_BloodExplosion_402: 8953397230029212964
+      Bow_Leg_BloodExplosion_403: -7139687033868108208
+      Bow_Leg_BloodExplosion_404: 8343082602946879982
+      Bow_Leg_BloodExplosion_405: 551855228859448111
+      Bow_Leg_BloodExplosion_406: 235673953580521324
+      Bow_Leg_BloodExplosion_407: -5762068298022386548
+      Bow_Leg_BloodExplosion_408: 2836443687829622912
+      Bow_Leg_BloodExplosion_409: 7999964538678879
+      Bow_Leg_BloodExplosion_41: 2354892431373035576
+      Bow_Leg_BloodExplosion_410: 861502944766895416
+      Bow_Leg_BloodExplosion_411: -8815317633566518894
+      Bow_Leg_BloodExplosion_412: 9044245348965501300
+      Bow_Leg_BloodExplosion_413: -7982836415457314521
+      Bow_Leg_BloodExplosion_414: 3867816703057864960
+      Bow_Leg_BloodExplosion_415: 2607206176703708063
+      Bow_Leg_BloodExplosion_416: 1584946059731985017
+      Bow_Leg_BloodExplosion_417: 8153064019396508282
+      Bow_Leg_BloodExplosion_418: 410905415770602052
+      Bow_Leg_BloodExplosion_419: 991400797056940067
+      Bow_Leg_BloodExplosion_42: -8782553272953360885
+      Bow_Leg_BloodExplosion_420: -7599529414461998780
+      Bow_Leg_BloodExplosion_421: -2492453794737045998
+      Bow_Leg_BloodExplosion_422: -3009205561429957549
+      Bow_Leg_BloodExplosion_423: 733806874151286597
+      Bow_Leg_BloodExplosion_424: -5868676010588757660
+      Bow_Leg_BloodExplosion_425: 2907458054531539748
+      Bow_Leg_BloodExplosion_426: 4320261246923364972
+      Bow_Leg_BloodExplosion_427: -2000547645686310106
+      Bow_Leg_BloodExplosion_428: 2828224798223823940
+      Bow_Leg_BloodExplosion_429: -2009097611268742334
+      Bow_Leg_BloodExplosion_43: 7024879732719692986
+      Bow_Leg_BloodExplosion_430: -1785825158239963087
+      Bow_Leg_BloodExplosion_431: -3355771302182727846
+      Bow_Leg_BloodExplosion_432: -7349219917287075524
+      Bow_Leg_BloodExplosion_433: -1516813110163218774
+      Bow_Leg_BloodExplosion_434: 6896450317701190386
+      Bow_Leg_BloodExplosion_435: 4408321208839834210
+      Bow_Leg_BloodExplosion_436: 8111363706737327505
+      Bow_Leg_BloodExplosion_437: 76696659549232095
+      Bow_Leg_BloodExplosion_438: -2533697252265634816
+      Bow_Leg_BloodExplosion_439: -3821147890513790092
+      Bow_Leg_BloodExplosion_44: -2790061923373465908
+      Bow_Leg_BloodExplosion_440: -3569195264218148097
+      Bow_Leg_BloodExplosion_441: -3025755168169003569
+      Bow_Leg_BloodExplosion_442: -4291568227307395242
+      Bow_Leg_BloodExplosion_443: -4046188575688763342
+      Bow_Leg_BloodExplosion_444: -6993059167543915099
+      Bow_Leg_BloodExplosion_445: -2453399167506732708
+      Bow_Leg_BloodExplosion_446: -6942529675280768911
+      Bow_Leg_BloodExplosion_447: 8673204442170450604
+      Bow_Leg_BloodExplosion_448: -8537632402812149358
+      Bow_Leg_BloodExplosion_449: -575972737045453844
+      Bow_Leg_BloodExplosion_45: -8233236196997603850
+      Bow_Leg_BloodExplosion_450: -6433097847552076375
+      Bow_Leg_BloodExplosion_451: -8711103460966350212
+      Bow_Leg_BloodExplosion_452: 3956283506801557782
+      Bow_Leg_BloodExplosion_453: 319590429623499271
+      Bow_Leg_BloodExplosion_454: -7553256963657831781
+      Bow_Leg_BloodExplosion_455: -1778910033479310170
+      Bow_Leg_BloodExplosion_456: -1717046405936236308
+      Bow_Leg_BloodExplosion_457: -8206211614616781571
+      Bow_Leg_BloodExplosion_458: -4961772730403780480
+      Bow_Leg_BloodExplosion_459: -4338717843351489511
+      Bow_Leg_BloodExplosion_46: -7241775576906895653
+      Bow_Leg_BloodExplosion_460: 6018136840527194290
+      Bow_Leg_BloodExplosion_461: 3605249587622360747
+      Bow_Leg_BloodExplosion_462: -790569410488964581
+      Bow_Leg_BloodExplosion_463: 6475534402648478532
+      Bow_Leg_BloodExplosion_464: 40911007300217539
+      Bow_Leg_BloodExplosion_465: 1175539528371729688
+      Bow_Leg_BloodExplosion_466: -1936076707616683017
+      Bow_Leg_BloodExplosion_467: 5782463356535285127
+      Bow_Leg_BloodExplosion_468: -4408258688663476122
+      Bow_Leg_BloodExplosion_469: 2246925361101040252
+      Bow_Leg_BloodExplosion_47: -7987641440317451774
+      Bow_Leg_BloodExplosion_470: -9107905293323924964
+      Bow_Leg_BloodExplosion_471: -3861187992878714352
+      Bow_Leg_BloodExplosion_472: 1934994453273319873
+      Bow_Leg_BloodExplosion_473: -1453694737017922876
+      Bow_Leg_BloodExplosion_474: 7730680479997950750
+      Bow_Leg_BloodExplosion_475: 5933420172425340822
+      Bow_Leg_BloodExplosion_476: 4730318053161085661
+      Bow_Leg_BloodExplosion_477: -2736806501799138883
+      Bow_Leg_BloodExplosion_478: 2658294567444353773
+      Bow_Leg_BloodExplosion_479: -614974804433776902
+      Bow_Leg_BloodExplosion_48: -2460499116556069893
+      Bow_Leg_BloodExplosion_480: 5780378415574903465
+      Bow_Leg_BloodExplosion_481: 3986446325570393345
+      Bow_Leg_BloodExplosion_482: 8716236125971968528
+      Bow_Leg_BloodExplosion_483: -6618246894762282471
+      Bow_Leg_BloodExplosion_484: 7326584516924203922
+      Bow_Leg_BloodExplosion_485: 2492147639147706453
+      Bow_Leg_BloodExplosion_486: -9214825913826864114
+      Bow_Leg_BloodExplosion_487: 6987299186529880097
+      Bow_Leg_BloodExplosion_488: -7768695259667322680
+      Bow_Leg_BloodExplosion_489: 7311298918333929298
+      Bow_Leg_BloodExplosion_49: -8841673111843440228
+      Bow_Leg_BloodExplosion_490: 5348587469162315655
+      Bow_Leg_BloodExplosion_491: -7137154563625231687
+      Bow_Leg_BloodExplosion_492: 335461662566977939
+      Bow_Leg_BloodExplosion_493: 8157334887873668542
+      Bow_Leg_BloodExplosion_494: -2444235639630171311
+      Bow_Leg_BloodExplosion_495: 7248413972479561039
+      Bow_Leg_BloodExplosion_496: 3711254183544371860
+      Bow_Leg_BloodExplosion_497: -4483732590858608993
+      Bow_Leg_BloodExplosion_498: -2497773112055257714
+      Bow_Leg_BloodExplosion_499: -6832206360791036741
+      Bow_Leg_BloodExplosion_5: -517310337005963553
+      Bow_Leg_BloodExplosion_50: -5575558615812931059
+      Bow_Leg_BloodExplosion_500: -5836790802046386006
+      Bow_Leg_BloodExplosion_501: 5595814081546227471
+      Bow_Leg_BloodExplosion_502: -8223717464144916233
+      Bow_Leg_BloodExplosion_503: -8284098064235003464
+      Bow_Leg_BloodExplosion_504: -9046460502512058335
+      Bow_Leg_BloodExplosion_505: -5581523875519417808
+      Bow_Leg_BloodExplosion_506: 8738594338734906192
+      Bow_Leg_BloodExplosion_507: 8074404971105875987
+      Bow_Leg_BloodExplosion_508: 5338973593983043159
+      Bow_Leg_BloodExplosion_509: -3827348832146681613
+      Bow_Leg_BloodExplosion_51: -2293848587982542919
+      Bow_Leg_BloodExplosion_510: -2679010513680224795
+      Bow_Leg_BloodExplosion_511: -6377485201120593973
+      Bow_Leg_BloodExplosion_512: 3326582250759689737
+      Bow_Leg_BloodExplosion_513: 766368716399593758
+      Bow_Leg_BloodExplosion_514: 6735000870258572168
+      Bow_Leg_BloodExplosion_515: -7604670374901060319
+      Bow_Leg_BloodExplosion_516: -1265321721330878437
+      Bow_Leg_BloodExplosion_517: -8659897854534118430
+      Bow_Leg_BloodExplosion_518: 6437085340651463787
+      Bow_Leg_BloodExplosion_519: -6523922043567501766
+      Bow_Leg_BloodExplosion_52: 138479428386886708
+      Bow_Leg_BloodExplosion_520: 888919234891256499
+      Bow_Leg_BloodExplosion_521: -5256865439414468435
+      Bow_Leg_BloodExplosion_522: -9151519725008775178
+      Bow_Leg_BloodExplosion_523: -7674538971807103461
+      Bow_Leg_BloodExplosion_524: -5891146019143337847
+      Bow_Leg_BloodExplosion_525: 6829296076166838160
+      Bow_Leg_BloodExplosion_526: 1762480289476303986
+      Bow_Leg_BloodExplosion_527: 345901107185394953
+      Bow_Leg_BloodExplosion_528: 5112338143796049702
+      Bow_Leg_BloodExplosion_529: 2797712985532850197
+      Bow_Leg_BloodExplosion_53: 8970642970235757982
+      Bow_Leg_BloodExplosion_530: 2819459518783121668
+      Bow_Leg_BloodExplosion_531: -5728265067895456941
+      Bow_Leg_BloodExplosion_532: -7896581560315546827
+      Bow_Leg_BloodExplosion_533: 7947716945276474074
+      Bow_Leg_BloodExplosion_534: -4059668113185321755
+      Bow_Leg_BloodExplosion_535: -1668992943380380243
+      Bow_Leg_BloodExplosion_536: -2560730372008514290
+      Bow_Leg_BloodExplosion_537: -7176191137935969725
+      Bow_Leg_BloodExplosion_538: 7958855479125759551
+      Bow_Leg_BloodExplosion_539: 5051427504488631144
+      Bow_Leg_BloodExplosion_54: 139392799955659830
+      Bow_Leg_BloodExplosion_540: 2886799220174750127
+      Bow_Leg_BloodExplosion_541: 2861112125137356725
+      Bow_Leg_BloodExplosion_542: -7487121745032979856
+      Bow_Leg_BloodExplosion_543: -582247910198458921
+      Bow_Leg_BloodExplosion_544: 7421699256529149735
+      Bow_Leg_BloodExplosion_545: -5258914144153570413
+      Bow_Leg_BloodExplosion_546: -5258058865481429522
+      Bow_Leg_BloodExplosion_547: -496807459740422267
+      Bow_Leg_BloodExplosion_548: 6919347332198324201
+      Bow_Leg_BloodExplosion_549: 3528104097220488806
+      Bow_Leg_BloodExplosion_55: -6236935416470372463
+      Bow_Leg_BloodExplosion_550: -1117580202011377986
+      Bow_Leg_BloodExplosion_551: -4038550363961038268
+      Bow_Leg_BloodExplosion_552: 4508429928555458965
+      Bow_Leg_BloodExplosion_553: -8914670623557379533
+      Bow_Leg_BloodExplosion_554: 8049699087770025717
+      Bow_Leg_BloodExplosion_555: 35342577100281145
+      Bow_Leg_BloodExplosion_556: 9204459850602581027
+      Bow_Leg_BloodExplosion_557: 711894015747426673
+      Bow_Leg_BloodExplosion_558: -1185638357605036199
+      Bow_Leg_BloodExplosion_559: 1556093118358700257
+      Bow_Leg_BloodExplosion_56: 3119633235761149970
+      Bow_Leg_BloodExplosion_560: -257494404232886295
+      Bow_Leg_BloodExplosion_561: 4621312471167345392
+      Bow_Leg_BloodExplosion_562: 6319959980078166651
+      Bow_Leg_BloodExplosion_563: -4842884569259526260
+      Bow_Leg_BloodExplosion_564: 5333695496285536085
+      Bow_Leg_BloodExplosion_565: 4652451876626037294
+      Bow_Leg_BloodExplosion_566: 1269176676411139861
+      Bow_Leg_BloodExplosion_567: 7643404819042046328
+      Bow_Leg_BloodExplosion_568: -2649188079632447037
+      Bow_Leg_BloodExplosion_569: 8512733970324743294
+      Bow_Leg_BloodExplosion_57: -78760054615058051
+      Bow_Leg_BloodExplosion_570: -2243681082964310842
+      Bow_Leg_BloodExplosion_571: 3693279578348426047
+      Bow_Leg_BloodExplosion_572: 4969687498595103253
+      Bow_Leg_BloodExplosion_573: -2704596114878108714
+      Bow_Leg_BloodExplosion_574: -6622070626688837891
+      Bow_Leg_BloodExplosion_575: 8224255763045003666
+      Bow_Leg_BloodExplosion_576: 1072348229774060093
+      Bow_Leg_BloodExplosion_577: 6799206879717552814
+      Bow_Leg_BloodExplosion_578: 8643979742408903529
+      Bow_Leg_BloodExplosion_579: 7987577312732121735
+      Bow_Leg_BloodExplosion_58: -2907152977107004150
+      Bow_Leg_BloodExplosion_580: -1872019787752747774
+      Bow_Leg_BloodExplosion_581: 8619130457337493498
+      Bow_Leg_BloodExplosion_582: 2341772877390642990
+      Bow_Leg_BloodExplosion_583: -5311341224995234416
+      Bow_Leg_BloodExplosion_584: -435899739480976768
+      Bow_Leg_BloodExplosion_585: -2465435565819569458
+      Bow_Leg_BloodExplosion_586: 2408990284529441850
+      Bow_Leg_BloodExplosion_587: -887730329658137483
+      Bow_Leg_BloodExplosion_588: -9013422600447340431
+      Bow_Leg_BloodExplosion_589: -8471344310554490482
+      Bow_Leg_BloodExplosion_59: -8240996575063937240
+      Bow_Leg_BloodExplosion_590: -6826370555685853452
+      Bow_Leg_BloodExplosion_591: 3691229472090637402
+      Bow_Leg_BloodExplosion_592: 3180603488935066771
+      Bow_Leg_BloodExplosion_593: 2750237028206114924
+      Bow_Leg_BloodExplosion_594: 3001080978400412968
+      Bow_Leg_BloodExplosion_595: -8466102193313382277
+      Bow_Leg_BloodExplosion_596: 8007828969353762395
+      Bow_Leg_BloodExplosion_597: 585224820394330299
+      Bow_Leg_BloodExplosion_598: -686522537377772397
+      Bow_Leg_BloodExplosion_599: 5536137741427838121
+      Bow_Leg_BloodExplosion_6: 643277555276281967
+      Bow_Leg_BloodExplosion_60: 8329168596858065334
+      Bow_Leg_BloodExplosion_600: -1812965430524491408
+      Bow_Leg_BloodExplosion_601: -5146683537792353252
+      Bow_Leg_BloodExplosion_602: 648481375085199157
+      Bow_Leg_BloodExplosion_603: -542726215004814870
+      Bow_Leg_BloodExplosion_604: -1997649628370179429
+      Bow_Leg_BloodExplosion_605: 3764373735728322337
+      Bow_Leg_BloodExplosion_606: -3216235636114110124
+      Bow_Leg_BloodExplosion_607: 7515258091648116785
+      Bow_Leg_BloodExplosion_608: 5809596867654884995
+      Bow_Leg_BloodExplosion_609: -8114148780355248990
+      Bow_Leg_BloodExplosion_61: -2489747058082972234
+      Bow_Leg_BloodExplosion_610: -7558810692535018854
+      Bow_Leg_BloodExplosion_611: 7494877176491045789
+      Bow_Leg_BloodExplosion_612: 8851624480044811159
+      Bow_Leg_BloodExplosion_613: -7099645537841106772
+      Bow_Leg_BloodExplosion_614: -2756851495609518342
+      Bow_Leg_BloodExplosion_615: -890278961692155853
+      Bow_Leg_BloodExplosion_616: 4877778616432412651
+      Bow_Leg_BloodExplosion_617: 8775201864127463594
+      Bow_Leg_BloodExplosion_618: 8679540671401256513
+      Bow_Leg_BloodExplosion_619: -2966544945495670432
+      Bow_Leg_BloodExplosion_62: 5322380776380544559
+      Bow_Leg_BloodExplosion_620: -450710022014267975
+      Bow_Leg_BloodExplosion_621: -2267161998725033214
+      Bow_Leg_BloodExplosion_622: -2615592876995617927
+      Bow_Leg_BloodExplosion_623: -7071825023101329908
+      Bow_Leg_BloodExplosion_624: -8931942466686568919
+      Bow_Leg_BloodExplosion_625: 2900256010822519060
+      Bow_Leg_BloodExplosion_626: 5050952513688750724
+      Bow_Leg_BloodExplosion_627: -8559514592548439283
+      Bow_Leg_BloodExplosion_628: 1237897335115911254
+      Bow_Leg_BloodExplosion_629: 1886848456574963531
+      Bow_Leg_BloodExplosion_63: -42038566057466388
+      Bow_Leg_BloodExplosion_630: 4923935281961832895
+      Bow_Leg_BloodExplosion_631: -2446599556033191987
+      Bow_Leg_BloodExplosion_632: -1160731927594377422
+      Bow_Leg_BloodExplosion_633: 9086527007695876419
+      Bow_Leg_BloodExplosion_634: 574116840492164730
+      Bow_Leg_BloodExplosion_635: -7757944188858316270
+      Bow_Leg_BloodExplosion_636: 1404103247252312673
+      Bow_Leg_BloodExplosion_637: 4423820617308209438
+      Bow_Leg_BloodExplosion_638: 7774375734336109240
+      Bow_Leg_BloodExplosion_639: 7782430236021853740
+      Bow_Leg_BloodExplosion_64: 1681359139039387687
+      Bow_Leg_BloodExplosion_640: 696305113763292659
+      Bow_Leg_BloodExplosion_641: 8869017756966338892
+      Bow_Leg_BloodExplosion_642: 4608413742581392454
+      Bow_Leg_BloodExplosion_643: 4292536188126421043
+      Bow_Leg_BloodExplosion_644: -3947183742137557554
+      Bow_Leg_BloodExplosion_645: -1195808515936382993
+      Bow_Leg_BloodExplosion_646: -7540467747945520297
+      Bow_Leg_BloodExplosion_647: 7449736114870241973
+      Bow_Leg_BloodExplosion_648: -2427201258280041068
+      Bow_Leg_BloodExplosion_649: 6760947611192850661
+      Bow_Leg_BloodExplosion_65: -4730430606334989498
+      Bow_Leg_BloodExplosion_650: -3320388444609275942
+      Bow_Leg_BloodExplosion_651: 3790435053708946880
+      Bow_Leg_BloodExplosion_652: -7745277663430739848
+      Bow_Leg_BloodExplosion_653: -2995847748321852879
+      Bow_Leg_BloodExplosion_654: 1562411197848965939
+      Bow_Leg_BloodExplosion_655: 1311283346874728375
+      Bow_Leg_BloodExplosion_656: -5742876947994780178
+      Bow_Leg_BloodExplosion_657: -4171600063831224767
+      Bow_Leg_BloodExplosion_658: -600056862622863385
+      Bow_Leg_BloodExplosion_659: 570842800728685118
+      Bow_Leg_BloodExplosion_66: 1951543661735252122
+      Bow_Leg_BloodExplosion_660: 8003802876328207825
+      Bow_Leg_BloodExplosion_661: 7369722175670046734
+      Bow_Leg_BloodExplosion_662: 2596946616004515907
+      Bow_Leg_BloodExplosion_663: 7145949680720811817
+      Bow_Leg_BloodExplosion_664: -3537350677099056478
+      Bow_Leg_BloodExplosion_665: 4589804678972640085
+      Bow_Leg_BloodExplosion_666: 4588062733997861117
+      Bow_Leg_BloodExplosion_667: -2899833256554855374
+      Bow_Leg_BloodExplosion_668: -8767272673691211817
+      Bow_Leg_BloodExplosion_669: 3616643221195708886
+      Bow_Leg_BloodExplosion_67: 7975675392857361008
+      Bow_Leg_BloodExplosion_670: 2996560546466713115
+      Bow_Leg_BloodExplosion_671: 4213907378067526161
+      Bow_Leg_BloodExplosion_672: -7304856526803835825
+      Bow_Leg_BloodExplosion_673: 6757658239835643578
+      Bow_Leg_BloodExplosion_674: -4550717629739627370
+      Bow_Leg_BloodExplosion_675: 2775611547775448510
+      Bow_Leg_BloodExplosion_676: 4543046442311516439
+      Bow_Leg_BloodExplosion_677: -9016720100400894588
+      Bow_Leg_BloodExplosion_678: -8666079597357110142
+      Bow_Leg_BloodExplosion_679: 6071551718001712288
+      Bow_Leg_BloodExplosion_68: -6085944229454433639
+      Bow_Leg_BloodExplosion_680: 8000401855322745743
+      Bow_Leg_BloodExplosion_681: -1359707129467419520
+      Bow_Leg_BloodExplosion_682: -3177345795514261877
+      Bow_Leg_BloodExplosion_683: 8207287373922374092
+      Bow_Leg_BloodExplosion_684: 5795876651891348669
+      Bow_Leg_BloodExplosion_685: 8892447664516014750
+      Bow_Leg_BloodExplosion_686: -3768701790427790860
+      Bow_Leg_BloodExplosion_687: 7938865956165433548
+      Bow_Leg_BloodExplosion_688: -1891148229807256380
+      Bow_Leg_BloodExplosion_689: -3354953789056588257
+      Bow_Leg_BloodExplosion_69: -1972811618742827744
+      Bow_Leg_BloodExplosion_690: -659336871512812223
+      Bow_Leg_BloodExplosion_691: 6603669429802495375
+      Bow_Leg_BloodExplosion_692: -2755778600979310243
+      Bow_Leg_BloodExplosion_693: 4441154690619121889
+      Bow_Leg_BloodExplosion_694: 6060102268363461083
+      Bow_Leg_BloodExplosion_695: -3630252195121703795
+      Bow_Leg_BloodExplosion_696: -2328383281251101105
+      Bow_Leg_BloodExplosion_697: -425288354573086652
+      Bow_Leg_BloodExplosion_698: 2323451955425111986
+      Bow_Leg_BloodExplosion_699: -6162589354099926844
+      Bow_Leg_BloodExplosion_7: 4654288253344283012
+      Bow_Leg_BloodExplosion_70: -5200110559325313903
+      Bow_Leg_BloodExplosion_700: -6460712346621528271
+      Bow_Leg_BloodExplosion_701: 6484728344725706608
+      Bow_Leg_BloodExplosion_702: 8790849128285416561
+      Bow_Leg_BloodExplosion_703: 1611170195779244666
+      Bow_Leg_BloodExplosion_704: -6446701914133262459
+      Bow_Leg_BloodExplosion_705: -2075168905513367276
+      Bow_Leg_BloodExplosion_706: 5346227502628458515
+      Bow_Leg_BloodExplosion_707: 5354000678068341163
+      Bow_Leg_BloodExplosion_708: -9210423090383985234
+      Bow_Leg_BloodExplosion_709: 5028596062727845739
+      Bow_Leg_BloodExplosion_71: -4673075035134053951
+      Bow_Leg_BloodExplosion_710: 6724766010023550813
+      Bow_Leg_BloodExplosion_711: 7349066910475681111
+      Bow_Leg_BloodExplosion_712: 6566289060891221494
+      Bow_Leg_BloodExplosion_713: 8954012133783260838
+      Bow_Leg_BloodExplosion_714: 7235530410590373959
+      Bow_Leg_BloodExplosion_715: -8459774812945976218
+      Bow_Leg_BloodExplosion_716: 4904522778855177314
+      Bow_Leg_BloodExplosion_717: -8612589080061056338
+      Bow_Leg_BloodExplosion_718: 6306077168836507511
+      Bow_Leg_BloodExplosion_719: -1469312054604345407
+      Bow_Leg_BloodExplosion_72: 4086344692496757262
+      Bow_Leg_BloodExplosion_720: -7663275987067659556
+      Bow_Leg_BloodExplosion_721: -6350009109619409658
+      Bow_Leg_BloodExplosion_722: -2535683871682299482
+      Bow_Leg_BloodExplosion_723: 7298120509943034645
+      Bow_Leg_BloodExplosion_724: 6690766974169416815
+      Bow_Leg_BloodExplosion_725: 1607529676803535701
+      Bow_Leg_BloodExplosion_726: -4751602526969321282
+      Bow_Leg_BloodExplosion_727: -6316464727294874586
+      Bow_Leg_BloodExplosion_728: 4553292026634904097
+      Bow_Leg_BloodExplosion_729: -6807611000692069659
+      Bow_Leg_BloodExplosion_73: 734894981639938398
+      Bow_Leg_BloodExplosion_730: -4085535699010655702
+      Bow_Leg_BloodExplosion_731: 4439597234874637277
+      Bow_Leg_BloodExplosion_732: -8109205539454122971
+      Bow_Leg_BloodExplosion_733: -6000876308734170338
+      Bow_Leg_BloodExplosion_734: 7100851846772109589
+      Bow_Leg_BloodExplosion_735: -5888796316578995539
+      Bow_Leg_BloodExplosion_736: 4196192329573079951
+      Bow_Leg_BloodExplosion_737: -6715434275099278015
+      Bow_Leg_BloodExplosion_738: -6955247383623171590
+      Bow_Leg_BloodExplosion_739: -3312536001993033526
+      Bow_Leg_BloodExplosion_74: -8004590970617701054
+      Bow_Leg_BloodExplosion_740: -486500617264604860
+      Bow_Leg_BloodExplosion_741: -4039548570251278951
+      Bow_Leg_BloodExplosion_742: -5003943169681160667
+      Bow_Leg_BloodExplosion_743: 7634746981117654672
+      Bow_Leg_BloodExplosion_744: 4202022625646905813
+      Bow_Leg_BloodExplosion_745: -4488463445107461082
+      Bow_Leg_BloodExplosion_746: -365527842804928411
+      Bow_Leg_BloodExplosion_747: -8150051853177573335
+      Bow_Leg_BloodExplosion_748: -575546937332491076
+      Bow_Leg_BloodExplosion_749: 8126132071366668156
+      Bow_Leg_BloodExplosion_75: -4850070451915540898
+      Bow_Leg_BloodExplosion_750: -863184111493554369
+      Bow_Leg_BloodExplosion_751: 9040215406001744349
+      Bow_Leg_BloodExplosion_752: 7114515708379678777
+      Bow_Leg_BloodExplosion_753: 6482367286346740384
+      Bow_Leg_BloodExplosion_754: -1406568872135527207
+      Bow_Leg_BloodExplosion_755: 592962244727112418
+      Bow_Leg_BloodExplosion_756: -8864175096948819318
+      Bow_Leg_BloodExplosion_757: -5543566662965529722
+      Bow_Leg_BloodExplosion_758: -7115330871228134702
+      Bow_Leg_BloodExplosion_759: 7842839016170528814
+      Bow_Leg_BloodExplosion_76: 256479317053458331
+      Bow_Leg_BloodExplosion_760: 2390243167211081058
+      Bow_Leg_BloodExplosion_761: 7155701241730546869
+      Bow_Leg_BloodExplosion_762: -4945224884484662793
+      Bow_Leg_BloodExplosion_763: -6348292139260114102
+      Bow_Leg_BloodExplosion_764: 5208584338130864603
+      Bow_Leg_BloodExplosion_765: 9101546126421506683
+      Bow_Leg_BloodExplosion_766: 2564390813069854783
+      Bow_Leg_BloodExplosion_767: -4061765404180214975
+      Bow_Leg_BloodExplosion_768: 8016593560293406848
+      Bow_Leg_BloodExplosion_769: -6034896799550993806
+      Bow_Leg_BloodExplosion_77: 3029032695795267289
+      Bow_Leg_BloodExplosion_770: 6876886571967384830
+      Bow_Leg_BloodExplosion_771: -1154436625372156488
+      Bow_Leg_BloodExplosion_78: -2388418872264683483
+      Bow_Leg_BloodExplosion_79: -296697802678269388
+      Bow_Leg_BloodExplosion_8: 7825070942892062792
+      Bow_Leg_BloodExplosion_80: 5351582813140529892
+      Bow_Leg_BloodExplosion_81: 96187569674553848
+      Bow_Leg_BloodExplosion_82: 6552594009660932458
+      Bow_Leg_BloodExplosion_83: 6428573126860813258
+      Bow_Leg_BloodExplosion_84: -5984389213491019775
+      Bow_Leg_BloodExplosion_85: 4396064491359255516
+      Bow_Leg_BloodExplosion_86: 7834087906211687973
+      Bow_Leg_BloodExplosion_87: 6893722781047326772
+      Bow_Leg_BloodExplosion_88: 8292804980430037734
+      Bow_Leg_BloodExplosion_89: 6165639305412108471
+      Bow_Leg_BloodExplosion_9: -19137231288522499
+      Bow_Leg_BloodExplosion_90: -6566545609938595107
+      Bow_Leg_BloodExplosion_91: -504803718046737626
+      Bow_Leg_BloodExplosion_92: 5073849280140815286
+      Bow_Leg_BloodExplosion_93: -8761766429531063068
+      Bow_Leg_BloodExplosion_94: -4363499150003300258
+      Bow_Leg_BloodExplosion_95: 4686646349904465215
+      Bow_Leg_BloodExplosion_96: -4710165988859765851
+      Bow_Leg_BloodExplosion_97: 1985446601283340814
+      Bow_Leg_BloodExplosion_98: 1781486764147562615
+      Bow_Leg_BloodExplosion_99: 3894755643525867438
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

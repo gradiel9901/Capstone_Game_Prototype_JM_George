@@ -1,0 +1,5863 @@
+fileFormatVersion: 2
+guid: 6ffeae6050c4ea343bdd45886629c669
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7000136885400900800
+    second: Sword_Epic_Hit5_DarkExplosion_0
+  - first:
+      213: -7233828358199014351
+    second: Sword_Epic_Hit5_DarkExplosion_1
+  - first:
+      213: -8189533294777728251
+    second: Sword_Epic_Hit5_DarkExplosion_2
+  - first:
+      213: 857975624224447553
+    second: Sword_Epic_Hit5_DarkExplosion_3
+  - first:
+      213: -7349235586488852525
+    second: Sword_Epic_Hit5_DarkExplosion_4
+  - first:
+      213: -6456518865129857924
+    second: Sword_Epic_Hit5_DarkExplosion_5
+  - first:
+      213: -2084850664934400016
+    second: Sword_Epic_Hit5_DarkExplosion_6
+  - first:
+      213: 7660516458547825221
+    second: Sword_Epic_Hit5_DarkExplosion_7
+  - first:
+      213: -7138050955321482988
+    second: Sword_Epic_Hit5_DarkExplosion_8
+  - first:
+      213: -1538078298752112895
+    second: Sword_Epic_Hit5_DarkExplosion_9
+  - first:
+      213: 1243200771882892830
+    second: Sword_Epic_Hit5_DarkExplosion_10
+  - first:
+      213: -1225768006678745606
+    second: Sword_Epic_Hit5_DarkExplosion_11
+  - first:
+      213: -6057099404942671353
+    second: Sword_Epic_Hit5_DarkExplosion_12
+  - first:
+      213: 3006447163586299183
+    second: Sword_Epic_Hit5_DarkExplosion_13
+  - first:
+      213: -1268255815295161913
+    second: Sword_Epic_Hit5_DarkExplosion_14
+  - first:
+      213: -2321779603047712009
+    second: Sword_Epic_Hit5_DarkExplosion_15
+  - first:
+      213: -4711459315799172650
+    second: Sword_Epic_Hit5_DarkExplosion_16
+  - first:
+      213: -2583685645378572963
+    second: Sword_Epic_Hit5_DarkExplosion_17
+  - first:
+      213: 7102389914471778702
+    second: Sword_Epic_Hit5_DarkExplosion_18
+  - first:
+      213: 8883211007888522760
+    second: Sword_Epic_Hit5_DarkExplosion_19
+  - first:
+      213: -8995247197561326119
+    second: Sword_Epic_Hit5_DarkExplosion_20
+  - first:
+      213: 5949254588669089701
+    second: Sword_Epic_Hit5_DarkExplosion_21
+  - first:
+      213: 822569292894738604
+    second: Sword_Epic_Hit5_DarkExplosion_22
+  - first:
+      213: 349061215738053011
+    second: Sword_Epic_Hit5_DarkExplosion_23
+  - first:
+      213: 3791886593527296095
+    second: Sword_Epic_Hit5_DarkExplosion_24
+  - first:
+      213: -3124196613874236217
+    second: Sword_Epic_Hit5_DarkExplosion_25
+  - first:
+      213: -7474321057684317346
+    second: Sword_Epic_Hit5_DarkExplosion_26
+  - first:
+      213: -3255618130456781616
+    second: Sword_Epic_Hit5_DarkExplosion_27
+  - first:
+      213: -6604166301189655105
+    second: Sword_Epic_Hit5_DarkExplosion_28
+  - first:
+      213: -195897198254166539
+    second: Sword_Epic_Hit5_DarkExplosion_29
+  - first:
+      213: 7291195612270526045
+    second: Sword_Epic_Hit5_DarkExplosion_30
+  - first:
+      213: 5510368933556174798
+    second: Sword_Epic_Hit5_DarkExplosion_31
+  - first:
+      213: 1117906940306183116
+    second: Sword_Epic_Hit5_DarkExplosion_32
+  - first:
+      213: 1332523363860155447
+    second: Sword_Epic_Hit5_DarkExplosion_33
+  - first:
+      213: -8006797425342607219
+    second: Sword_Epic_Hit5_DarkExplosion_34
+  - first:
+      213: 575298155333306463
+    second: Sword_Epic_Hit5_DarkExplosion_35
+  - first:
+      213: -2643973538343075672
+    second: Sword_Epic_Hit5_DarkExplosion_36
+  - first:
+      213: -8274638671060742976
+    second: Sword_Epic_Hit5_DarkExplosion_37
+  - first:
+      213: 6269834272409868331
+    second: Sword_Epic_Hit5_DarkExplosion_38
+  - first:
+      213: -1307850477588340625
+    second: Sword_Epic_Hit5_DarkExplosion_39
+  - first:
+      213: 7757715067537447708
+    second: Sword_Epic_Hit5_DarkExplosion_40
+  - first:
+      213: -7954166456126112690
+    second: Sword_Epic_Hit5_DarkExplosion_41
+  - first:
+      213: 5540525584476541008
+    second: Sword_Epic_Hit5_DarkExplosion_42
+  - first:
+      213: -7781896913739445859
+    second: Sword_Epic_Hit5_DarkExplosion_43
+  - first:
+      213: -4592582968076778740
+    second: Sword_Epic_Hit5_DarkExplosion_44
+  - first:
+      213: 6662003473399488394
+    second: Sword_Epic_Hit5_DarkExplosion_45
+  - first:
+      213: -3318109973890624176
+    second: Sword_Epic_Hit5_DarkExplosion_46
+  - first:
+      213: -3208299866967681324
+    second: Sword_Epic_Hit5_DarkExplosion_47
+  - first:
+      213: 2692862158621140340
+    second: Sword_Epic_Hit5_DarkExplosion_48
+  - first:
+      213: 3322613895775213892
+    second: Sword_Epic_Hit5_DarkExplosion_49
+  - first:
+      213: 6390920213529274146
+    second: Sword_Epic_Hit5_DarkExplosion_50
+  - first:
+      213: 5340690821397572657
+    second: Sword_Epic_Hit5_DarkExplosion_51
+  - first:
+      213: -3735608110441837757
+    second: Sword_Epic_Hit5_DarkExplosion_52
+  - first:
+      213: 4194869722458015204
+    second: Sword_Epic_Hit5_DarkExplosion_53
+  - first:
+      213: 1863870685259651206
+    second: Sword_Epic_Hit5_DarkExplosion_54
+  - first:
+      213: -2469256025145180340
+    second: Sword_Epic_Hit5_DarkExplosion_55
+  - first:
+      213: -2868856403997088263
+    second: Sword_Epic_Hit5_DarkExplosion_56
+  - first:
+      213: -3616880928492979086
+    second: Sword_Epic_Hit5_DarkExplosion_57
+  - first:
+      213: 7258966361835609327
+    second: Sword_Epic_Hit5_DarkExplosion_58
+  - first:
+      213: 3616759913200944657
+    second: Sword_Epic_Hit5_DarkExplosion_59
+  - first:
+      213: 40052637268582043
+    second: Sword_Epic_Hit5_DarkExplosion_60
+  - first:
+      213: 6445856877272898889
+    second: Sword_Epic_Hit5_DarkExplosion_61
+  - first:
+      213: -7339543450416205672
+    second: Sword_Epic_Hit5_DarkExplosion_62
+  - first:
+      213: -8405281227889907327
+    second: Sword_Epic_Hit5_DarkExplosion_63
+  - first:
+      213: -247485901314349000
+    second: Sword_Epic_Hit5_DarkExplosion_64
+  - first:
+      213: -7014442727725766312
+    second: Sword_Epic_Hit5_DarkExplosion_65
+  - first:
+      213: 8057255771203135748
+    second: Sword_Epic_Hit5_DarkExplosion_66
+  - first:
+      213: 1763813497345656262
+    second: Sword_Epic_Hit5_DarkExplosion_67
+  - first:
+      213: -2330708752109843188
+    second: Sword_Epic_Hit5_DarkExplosion_68
+  - first:
+      213: -2827991904871523346
+    second: Sword_Epic_Hit5_DarkExplosion_69
+  - first:
+      213: -5991179527983539033
+    second: Sword_Epic_Hit5_DarkExplosion_70
+  - first:
+      213: 1532346702866670989
+    second: Sword_Epic_Hit5_DarkExplosion_71
+  - first:
+      213: -6500522470562734751
+    second: Sword_Epic_Hit5_DarkExplosion_72
+  - first:
+      213: -3852489506636674943
+    second: Sword_Epic_Hit5_DarkExplosion_73
+  - first:
+      213: 5209014663480233339
+    second: Sword_Epic_Hit5_DarkExplosion_74
+  - first:
+      213: -6227818418368110985
+    second: Sword_Epic_Hit5_DarkExplosion_75
+  - first:
+      213: -1408913630077457980
+    second: Sword_Epic_Hit5_DarkExplosion_76
+  - first:
+      213: -4798355033550640432
+    second: Sword_Epic_Hit5_DarkExplosion_77
+  - first:
+      213: 3595474267978810017
+    second: Sword_Epic_Hit5_DarkExplosion_78
+  - first:
+      213: 7011522608451063082
+    second: Sword_Epic_Hit5_DarkExplosion_79
+  - first:
+      213: 6916313077556934858
+    second: Sword_Epic_Hit5_DarkExplosion_80
+  - first:
+      213: -7873915871706906051
+    second: Sword_Epic_Hit5_DarkExplosion_81
+  - first:
+      213: 6938418206944890828
+    second: Sword_Epic_Hit5_DarkExplosion_82
+  - first:
+      213: -6861233944383464783
+    second: Sword_Epic_Hit5_DarkExplosion_83
+  - first:
+      213: -7508580634081550572
+    second: Sword_Epic_Hit5_DarkExplosion_84
+  - first:
+      213: 687061695518589734
+    second: Sword_Epic_Hit5_DarkExplosion_85
+  - first:
+      213: -448428537435967245
+    second: Sword_Epic_Hit5_DarkExplosion_86
+  - first:
+      213: -1863110138854374245
+    second: Sword_Epic_Hit5_DarkExplosion_87
+  - first:
+      213: -6812203643780548755
+    second: Sword_Epic_Hit5_DarkExplosion_88
+  - first:
+      213: 6354985739051458983
+    second: Sword_Epic_Hit5_DarkExplosion_89
+  - first:
+      213: 2693872135054998431
+    second: Sword_Epic_Hit5_DarkExplosion_90
+  - first:
+      213: -9002802058430456622
+    second: Sword_Epic_Hit5_DarkExplosion_91
+  - first:
+      213: -8019386919417568208
+    second: Sword_Epic_Hit5_DarkExplosion_92
+  - first:
+      213: 440225745308916291
+    second: Sword_Epic_Hit5_DarkExplosion_93
+  - first:
+      213: 7349826056157508259
+    second: Sword_Epic_Hit5_DarkExplosion_94
+  - first:
+      213: -1945621136537521257
+    second: Sword_Epic_Hit5_DarkExplosion_95
+  - first:
+      213: 1157666373529256681
+    second: Sword_Epic_Hit5_DarkExplosion_96
+  - first:
+      213: -6433376614204474726
+    second: Sword_Epic_Hit5_DarkExplosion_97
+  - first:
+      213: -16508895752941396
+    second: Sword_Epic_Hit5_DarkExplosion_98
+  - first:
+      213: -1771873547566807398
+    second: Sword_Epic_Hit5_DarkExplosion_99
+  - first:
+      213: -7025283377308888745
+    second: Sword_Epic_Hit5_DarkExplosion_100
+  - first:
+      213: 3694823314103532200
+    second: Sword_Epic_Hit5_DarkExplosion_101
+  - first:
+      213: 5022779606055515739
+    second: Sword_Epic_Hit5_DarkExplosion_102
+  - first:
+      213: -6315294038789136545
+    second: Sword_Epic_Hit5_DarkExplosion_103
+  - first:
+      213: 5228899977588350387
+    second: Sword_Epic_Hit5_DarkExplosion_104
+  - first:
+      213: -8197940515598714266
+    second: Sword_Epic_Hit5_DarkExplosion_105
+  - first:
+      213: 7829364561730375450
+    second: Sword_Epic_Hit5_DarkExplosion_106
+  - first:
+      213: -7057841559321199738
+    second: Sword_Epic_Hit5_DarkExplosion_107
+  - first:
+      213: 8765649308562534232
+    second: Sword_Epic_Hit5_DarkExplosion_108
+  - first:
+      213: -4911368003607354745
+    second: Sword_Epic_Hit5_DarkExplosion_109
+  - first:
+      213: -6172182379303022815
+    second: Sword_Epic_Hit5_DarkExplosion_110
+  - first:
+      213: -3027702160720239917
+    second: Sword_Epic_Hit5_DarkExplosion_111
+  - first:
+      213: 131599539602439777
+    second: Sword_Epic_Hit5_DarkExplosion_112
+  - first:
+      213: -3214024727253103330
+    second: Sword_Epic_Hit5_DarkExplosion_113
+  - first:
+      213: 221976981302132825
+    second: Sword_Epic_Hit5_DarkExplosion_114
+  - first:
+      213: -331831796423462509
+    second: Sword_Epic_Hit5_DarkExplosion_115
+  - first:
+      213: -6745652846966516942
+    second: Sword_Epic_Hit5_DarkExplosion_116
+  - first:
+      213: 4989752459204489013
+    second: Sword_Epic_Hit5_DarkExplosion_117
+  - first:
+      213: -5855263800087993137
+    second: Sword_Epic_Hit5_DarkExplosion_118
+  - first:
+      213: -6030591518144538661
+    second: Sword_Epic_Hit5_DarkExplosion_119
+  - first:
+      213: -4986458585455213267
+    second: Sword_Epic_Hit5_DarkExplosion_120
+  - first:
+      213: 7656598591320917957
+    second: Sword_Epic_Hit5_DarkExplosion_121
+  - first:
+      213: 965048247738021588
+    second: Sword_Epic_Hit5_DarkExplosion_122
+  - first:
+      213: 7258867688546276908
+    second: Sword_Epic_Hit5_DarkExplosion_123
+  - first:
+      213: 4972497320709894481
+    second: Sword_Epic_Hit5_DarkExplosion_124
+  - first:
+      213: 3188806070468645312
+    second: Sword_Epic_Hit5_DarkExplosion_125
+  - first:
+      213: -7027878070071171335
+    second: Sword_Epic_Hit5_DarkExplosion_126
+  - first:
+      213: -1631525780106969053
+    second: Sword_Epic_Hit5_DarkExplosion_127
+  - first:
+      213: -7533541191739327330
+    second: Sword_Epic_Hit5_DarkExplosion_128
+  - first:
+      213: -7701105441445199682
+    second: Sword_Epic_Hit5_DarkExplosion_129
+  - first:
+      213: 828514696962227758
+    second: Sword_Epic_Hit5_DarkExplosion_130
+  - first:
+      213: 2700801667050853135
+    second: Sword_Epic_Hit5_DarkExplosion_131
+  - first:
+      213: -8433811169253318749
+    second: Sword_Epic_Hit5_DarkExplosion_132
+  - first:
+      213: -5919733896142024757
+    second: Sword_Epic_Hit5_DarkExplosion_133
+  - first:
+      213: 1428218381750588587
+    second: Sword_Epic_Hit5_DarkExplosion_134
+  - first:
+      213: 8988574541108026694
+    second: Sword_Epic_Hit5_DarkExplosion_135
+  - first:
+      213: -4137555007042323810
+    second: Sword_Epic_Hit5_DarkExplosion_136
+  - first:
+      213: -6431529692939565939
+    second: Sword_Epic_Hit5_DarkExplosion_137
+  - first:
+      213: 4122653819350218828
+    second: Sword_Epic_Hit5_DarkExplosion_138
+  - first:
+      213: 2894660989534912323
+    second: Sword_Epic_Hit5_DarkExplosion_139
+  - first:
+      213: -4419381957334644717
+    second: Sword_Epic_Hit5_DarkExplosion_140
+  - first:
+      213: -4303208744917599349
+    second: Sword_Epic_Hit5_DarkExplosion_141
+  - first:
+      213: 9221477105158756936
+    second: Sword_Epic_Hit5_DarkExplosion_142
+  - first:
+      213: 2751686023203131674
+    second: Sword_Epic_Hit5_DarkExplosion_143
+  - first:
+      213: -6943594481035464477
+    second: Sword_Epic_Hit5_DarkExplosion_144
+  - first:
+      213: -8605238653310210647
+    second: Sword_Epic_Hit5_DarkExplosion_145
+  - first:
+      213: 788165063785127241
+    second: Sword_Epic_Hit5_DarkExplosion_146
+  - first:
+      213: 6797610353552938649
+    second: Sword_Epic_Hit5_DarkExplosion_147
+  - first:
+      213: 8928002977194659525
+    second: Sword_Epic_Hit5_DarkExplosion_148
+  - first:
+      213: -481515678699180382
+    second: Sword_Epic_Hit5_DarkExplosion_149
+  - first:
+      213: -1274560733749700937
+    second: Sword_Epic_Hit5_DarkExplosion_150
+  - first:
+      213: 5584931206965009736
+    second: Sword_Epic_Hit5_DarkExplosion_151
+  - first:
+      213: -3019030591524169726
+    second: Sword_Epic_Hit5_DarkExplosion_152
+  - first:
+      213: 8331272548543486360
+    second: Sword_Epic_Hit5_DarkExplosion_153
+  - first:
+      213: -4734095020909890061
+    second: Sword_Epic_Hit5_DarkExplosion_154
+  - first:
+      213: 8723332354751781979
+    second: Sword_Epic_Hit5_DarkExplosion_155
+  - first:
+      213: 101298596617568438
+    second: Sword_Epic_Hit5_DarkExplosion_156
+  - first:
+      213: 4532822308133350177
+    second: Sword_Epic_Hit5_DarkExplosion_157
+  - first:
+      213: -6206254478862610121
+    second: Sword_Epic_Hit5_DarkExplosion_158
+  - first:
+      213: 7013067728938186969
+    second: Sword_Epic_Hit5_DarkExplosion_159
+  - first:
+      213: 4189730492682718422
+    second: Sword_Epic_Hit5_DarkExplosion_160
+  - first:
+      213: 590606613984409223
+    second: Sword_Epic_Hit5_DarkExplosion_161
+  - first:
+      213: -8329345146865881814
+    second: Sword_Epic_Hit5_DarkExplosion_162
+  - first:
+      213: 6668309397199893941
+    second: Sword_Epic_Hit5_DarkExplosion_163
+  - first:
+      213: 5035077459162875715
+    second: Sword_Epic_Hit5_DarkExplosion_164
+  - first:
+      213: -8614715618499585119
+    second: Sword_Epic_Hit5_DarkExplosion_165
+  - first:
+      213: -7774943147401152883
+    second: Sword_Epic_Hit5_DarkExplosion_166
+  - first:
+      213: -4990672001789023508
+    second: Sword_Epic_Hit5_DarkExplosion_167
+  - first:
+      213: -1429394652561229763
+    second: Sword_Epic_Hit5_DarkExplosion_168
+  - first:
+      213: 728325528874410921
+    second: Sword_Epic_Hit5_DarkExplosion_169
+  - first:
+      213: 2897784353222726686
+    second: Sword_Epic_Hit5_DarkExplosion_170
+  - first:
+      213: 5002100797631322988
+    second: Sword_Epic_Hit5_DarkExplosion_171
+  - first:
+      213: -2653688816387777493
+    second: Sword_Epic_Hit5_DarkExplosion_172
+  - first:
+      213: 742188038833700556
+    second: Sword_Epic_Hit5_DarkExplosion_173
+  - first:
+      213: 2595899672431327931
+    second: Sword_Epic_Hit5_DarkExplosion_174
+  - first:
+      213: -5976503819787487062
+    second: Sword_Epic_Hit5_DarkExplosion_175
+  - first:
+      213: 864643341135928986
+    second: Sword_Epic_Hit5_DarkExplosion_176
+  - first:
+      213: 8906053657022166028
+    second: Sword_Epic_Hit5_DarkExplosion_177
+  - first:
+      213: 5392180507537149783
+    second: Sword_Epic_Hit5_DarkExplosion_178
+  - first:
+      213: -5032995583072532737
+    second: Sword_Epic_Hit5_DarkExplosion_179
+  - first:
+      213: 2488791569336828623
+    second: Sword_Epic_Hit5_DarkExplosion_180
+  - first:
+      213: 4485673751800687760
+    second: Sword_Epic_Hit5_DarkExplosion_181
+  - first:
+      213: -6222327450156713177
+    second: Sword_Epic_Hit5_DarkExplosion_182
+  - first:
+      213: 6536288978906485021
+    second: Sword_Epic_Hit5_DarkExplosion_183
+  - first:
+      213: -8039162570237959590
+    second: Sword_Epic_Hit5_DarkExplosion_184
+  - first:
+      213: -1808469402921711922
+    second: Sword_Epic_Hit5_DarkExplosion_185
+  - first:
+      213: 9192402104289551342
+    second: Sword_Epic_Hit5_DarkExplosion_186
+  - first:
+      213: -389626955329156755
+    second: Sword_Epic_Hit5_DarkExplosion_187
+  - first:
+      213: -6097230176420549926
+    second: Sword_Epic_Hit5_DarkExplosion_188
+  - first:
+      213: 3209240311894983555
+    second: Sword_Epic_Hit5_DarkExplosion_189
+  - first:
+      213: 4999747611909310337
+    second: Sword_Epic_Hit5_DarkExplosion_190
+  - first:
+      213: -8630786187314464669
+    second: Sword_Epic_Hit5_DarkExplosion_191
+  - first:
+      213: -599461340453821832
+    second: Sword_Epic_Hit5_DarkExplosion_192
+  - first:
+      213: 4664659296379724320
+    second: Sword_Epic_Hit5_DarkExplosion_193
+  - first:
+      213: -8801548051903356053
+    second: Sword_Epic_Hit5_DarkExplosion_194
+  - first:
+      213: -6384239461341178394
+    second: Sword_Epic_Hit5_DarkExplosion_195
+  - first:
+      213: 1983264185005052225
+    second: Sword_Epic_Hit5_DarkExplosion_196
+  - first:
+      213: 7976986897656485839
+    second: Sword_Epic_Hit5_DarkExplosion_197
+  - first:
+      213: -5646205542067062439
+    second: Sword_Epic_Hit5_DarkExplosion_198
+  - first:
+      213: 1976803122704726949
+    second: Sword_Epic_Hit5_DarkExplosion_199
+  - first:
+      213: 4547713861991892390
+    second: Sword_Epic_Hit5_DarkExplosion_200
+  - first:
+      213: -2265333697220397555
+    second: Sword_Epic_Hit5_DarkExplosion_201
+  - first:
+      213: -3548898339161148650
+    second: Sword_Epic_Hit5_DarkExplosion_202
+  - first:
+      213: 3461927539850472330
+    second: Sword_Epic_Hit5_DarkExplosion_203
+  - first:
+      213: -916452963967230755
+    second: Sword_Epic_Hit5_DarkExplosion_204
+  - first:
+      213: 8314737160178443443
+    second: Sword_Epic_Hit5_DarkExplosion_205
+  - first:
+      213: -5566948606765244372
+    second: Sword_Epic_Hit5_DarkExplosion_206
+  - first:
+      213: 9041170336800761294
+    second: Sword_Epic_Hit5_DarkExplosion_207
+  - first:
+      213: -5153369665755561009
+    second: Sword_Epic_Hit5_DarkExplosion_208
+  - first:
+      213: 30031435001398306
+    second: Sword_Epic_Hit5_DarkExplosion_209
+  - first:
+      213: 8251977635044319530
+    second: Sword_Epic_Hit5_DarkExplosion_210
+  - first:
+      213: -3540329167380043022
+    second: Sword_Epic_Hit5_DarkExplosion_211
+  - first:
+      213: 601160610807312573
+    second: Sword_Epic_Hit5_DarkExplosion_212
+  - first:
+      213: 6029184428084429992
+    second: Sword_Epic_Hit5_DarkExplosion_213
+  - first:
+      213: -2033864103562760286
+    second: Sword_Epic_Hit5_DarkExplosion_214
+  - first:
+      213: 1533529885358823297
+    second: Sword_Epic_Hit5_DarkExplosion_215
+  - first:
+      213: 6447083534119304595
+    second: Sword_Epic_Hit5_DarkExplosion_216
+  - first:
+      213: -18147412460488410
+    second: Sword_Epic_Hit5_DarkExplosion_217
+  - first:
+      213: 2729029742545943420
+    second: Sword_Epic_Hit5_DarkExplosion_218
+  - first:
+      213: -7385149118097310684
+    second: Sword_Epic_Hit5_DarkExplosion_219
+  - first:
+      213: 2558110354942659573
+    second: Sword_Epic_Hit5_DarkExplosion_220
+  - first:
+      213: -5988191201874476006
+    second: Sword_Epic_Hit5_DarkExplosion_221
+  - first:
+      213: -7166637219391295161
+    second: Sword_Epic_Hit5_DarkExplosion_222
+  - first:
+      213: -3793489664860275346
+    second: Sword_Epic_Hit5_DarkExplosion_223
+  - first:
+      213: 4011614165775386827
+    second: Sword_Epic_Hit5_DarkExplosion_224
+  - first:
+      213: -8157750171309421751
+    second: Sword_Epic_Hit5_DarkExplosion_225
+  - first:
+      213: 1011550142593412617
+    second: Sword_Epic_Hit5_DarkExplosion_226
+  - first:
+      213: 6626778349347860285
+    second: Sword_Epic_Hit5_DarkExplosion_227
+  - first:
+      213: -6870989348067027913
+    second: Sword_Epic_Hit5_DarkExplosion_228
+  - first:
+      213: -7074780962543209505
+    second: Sword_Epic_Hit5_DarkExplosion_229
+  - first:
+      213: 6919889209629477839
+    second: Sword_Epic_Hit5_DarkExplosion_230
+  - first:
+      213: 6898361749092673836
+    second: Sword_Epic_Hit5_DarkExplosion_231
+  - first:
+      213: -4392833478233841471
+    second: Sword_Epic_Hit5_DarkExplosion_232
+  - first:
+      213: -7133483345574118647
+    second: Sword_Epic_Hit5_DarkExplosion_233
+  - first:
+      213: -8370355034046046666
+    second: Sword_Epic_Hit5_DarkExplosion_234
+  - first:
+      213: -408272558057384614
+    second: Sword_Epic_Hit5_DarkExplosion_235
+  - first:
+      213: 8499746427588812633
+    second: Sword_Epic_Hit5_DarkExplosion_236
+  - first:
+      213: -2273392249989444180
+    second: Sword_Epic_Hit5_DarkExplosion_237
+  - first:
+      213: -6965314665163968948
+    second: Sword_Epic_Hit5_DarkExplosion_238
+  - first:
+      213: 2693775122508938684
+    second: Sword_Epic_Hit5_DarkExplosion_239
+  - first:
+      213: 2369972282072146437
+    second: Sword_Epic_Hit5_DarkExplosion_240
+  - first:
+      213: 8105885780651086231
+    second: Sword_Epic_Hit5_DarkExplosion_241
+  - first:
+      213: 4444619838317897544
+    second: Sword_Epic_Hit5_DarkExplosion_242
+  - first:
+      213: 2195545775120594043
+    second: Sword_Epic_Hit5_DarkExplosion_243
+  - first:
+      213: 6916348843821951143
+    second: Sword_Epic_Hit5_DarkExplosion_244
+  - first:
+      213: -6910935151217276485
+    second: Sword_Epic_Hit5_DarkExplosion_245
+  - first:
+      213: -699835542615354866
+    second: Sword_Epic_Hit5_DarkExplosion_246
+  - first:
+      213: 149761031597966011
+    second: Sword_Epic_Hit5_DarkExplosion_247
+  - first:
+      213: 6181644393970250540
+    second: Sword_Epic_Hit5_DarkExplosion_248
+  - first:
+      213: -8532159698700038443
+    second: Sword_Epic_Hit5_DarkExplosion_249
+  - first:
+      213: -4444917764141699719
+    second: Sword_Epic_Hit5_DarkExplosion_250
+  - first:
+      213: 4292927311264110939
+    second: Sword_Epic_Hit5_DarkExplosion_251
+  - first:
+      213: 538589803763191521
+    second: Sword_Epic_Hit5_DarkExplosion_252
+  - first:
+      213: 6800006337167638556
+    second: Sword_Epic_Hit5_DarkExplosion_253
+  - first:
+      213: -1813969700267054506
+    second: Sword_Epic_Hit5_DarkExplosion_254
+  - first:
+      213: 2895254932993010629
+    second: Sword_Epic_Hit5_DarkExplosion_255
+  - first:
+      213: -1946617469811987611
+    second: Sword_Epic_Hit5_DarkExplosion_256
+  - first:
+      213: 7259960671774028909
+    second: Sword_Epic_Hit5_DarkExplosion_257
+  - first:
+      213: -1214372947296774829
+    second: Sword_Epic_Hit5_DarkExplosion_258
+  - first:
+      213: -324291005866445434
+    second: Sword_Epic_Hit5_DarkExplosion_259
+  - first:
+      213: 7738960375804363068
+    second: Sword_Epic_Hit5_DarkExplosion_260
+  - first:
+      213: 6973355004819612845
+    second: Sword_Epic_Hit5_DarkExplosion_261
+  - first:
+      213: 393376773936912364
+    second: Sword_Epic_Hit5_DarkExplosion_262
+  - first:
+      213: -2573401625569652053
+    second: Sword_Epic_Hit5_DarkExplosion_263
+  - first:
+      213: 6050288808650827434
+    second: Sword_Epic_Hit5_DarkExplosion_264
+  - first:
+      213: 2729201671439195804
+    second: Sword_Epic_Hit5_DarkExplosion_265
+  - first:
+      213: -2151927920631176592
+    second: Sword_Epic_Hit5_DarkExplosion_266
+  - first:
+      213: 1858441473614115804
+    second: Sword_Epic_Hit5_DarkExplosion_267
+  - first:
+      213: 4373110893516499237
+    second: Sword_Epic_Hit5_DarkExplosion_268
+  - first:
+      213: -1917280893795696345
+    second: Sword_Epic_Hit5_DarkExplosion_269
+  - first:
+      213: 4235994868112014834
+    second: Sword_Epic_Hit5_DarkExplosion_270
+  - first:
+      213: -3061293933519310081
+    second: Sword_Epic_Hit5_DarkExplosion_271
+  - first:
+      213: 5499189300007377859
+    second: Sword_Epic_Hit5_DarkExplosion_272
+  - first:
+      213: 1575013267213749353
+    second: Sword_Epic_Hit5_DarkExplosion_273
+  - first:
+      213: 8532364914547781223
+    second: Sword_Epic_Hit5_DarkExplosion_274
+  - first:
+      213: -7820003498813139202
+    second: Sword_Epic_Hit5_DarkExplosion_275
+  - first:
+      213: -4849113638436803812
+    second: Sword_Epic_Hit5_DarkExplosion_276
+  - first:
+      213: -3402303820997543602
+    second: Sword_Epic_Hit5_DarkExplosion_277
+  - first:
+      213: 6334783844998053579
+    second: Sword_Epic_Hit5_DarkExplosion_278
+  - first:
+      213: -3203851425349271440
+    second: Sword_Epic_Hit5_DarkExplosion_279
+  - first:
+      213: -5470077601307755258
+    second: Sword_Epic_Hit5_DarkExplosion_280
+  - first:
+      213: -390467773278710324
+    second: Sword_Epic_Hit5_DarkExplosion_281
+  - first:
+      213: 7514233967990931917
+    second: Sword_Epic_Hit5_DarkExplosion_282
+  - first:
+      213: -3840292720645012057
+    second: Sword_Epic_Hit5_DarkExplosion_283
+  - first:
+      213: 1380877800563097914
+    second: Sword_Epic_Hit5_DarkExplosion_284
+  - first:
+      213: 2315556773281888961
+    second: Sword_Epic_Hit5_DarkExplosion_285
+  - first:
+      213: -3106032469691417961
+    second: Sword_Epic_Hit5_DarkExplosion_286
+  - first:
+      213: 5464759068013139067
+    second: Sword_Epic_Hit5_DarkExplosion_287
+  - first:
+      213: 6342730256620702743
+    second: Sword_Epic_Hit5_DarkExplosion_288
+  - first:
+      213: -8213978582388779224
+    second: Sword_Epic_Hit5_DarkExplosion_289
+  - first:
+      213: 1431542224227669128
+    second: Sword_Epic_Hit5_DarkExplosion_290
+  - first:
+      213: 6174030820464514312
+    second: Sword_Epic_Hit5_DarkExplosion_291
+  - first:
+      213: -6195384206938859814
+    second: Sword_Epic_Hit5_DarkExplosion_292
+  - first:
+      213: 6920039758116016995
+    second: Sword_Epic_Hit5_DarkExplosion_293
+  - first:
+      213: 1569239167271652271
+    second: Sword_Epic_Hit5_DarkExplosion_294
+  - first:
+      213: -8327781187077229245
+    second: Sword_Epic_Hit5_DarkExplosion_295
+  - first:
+      213: 697499873592636912
+    second: Sword_Epic_Hit5_DarkExplosion_296
+  - first:
+      213: -24197406829993631
+    second: Sword_Epic_Hit5_DarkExplosion_297
+  - first:
+      213: -4299726755089613458
+    second: Sword_Epic_Hit5_DarkExplosion_298
+  - first:
+      213: 7116855969809532550
+    second: Sword_Epic_Hit5_DarkExplosion_299
+  - first:
+      213: 3704410352370091203
+    second: Sword_Epic_Hit5_DarkExplosion_300
+  - first:
+      213: 9080198279953530196
+    second: Sword_Epic_Hit5_DarkExplosion_301
+  - first:
+      213: 151431059513497433
+    second: Sword_Epic_Hit5_DarkExplosion_302
+  - first:
+      213: -2625899185273815396
+    second: Sword_Epic_Hit5_DarkExplosion_303
+  - first:
+      213: 5950009750727024345
+    second: Sword_Epic_Hit5_DarkExplosion_304
+  - first:
+      213: 4756720409695566335
+    second: Sword_Epic_Hit5_DarkExplosion_305
+  - first:
+      213: 6289289889381709389
+    second: Sword_Epic_Hit5_DarkExplosion_306
+  - first:
+      213: -938517141470631934
+    second: Sword_Epic_Hit5_DarkExplosion_307
+  - first:
+      213: 7135897726215117083
+    second: Sword_Epic_Hit5_DarkExplosion_308
+  - first:
+      213: 5696773625734609138
+    second: Sword_Epic_Hit5_DarkExplosion_309
+  - first:
+      213: 1824627004070501073
+    second: Sword_Epic_Hit5_DarkExplosion_310
+  - first:
+      213: 1557950255439266672
+    second: Sword_Epic_Hit5_DarkExplosion_311
+  - first:
+      213: 4754448749743916930
+    second: Sword_Epic_Hit5_DarkExplosion_312
+  - first:
+      213: 4143584345727976513
+    second: Sword_Epic_Hit5_DarkExplosion_313
+  - first:
+      213: 8917462577248452564
+    second: Sword_Epic_Hit5_DarkExplosion_314
+  - first:
+      213: -2170536701219585177
+    second: Sword_Epic_Hit5_DarkExplosion_315
+  - first:
+      213: 6819808548341520284
+    second: Sword_Epic_Hit5_DarkExplosion_316
+  - first:
+      213: 4223918185274101927
+    second: Sword_Epic_Hit5_DarkExplosion_317
+  - first:
+      213: 8512062394373313761
+    second: Sword_Epic_Hit5_DarkExplosion_318
+  - first:
+      213: -6902508384591548203
+    second: Sword_Epic_Hit5_DarkExplosion_319
+  - first:
+      213: -1516067253152122810
+    second: Sword_Epic_Hit5_DarkExplosion_320
+  - first:
+      213: -3707890535917029424
+    second: Sword_Epic_Hit5_DarkExplosion_321
+  - first:
+      213: -4291147429896748123
+    second: Sword_Epic_Hit5_DarkExplosion_322
+  - first:
+      213: 853522559807204961
+    second: Sword_Epic_Hit5_DarkExplosion_323
+  - first:
+      213: -4165551840748590535
+    second: Sword_Epic_Hit5_DarkExplosion_324
+  - first:
+      213: 7065752870777795796
+    second: Sword_Epic_Hit5_DarkExplosion_325
+  - first:
+      213: -573887803652844470
+    second: Sword_Epic_Hit5_DarkExplosion_326
+  - first:
+      213: -1993570558524670051
+    second: Sword_Epic_Hit5_DarkExplosion_327
+  - first:
+      213: 3274963499203225806
+    second: Sword_Epic_Hit5_DarkExplosion_328
+  - first:
+      213: -5792290809879836932
+    second: Sword_Epic_Hit5_DarkExplosion_329
+  - first:
+      213: 2283526345478415911
+    second: Sword_Epic_Hit5_DarkExplosion_330
+  - first:
+      213: 8465337515833244309
+    second: Sword_Epic_Hit5_DarkExplosion_331
+  - first:
+      213: 786941406375078604
+    second: Sword_Epic_Hit5_DarkExplosion_332
+  - first:
+      213: -8446893429599967958
+    second: Sword_Epic_Hit5_DarkExplosion_333
+  - first:
+      213: -2014783629627599756
+    second: Sword_Epic_Hit5_DarkExplosion_334
+  - first:
+      213: 926491537193541427
+    second: Sword_Epic_Hit5_DarkExplosion_335
+  - first:
+      213: -4026836575888195683
+    second: Sword_Epic_Hit5_DarkExplosion_336
+  - first:
+      213: -5086649791382998648
+    second: Sword_Epic_Hit5_DarkExplosion_337
+  - first:
+      213: 6885736854355310308
+    second: Sword_Epic_Hit5_DarkExplosion_338
+  - first:
+      213: -6691666379275388466
+    second: Sword_Epic_Hit5_DarkExplosion_339
+  - first:
+      213: -3773055334936565753
+    second: Sword_Epic_Hit5_DarkExplosion_340
+  - first:
+      213: -4446335840954353709
+    second: Sword_Epic_Hit5_DarkExplosion_341
+  - first:
+      213: -2400394211213621606
+    second: Sword_Epic_Hit5_DarkExplosion_342
+  - first:
+      213: -9170470748448399891
+    second: Sword_Epic_Hit5_DarkExplosion_343
+  - first:
+      213: -5872997397976066422
+    second: Sword_Epic_Hit5_DarkExplosion_344
+  - first:
+      213: 8208245104941842948
+    second: Sword_Epic_Hit5_DarkExplosion_345
+  - first:
+      213: 599510502924538945
+    second: Sword_Epic_Hit5_DarkExplosion_346
+  - first:
+      213: 4658960104099648181
+    second: Sword_Epic_Hit5_DarkExplosion_347
+  - first:
+      213: -8944348247873878823
+    second: Sword_Epic_Hit5_DarkExplosion_348
+  - first:
+      213: -728640998376285340
+    second: Sword_Epic_Hit5_DarkExplosion_349
+  - first:
+      213: 3552887405616057262
+    second: Sword_Epic_Hit5_DarkExplosion_350
+  - first:
+      213: 3185542955591470267
+    second: Sword_Epic_Hit5_DarkExplosion_351
+  - first:
+      213: -3581511905189362054
+    second: Sword_Epic_Hit5_DarkExplosion_352
+  - first:
+      213: -6585753992347212569
+    second: Sword_Epic_Hit5_DarkExplosion_353
+  - first:
+      213: 2153995613070920991
+    second: Sword_Epic_Hit5_DarkExplosion_354
+  - first:
+      213: 6684178446558652392
+    second: Sword_Epic_Hit5_DarkExplosion_355
+  - first:
+      213: -1012441238498175770
+    second: Sword_Epic_Hit5_DarkExplosion_356
+  - first:
+      213: -8941225341927260292
+    second: Sword_Epic_Hit5_DarkExplosion_357
+  - first:
+      213: 2340136737986051834
+    second: Sword_Epic_Hit5_DarkExplosion_358
+  - first:
+      213: -288155818792034860
+    second: Sword_Epic_Hit5_DarkExplosion_359
+  - first:
+      213: -3371265807791774870
+    second: Sword_Epic_Hit5_DarkExplosion_360
+  - first:
+      213: -3356360837559613851
+    second: Sword_Epic_Hit5_DarkExplosion_361
+  - first:
+      213: -5162116900216495436
+    second: Sword_Epic_Hit5_DarkExplosion_362
+  - first:
+      213: -6513824425400470029
+    second: Sword_Epic_Hit5_DarkExplosion_363
+  - first:
+      213: 7067528149085523640
+    second: Sword_Epic_Hit5_DarkExplosion_364
+  - first:
+      213: 6806570092090653552
+    second: Sword_Epic_Hit5_DarkExplosion_365
+  - first:
+      213: 6273253265888441491
+    second: Sword_Epic_Hit5_DarkExplosion_366
+  - first:
+      213: -737482361134944456
+    second: Sword_Epic_Hit5_DarkExplosion_367
+  - first:
+      213: 6616944132733434216
+    second: Sword_Epic_Hit5_DarkExplosion_368
+  - first:
+      213: -7981678387135445134
+    second: Sword_Epic_Hit5_DarkExplosion_369
+  - first:
+      213: 8746803940891569884
+    second: Sword_Epic_Hit5_DarkExplosion_370
+  - first:
+      213: -5823864974686892643
+    second: Sword_Epic_Hit5_DarkExplosion_371
+  - first:
+      213: 7856645985631662378
+    second: Sword_Epic_Hit5_DarkExplosion_372
+  - first:
+      213: -5573330548547160736
+    second: Sword_Epic_Hit5_DarkExplosion_373
+  - first:
+      213: -8484480129993214428
+    second: Sword_Epic_Hit5_DarkExplosion_374
+  - first:
+      213: 2352342759709183588
+    second: Sword_Epic_Hit5_DarkExplosion_375
+  - first:
+      213: -4499468877442267981
+    second: Sword_Epic_Hit5_DarkExplosion_376
+  - first:
+      213: -3002627932841460972
+    second: Sword_Epic_Hit5_DarkExplosion_377
+  - first:
+      213: 1649297073887491349
+    second: Sword_Epic_Hit5_DarkExplosion_378
+  - first:
+      213: 5138512247665089786
+    second: Sword_Epic_Hit5_DarkExplosion_379
+  - first:
+      213: 6108061705423575469
+    second: Sword_Epic_Hit5_DarkExplosion_380
+  - first:
+      213: -8331121819076254323
+    second: Sword_Epic_Hit5_DarkExplosion_381
+  - first:
+      213: 4896613004225744433
+    second: Sword_Epic_Hit5_DarkExplosion_382
+  - first:
+      213: -6955433656466975746
+    second: Sword_Epic_Hit5_DarkExplosion_383
+  - first:
+      213: -5930068744185895563
+    second: Sword_Epic_Hit5_DarkExplosion_384
+  - first:
+      213: 5615362935584414002
+    second: Sword_Epic_Hit5_DarkExplosion_385
+  - first:
+      213: 7677245314334354864
+    second: Sword_Epic_Hit5_DarkExplosion_386
+  - first:
+      213: 6475608848675075494
+    second: Sword_Epic_Hit5_DarkExplosion_387
+  - first:
+      213: -4521471596315674211
+    second: Sword_Epic_Hit5_DarkExplosion_388
+  - first:
+      213: -6076226481447466731
+    second: Sword_Epic_Hit5_DarkExplosion_389
+  - first:
+      213: 4279885247879177160
+    second: Sword_Epic_Hit5_DarkExplosion_390
+  - first:
+      213: -8168499389004469064
+    second: Sword_Epic_Hit5_DarkExplosion_391
+  - first:
+      213: -2214626954207196332
+    second: Sword_Epic_Hit5_DarkExplosion_392
+  - first:
+      213: -7043117787462495937
+    second: Sword_Epic_Hit5_DarkExplosion_393
+  - first:
+      213: 4430343597305413825
+    second: Sword_Epic_Hit5_DarkExplosion_394
+  - first:
+      213: 9106123329051645956
+    second: Sword_Epic_Hit5_DarkExplosion_395
+  - first:
+      213: -3823573146389517434
+    second: Sword_Epic_Hit5_DarkExplosion_396
+  - first:
+      213: -6857181186668694405
+    second: Sword_Epic_Hit5_DarkExplosion_397
+  - first:
+      213: 7375923286202032509
+    second: Sword_Epic_Hit5_DarkExplosion_398
+  - first:
+      213: 3133641016281203641
+    second: Sword_Epic_Hit5_DarkExplosion_399
+  - first:
+      213: 1751704983058127101
+    second: Sword_Epic_Hit5_DarkExplosion_400
+  - first:
+      213: -4453430345531607054
+    second: Sword_Epic_Hit5_DarkExplosion_401
+  - first:
+      213: 6640987351004417955
+    second: Sword_Epic_Hit5_DarkExplosion_402
+  - first:
+      213: 4563890467933651367
+    second: Sword_Epic_Hit5_DarkExplosion_403
+  - first:
+      213: -919052472758918774
+    second: Sword_Epic_Hit5_DarkExplosion_404
+  - first:
+      213: 8648330992181484205
+    second: Sword_Epic_Hit5_DarkExplosion_405
+  - first:
+      213: -3452094730740216960
+    second: Sword_Epic_Hit5_DarkExplosion_406
+  - first:
+      213: -3785298251848824033
+    second: Sword_Epic_Hit5_DarkExplosion_407
+  - first:
+      213: -6893183167204053645
+    second: Sword_Epic_Hit5_DarkExplosion_408
+  - first:
+      213: 3602821559380975186
+    second: Sword_Epic_Hit5_DarkExplosion_409
+  - first:
+      213: 1554460396681975800
+    second: Sword_Epic_Hit5_DarkExplosion_410
+  - first:
+      213: 2827460093934858908
+    second: Sword_Epic_Hit5_DarkExplosion_411
+  - first:
+      213: 4965291029660616204
+    second: Sword_Epic_Hit5_DarkExplosion_412
+  - first:
+      213: -5932596725135197982
+    second: Sword_Epic_Hit5_DarkExplosion_413
+  - first:
+      213: 3041056799664946585
+    second: Sword_Epic_Hit5_DarkExplosion_414
+  - first:
+      213: -8974427743041411970
+    second: Sword_Epic_Hit5_DarkExplosion_415
+  - first:
+      213: 4838176780655050844
+    second: Sword_Epic_Hit5_DarkExplosion_416
+  - first:
+      213: -6286450982013120173
+    second: Sword_Epic_Hit5_DarkExplosion_417
+  - first:
+      213: -918104653000169865
+    second: Sword_Epic_Hit5_DarkExplosion_418
+  - first:
+      213: -137357481165653516
+    second: Sword_Epic_Hit5_DarkExplosion_419
+  - first:
+      213: 5165606477851907151
+    second: Sword_Epic_Hit5_DarkExplosion_420
+  - first:
+      213: 6227139163228126876
+    second: Sword_Epic_Hit5_DarkExplosion_421
+  - first:
+      213: -3658279732457104220
+    second: Sword_Epic_Hit5_DarkExplosion_422
+  - first:
+      213: -7076536101619562813
+    second: Sword_Epic_Hit5_DarkExplosion_423
+  - first:
+      213: -4635146364474620654
+    second: Sword_Epic_Hit5_DarkExplosion_424
+  - first:
+      213: -4762853998476537657
+    second: Sword_Epic_Hit5_DarkExplosion_425
+  - first:
+      213: -4463935627552516386
+    second: Sword_Epic_Hit5_DarkExplosion_426
+  - first:
+      213: 4666919596881628167
+    second: Sword_Epic_Hit5_DarkExplosion_427
+  - first:
+      213: -3107679070664720999
+    second: Sword_Epic_Hit5_DarkExplosion_428
+  - first:
+      213: -3518312373068790406
+    second: Sword_Epic_Hit5_DarkExplosion_429
+  - first:
+      213: 6414876887912519460
+    second: Sword_Epic_Hit5_DarkExplosion_430
+  - first:
+      213: -9022989779684015033
+    second: Sword_Epic_Hit5_DarkExplosion_431
+  - first:
+      213: -5648099665927255457
+    second: Sword_Epic_Hit5_DarkExplosion_432
+  - first:
+      213: -3859693134444906892
+    second: Sword_Epic_Hit5_DarkExplosion_433
+  - first:
+      213: 15172493431515007
+    second: Sword_Epic_Hit5_DarkExplosion_434
+  - first:
+      213: 838136855550761455
+    second: Sword_Epic_Hit5_DarkExplosion_435
+  - first:
+      213: -6544895262562660726
+    second: Sword_Epic_Hit5_DarkExplosion_436
+  - first:
+      213: 6902020929656621806
+    second: Sword_Epic_Hit5_DarkExplosion_437
+  - first:
+      213: -7679032104150656840
+    second: Sword_Epic_Hit5_DarkExplosion_438
+  - first:
+      213: -7723608947612928664
+    second: Sword_Epic_Hit5_DarkExplosion_439
+  - first:
+      213: 6135754777508398952
+    second: Sword_Epic_Hit5_DarkExplosion_440
+  - first:
+      213: -4897104022413460966
+    second: Sword_Epic_Hit5_DarkExplosion_441
+  - first:
+      213: 8218849670919426578
+    second: Sword_Epic_Hit5_DarkExplosion_442
+  - first:
+      213: -5902699421085088289
+    second: Sword_Epic_Hit5_DarkExplosion_443
+  - first:
+      213: -7680312161546824207
+    second: Sword_Epic_Hit5_DarkExplosion_444
+  - first:
+      213: 8653197286419373136
+    second: Sword_Epic_Hit5_DarkExplosion_445
+  - first:
+      213: -8239644950688795167
+    second: Sword_Epic_Hit5_DarkExplosion_446
+  - first:
+      213: 4302814138675868460
+    second: Sword_Epic_Hit5_DarkExplosion_447
+  - first:
+      213: 2624256839988182642
+    second: Sword_Epic_Hit5_DarkExplosion_448
+  - first:
+      213: 879643884572973477
+    second: Sword_Epic_Hit5_DarkExplosion_449
+  - first:
+      213: 6109151164228550329
+    second: Sword_Epic_Hit5_DarkExplosion_450
+  - first:
+      213: 5276876936115714569
+    second: Sword_Epic_Hit5_DarkExplosion_451
+  - first:
+      213: -4614278098769895569
+    second: Sword_Epic_Hit5_DarkExplosion_452
+  - first:
+      213: 8531365678547978172
+    second: Sword_Epic_Hit5_DarkExplosion_453
+  - first:
+      213: -8001550550894925632
+    second: Sword_Epic_Hit5_DarkExplosion_454
+  - first:
+      213: -4845382904117656162
+    second: Sword_Epic_Hit5_DarkExplosion_455
+  - first:
+      213: -7003925682494787068
+    second: Sword_Epic_Hit5_DarkExplosion_456
+  - first:
+      213: -4567457929618294829
+    second: Sword_Epic_Hit5_DarkExplosion_457
+  - first:
+      213: 6677445626159679375
+    second: Sword_Epic_Hit5_DarkExplosion_458
+  - first:
+      213: 1935032868955659580
+    second: Sword_Epic_Hit5_DarkExplosion_459
+  - first:
+      213: 3837906051707417816
+    second: Sword_Epic_Hit5_DarkExplosion_460
+  - first:
+      213: 2604980643226319237
+    second: Sword_Epic_Hit5_DarkExplosion_461
+  - first:
+      213: -7552013849662568844
+    second: Sword_Epic_Hit5_DarkExplosion_462
+  - first:
+      213: 6889115146012485914
+    second: Sword_Epic_Hit5_DarkExplosion_463
+  - first:
+      213: 8457945242180928225
+    second: Sword_Epic_Hit5_DarkExplosion_464
+  - first:
+      213: 180404253474116330
+    second: Sword_Epic_Hit5_DarkExplosion_465
+  - first:
+      213: 4855975033325414723
+    second: Sword_Epic_Hit5_DarkExplosion_466
+  - first:
+      213: -611906655721654577
+    second: Sword_Epic_Hit5_DarkExplosion_467
+  - first:
+      213: -205735898496411339
+    second: Sword_Epic_Hit5_DarkExplosion_468
+  - first:
+      213: 487089369884253757
+    second: Sword_Epic_Hit5_DarkExplosion_469
+  - first:
+      213: 5839143218171704672
+    second: Sword_Epic_Hit5_DarkExplosion_470
+  - first:
+      213: 4692416640738940740
+    second: Sword_Epic_Hit5_DarkExplosion_471
+  - first:
+      213: 7360086446764563444
+    second: Sword_Epic_Hit5_DarkExplosion_472
+  - first:
+      213: -3037892960545023820
+    second: Sword_Epic_Hit5_DarkExplosion_473
+  - first:
+      213: 3840771552386045485
+    second: Sword_Epic_Hit5_DarkExplosion_474
+  - first:
+      213: 2358283054491397477
+    second: Sword_Epic_Hit5_DarkExplosion_475
+  - first:
+      213: -9133471795496586264
+    second: Sword_Epic_Hit5_DarkExplosion_476
+  - first:
+      213: -6528803234463550940
+    second: Sword_Epic_Hit5_DarkExplosion_477
+  - first:
+      213: 2190284944542648928
+    second: Sword_Epic_Hit5_DarkExplosion_478
+  - first:
+      213: -7082303536094966932
+    second: Sword_Epic_Hit5_DarkExplosion_479
+  - first:
+      213: -2762812340424181812
+    second: Sword_Epic_Hit5_DarkExplosion_480
+  - first:
+      213: -3420652715774072209
+    second: Sword_Epic_Hit5_DarkExplosion_481
+  - first:
+      213: -5780114507490830989
+    second: Sword_Epic_Hit5_DarkExplosion_482
+  - first:
+      213: -582378196011723105
+    second: Sword_Epic_Hit5_DarkExplosion_483
+  - first:
+      213: -8183889375210012135
+    second: Sword_Epic_Hit5_DarkExplosion_484
+  - first:
+      213: 630196570330018666
+    second: Sword_Epic_Hit5_DarkExplosion_485
+  - first:
+      213: 8949376908245481116
+    second: Sword_Epic_Hit5_DarkExplosion_486
+  - first:
+      213: -4450623661083703189
+    second: Sword_Epic_Hit5_DarkExplosion_487
+  - first:
+      213: 8542157053754599455
+    second: Sword_Epic_Hit5_DarkExplosion_488
+  - first:
+      213: -2077779751089766662
+    second: Sword_Epic_Hit5_DarkExplosion_489
+  - first:
+      213: -6822201164006766272
+    second: Sword_Epic_Hit5_DarkExplosion_490
+  - first:
+      213: 5290739493737758259
+    second: Sword_Epic_Hit5_DarkExplosion_491
+  - first:
+      213: 8241699004401457192
+    second: Sword_Epic_Hit5_DarkExplosion_492
+  - first:
+      213: 8880599484671853011
+    second: Sword_Epic_Hit5_DarkExplosion_493
+  - first:
+      213: 6440048483330592434
+    second: Sword_Epic_Hit5_DarkExplosion_494
+  - first:
+      213: -3235336360642428409
+    second: Sword_Epic_Hit5_DarkExplosion_495
+  - first:
+      213: -790111426566539393
+    second: Sword_Epic_Hit5_DarkExplosion_496
+  - first:
+      213: -1934575317407049222
+    second: Sword_Epic_Hit5_DarkExplosion_497
+  - first:
+      213: 3373873159810641302
+    second: Sword_Epic_Hit5_DarkExplosion_498
+  - first:
+      213: 4273369693339633569
+    second: Sword_Epic_Hit5_DarkExplosion_499
+  - first:
+      213: 5234373343508471213
+    second: Sword_Epic_Hit5_DarkExplosion_500
+  - first:
+      213: -8582134025349605648
+    second: Sword_Epic_Hit5_DarkExplosion_501
+  - first:
+      213: 8079438260976609528
+    second: Sword_Epic_Hit5_DarkExplosion_502
+  - first:
+      213: 7516045130122612457
+    second: Sword_Epic_Hit5_DarkExplosion_503
+  - first:
+      213: 777138552437457748
+    second: Sword_Epic_Hit5_DarkExplosion_504
+  - first:
+      213: 2901831886138763416
+    second: Sword_Epic_Hit5_DarkExplosion_505
+  - first:
+      213: -8939758257648812962
+    second: Sword_Epic_Hit5_DarkExplosion_506
+  - first:
+      213: 8950584400895138163
+    second: Sword_Epic_Hit5_DarkExplosion_507
+  - first:
+      213: -7008442572376280857
+    second: Sword_Epic_Hit5_DarkExplosion_508
+  - first:
+      213: 7045942364780316633
+    second: Sword_Epic_Hit5_DarkExplosion_509
+  - first:
+      213: 5827285303754753962
+    second: Sword_Epic_Hit5_DarkExplosion_510
+  - first:
+      213: -6983408151006384438
+    second: Sword_Epic_Hit5_DarkExplosion_511
+  - first:
+      213: -2042525607165033832
+    second: Sword_Epic_Hit5_DarkExplosion_512
+  - first:
+      213: -366112432932189496
+    second: Sword_Epic_Hit5_DarkExplosion_513
+  - first:
+      213: 3345913959533817373
+    second: Sword_Epic_Hit5_DarkExplosion_514
+  - first:
+      213: -9027995607687975898
+    second: Sword_Epic_Hit5_DarkExplosion_515
+  - first:
+      213: 2485651568070737341
+    second: Sword_Epic_Hit5_DarkExplosion_516
+  - first:
+      213: -141535179103628730
+    second: Sword_Epic_Hit5_DarkExplosion_517
+  - first:
+      213: -8092549313692626464
+    second: Sword_Epic_Hit5_DarkExplosion_518
+  - first:
+      213: 5725509241408385157
+    second: Sword_Epic_Hit5_DarkExplosion_519
+  - first:
+      213: -1416104552856231781
+    second: Sword_Epic_Hit5_DarkExplosion_520
+  - first:
+      213: -3603377892865959835
+    second: Sword_Epic_Hit5_DarkExplosion_521
+  - first:
+      213: -9057085639903311320
+    second: Sword_Epic_Hit5_DarkExplosion_522
+  - first:
+      213: -1858802730550828203
+    second: Sword_Epic_Hit5_DarkExplosion_523
+  - first:
+      213: -2681038055189842740
+    second: Sword_Epic_Hit5_DarkExplosion_524
+  - first:
+      213: -431797393673615399
+    second: Sword_Epic_Hit5_DarkExplosion_525
+  - first:
+      213: -8787929660861250652
+    second: Sword_Epic_Hit5_DarkExplosion_526
+  - first:
+      213: -6548203524815389567
+    second: Sword_Epic_Hit5_DarkExplosion_527
+  - first:
+      213: 7381493713161755541
+    second: Sword_Epic_Hit5_DarkExplosion_528
+  - first:
+      213: 1610848514678003890
+    second: Sword_Epic_Hit5_DarkExplosion_529
+  - first:
+      213: -6167577508755560937
+    second: Sword_Epic_Hit5_DarkExplosion_530
+  - first:
+      213: 6933909732352290734
+    second: Sword_Epic_Hit5_DarkExplosion_531
+  - first:
+      213: -5325902696998899405
+    second: Sword_Epic_Hit5_DarkExplosion_532
+  - first:
+      213: 1761569578027563650
+    second: Sword_Epic_Hit5_DarkExplosion_533
+  - first:
+      213: -7579086424988107866
+    second: Sword_Epic_Hit5_DarkExplosion_534
+  - first:
+      213: -6453599365590682685
+    second: Sword_Epic_Hit5_DarkExplosion_535
+  - first:
+      213: 5702842028374664506
+    second: Sword_Epic_Hit5_DarkExplosion_536
+  - first:
+      213: -6314426638315375024
+    second: Sword_Epic_Hit5_DarkExplosion_537
+  - first:
+      213: 3819002254219639729
+    second: Sword_Epic_Hit5_DarkExplosion_538
+  - first:
+      213: -4216767137494918703
+    second: Sword_Epic_Hit5_DarkExplosion_539
+  - first:
+      213: -5425446059884282941
+    second: Sword_Epic_Hit5_DarkExplosion_540
+  - first:
+      213: 6803070802381476309
+    second: Sword_Epic_Hit5_DarkExplosion_541
+  - first:
+      213: -580095922370824154
+    second: Sword_Epic_Hit5_DarkExplosion_542
+  - first:
+      213: 4322696182366572606
+    second: Sword_Epic_Hit5_DarkExplosion_543
+  - first:
+      213: 3976362659449054265
+    second: Sword_Epic_Hit5_DarkExplosion_544
+  - first:
+      213: -3698981001805412427
+    second: Sword_Epic_Hit5_DarkExplosion_545
+  - first:
+      213: 2356478348799800124
+    second: Sword_Epic_Hit5_DarkExplosion_546
+  - first:
+      213: 2638942869124231124
+    second: Sword_Epic_Hit5_DarkExplosion_547
+  - first:
+      213: 4447966063517734494
+    second: Sword_Epic_Hit5_DarkExplosion_548
+  - first:
+      213: 5420625628203814496
+    second: Sword_Epic_Hit5_DarkExplosion_549
+  - first:
+      213: 7754133354240833800
+    second: Sword_Epic_Hit5_DarkExplosion_550
+  - first:
+      213: 5601449543232529056
+    second: Sword_Epic_Hit5_DarkExplosion_551
+  - first:
+      213: -6970373480237159200
+    second: Sword_Epic_Hit5_DarkExplosion_552
+  - first:
+      213: -1221491319223661745
+    second: Sword_Epic_Hit5_DarkExplosion_553
+  - first:
+      213: -8416710361631196788
+    second: Sword_Epic_Hit5_DarkExplosion_554
+  - first:
+      213: -5457536817503103363
+    second: Sword_Epic_Hit5_DarkExplosion_555
+  - first:
+      213: 3775336024317451678
+    second: Sword_Epic_Hit5_DarkExplosion_556
+  - first:
+      213: 6033228089189842236
+    second: Sword_Epic_Hit5_DarkExplosion_557
+  - first:
+      213: -2780516688863597158
+    second: Sword_Epic_Hit5_DarkExplosion_558
+  - first:
+      213: -3168267534348802446
+    second: Sword_Epic_Hit5_DarkExplosion_559
+  - first:
+      213: -812754364330308334
+    second: Sword_Epic_Hit5_DarkExplosion_560
+  - first:
+      213: -9197894114364928749
+    second: Sword_Epic_Hit5_DarkExplosion_561
+  - first:
+      213: -6506885927415350891
+    second: Sword_Epic_Hit5_DarkExplosion_562
+  - first:
+      213: -427083196314210518
+    second: Sword_Epic_Hit5_DarkExplosion_563
+  - first:
+      213: -7557641220978658303
+    second: Sword_Epic_Hit5_DarkExplosion_564
+  - first:
+      213: 8296198323568471232
+    second: Sword_Epic_Hit5_DarkExplosion_565
+  - first:
+      213: -299328259942135890
+    second: Sword_Epic_Hit5_DarkExplosion_566
+  - first:
+      213: 8210428930418931205
+    second: Sword_Epic_Hit5_DarkExplosion_567
+  - first:
+      213: -3325501921872259619
+    second: Sword_Epic_Hit5_DarkExplosion_568
+  - first:
+      213: -7919737270164001103
+    second: Sword_Epic_Hit5_DarkExplosion_569
+  - first:
+      213: 5554039446490747750
+    second: Sword_Epic_Hit5_DarkExplosion_570
+  - first:
+      213: 4063415231986601616
+    second: Sword_Epic_Hit5_DarkExplosion_571
+  - first:
+      213: 7523354310213009896
+    second: Sword_Epic_Hit5_DarkExplosion_572
+  - first:
+      213: -9078924318081394164
+    second: Sword_Epic_Hit5_DarkExplosion_573
+  - first:
+      213: 1532479268011159018
+    second: Sword_Epic_Hit5_DarkExplosion_574
+  - first:
+      213: -9201760002090933134
+    second: Sword_Epic_Hit5_DarkExplosion_575
+  - first:
+      213: -1910526528418769410
+    second: Sword_Epic_Hit5_DarkExplosion_576
+  - first:
+      213: -4438834055982785454
+    second: Sword_Epic_Hit5_DarkExplosion_577
+  - first:
+      213: 6350406832915792710
+    second: Sword_Epic_Hit5_DarkExplosion_578
+  - first:
+      213: 8203240599388408518
+    second: Sword_Epic_Hit5_DarkExplosion_579
+  - first:
+      213: -8836766111462642008
+    second: Sword_Epic_Hit5_DarkExplosion_580
+  - first:
+      213: -2202587946572147939
+    second: Sword_Epic_Hit5_DarkExplosion_581
+  - first:
+      213: -6239118610262270968
+    second: Sword_Epic_Hit5_DarkExplosion_582
+  - first:
+      213: -5688990550945931891
+    second: Sword_Epic_Hit5_DarkExplosion_583
+  - first:
+      213: -5032881602760334006
+    second: Sword_Epic_Hit5_DarkExplosion_584
+  - first:
+      213: 7031970263359038368
+    second: Sword_Epic_Hit5_DarkExplosion_585
+  - first:
+      213: 8952899287512454302
+    second: Sword_Epic_Hit5_DarkExplosion_586
+  - first:
+      213: 5096135201693174702
+    second: Sword_Epic_Hit5_DarkExplosion_587
+  - first:
+      213: 4980169898111292748
+    second: Sword_Epic_Hit5_DarkExplosion_588
+  - first:
+      213: 4742951549264786517
+    second: Sword_Epic_Hit5_DarkExplosion_589
+  - first:
+      213: 6232291981105333222
+    second: Sword_Epic_Hit5_DarkExplosion_590
+  - first:
+      213: -3228904346665466234
+    second: Sword_Epic_Hit5_DarkExplosion_591
+  - first:
+      213: 3415003547046191246
+    second: Sword_Epic_Hit5_DarkExplosion_592
+  - first:
+      213: 6588220015120359890
+    second: Sword_Epic_Hit5_DarkExplosion_593
+  - first:
+      213: 1256307958290650831
+    second: Sword_Epic_Hit5_DarkExplosion_594
+  - first:
+      213: -8524544284526762811
+    second: Sword_Epic_Hit5_DarkExplosion_595
+  - first:
+      213: 5754481001763672461
+    second: Sword_Epic_Hit5_DarkExplosion_596
+  - first:
+      213: 6467101729184685559
+    second: Sword_Epic_Hit5_DarkExplosion_597
+  - first:
+      213: -4706088323145944410
+    second: Sword_Epic_Hit5_DarkExplosion_598
+  - first:
+      213: -2645117455098573474
+    second: Sword_Epic_Hit5_DarkExplosion_599
+  - first:
+      213: -3025514452593347718
+    second: Sword_Epic_Hit5_DarkExplosion_600
+  - first:
+      213: -5009488033520566720
+    second: Sword_Epic_Hit5_DarkExplosion_601
+  - first:
+      213: 2682486781226943827
+    second: Sword_Epic_Hit5_DarkExplosion_602
+  - first:
+      213: -928103810460584878
+    second: Sword_Epic_Hit5_DarkExplosion_603
+  - first:
+      213: 2963478666330117210
+    second: Sword_Epic_Hit5_DarkExplosion_604
+  - first:
+      213: 9043753202339755447
+    second: Sword_Epic_Hit5_DarkExplosion_605
+  - first:
+      213: 4113422880433258697
+    second: Sword_Epic_Hit5_DarkExplosion_606
+  - first:
+      213: -8991421082541802642
+    second: Sword_Epic_Hit5_DarkExplosion_607
+  - first:
+      213: -3571993573762151058
+    second: Sword_Epic_Hit5_DarkExplosion_608
+  - first:
+      213: -6822251907506789762
+    second: Sword_Epic_Hit5_DarkExplosion_609
+  - first:
+      213: 1220846657579741926
+    second: Sword_Epic_Hit5_DarkExplosion_610
+  - first:
+      213: 2583058434387750930
+    second: Sword_Epic_Hit5_DarkExplosion_611
+  - first:
+      213: 3437221514763473600
+    second: Sword_Epic_Hit5_DarkExplosion_612
+  - first:
+      213: -4610746000093993396
+    second: Sword_Epic_Hit5_DarkExplosion_613
+  - first:
+      213: 8731459038630807506
+    second: Sword_Epic_Hit5_DarkExplosion_614
+  - first:
+      213: 2967480966790915620
+    second: Sword_Epic_Hit5_DarkExplosion_615
+  - first:
+      213: -5013408240181886443
+    second: Sword_Epic_Hit5_DarkExplosion_616
+  - first:
+      213: -4091074651191736330
+    second: Sword_Epic_Hit5_DarkExplosion_617
+  - first:
+      213: -4949258740494332005
+    second: Sword_Epic_Hit5_DarkExplosion_618
+  - first:
+      213: -4358930358352114761
+    second: Sword_Epic_Hit5_DarkExplosion_619
+  - first:
+      213: -7083392625403410736
+    second: Sword_Epic_Hit5_DarkExplosion_620
+  - first:
+      213: -6172522433001528904
+    second: Sword_Epic_Hit5_DarkExplosion_621
+  - first:
+      213: 3634337162854156205
+    second: Sword_Epic_Hit5_DarkExplosion_622
+  - first:
+      213: 3066325069548489277
+    second: Sword_Epic_Hit5_DarkExplosion_623
+  - first:
+      213: -2270021182231888458
+    second: Sword_Epic_Hit5_DarkExplosion_624
+  - first:
+      213: -7628464650730535637
+    second: Sword_Epic_Hit5_DarkExplosion_625
+  - first:
+      213: -3390155726762887302
+    second: Sword_Epic_Hit5_DarkExplosion_626
+  - first:
+      213: 6043226906302167201
+    second: Sword_Epic_Hit5_DarkExplosion_627
+  - first:
+      213: -648441298140234078
+    second: Sword_Epic_Hit5_DarkExplosion_628
+  - first:
+      213: -5778373033153524159
+    second: Sword_Epic_Hit5_DarkExplosion_629
+  - first:
+      213: 940344920882070489
+    second: Sword_Epic_Hit5_DarkExplosion_630
+  - first:
+      213: -1906407528728742937
+    second: Sword_Epic_Hit5_DarkExplosion_631
+  - first:
+      213: 8841559639053334332
+    second: Sword_Epic_Hit5_DarkExplosion_632
+  - first:
+      213: -98481579632700821
+    second: Sword_Epic_Hit5_DarkExplosion_633
+  - first:
+      213: 1927952287772177465
+    second: Sword_Epic_Hit5_DarkExplosion_634
+  - first:
+      213: 3757535329987938581
+    second: Sword_Epic_Hit5_DarkExplosion_635
+  - first:
+      213: 8367639564137211691
+    second: Sword_Epic_Hit5_DarkExplosion_636
+  - first:
+      213: 5220754924073922718
+    second: Sword_Epic_Hit5_DarkExplosion_637
+  - first:
+      213: -7441779457255535611
+    second: Sword_Epic_Hit5_DarkExplosion_638
+  - first:
+      213: -2450597120273810432
+    second: Sword_Epic_Hit5_DarkExplosion_639
+  - first:
+      213: -2744716070257471444
+    second: Sword_Epic_Hit5_DarkExplosion_640
+  - first:
+      213: -6963734639627511212
+    second: Sword_Epic_Hit5_DarkExplosion_641
+  - first:
+      213: 4807064940327036589
+    second: Sword_Epic_Hit5_DarkExplosion_642
+  - first:
+      213: 2090393886499683548
+    second: Sword_Epic_Hit5_DarkExplosion_643
+  - first:
+      213: 2726178977158652964
+    second: Sword_Epic_Hit5_DarkExplosion_644
+  - first:
+      213: 2200930186268594722
+    second: Sword_Epic_Hit5_DarkExplosion_645
+  - first:
+      213: -8907447470798279711
+    second: Sword_Epic_Hit5_DarkExplosion_646
+  - first:
+      213: 6570342688829741461
+    second: Sword_Epic_Hit5_DarkExplosion_647
+  - first:
+      213: 2804530659691949444
+    second: Sword_Epic_Hit5_DarkExplosion_648
+  - first:
+      213: -2249502526033192412
+    second: Sword_Epic_Hit5_DarkExplosion_649
+  - first:
+      213: -6258152546843306981
+    second: Sword_Epic_Hit5_DarkExplosion_650
+  - first:
+      213: 8674322705872118728
+    second: Sword_Epic_Hit5_DarkExplosion_651
+  - first:
+      213: -435343344485136004
+    second: Sword_Epic_Hit5_DarkExplosion_652
+  - first:
+      213: -2202923364153978699
+    second: Sword_Epic_Hit5_DarkExplosion_653
+  - first:
+      213: -2745794448298856216
+    second: Sword_Epic_Hit5_DarkExplosion_654
+  - first:
+      213: -2569188170532476943
+    second: Sword_Epic_Hit5_DarkExplosion_655
+  - first:
+      213: -6440383320080309193
+    second: Sword_Epic_Hit5_DarkExplosion_656
+  - first:
+      213: 7449650360233378864
+    second: Sword_Epic_Hit5_DarkExplosion_657
+  - first:
+      213: 7975866312634703199
+    second: Sword_Epic_Hit5_DarkExplosion_658
+  - first:
+      213: 2959175666251965479
+    second: Sword_Epic_Hit5_DarkExplosion_659
+  - first:
+      213: 8214025849173969963
+    second: Sword_Epic_Hit5_DarkExplosion_660
+  - first:
+      213: -5674682365987549703
+    second: Sword_Epic_Hit5_DarkExplosion_661
+  - first:
+      213: 5334093636688604103
+    second: Sword_Epic_Hit5_DarkExplosion_662
+  - first:
+      213: -8706903147011555744
+    second: Sword_Epic_Hit5_DarkExplosion_663
+  - first:
+      213: 7373889954994826697
+    second: Sword_Epic_Hit5_DarkExplosion_664
+  - first:
+      213: 8602223282342709882
+    second: Sword_Epic_Hit5_DarkExplosion_665
+  - first:
+      213: 8671670665969353239
+    second: Sword_Epic_Hit5_DarkExplosion_666
+  - first:
+      213: -3861163854386174429
+    second: Sword_Epic_Hit5_DarkExplosion_667
+  - first:
+      213: -1127195777810588712
+    second: Sword_Epic_Hit5_DarkExplosion_668
+  - first:
+      213: -6312793863860277737
+    second: Sword_Epic_Hit5_DarkExplosion_669
+  - first:
+      213: -2892975467852679527
+    second: Sword_Epic_Hit5_DarkExplosion_670
+  - first:
+      213: -1897920680979888909
+    second: Sword_Epic_Hit5_DarkExplosion_671
+  - first:
+      213: 7151544648571781291
+    second: Sword_Epic_Hit5_DarkExplosion_672
+  - first:
+      213: 533549581482786154
+    second: Sword_Epic_Hit5_DarkExplosion_673
+  - first:
+      213: 2520588519539366225
+    second: Sword_Epic_Hit5_DarkExplosion_674
+  - first:
+      213: 4020007123787299484
+    second: Sword_Epic_Hit5_DarkExplosion_675
+  - first:
+      213: 1497377410026619033
+    second: Sword_Epic_Hit5_DarkExplosion_676
+  - first:
+      213: -2972746372341646370
+    second: Sword_Epic_Hit5_DarkExplosion_677
+  - first:
+      213: -7310364747458759921
+    second: Sword_Epic_Hit5_DarkExplosion_678
+  - first:
+      213: 4264416728936892908
+    second: Sword_Epic_Hit5_DarkExplosion_679
+  - first:
+      213: 8381089844140138285
+    second: Sword_Epic_Hit5_DarkExplosion_680
+  - first:
+      213: -5689040087804969178
+    second: Sword_Epic_Hit5_DarkExplosion_681
+  - first:
+      213: 3693688514269949681
+    second: Sword_Epic_Hit5_DarkExplosion_682
+  - first:
+      213: 1299532279764201282
+    second: Sword_Epic_Hit5_DarkExplosion_683
+  - first:
+      213: 6888940922105060608
+    second: Sword_Epic_Hit5_DarkExplosion_684
+  - first:
+      213: -2207573596571671720
+    second: Sword_Epic_Hit5_DarkExplosion_685
+  - first:
+      213: -4932572235766298492
+    second: Sword_Epic_Hit5_DarkExplosion_686
+  - first:
+      213: 6941634404329177185
+    second: Sword_Epic_Hit5_DarkExplosion_687
+  - first:
+      213: 2878200546252196697
+    second: Sword_Epic_Hit5_DarkExplosion_688
+  - first:
+      213: 6118456473315284147
+    second: Sword_Epic_Hit5_DarkExplosion_689
+  - first:
+      213: 3507148171114506677
+    second: Sword_Epic_Hit5_DarkExplosion_690
+  - first:
+      213: -8790975089577791354
+    second: Sword_Epic_Hit5_DarkExplosion_691
+  - first:
+      213: 920231687914654335
+    second: Sword_Epic_Hit5_DarkExplosion_692
+  - first:
+      213: -1007615390222667606
+    second: Sword_Epic_Hit5_DarkExplosion_693
+  - first:
+      213: 2720486553164570308
+    second: Sword_Epic_Hit5_DarkExplosion_694
+  - first:
+      213: 3680325574889640064
+    second: Sword_Epic_Hit5_DarkExplosion_695
+  - first:
+      213: 7657537257513550159
+    second: Sword_Epic_Hit5_DarkExplosion_696
+  - first:
+      213: 2311229412338155009
+    second: Sword_Epic_Hit5_DarkExplosion_697
+  - first:
+      213: -3054655578973190120
+    second: Sword_Epic_Hit5_DarkExplosion_698
+  - first:
+      213: 9207152291306992482
+    second: Sword_Epic_Hit5_DarkExplosion_699
+  - first:
+      213: 8067381631756506708
+    second: Sword_Epic_Hit5_DarkExplosion_700
+  - first:
+      213: 8213007945028542583
+    second: Sword_Epic_Hit5_DarkExplosion_701
+  - first:
+      213: 2897520324207553111
+    second: Sword_Epic_Hit5_DarkExplosion_702
+  - first:
+      213: -2283694332810596708
+    second: Sword_Epic_Hit5_DarkExplosion_703
+  - first:
+      213: -4995043818861327951
+    second: Sword_Epic_Hit5_DarkExplosion_704
+  - first:
+      213: 5873349043813281674
+    second: Sword_Epic_Hit5_DarkExplosion_705
+  - first:
+      213: 2413113023798350311
+    second: Sword_Epic_Hit5_DarkExplosion_706
+  - first:
+      213: -5062830209165900360
+    second: Sword_Epic_Hit5_DarkExplosion_707
+  - first:
+      213: 1030926647410160664
+    second: Sword_Epic_Hit5_DarkExplosion_708
+  - first:
+      213: -9046410617283230380
+    second: Sword_Epic_Hit5_DarkExplosion_709
+  - first:
+      213: -113013786557435516
+    second: Sword_Epic_Hit5_DarkExplosion_710
+  - first:
+      213: 7649729629519950473
+    second: Sword_Epic_Hit5_DarkExplosion_711
+  - first:
+      213: -3446628810446584033
+    second: Sword_Epic_Hit5_DarkExplosion_712
+  - first:
+      213: 3068061752434195649
+    second: Sword_Epic_Hit5_DarkExplosion_713
+  - first:
+      213: -8071353711609378125
+    second: Sword_Epic_Hit5_DarkExplosion_714
+  - first:
+      213: -6016174087887473253
+    second: Sword_Epic_Hit5_DarkExplosion_715
+  - first:
+      213: -92240174594006875
+    second: Sword_Epic_Hit5_DarkExplosion_716
+  - first:
+      213: -625491016565415579
+    second: Sword_Epic_Hit5_DarkExplosion_717
+  - first:
+      213: -2171605666171197063
+    second: Sword_Epic_Hit5_DarkExplosion_718
+  - first:
+      213: -3498538292818905925
+    second: Sword_Epic_Hit5_DarkExplosion_719
+  - first:
+      213: -8477287364085387562
+    second: Sword_Epic_Hit5_DarkExplosion_720
+  - first:
+      213: 2835436875208647194
+    second: Sword_Epic_Hit5_DarkExplosion_721
+  - first:
+      213: 5257359598187250735
+    second: Sword_Epic_Hit5_DarkExplosion_722
+  - first:
+      213: 558158638185261904
+    second: Sword_Epic_Hit5_DarkExplosion_723
+  - first:
+      213: -240856789830667741
+    second: Sword_Epic_Hit5_DarkExplosion_724
+  - first:
+      213: -4989057149634115489
+    second: Sword_Epic_Hit5_DarkExplosion_725
+  - first:
+      213: -2931520814285697431
+    second: Sword_Epic_Hit5_DarkExplosion_726
+  - first:
+      213: 433468983405504662
+    second: Sword_Epic_Hit5_DarkExplosion_727
+  - first:
+      213: -385561027949214035
+    second: Sword_Epic_Hit5_DarkExplosion_728
+  - first:
+      213: 2568092079973068000
+    second: Sword_Epic_Hit5_DarkExplosion_729
+  - first:
+      213: 5558283064237583473
+    second: Sword_Epic_Hit5_DarkExplosion_730
+  - first:
+      213: 1790977852948757832
+    second: Sword_Epic_Hit5_DarkExplosion_731
+  - first:
+      213: 6168670470505663584
+    second: Sword_Epic_Hit5_DarkExplosion_732
+  - first:
+      213: 1929769656839501690
+    second: Sword_Epic_Hit5_DarkExplosion_733
+  - first:
+      213: 2574102770659962967
+    second: Sword_Epic_Hit5_DarkExplosion_734
+  - first:
+      213: 4681481778096416983
+    second: Sword_Epic_Hit5_DarkExplosion_735
+  - first:
+      213: 5596405599653332075
+    second: Sword_Epic_Hit5_DarkExplosion_736
+  - first:
+      213: -389242687099458918
+    second: Sword_Epic_Hit5_DarkExplosion_737
+  - first:
+      213: -2750417669311624902
+    second: Sword_Epic_Hit5_DarkExplosion_738
+  - first:
+      213: -6663819819020209811
+    second: Sword_Epic_Hit5_DarkExplosion_739
+  - first:
+      213: -8572635666700989099
+    second: Sword_Epic_Hit5_DarkExplosion_740
+  - first:
+      213: 9107751544135554051
+    second: Sword_Epic_Hit5_DarkExplosion_741
+  - first:
+      213: -6332116094382166121
+    second: Sword_Epic_Hit5_DarkExplosion_742
+  - first:
+      213: -3647470178579600509
+    second: Sword_Epic_Hit5_DarkExplosion_743
+  - first:
+      213: 2838966182765286971
+    second: Sword_Epic_Hit5_DarkExplosion_744
+  - first:
+      213: -230577243074039233
+    second: Sword_Epic_Hit5_DarkExplosion_745
+  - first:
+      213: -4707041360705900978
+    second: Sword_Epic_Hit5_DarkExplosion_746
+  - first:
+      213: 1820492513511994866
+    second: Sword_Epic_Hit5_DarkExplosion_747
+  - first:
+      213: 6356792696496682148
+    second: Sword_Epic_Hit5_DarkExplosion_748
+  - first:
+      213: -6821001127878263156
+    second: Sword_Epic_Hit5_DarkExplosion_749
+  - first:
+      213: -3488649938685174799
+    second: Sword_Epic_Hit5_DarkExplosion_750
+  - first:
+      213: -189514623809736594
+    second: Sword_Epic_Hit5_DarkExplosion_751
+  - first:
+      213: -6888836313506413162
+    second: Sword_Epic_Hit5_DarkExplosion_752
+  - first:
+      213: 3766689578265809227
+    second: Sword_Epic_Hit5_DarkExplosion_753
+  - first:
+      213: 2054977225633104265
+    second: Sword_Epic_Hit5_DarkExplosion_754
+  - first:
+      213: 7449032866204440282
+    second: Sword_Epic_Hit5_DarkExplosion_755
+  - first:
+      213: -1282995869121227348
+    second: Sword_Epic_Hit5_DarkExplosion_756
+  - first:
+      213: 1694767239731324106
+    second: Sword_Epic_Hit5_DarkExplosion_757
+  - first:
+      213: 2938614523757729012
+    second: Sword_Epic_Hit5_DarkExplosion_758
+  - first:
+      213: -7231941248817126910
+    second: Sword_Epic_Hit5_DarkExplosion_759
+  - first:
+      213: 588616331485063628
+    second: Sword_Epic_Hit5_DarkExplosion_760
+  - first:
+      213: 2545744063957031326
+    second: Sword_Epic_Hit5_DarkExplosion_761
+  - first:
+      213: -6725804272718682512
+    second: Sword_Epic_Hit5_DarkExplosion_762
+  - first:
+      213: 4708253110402265264
+    second: Sword_Epic_Hit5_DarkExplosion_763
+  - first:
+      213: 5269374145363558825
+    second: Sword_Epic_Hit5_DarkExplosion_764
+  - first:
+      213: 8009244836827604095
+    second: Sword_Epic_Hit5_DarkExplosion_765
+  - first:
+      213: 3787006333661020716
+    second: Sword_Epic_Hit5_DarkExplosion_766
+  - first:
+      213: -2034113354647147317
+    second: Sword_Epic_Hit5_DarkExplosion_767
+  - first:
+      213: 2427499536870233522
+    second: Sword_Epic_Hit5_DarkExplosion_768
+  - first:
+      213: 6378512011898978002
+    second: Sword_Epic_Hit5_DarkExplosion_769
+  - first:
+      213: 16920690837278150
+    second: Sword_Epic_Hit5_DarkExplosion_770
+  - first:
+      213: 5641095344073418192
+    second: Sword_Epic_Hit5_DarkExplosion_771
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 52
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a26b4ae8ffb0797439c1f7549d444acc
+      internalID: 968387579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_001
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d14897af1a34a945b04810cc5c47b5e
+      internalID: 5857130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_002
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54aa1cc5977b86c40bc8b0fb10b2d856
+      internalID: -621080695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_003
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1fec5027433bbe40914f7631afe66de
+      internalID: 756456466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_004
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89368caa5d98c4147bb3ce815cbc5cfb
+      internalID: -973695389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_005
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0b1ae8cacd3c54488d03a195fda64dd
+      internalID: 359000619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_006
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe9d619dd14c71048958c6765a717e32
+      internalID: 196521859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_007
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f34da2da3b47a044784145daf6f81062
+      internalID: -310720204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_008
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e40ac32cd1a1d96418ae16786eb57909
+      internalID: 2000369392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_009
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe98d6ebf3bef11489242c5ddad11be1
+      internalID: -1094014135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_010
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2480
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9b3cf17192ca95488369758fe39be3f
+      internalID: 1747687026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcdc607e6afd5a34aa83a134590a1c8e
+      internalID: -1252621722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_012
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec3c6cff60e4b64aaa1727d9f99e272
+      internalID: -1441117502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_013
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ebe364de880a424eb2a398cb6937381
+      internalID: -1747969372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_014
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5894cfa7f03505d42a17ca718579a5dd
+      internalID: -1116590052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_015
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de0c97d183a0ef24089ea34fb3226100
+      internalID: 1988393058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_016
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9fbf5ae793a70e49b95c0337da85af5
+      internalID: 410633113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_017
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b9e5342a0c9a9b4f91701702e3b244e
+      internalID: -138407864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_018
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91f362714f3f46c43aee3bee1934067f
+      internalID: 500366167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_019
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a89403b3c5b60b4e84af5e2cc7609ef
+      internalID: 996243858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_020
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f68051e8e38b5364e9b0877a3cd288b0
+      internalID: 883264376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_021
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 2232
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ec071ac965c3cc47890a3d6b25d7487
+      internalID: -1933832540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbbb2f4fe673a1b49bdef9de6c769cd2
+      internalID: 751283922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_023
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a10f0f513288d334aa765e4cdcb68d19
+      internalID: -917894682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_024
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f25d85698e05424da52bbffcd340b05
+      internalID: 73088434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_025
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0c8a80eb9c1cc04d97695c257ca0553
+      internalID: 440113502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_026
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26d3cb6fb903a0549bf812fbb970981f
+      internalID: 1309477471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_027
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9cd204511bcdd49856d585db24df75
+      internalID: -576303037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_028
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf16eefef47e53e4dab34aeea067cc13
+      internalID: -1692513272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_029
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33bd26b755b9b7345bf7d99c90662221
+      internalID: 909745322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_030
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d406d47139b1fb4eb2cfc3233611ed8
+      internalID: 1452060385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_031
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c1e037b3c343e949b487ce225a3e691
+      internalID: -648084139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_032
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1984
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1da3afdfaf5b6ca479a664581d8afec3
+      internalID: 1674571117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_033
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbeac90a9e0d0be479981177be3aeda3
+      internalID: 2099018654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_034
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bbea93ed10331f46875d283d8e814ee
+      internalID: -1383041330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_035
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9975d69346e1ce4d9293e50c928a345
+      internalID: 1888997488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_036
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee8eecbb30a62b84c899492c87080810
+      internalID: -1426939263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_037
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9411075ceaad1348b0dad9b36caeab3
+      internalID: 111208507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_038
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdec1383a288e91418037ee2e8669d59
+      internalID: 1844650458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_039
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e97de1dcf34bca4a92d3ca84be2b424
+      internalID: 1408308810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_040
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b735cad44b65ca748950b1182da63f5c
+      internalID: 1946831353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_041
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4448b9dbd416ee8448fb87fdc4903c42
+      internalID: -228183391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_042
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40a214c572086f04db85209204cba306
+      internalID: 565521922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_043
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1736
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7ce9fb9cb6e31740987837039f9dfe5
+      internalID: -1245547804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d02264b3803bf2d4aa82754919250d66
+      internalID: -1955268662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_045
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e9aa638968374c4c8723667262c6202
+      internalID: 1511995215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_046
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 299ee8ec589a08840bd2cbefa5cf3a80
+      internalID: -335146451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_047
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c75589e418afe084da1084b0495610ce
+      internalID: 384456672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_048
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa2fe8cc4c5e2854a994c45d48bebfe6
+      internalID: -904901216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_049
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56808d7ec6845bb4dbb7a8a3380e142a
+      internalID: 643865799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_050
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d7da6a8a6c2f7a4798232115d9eaa9d
+      internalID: 703767832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_051
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da9219de6844d1a43bd48daa5d040962
+      internalID: 340112165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_052
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45c0e0a4f65825947bbd8012e4160a0f
+      internalID: -1132972426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_053
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03a730ae8463f4441818ac7184e543f4
+      internalID: 780243277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_054
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1488
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2085b05a1f699a44f8e757c7b5edd2a0
+      internalID: 1844589627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a696e034b1744564194edcd870f1fb8b
+      internalID: -675082589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_056
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 154e7db56837bc740b9a417980a17b5b
+      internalID: -1315458005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_057
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bfb07d9635a6fb46a087f994e996375
+      internalID: 799677074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_058
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 798320a17c46cad43aa9145029b0b1da
+      internalID: 722234305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_059
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f35056508c62ab343ae4fcc08e87bd20
+      internalID: 2062995332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_060
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51488eb8105e94a4d8ba9bfaf6e07fb3
+      internalID: -860688426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_061
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6315d7917577149469e5e3261290182d
+      internalID: -766113466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_062
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 228cc0dc209af1640ad598dbc628e2c3
+      internalID: 856405492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_063
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 012cd144329b8664197d8facaf00cdab
+      internalID: 853228660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_064
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 291b89b69aafed84f903897349c896b1
+      internalID: -376652020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_065
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 1240
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e581508ba4c6564499e2d935f0ac889
+      internalID: -1188539903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffb998a81879d3248b8674a469229dff
+      internalID: 1004563932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_067
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36c5a884a5c929a479995d6fd9412c37
+      internalID: -353520181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_068
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dc8733ea57c3fa498886e09be818ef4
+      internalID: -1618056836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_069
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86906560b84cf46499066cbc3ad7c6cb
+      internalID: -1584849851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_070
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8022ab8180c2e84798a2bd3f24974f1
+      internalID: 2084973023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_071
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 866c3710796382f48b03d0236bd28f88
+      internalID: -342403495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_072
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da94fd09c01f40642a16082c13ef66e1
+      internalID: 1195774198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_073
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28859c982df14f84db90f3d3a8567d0b
+      internalID: -1759819493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_074
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c452dd34ec229f43a645941dce049e1
+      internalID: -608257813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_075
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 556373ec4232cac4aa2c0cfd8caf80f2
+      internalID: 818193111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_076
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 992
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82426c2a4d700d248a83635e066e13ad
+      internalID: -234883884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a584cce4f06e45446824ddf1c766e3f8
+      internalID: 862895887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_078
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ec0708fb848f847ad18e9c37ab0fd0
+      internalID: -1820299601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_079
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5279e0ffb3825c04db984dc77eefd330
+      internalID: -2031771644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_080
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d662f3f49c7e1646809af174424c525
+      internalID: 1566292917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_081
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d29b8ccb3a49ac45b4a15faa95539c9
+      internalID: 150206193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_082
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f4b7b9a608f707458a1e14df7e9c72d
+      internalID: -1178477625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_083
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d1d02152bd7a8840aeec6b9437a9dbc
+      internalID: -386492333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_084
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ba820e6eb8a4ed42864fa9fd7041d1c
+      internalID: -1132198547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_085
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04c8e649c6406694e957b2dd75a483ae
+      internalID: 242398061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_086
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af282571afab1c44ea9aa1c2294e7f82
+      internalID: -575630116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_087
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 744
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 613216ed4551eb24693db0ca55583ae2
+      internalID: -1995436527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46c78be82c73eab4db260cc923d3a1ab
+      internalID: -705281099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_089
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b0f69b4901fcec46a2a3ba2fffdbc72
+      internalID: -1710629928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_090
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 578a8183a86628e499e73ca8091996dd
+      internalID: -1291549954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_091
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a439b3f75d13e284f9c322aabcd8bb6a
+      internalID: 1182910063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_092
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac392e24f80f656438672d0e2dc33107
+      internalID: 1221726128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_093
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4253144de43dcd441a72c4036e13335d
+      internalID: 1334429105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_094
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a8ee8957f95e92468b9abdbf8f18a6f
+      internalID: -50295331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_095
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8de7637916cc53441807b95eda163058
+      internalID: 380420441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_096
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd5050a475efbb4ebebe3fc9eb0aeeb
+      internalID: 1952897882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_097
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36b640b074e8f2a448ba560201aa5041
+      internalID: 408829796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_098
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 496
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac49228c494143249a8f313bef0a61fb
+      internalID: 296931445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bd72ddaf5e0f4c41b2cfb65f417f0d9
+      internalID: -824164342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_100
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a994197335df2bc4a9eaead618a58bde
+      internalID: -7025283377308888745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_101
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f50ed65969fecd42b382d7ff32def92
+      internalID: 3694823314103532200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_102
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31c43770267a74f4d8b3470bd9a87507
+      internalID: 5022779606055515739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_103
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4de5b38b9ed8beb49bca5dd38171dbe8
+      internalID: -6315294038789136545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_104
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29db7d87258cf734e8c7ec66b19cb5fd
+      internalID: 5228899977588350387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_105
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd6f86072125c754c8d9f6aa453843af
+      internalID: -8197940515598714266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_106
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9df9b1d0940d62043b12707b9b3e82ae
+      internalID: 7829364561730375450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_107
+      rect:
+        serializedVersion: 2
+        x: 2240
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec617b06a2724ae4fbb35fdcc9fe73df
+      internalID: -7057841559321199738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_108
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fc105828f7a52845a34dca6cbef6331
+      internalID: 8765649308562534232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_109
+      rect:
+        serializedVersion: 2
+        x: 2800
+        y: 248
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1819783b907dcec44872452fd54bd70c
+      internalID: -4911368003607354745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1195d12c11fcf34e924fde3f9bd71ca
+      internalID: -6172182379303022815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_111
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4047fe8184879c047bec11ac3d9370fc
+      internalID: -3027702160720239917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_112
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b58ed00ef425e0f46b2d2cca8cb4c385
+      internalID: 131599539602439777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_113
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c8e06d9930527847b37b8dd84f3dac8
+      internalID: -3214024727253103330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit5_DarkExplosion_114
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 0
+        width: 280
+        height: 248
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16935484}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d46ef83c6b994d4ca610db1c27b2ec7
+      internalID: 221976981302132825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6c5409bcb5e5d91408443e62eb1fe5b3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Epic_Hit5_DarkExplosion_0: -7000136885400900800
+      Sword_Epic_Hit5_DarkExplosion_000: 968387579
+      Sword_Epic_Hit5_DarkExplosion_001: 5857130
+      Sword_Epic_Hit5_DarkExplosion_002: -621080695
+      Sword_Epic_Hit5_DarkExplosion_003: 756456466
+      Sword_Epic_Hit5_DarkExplosion_004: -973695389
+      Sword_Epic_Hit5_DarkExplosion_005: 359000619
+      Sword_Epic_Hit5_DarkExplosion_006: 196521859
+      Sword_Epic_Hit5_DarkExplosion_007: -310720204
+      Sword_Epic_Hit5_DarkExplosion_008: 2000369392
+      Sword_Epic_Hit5_DarkExplosion_009: -1094014135
+      Sword_Epic_Hit5_DarkExplosion_010: 1747687026
+      Sword_Epic_Hit5_DarkExplosion_011: -1252621722
+      Sword_Epic_Hit5_DarkExplosion_012: -1441117502
+      Sword_Epic_Hit5_DarkExplosion_013: -1747969372
+      Sword_Epic_Hit5_DarkExplosion_014: -1116590052
+      Sword_Epic_Hit5_DarkExplosion_015: 1988393058
+      Sword_Epic_Hit5_DarkExplosion_016: 410633113
+      Sword_Epic_Hit5_DarkExplosion_017: -138407864
+      Sword_Epic_Hit5_DarkExplosion_018: 500366167
+      Sword_Epic_Hit5_DarkExplosion_019: 996243858
+      Sword_Epic_Hit5_DarkExplosion_020: 883264376
+      Sword_Epic_Hit5_DarkExplosion_021: -1933832540
+      Sword_Epic_Hit5_DarkExplosion_022: 751283922
+      Sword_Epic_Hit5_DarkExplosion_023: -917894682
+      Sword_Epic_Hit5_DarkExplosion_024: 73088434
+      Sword_Epic_Hit5_DarkExplosion_025: 440113502
+      Sword_Epic_Hit5_DarkExplosion_026: 1309477471
+      Sword_Epic_Hit5_DarkExplosion_027: -576303037
+      Sword_Epic_Hit5_DarkExplosion_028: -1692513272
+      Sword_Epic_Hit5_DarkExplosion_029: 909745322
+      Sword_Epic_Hit5_DarkExplosion_030: 1452060385
+      Sword_Epic_Hit5_DarkExplosion_031: -648084139
+      Sword_Epic_Hit5_DarkExplosion_032: 1674571117
+      Sword_Epic_Hit5_DarkExplosion_033: 2099018654
+      Sword_Epic_Hit5_DarkExplosion_034: -1383041330
+      Sword_Epic_Hit5_DarkExplosion_035: 1888997488
+      Sword_Epic_Hit5_DarkExplosion_036: -1426939263
+      Sword_Epic_Hit5_DarkExplosion_037: 111208507
+      Sword_Epic_Hit5_DarkExplosion_038: 1844650458
+      Sword_Epic_Hit5_DarkExplosion_039: 1408308810
+      Sword_Epic_Hit5_DarkExplosion_040: 1946831353
+      Sword_Epic_Hit5_DarkExplosion_041: -228183391
+      Sword_Epic_Hit5_DarkExplosion_042: 565521922
+      Sword_Epic_Hit5_DarkExplosion_043: -1245547804
+      Sword_Epic_Hit5_DarkExplosion_044: -1955268662
+      Sword_Epic_Hit5_DarkExplosion_045: 1511995215
+      Sword_Epic_Hit5_DarkExplosion_046: -335146451
+      Sword_Epic_Hit5_DarkExplosion_047: 384456672
+      Sword_Epic_Hit5_DarkExplosion_048: -904901216
+      Sword_Epic_Hit5_DarkExplosion_049: 643865799
+      Sword_Epic_Hit5_DarkExplosion_050: 703767832
+      Sword_Epic_Hit5_DarkExplosion_051: 340112165
+      Sword_Epic_Hit5_DarkExplosion_052: -1132972426
+      Sword_Epic_Hit5_DarkExplosion_053: 780243277
+      Sword_Epic_Hit5_DarkExplosion_054: 1844589627
+      Sword_Epic_Hit5_DarkExplosion_055: -675082589
+      Sword_Epic_Hit5_DarkExplosion_056: -1315458005
+      Sword_Epic_Hit5_DarkExplosion_057: 799677074
+      Sword_Epic_Hit5_DarkExplosion_058: 722234305
+      Sword_Epic_Hit5_DarkExplosion_059: 2062995332
+      Sword_Epic_Hit5_DarkExplosion_060: -860688426
+      Sword_Epic_Hit5_DarkExplosion_061: -766113466
+      Sword_Epic_Hit5_DarkExplosion_062: 856405492
+      Sword_Epic_Hit5_DarkExplosion_063: 853228660
+      Sword_Epic_Hit5_DarkExplosion_064: -376652020
+      Sword_Epic_Hit5_DarkExplosion_065: -1188539903
+      Sword_Epic_Hit5_DarkExplosion_066: 1004563932
+      Sword_Epic_Hit5_DarkExplosion_067: -353520181
+      Sword_Epic_Hit5_DarkExplosion_068: -1618056836
+      Sword_Epic_Hit5_DarkExplosion_069: -1584849851
+      Sword_Epic_Hit5_DarkExplosion_070: 2084973023
+      Sword_Epic_Hit5_DarkExplosion_071: -342403495
+      Sword_Epic_Hit5_DarkExplosion_072: 1195774198
+      Sword_Epic_Hit5_DarkExplosion_073: -1759819493
+      Sword_Epic_Hit5_DarkExplosion_074: -608257813
+      Sword_Epic_Hit5_DarkExplosion_075: 818193111
+      Sword_Epic_Hit5_DarkExplosion_076: -234883884
+      Sword_Epic_Hit5_DarkExplosion_077: 862895887
+      Sword_Epic_Hit5_DarkExplosion_078: -1820299601
+      Sword_Epic_Hit5_DarkExplosion_079: -2031771644
+      Sword_Epic_Hit5_DarkExplosion_080: 1566292917
+      Sword_Epic_Hit5_DarkExplosion_081: 150206193
+      Sword_Epic_Hit5_DarkExplosion_082: -1178477625
+      Sword_Epic_Hit5_DarkExplosion_083: -386492333
+      Sword_Epic_Hit5_DarkExplosion_084: -1132198547
+      Sword_Epic_Hit5_DarkExplosion_085: 242398061
+      Sword_Epic_Hit5_DarkExplosion_086: -575630116
+      Sword_Epic_Hit5_DarkExplosion_087: -1995436527
+      Sword_Epic_Hit5_DarkExplosion_088: -705281099
+      Sword_Epic_Hit5_DarkExplosion_089: -1710629928
+      Sword_Epic_Hit5_DarkExplosion_090: -1291549954
+      Sword_Epic_Hit5_DarkExplosion_091: 1182910063
+      Sword_Epic_Hit5_DarkExplosion_092: 1221726128
+      Sword_Epic_Hit5_DarkExplosion_093: 1334429105
+      Sword_Epic_Hit5_DarkExplosion_094: -50295331
+      Sword_Epic_Hit5_DarkExplosion_095: 380420441
+      Sword_Epic_Hit5_DarkExplosion_096: 1952897882
+      Sword_Epic_Hit5_DarkExplosion_097: 408829796
+      Sword_Epic_Hit5_DarkExplosion_098: 296931445
+      Sword_Epic_Hit5_DarkExplosion_099: -824164342
+      Sword_Epic_Hit5_DarkExplosion_1: -7233828358199014351
+      Sword_Epic_Hit5_DarkExplosion_10: 1243200771882892830
+      Sword_Epic_Hit5_DarkExplosion_100: -7025283377308888745
+      Sword_Epic_Hit5_DarkExplosion_101: 3694823314103532200
+      Sword_Epic_Hit5_DarkExplosion_102: 5022779606055515739
+      Sword_Epic_Hit5_DarkExplosion_103: -6315294038789136545
+      Sword_Epic_Hit5_DarkExplosion_104: 5228899977588350387
+      Sword_Epic_Hit5_DarkExplosion_105: -8197940515598714266
+      Sword_Epic_Hit5_DarkExplosion_106: 7829364561730375450
+      Sword_Epic_Hit5_DarkExplosion_107: -7057841559321199738
+      Sword_Epic_Hit5_DarkExplosion_108: 8765649308562534232
+      Sword_Epic_Hit5_DarkExplosion_109: -4911368003607354745
+      Sword_Epic_Hit5_DarkExplosion_11: -1225768006678745606
+      Sword_Epic_Hit5_DarkExplosion_110: -6172182379303022815
+      Sword_Epic_Hit5_DarkExplosion_111: -3027702160720239917
+      Sword_Epic_Hit5_DarkExplosion_112: 131599539602439777
+      Sword_Epic_Hit5_DarkExplosion_113: -3214024727253103330
+      Sword_Epic_Hit5_DarkExplosion_114: 221976981302132825
+      Sword_Epic_Hit5_DarkExplosion_115: -331831796423462509
+      Sword_Epic_Hit5_DarkExplosion_116: -6745652846966516942
+      Sword_Epic_Hit5_DarkExplosion_117: 4989752459204489013
+      Sword_Epic_Hit5_DarkExplosion_118: -5855263800087993137
+      Sword_Epic_Hit5_DarkExplosion_119: -6030591518144538661
+      Sword_Epic_Hit5_DarkExplosion_12: -6057099404942671353
+      Sword_Epic_Hit5_DarkExplosion_120: -4986458585455213267
+      Sword_Epic_Hit5_DarkExplosion_121: 7656598591320917957
+      Sword_Epic_Hit5_DarkExplosion_122: 965048247738021588
+      Sword_Epic_Hit5_DarkExplosion_123: 7258867688546276908
+      Sword_Epic_Hit5_DarkExplosion_124: 4972497320709894481
+      Sword_Epic_Hit5_DarkExplosion_125: 3188806070468645312
+      Sword_Epic_Hit5_DarkExplosion_126: -7027878070071171335
+      Sword_Epic_Hit5_DarkExplosion_127: -1631525780106969053
+      Sword_Epic_Hit5_DarkExplosion_128: -7533541191739327330
+      Sword_Epic_Hit5_DarkExplosion_129: -7701105441445199682
+      Sword_Epic_Hit5_DarkExplosion_13: 3006447163586299183
+      Sword_Epic_Hit5_DarkExplosion_130: 828514696962227758
+      Sword_Epic_Hit5_DarkExplosion_131: 2700801667050853135
+      Sword_Epic_Hit5_DarkExplosion_132: -8433811169253318749
+      Sword_Epic_Hit5_DarkExplosion_133: -5919733896142024757
+      Sword_Epic_Hit5_DarkExplosion_134: 1428218381750588587
+      Sword_Epic_Hit5_DarkExplosion_135: 8988574541108026694
+      Sword_Epic_Hit5_DarkExplosion_136: -4137555007042323810
+      Sword_Epic_Hit5_DarkExplosion_137: -6431529692939565939
+      Sword_Epic_Hit5_DarkExplosion_138: 4122653819350218828
+      Sword_Epic_Hit5_DarkExplosion_139: 2894660989534912323
+      Sword_Epic_Hit5_DarkExplosion_14: -1268255815295161913
+      Sword_Epic_Hit5_DarkExplosion_140: -4419381957334644717
+      Sword_Epic_Hit5_DarkExplosion_141: -4303208744917599349
+      Sword_Epic_Hit5_DarkExplosion_142: 9221477105158756936
+      Sword_Epic_Hit5_DarkExplosion_143: 2751686023203131674
+      Sword_Epic_Hit5_DarkExplosion_144: -6943594481035464477
+      Sword_Epic_Hit5_DarkExplosion_145: -8605238653310210647
+      Sword_Epic_Hit5_DarkExplosion_146: 788165063785127241
+      Sword_Epic_Hit5_DarkExplosion_147: 6797610353552938649
+      Sword_Epic_Hit5_DarkExplosion_148: 8928002977194659525
+      Sword_Epic_Hit5_DarkExplosion_149: -481515678699180382
+      Sword_Epic_Hit5_DarkExplosion_15: -2321779603047712009
+      Sword_Epic_Hit5_DarkExplosion_150: -1274560733749700937
+      Sword_Epic_Hit5_DarkExplosion_151: 5584931206965009736
+      Sword_Epic_Hit5_DarkExplosion_152: -3019030591524169726
+      Sword_Epic_Hit5_DarkExplosion_153: 8331272548543486360
+      Sword_Epic_Hit5_DarkExplosion_154: -4734095020909890061
+      Sword_Epic_Hit5_DarkExplosion_155: 8723332354751781979
+      Sword_Epic_Hit5_DarkExplosion_156: 101298596617568438
+      Sword_Epic_Hit5_DarkExplosion_157: 4532822308133350177
+      Sword_Epic_Hit5_DarkExplosion_158: -6206254478862610121
+      Sword_Epic_Hit5_DarkExplosion_159: 7013067728938186969
+      Sword_Epic_Hit5_DarkExplosion_16: -4711459315799172650
+      Sword_Epic_Hit5_DarkExplosion_160: 4189730492682718422
+      Sword_Epic_Hit5_DarkExplosion_161: 590606613984409223
+      Sword_Epic_Hit5_DarkExplosion_162: -8329345146865881814
+      Sword_Epic_Hit5_DarkExplosion_163: 6668309397199893941
+      Sword_Epic_Hit5_DarkExplosion_164: 5035077459162875715
+      Sword_Epic_Hit5_DarkExplosion_165: -8614715618499585119
+      Sword_Epic_Hit5_DarkExplosion_166: -7774943147401152883
+      Sword_Epic_Hit5_DarkExplosion_167: -4990672001789023508
+      Sword_Epic_Hit5_DarkExplosion_168: -1429394652561229763
+      Sword_Epic_Hit5_DarkExplosion_169: 728325528874410921
+      Sword_Epic_Hit5_DarkExplosion_17: -2583685645378572963
+      Sword_Epic_Hit5_DarkExplosion_170: 2897784353222726686
+      Sword_Epic_Hit5_DarkExplosion_171: 5002100797631322988
+      Sword_Epic_Hit5_DarkExplosion_172: -2653688816387777493
+      Sword_Epic_Hit5_DarkExplosion_173: 742188038833700556
+      Sword_Epic_Hit5_DarkExplosion_174: 2595899672431327931
+      Sword_Epic_Hit5_DarkExplosion_175: -5976503819787487062
+      Sword_Epic_Hit5_DarkExplosion_176: 864643341135928986
+      Sword_Epic_Hit5_DarkExplosion_177: 8906053657022166028
+      Sword_Epic_Hit5_DarkExplosion_178: 5392180507537149783
+      Sword_Epic_Hit5_DarkExplosion_179: -5032995583072532737
+      Sword_Epic_Hit5_DarkExplosion_18: 7102389914471778702
+      Sword_Epic_Hit5_DarkExplosion_180: 2488791569336828623
+      Sword_Epic_Hit5_DarkExplosion_181: 4485673751800687760
+      Sword_Epic_Hit5_DarkExplosion_182: -6222327450156713177
+      Sword_Epic_Hit5_DarkExplosion_183: 6536288978906485021
+      Sword_Epic_Hit5_DarkExplosion_184: -8039162570237959590
+      Sword_Epic_Hit5_DarkExplosion_185: -1808469402921711922
+      Sword_Epic_Hit5_DarkExplosion_186: 9192402104289551342
+      Sword_Epic_Hit5_DarkExplosion_187: -389626955329156755
+      Sword_Epic_Hit5_DarkExplosion_188: -6097230176420549926
+      Sword_Epic_Hit5_DarkExplosion_189: 3209240311894983555
+      Sword_Epic_Hit5_DarkExplosion_19: 8883211007888522760
+      Sword_Epic_Hit5_DarkExplosion_190: 4999747611909310337
+      Sword_Epic_Hit5_DarkExplosion_191: -8630786187314464669
+      Sword_Epic_Hit5_DarkExplosion_192: -599461340453821832
+      Sword_Epic_Hit5_DarkExplosion_193: 4664659296379724320
+      Sword_Epic_Hit5_DarkExplosion_194: -8801548051903356053
+      Sword_Epic_Hit5_DarkExplosion_195: -6384239461341178394
+      Sword_Epic_Hit5_DarkExplosion_196: 1983264185005052225
+      Sword_Epic_Hit5_DarkExplosion_197: 7976986897656485839
+      Sword_Epic_Hit5_DarkExplosion_198: -5646205542067062439
+      Sword_Epic_Hit5_DarkExplosion_199: 1976803122704726949
+      Sword_Epic_Hit5_DarkExplosion_2: -8189533294777728251
+      Sword_Epic_Hit5_DarkExplosion_20: -8995247197561326119
+      Sword_Epic_Hit5_DarkExplosion_200: 4547713861991892390
+      Sword_Epic_Hit5_DarkExplosion_201: -2265333697220397555
+      Sword_Epic_Hit5_DarkExplosion_202: -3548898339161148650
+      Sword_Epic_Hit5_DarkExplosion_203: 3461927539850472330
+      Sword_Epic_Hit5_DarkExplosion_204: -916452963967230755
+      Sword_Epic_Hit5_DarkExplosion_205: 8314737160178443443
+      Sword_Epic_Hit5_DarkExplosion_206: -5566948606765244372
+      Sword_Epic_Hit5_DarkExplosion_207: 9041170336800761294
+      Sword_Epic_Hit5_DarkExplosion_208: -5153369665755561009
+      Sword_Epic_Hit5_DarkExplosion_209: 30031435001398306
+      Sword_Epic_Hit5_DarkExplosion_21: 5949254588669089701
+      Sword_Epic_Hit5_DarkExplosion_210: 8251977635044319530
+      Sword_Epic_Hit5_DarkExplosion_211: -3540329167380043022
+      Sword_Epic_Hit5_DarkExplosion_212: 601160610807312573
+      Sword_Epic_Hit5_DarkExplosion_213: 6029184428084429992
+      Sword_Epic_Hit5_DarkExplosion_214: -2033864103562760286
+      Sword_Epic_Hit5_DarkExplosion_215: 1533529885358823297
+      Sword_Epic_Hit5_DarkExplosion_216: 6447083534119304595
+      Sword_Epic_Hit5_DarkExplosion_217: -18147412460488410
+      Sword_Epic_Hit5_DarkExplosion_218: 2729029742545943420
+      Sword_Epic_Hit5_DarkExplosion_219: -7385149118097310684
+      Sword_Epic_Hit5_DarkExplosion_22: 822569292894738604
+      Sword_Epic_Hit5_DarkExplosion_220: 2558110354942659573
+      Sword_Epic_Hit5_DarkExplosion_221: -5988191201874476006
+      Sword_Epic_Hit5_DarkExplosion_222: -7166637219391295161
+      Sword_Epic_Hit5_DarkExplosion_223: -3793489664860275346
+      Sword_Epic_Hit5_DarkExplosion_224: 4011614165775386827
+      Sword_Epic_Hit5_DarkExplosion_225: -8157750171309421751
+      Sword_Epic_Hit5_DarkExplosion_226: 1011550142593412617
+      Sword_Epic_Hit5_DarkExplosion_227: 6626778349347860285
+      Sword_Epic_Hit5_DarkExplosion_228: -6870989348067027913
+      Sword_Epic_Hit5_DarkExplosion_229: -7074780962543209505
+      Sword_Epic_Hit5_DarkExplosion_23: 349061215738053011
+      Sword_Epic_Hit5_DarkExplosion_230: 6919889209629477839
+      Sword_Epic_Hit5_DarkExplosion_231: 6898361749092673836
+      Sword_Epic_Hit5_DarkExplosion_232: -4392833478233841471
+      Sword_Epic_Hit5_DarkExplosion_233: -7133483345574118647
+      Sword_Epic_Hit5_DarkExplosion_234: -8370355034046046666
+      Sword_Epic_Hit5_DarkExplosion_235: -408272558057384614
+      Sword_Epic_Hit5_DarkExplosion_236: 8499746427588812633
+      Sword_Epic_Hit5_DarkExplosion_237: -2273392249989444180
+      Sword_Epic_Hit5_DarkExplosion_238: -6965314665163968948
+      Sword_Epic_Hit5_DarkExplosion_239: 2693775122508938684
+      Sword_Epic_Hit5_DarkExplosion_24: 3791886593527296095
+      Sword_Epic_Hit5_DarkExplosion_240: 2369972282072146437
+      Sword_Epic_Hit5_DarkExplosion_241: 8105885780651086231
+      Sword_Epic_Hit5_DarkExplosion_242: 4444619838317897544
+      Sword_Epic_Hit5_DarkExplosion_243: 2195545775120594043
+      Sword_Epic_Hit5_DarkExplosion_244: 6916348843821951143
+      Sword_Epic_Hit5_DarkExplosion_245: -6910935151217276485
+      Sword_Epic_Hit5_DarkExplosion_246: -699835542615354866
+      Sword_Epic_Hit5_DarkExplosion_247: 149761031597966011
+      Sword_Epic_Hit5_DarkExplosion_248: 6181644393970250540
+      Sword_Epic_Hit5_DarkExplosion_249: -8532159698700038443
+      Sword_Epic_Hit5_DarkExplosion_25: -3124196613874236217
+      Sword_Epic_Hit5_DarkExplosion_250: -4444917764141699719
+      Sword_Epic_Hit5_DarkExplosion_251: 4292927311264110939
+      Sword_Epic_Hit5_DarkExplosion_252: 538589803763191521
+      Sword_Epic_Hit5_DarkExplosion_253: 6800006337167638556
+      Sword_Epic_Hit5_DarkExplosion_254: -1813969700267054506
+      Sword_Epic_Hit5_DarkExplosion_255: 2895254932993010629
+      Sword_Epic_Hit5_DarkExplosion_256: -1946617469811987611
+      Sword_Epic_Hit5_DarkExplosion_257: 7259960671774028909
+      Sword_Epic_Hit5_DarkExplosion_258: -1214372947296774829
+      Sword_Epic_Hit5_DarkExplosion_259: -324291005866445434
+      Sword_Epic_Hit5_DarkExplosion_26: -7474321057684317346
+      Sword_Epic_Hit5_DarkExplosion_260: 7738960375804363068
+      Sword_Epic_Hit5_DarkExplosion_261: 6973355004819612845
+      Sword_Epic_Hit5_DarkExplosion_262: 393376773936912364
+      Sword_Epic_Hit5_DarkExplosion_263: -2573401625569652053
+      Sword_Epic_Hit5_DarkExplosion_264: 6050288808650827434
+      Sword_Epic_Hit5_DarkExplosion_265: 2729201671439195804
+      Sword_Epic_Hit5_DarkExplosion_266: -2151927920631176592
+      Sword_Epic_Hit5_DarkExplosion_267: 1858441473614115804
+      Sword_Epic_Hit5_DarkExplosion_268: 4373110893516499237
+      Sword_Epic_Hit5_DarkExplosion_269: -1917280893795696345
+      Sword_Epic_Hit5_DarkExplosion_27: -3255618130456781616
+      Sword_Epic_Hit5_DarkExplosion_270: 4235994868112014834
+      Sword_Epic_Hit5_DarkExplosion_271: -3061293933519310081
+      Sword_Epic_Hit5_DarkExplosion_272: 5499189300007377859
+      Sword_Epic_Hit5_DarkExplosion_273: 1575013267213749353
+      Sword_Epic_Hit5_DarkExplosion_274: 8532364914547781223
+      Sword_Epic_Hit5_DarkExplosion_275: -7820003498813139202
+      Sword_Epic_Hit5_DarkExplosion_276: -4849113638436803812
+      Sword_Epic_Hit5_DarkExplosion_277: -3402303820997543602
+      Sword_Epic_Hit5_DarkExplosion_278: 6334783844998053579
+      Sword_Epic_Hit5_DarkExplosion_279: -3203851425349271440
+      Sword_Epic_Hit5_DarkExplosion_28: -6604166301189655105
+      Sword_Epic_Hit5_DarkExplosion_280: -5470077601307755258
+      Sword_Epic_Hit5_DarkExplosion_281: -390467773278710324
+      Sword_Epic_Hit5_DarkExplosion_282: 7514233967990931917
+      Sword_Epic_Hit5_DarkExplosion_283: -3840292720645012057
+      Sword_Epic_Hit5_DarkExplosion_284: 1380877800563097914
+      Sword_Epic_Hit5_DarkExplosion_285: 2315556773281888961
+      Sword_Epic_Hit5_DarkExplosion_286: -3106032469691417961
+      Sword_Epic_Hit5_DarkExplosion_287: 5464759068013139067
+      Sword_Epic_Hit5_DarkExplosion_288: 6342730256620702743
+      Sword_Epic_Hit5_DarkExplosion_289: -8213978582388779224
+      Sword_Epic_Hit5_DarkExplosion_29: -195897198254166539
+      Sword_Epic_Hit5_DarkExplosion_290: 1431542224227669128
+      Sword_Epic_Hit5_DarkExplosion_291: 6174030820464514312
+      Sword_Epic_Hit5_DarkExplosion_292: -6195384206938859814
+      Sword_Epic_Hit5_DarkExplosion_293: 6920039758116016995
+      Sword_Epic_Hit5_DarkExplosion_294: 1569239167271652271
+      Sword_Epic_Hit5_DarkExplosion_295: -8327781187077229245
+      Sword_Epic_Hit5_DarkExplosion_296: 697499873592636912
+      Sword_Epic_Hit5_DarkExplosion_297: -24197406829993631
+      Sword_Epic_Hit5_DarkExplosion_298: -4299726755089613458
+      Sword_Epic_Hit5_DarkExplosion_299: 7116855969809532550
+      Sword_Epic_Hit5_DarkExplosion_3: 857975624224447553
+      Sword_Epic_Hit5_DarkExplosion_30: 7291195612270526045
+      Sword_Epic_Hit5_DarkExplosion_300: 3704410352370091203
+      Sword_Epic_Hit5_DarkExplosion_301: 9080198279953530196
+      Sword_Epic_Hit5_DarkExplosion_302: 151431059513497433
+      Sword_Epic_Hit5_DarkExplosion_303: -2625899185273815396
+      Sword_Epic_Hit5_DarkExplosion_304: 5950009750727024345
+      Sword_Epic_Hit5_DarkExplosion_305: 4756720409695566335
+      Sword_Epic_Hit5_DarkExplosion_306: 6289289889381709389
+      Sword_Epic_Hit5_DarkExplosion_307: -938517141470631934
+      Sword_Epic_Hit5_DarkExplosion_308: 7135897726215117083
+      Sword_Epic_Hit5_DarkExplosion_309: 5696773625734609138
+      Sword_Epic_Hit5_DarkExplosion_31: 5510368933556174798
+      Sword_Epic_Hit5_DarkExplosion_310: 1824627004070501073
+      Sword_Epic_Hit5_DarkExplosion_311: 1557950255439266672
+      Sword_Epic_Hit5_DarkExplosion_312: 4754448749743916930
+      Sword_Epic_Hit5_DarkExplosion_313: 4143584345727976513
+      Sword_Epic_Hit5_DarkExplosion_314: 8917462577248452564
+      Sword_Epic_Hit5_DarkExplosion_315: -2170536701219585177
+      Sword_Epic_Hit5_DarkExplosion_316: 6819808548341520284
+      Sword_Epic_Hit5_DarkExplosion_317: 4223918185274101927
+      Sword_Epic_Hit5_DarkExplosion_318: 8512062394373313761
+      Sword_Epic_Hit5_DarkExplosion_319: -6902508384591548203
+      Sword_Epic_Hit5_DarkExplosion_32: 1117906940306183116
+      Sword_Epic_Hit5_DarkExplosion_320: -1516067253152122810
+      Sword_Epic_Hit5_DarkExplosion_321: -3707890535917029424
+      Sword_Epic_Hit5_DarkExplosion_322: -4291147429896748123
+      Sword_Epic_Hit5_DarkExplosion_323: 853522559807204961
+      Sword_Epic_Hit5_DarkExplosion_324: -4165551840748590535
+      Sword_Epic_Hit5_DarkExplosion_325: 7065752870777795796
+      Sword_Epic_Hit5_DarkExplosion_326: -573887803652844470
+      Sword_Epic_Hit5_DarkExplosion_327: -1993570558524670051
+      Sword_Epic_Hit5_DarkExplosion_328: 3274963499203225806
+      Sword_Epic_Hit5_DarkExplosion_329: -5792290809879836932
+      Sword_Epic_Hit5_DarkExplosion_33: 1332523363860155447
+      Sword_Epic_Hit5_DarkExplosion_330: 2283526345478415911
+      Sword_Epic_Hit5_DarkExplosion_331: 8465337515833244309
+      Sword_Epic_Hit5_DarkExplosion_332: 786941406375078604
+      Sword_Epic_Hit5_DarkExplosion_333: -8446893429599967958
+      Sword_Epic_Hit5_DarkExplosion_334: -2014783629627599756
+      Sword_Epic_Hit5_DarkExplosion_335: 926491537193541427
+      Sword_Epic_Hit5_DarkExplosion_336: -4026836575888195683
+      Sword_Epic_Hit5_DarkExplosion_337: -5086649791382998648
+      Sword_Epic_Hit5_DarkExplosion_338: 6885736854355310308
+      Sword_Epic_Hit5_DarkExplosion_339: -6691666379275388466
+      Sword_Epic_Hit5_DarkExplosion_34: -8006797425342607219
+      Sword_Epic_Hit5_DarkExplosion_340: -3773055334936565753
+      Sword_Epic_Hit5_DarkExplosion_341: -4446335840954353709
+      Sword_Epic_Hit5_DarkExplosion_342: -2400394211213621606
+      Sword_Epic_Hit5_DarkExplosion_343: -9170470748448399891
+      Sword_Epic_Hit5_DarkExplosion_344: -5872997397976066422
+      Sword_Epic_Hit5_DarkExplosion_345: 8208245104941842948
+      Sword_Epic_Hit5_DarkExplosion_346: 599510502924538945
+      Sword_Epic_Hit5_DarkExplosion_347: 4658960104099648181
+      Sword_Epic_Hit5_DarkExplosion_348: -8944348247873878823
+      Sword_Epic_Hit5_DarkExplosion_349: -728640998376285340
+      Sword_Epic_Hit5_DarkExplosion_35: 575298155333306463
+      Sword_Epic_Hit5_DarkExplosion_350: 3552887405616057262
+      Sword_Epic_Hit5_DarkExplosion_351: 3185542955591470267
+      Sword_Epic_Hit5_DarkExplosion_352: -3581511905189362054
+      Sword_Epic_Hit5_DarkExplosion_353: -6585753992347212569
+      Sword_Epic_Hit5_DarkExplosion_354: 2153995613070920991
+      Sword_Epic_Hit5_DarkExplosion_355: 6684178446558652392
+      Sword_Epic_Hit5_DarkExplosion_356: -1012441238498175770
+      Sword_Epic_Hit5_DarkExplosion_357: -8941225341927260292
+      Sword_Epic_Hit5_DarkExplosion_358: 2340136737986051834
+      Sword_Epic_Hit5_DarkExplosion_359: -288155818792034860
+      Sword_Epic_Hit5_DarkExplosion_36: -2643973538343075672
+      Sword_Epic_Hit5_DarkExplosion_360: -3371265807791774870
+      Sword_Epic_Hit5_DarkExplosion_361: -3356360837559613851
+      Sword_Epic_Hit5_DarkExplosion_362: -5162116900216495436
+      Sword_Epic_Hit5_DarkExplosion_363: -6513824425400470029
+      Sword_Epic_Hit5_DarkExplosion_364: 7067528149085523640
+      Sword_Epic_Hit5_DarkExplosion_365: 6806570092090653552
+      Sword_Epic_Hit5_DarkExplosion_366: 6273253265888441491
+      Sword_Epic_Hit5_DarkExplosion_367: -737482361134944456
+      Sword_Epic_Hit5_DarkExplosion_368: 6616944132733434216
+      Sword_Epic_Hit5_DarkExplosion_369: -7981678387135445134
+      Sword_Epic_Hit5_DarkExplosion_37: -8274638671060742976
+      Sword_Epic_Hit5_DarkExplosion_370: 8746803940891569884
+      Sword_Epic_Hit5_DarkExplosion_371: -5823864974686892643
+      Sword_Epic_Hit5_DarkExplosion_372: 7856645985631662378
+      Sword_Epic_Hit5_DarkExplosion_373: -5573330548547160736
+      Sword_Epic_Hit5_DarkExplosion_374: -8484480129993214428
+      Sword_Epic_Hit5_DarkExplosion_375: 2352342759709183588
+      Sword_Epic_Hit5_DarkExplosion_376: -4499468877442267981
+      Sword_Epic_Hit5_DarkExplosion_377: -3002627932841460972
+      Sword_Epic_Hit5_DarkExplosion_378: 1649297073887491349
+      Sword_Epic_Hit5_DarkExplosion_379: 5138512247665089786
+      Sword_Epic_Hit5_DarkExplosion_38: 6269834272409868331
+      Sword_Epic_Hit5_DarkExplosion_380: 6108061705423575469
+      Sword_Epic_Hit5_DarkExplosion_381: -8331121819076254323
+      Sword_Epic_Hit5_DarkExplosion_382: 4896613004225744433
+      Sword_Epic_Hit5_DarkExplosion_383: -6955433656466975746
+      Sword_Epic_Hit5_DarkExplosion_384: -5930068744185895563
+      Sword_Epic_Hit5_DarkExplosion_385: 5615362935584414002
+      Sword_Epic_Hit5_DarkExplosion_386: 7677245314334354864
+      Sword_Epic_Hit5_DarkExplosion_387: 6475608848675075494
+      Sword_Epic_Hit5_DarkExplosion_388: -4521471596315674211
+      Sword_Epic_Hit5_DarkExplosion_389: -6076226481447466731
+      Sword_Epic_Hit5_DarkExplosion_39: -1307850477588340625
+      Sword_Epic_Hit5_DarkExplosion_390: 4279885247879177160
+      Sword_Epic_Hit5_DarkExplosion_391: -8168499389004469064
+      Sword_Epic_Hit5_DarkExplosion_392: -2214626954207196332
+      Sword_Epic_Hit5_DarkExplosion_393: -7043117787462495937
+      Sword_Epic_Hit5_DarkExplosion_394: 4430343597305413825
+      Sword_Epic_Hit5_DarkExplosion_395: 9106123329051645956
+      Sword_Epic_Hit5_DarkExplosion_396: -3823573146389517434
+      Sword_Epic_Hit5_DarkExplosion_397: -6857181186668694405
+      Sword_Epic_Hit5_DarkExplosion_398: 7375923286202032509
+      Sword_Epic_Hit5_DarkExplosion_399: 3133641016281203641
+      Sword_Epic_Hit5_DarkExplosion_4: -7349235586488852525
+      Sword_Epic_Hit5_DarkExplosion_40: 7757715067537447708
+      Sword_Epic_Hit5_DarkExplosion_400: 1751704983058127101
+      Sword_Epic_Hit5_DarkExplosion_401: -4453430345531607054
+      Sword_Epic_Hit5_DarkExplosion_402: 6640987351004417955
+      Sword_Epic_Hit5_DarkExplosion_403: 4563890467933651367
+      Sword_Epic_Hit5_DarkExplosion_404: -919052472758918774
+      Sword_Epic_Hit5_DarkExplosion_405: 8648330992181484205
+      Sword_Epic_Hit5_DarkExplosion_406: -3452094730740216960
+      Sword_Epic_Hit5_DarkExplosion_407: -3785298251848824033
+      Sword_Epic_Hit5_DarkExplosion_408: -6893183167204053645
+      Sword_Epic_Hit5_DarkExplosion_409: 3602821559380975186
+      Sword_Epic_Hit5_DarkExplosion_41: -7954166456126112690
+      Sword_Epic_Hit5_DarkExplosion_410: 1554460396681975800
+      Sword_Epic_Hit5_DarkExplosion_411: 2827460093934858908
+      Sword_Epic_Hit5_DarkExplosion_412: 4965291029660616204
+      Sword_Epic_Hit5_DarkExplosion_413: -5932596725135197982
+      Sword_Epic_Hit5_DarkExplosion_414: 3041056799664946585
+      Sword_Epic_Hit5_DarkExplosion_415: -8974427743041411970
+      Sword_Epic_Hit5_DarkExplosion_416: 4838176780655050844
+      Sword_Epic_Hit5_DarkExplosion_417: -6286450982013120173
+      Sword_Epic_Hit5_DarkExplosion_418: -918104653000169865
+      Sword_Epic_Hit5_DarkExplosion_419: -137357481165653516
+      Sword_Epic_Hit5_DarkExplosion_42: 5540525584476541008
+      Sword_Epic_Hit5_DarkExplosion_420: 5165606477851907151
+      Sword_Epic_Hit5_DarkExplosion_421: 6227139163228126876
+      Sword_Epic_Hit5_DarkExplosion_422: -3658279732457104220
+      Sword_Epic_Hit5_DarkExplosion_423: -7076536101619562813
+      Sword_Epic_Hit5_DarkExplosion_424: -4635146364474620654
+      Sword_Epic_Hit5_DarkExplosion_425: -4762853998476537657
+      Sword_Epic_Hit5_DarkExplosion_426: -4463935627552516386
+      Sword_Epic_Hit5_DarkExplosion_427: 4666919596881628167
+      Sword_Epic_Hit5_DarkExplosion_428: -3107679070664720999
+      Sword_Epic_Hit5_DarkExplosion_429: -3518312373068790406
+      Sword_Epic_Hit5_DarkExplosion_43: -7781896913739445859
+      Sword_Epic_Hit5_DarkExplosion_430: 6414876887912519460
+      Sword_Epic_Hit5_DarkExplosion_431: -9022989779684015033
+      Sword_Epic_Hit5_DarkExplosion_432: -5648099665927255457
+      Sword_Epic_Hit5_DarkExplosion_433: -3859693134444906892
+      Sword_Epic_Hit5_DarkExplosion_434: 15172493431515007
+      Sword_Epic_Hit5_DarkExplosion_435: 838136855550761455
+      Sword_Epic_Hit5_DarkExplosion_436: -6544895262562660726
+      Sword_Epic_Hit5_DarkExplosion_437: 6902020929656621806
+      Sword_Epic_Hit5_DarkExplosion_438: -7679032104150656840
+      Sword_Epic_Hit5_DarkExplosion_439: -7723608947612928664
+      Sword_Epic_Hit5_DarkExplosion_44: -4592582968076778740
+      Sword_Epic_Hit5_DarkExplosion_440: 6135754777508398952
+      Sword_Epic_Hit5_DarkExplosion_441: -4897104022413460966
+      Sword_Epic_Hit5_DarkExplosion_442: 8218849670919426578
+      Sword_Epic_Hit5_DarkExplosion_443: -5902699421085088289
+      Sword_Epic_Hit5_DarkExplosion_444: -7680312161546824207
+      Sword_Epic_Hit5_DarkExplosion_445: 8653197286419373136
+      Sword_Epic_Hit5_DarkExplosion_446: -8239644950688795167
+      Sword_Epic_Hit5_DarkExplosion_447: 4302814138675868460
+      Sword_Epic_Hit5_DarkExplosion_448: 2624256839988182642
+      Sword_Epic_Hit5_DarkExplosion_449: 879643884572973477
+      Sword_Epic_Hit5_DarkExplosion_45: 6662003473399488394
+      Sword_Epic_Hit5_DarkExplosion_450: 6109151164228550329
+      Sword_Epic_Hit5_DarkExplosion_451: 5276876936115714569
+      Sword_Epic_Hit5_DarkExplosion_452: -4614278098769895569
+      Sword_Epic_Hit5_DarkExplosion_453: 8531365678547978172
+      Sword_Epic_Hit5_DarkExplosion_454: -8001550550894925632
+      Sword_Epic_Hit5_DarkExplosion_455: -4845382904117656162
+      Sword_Epic_Hit5_DarkExplosion_456: -7003925682494787068
+      Sword_Epic_Hit5_DarkExplosion_457: -4567457929618294829
+      Sword_Epic_Hit5_DarkExplosion_458: 6677445626159679375
+      Sword_Epic_Hit5_DarkExplosion_459: 1935032868955659580
+      Sword_Epic_Hit5_DarkExplosion_46: -3318109973890624176
+      Sword_Epic_Hit5_DarkExplosion_460: 3837906051707417816
+      Sword_Epic_Hit5_DarkExplosion_461: 2604980643226319237
+      Sword_Epic_Hit5_DarkExplosion_462: -7552013849662568844
+      Sword_Epic_Hit5_DarkExplosion_463: 6889115146012485914
+      Sword_Epic_Hit5_DarkExplosion_464: 8457945242180928225
+      Sword_Epic_Hit5_DarkExplosion_465: 180404253474116330
+      Sword_Epic_Hit5_DarkExplosion_466: 4855975033325414723
+      Sword_Epic_Hit5_DarkExplosion_467: -611906655721654577
+      Sword_Epic_Hit5_DarkExplosion_468: -205735898496411339
+      Sword_Epic_Hit5_DarkExplosion_469: 487089369884253757
+      Sword_Epic_Hit5_DarkExplosion_47: -3208299866967681324
+      Sword_Epic_Hit5_DarkExplosion_470: 5839143218171704672
+      Sword_Epic_Hit5_DarkExplosion_471: 4692416640738940740
+      Sword_Epic_Hit5_DarkExplosion_472: 7360086446764563444
+      Sword_Epic_Hit5_DarkExplosion_473: -3037892960545023820
+      Sword_Epic_Hit5_DarkExplosion_474: 3840771552386045485
+      Sword_Epic_Hit5_DarkExplosion_475: 2358283054491397477
+      Sword_Epic_Hit5_DarkExplosion_476: -9133471795496586264
+      Sword_Epic_Hit5_DarkExplosion_477: -6528803234463550940
+      Sword_Epic_Hit5_DarkExplosion_478: 2190284944542648928
+      Sword_Epic_Hit5_DarkExplosion_479: -7082303536094966932
+      Sword_Epic_Hit5_DarkExplosion_48: 2692862158621140340
+      Sword_Epic_Hit5_DarkExplosion_480: -2762812340424181812
+      Sword_Epic_Hit5_DarkExplosion_481: -3420652715774072209
+      Sword_Epic_Hit5_DarkExplosion_482: -5780114507490830989
+      Sword_Epic_Hit5_DarkExplosion_483: -582378196011723105
+      Sword_Epic_Hit5_DarkExplosion_484: -8183889375210012135
+      Sword_Epic_Hit5_DarkExplosion_485: 630196570330018666
+      Sword_Epic_Hit5_DarkExplosion_486: 8949376908245481116
+      Sword_Epic_Hit5_DarkExplosion_487: -4450623661083703189
+      Sword_Epic_Hit5_DarkExplosion_488: 8542157053754599455
+      Sword_Epic_Hit5_DarkExplosion_489: -2077779751089766662
+      Sword_Epic_Hit5_DarkExplosion_49: 3322613895775213892
+      Sword_Epic_Hit5_DarkExplosion_490: -6822201164006766272
+      Sword_Epic_Hit5_DarkExplosion_491: 5290739493737758259
+      Sword_Epic_Hit5_DarkExplosion_492: 8241699004401457192
+      Sword_Epic_Hit5_DarkExplosion_493: 8880599484671853011
+      Sword_Epic_Hit5_DarkExplosion_494: 6440048483330592434
+      Sword_Epic_Hit5_DarkExplosion_495: -3235336360642428409
+      Sword_Epic_Hit5_DarkExplosion_496: -790111426566539393
+      Sword_Epic_Hit5_DarkExplosion_497: -1934575317407049222
+      Sword_Epic_Hit5_DarkExplosion_498: 3373873159810641302
+      Sword_Epic_Hit5_DarkExplosion_499: 4273369693339633569
+      Sword_Epic_Hit5_DarkExplosion_5: -6456518865129857924
+      Sword_Epic_Hit5_DarkExplosion_50: 6390920213529274146
+      Sword_Epic_Hit5_DarkExplosion_500: 5234373343508471213
+      Sword_Epic_Hit5_DarkExplosion_501: -8582134025349605648
+      Sword_Epic_Hit5_DarkExplosion_502: 8079438260976609528
+      Sword_Epic_Hit5_DarkExplosion_503: 7516045130122612457
+      Sword_Epic_Hit5_DarkExplosion_504: 777138552437457748
+      Sword_Epic_Hit5_DarkExplosion_505: 2901831886138763416
+      Sword_Epic_Hit5_DarkExplosion_506: -8939758257648812962
+      Sword_Epic_Hit5_DarkExplosion_507: 8950584400895138163
+      Sword_Epic_Hit5_DarkExplosion_508: -7008442572376280857
+      Sword_Epic_Hit5_DarkExplosion_509: 7045942364780316633
+      Sword_Epic_Hit5_DarkExplosion_51: 5340690821397572657
+      Sword_Epic_Hit5_DarkExplosion_510: 5827285303754753962
+      Sword_Epic_Hit5_DarkExplosion_511: -6983408151006384438
+      Sword_Epic_Hit5_DarkExplosion_512: -2042525607165033832
+      Sword_Epic_Hit5_DarkExplosion_513: -366112432932189496
+      Sword_Epic_Hit5_DarkExplosion_514: 3345913959533817373
+      Sword_Epic_Hit5_DarkExplosion_515: -9027995607687975898
+      Sword_Epic_Hit5_DarkExplosion_516: 2485651568070737341
+      Sword_Epic_Hit5_DarkExplosion_517: -141535179103628730
+      Sword_Epic_Hit5_DarkExplosion_518: -8092549313692626464
+      Sword_Epic_Hit5_DarkExplosion_519: 5725509241408385157
+      Sword_Epic_Hit5_DarkExplosion_52: -3735608110441837757
+      Sword_Epic_Hit5_DarkExplosion_520: -1416104552856231781
+      Sword_Epic_Hit5_DarkExplosion_521: -3603377892865959835
+      Sword_Epic_Hit5_DarkExplosion_522: -9057085639903311320
+      Sword_Epic_Hit5_DarkExplosion_523: -1858802730550828203
+      Sword_Epic_Hit5_DarkExplosion_524: -2681038055189842740
+      Sword_Epic_Hit5_DarkExplosion_525: -431797393673615399
+      Sword_Epic_Hit5_DarkExplosion_526: -8787929660861250652
+      Sword_Epic_Hit5_DarkExplosion_527: -6548203524815389567
+      Sword_Epic_Hit5_DarkExplosion_528: 7381493713161755541
+      Sword_Epic_Hit5_DarkExplosion_529: 1610848514678003890
+      Sword_Epic_Hit5_DarkExplosion_53: 4194869722458015204
+      Sword_Epic_Hit5_DarkExplosion_530: -6167577508755560937
+      Sword_Epic_Hit5_DarkExplosion_531: 6933909732352290734
+      Sword_Epic_Hit5_DarkExplosion_532: -5325902696998899405
+      Sword_Epic_Hit5_DarkExplosion_533: 1761569578027563650
+      Sword_Epic_Hit5_DarkExplosion_534: -7579086424988107866
+      Sword_Epic_Hit5_DarkExplosion_535: -6453599365590682685
+      Sword_Epic_Hit5_DarkExplosion_536: 5702842028374664506
+      Sword_Epic_Hit5_DarkExplosion_537: -6314426638315375024
+      Sword_Epic_Hit5_DarkExplosion_538: 3819002254219639729
+      Sword_Epic_Hit5_DarkExplosion_539: -4216767137494918703
+      Sword_Epic_Hit5_DarkExplosion_54: 1863870685259651206
+      Sword_Epic_Hit5_DarkExplosion_540: -5425446059884282941
+      Sword_Epic_Hit5_DarkExplosion_541: 6803070802381476309
+      Sword_Epic_Hit5_DarkExplosion_542: -580095922370824154
+      Sword_Epic_Hit5_DarkExplosion_543: 4322696182366572606
+      Sword_Epic_Hit5_DarkExplosion_544: 3976362659449054265
+      Sword_Epic_Hit5_DarkExplosion_545: -3698981001805412427
+      Sword_Epic_Hit5_DarkExplosion_546: 2356478348799800124
+      Sword_Epic_Hit5_DarkExplosion_547: 2638942869124231124
+      Sword_Epic_Hit5_DarkExplosion_548: 4447966063517734494
+      Sword_Epic_Hit5_DarkExplosion_549: 5420625628203814496
+      Sword_Epic_Hit5_DarkExplosion_55: -2469256025145180340
+      Sword_Epic_Hit5_DarkExplosion_550: 7754133354240833800
+      Sword_Epic_Hit5_DarkExplosion_551: 5601449543232529056
+      Sword_Epic_Hit5_DarkExplosion_552: -6970373480237159200
+      Sword_Epic_Hit5_DarkExplosion_553: -1221491319223661745
+      Sword_Epic_Hit5_DarkExplosion_554: -8416710361631196788
+      Sword_Epic_Hit5_DarkExplosion_555: -5457536817503103363
+      Sword_Epic_Hit5_DarkExplosion_556: 3775336024317451678
+      Sword_Epic_Hit5_DarkExplosion_557: 6033228089189842236
+      Sword_Epic_Hit5_DarkExplosion_558: -2780516688863597158
+      Sword_Epic_Hit5_DarkExplosion_559: -3168267534348802446
+      Sword_Epic_Hit5_DarkExplosion_56: -2868856403997088263
+      Sword_Epic_Hit5_DarkExplosion_560: -812754364330308334
+      Sword_Epic_Hit5_DarkExplosion_561: -9197894114364928749
+      Sword_Epic_Hit5_DarkExplosion_562: -6506885927415350891
+      Sword_Epic_Hit5_DarkExplosion_563: -427083196314210518
+      Sword_Epic_Hit5_DarkExplosion_564: -7557641220978658303
+      Sword_Epic_Hit5_DarkExplosion_565: 8296198323568471232
+      Sword_Epic_Hit5_DarkExplosion_566: -299328259942135890
+      Sword_Epic_Hit5_DarkExplosion_567: 8210428930418931205
+      Sword_Epic_Hit5_DarkExplosion_568: -3325501921872259619
+      Sword_Epic_Hit5_DarkExplosion_569: -7919737270164001103
+      Sword_Epic_Hit5_DarkExplosion_57: -3616880928492979086
+      Sword_Epic_Hit5_DarkExplosion_570: 5554039446490747750
+      Sword_Epic_Hit5_DarkExplosion_571: 4063415231986601616
+      Sword_Epic_Hit5_DarkExplosion_572: 7523354310213009896
+      Sword_Epic_Hit5_DarkExplosion_573: -9078924318081394164
+      Sword_Epic_Hit5_DarkExplosion_574: 1532479268011159018
+      Sword_Epic_Hit5_DarkExplosion_575: -9201760002090933134
+      Sword_Epic_Hit5_DarkExplosion_576: -1910526528418769410
+      Sword_Epic_Hit5_DarkExplosion_577: -4438834055982785454
+      Sword_Epic_Hit5_DarkExplosion_578: 6350406832915792710
+      Sword_Epic_Hit5_DarkExplosion_579: 8203240599388408518
+      Sword_Epic_Hit5_DarkExplosion_58: 7258966361835609327
+      Sword_Epic_Hit5_DarkExplosion_580: -8836766111462642008
+      Sword_Epic_Hit5_DarkExplosion_581: -2202587946572147939
+      Sword_Epic_Hit5_DarkExplosion_582: -6239118610262270968
+      Sword_Epic_Hit5_DarkExplosion_583: -5688990550945931891
+      Sword_Epic_Hit5_DarkExplosion_584: -5032881602760334006
+      Sword_Epic_Hit5_DarkExplosion_585: 7031970263359038368
+      Sword_Epic_Hit5_DarkExplosion_586: 8952899287512454302
+      Sword_Epic_Hit5_DarkExplosion_587: 5096135201693174702
+      Sword_Epic_Hit5_DarkExplosion_588: 4980169898111292748
+      Sword_Epic_Hit5_DarkExplosion_589: 4742951549264786517
+      Sword_Epic_Hit5_DarkExplosion_59: 3616759913200944657
+      Sword_Epic_Hit5_DarkExplosion_590: 6232291981105333222
+      Sword_Epic_Hit5_DarkExplosion_591: -3228904346665466234
+      Sword_Epic_Hit5_DarkExplosion_592: 3415003547046191246
+      Sword_Epic_Hit5_DarkExplosion_593: 6588220015120359890
+      Sword_Epic_Hit5_DarkExplosion_594: 1256307958290650831
+      Sword_Epic_Hit5_DarkExplosion_595: -8524544284526762811
+      Sword_Epic_Hit5_DarkExplosion_596: 5754481001763672461
+      Sword_Epic_Hit5_DarkExplosion_597: 6467101729184685559
+      Sword_Epic_Hit5_DarkExplosion_598: -4706088323145944410
+      Sword_Epic_Hit5_DarkExplosion_599: -2645117455098573474
+      Sword_Epic_Hit5_DarkExplosion_6: -2084850664934400016
+      Sword_Epic_Hit5_DarkExplosion_60: 40052637268582043
+      Sword_Epic_Hit5_DarkExplosion_600: -3025514452593347718
+      Sword_Epic_Hit5_DarkExplosion_601: -5009488033520566720
+      Sword_Epic_Hit5_DarkExplosion_602: 2682486781226943827
+      Sword_Epic_Hit5_DarkExplosion_603: -928103810460584878
+      Sword_Epic_Hit5_DarkExplosion_604: 2963478666330117210
+      Sword_Epic_Hit5_DarkExplosion_605: 9043753202339755447
+      Sword_Epic_Hit5_DarkExplosion_606: 4113422880433258697
+      Sword_Epic_Hit5_DarkExplosion_607: -8991421082541802642
+      Sword_Epic_Hit5_DarkExplosion_608: -3571993573762151058
+      Sword_Epic_Hit5_DarkExplosion_609: -6822251907506789762
+      Sword_Epic_Hit5_DarkExplosion_61: 6445856877272898889
+      Sword_Epic_Hit5_DarkExplosion_610: 1220846657579741926
+      Sword_Epic_Hit5_DarkExplosion_611: 2583058434387750930
+      Sword_Epic_Hit5_DarkExplosion_612: 3437221514763473600
+      Sword_Epic_Hit5_DarkExplosion_613: -4610746000093993396
+      Sword_Epic_Hit5_DarkExplosion_614: 8731459038630807506
+      Sword_Epic_Hit5_DarkExplosion_615: 2967480966790915620
+      Sword_Epic_Hit5_DarkExplosion_616: -5013408240181886443
+      Sword_Epic_Hit5_DarkExplosion_617: -4091074651191736330
+      Sword_Epic_Hit5_DarkExplosion_618: -4949258740494332005
+      Sword_Epic_Hit5_DarkExplosion_619: -4358930358352114761
+      Sword_Epic_Hit5_DarkExplosion_62: -7339543450416205672
+      Sword_Epic_Hit5_DarkExplosion_620: -7083392625403410736
+      Sword_Epic_Hit5_DarkExplosion_621: -6172522433001528904
+      Sword_Epic_Hit5_DarkExplosion_622: 3634337162854156205
+      Sword_Epic_Hit5_DarkExplosion_623: 3066325069548489277
+      Sword_Epic_Hit5_DarkExplosion_624: -2270021182231888458
+      Sword_Epic_Hit5_DarkExplosion_625: -7628464650730535637
+      Sword_Epic_Hit5_DarkExplosion_626: -3390155726762887302
+      Sword_Epic_Hit5_DarkExplosion_627: 6043226906302167201
+      Sword_Epic_Hit5_DarkExplosion_628: -648441298140234078
+      Sword_Epic_Hit5_DarkExplosion_629: -5778373033153524159
+      Sword_Epic_Hit5_DarkExplosion_63: -8405281227889907327
+      Sword_Epic_Hit5_DarkExplosion_630: 940344920882070489
+      Sword_Epic_Hit5_DarkExplosion_631: -1906407528728742937
+      Sword_Epic_Hit5_DarkExplosion_632: 8841559639053334332
+      Sword_Epic_Hit5_DarkExplosion_633: -98481579632700821
+      Sword_Epic_Hit5_DarkExplosion_634: 1927952287772177465
+      Sword_Epic_Hit5_DarkExplosion_635: 3757535329987938581
+      Sword_Epic_Hit5_DarkExplosion_636: 8367639564137211691
+      Sword_Epic_Hit5_DarkExplosion_637: 5220754924073922718
+      Sword_Epic_Hit5_DarkExplosion_638: -7441779457255535611
+      Sword_Epic_Hit5_DarkExplosion_639: -2450597120273810432
+      Sword_Epic_Hit5_DarkExplosion_64: -247485901314349000
+      Sword_Epic_Hit5_DarkExplosion_640: -2744716070257471444
+      Sword_Epic_Hit5_DarkExplosion_641: -6963734639627511212
+      Sword_Epic_Hit5_DarkExplosion_642: 4807064940327036589
+      Sword_Epic_Hit5_DarkExplosion_643: 2090393886499683548
+      Sword_Epic_Hit5_DarkExplosion_644: 2726178977158652964
+      Sword_Epic_Hit5_DarkExplosion_645: 2200930186268594722
+      Sword_Epic_Hit5_DarkExplosion_646: -8907447470798279711
+      Sword_Epic_Hit5_DarkExplosion_647: 6570342688829741461
+      Sword_Epic_Hit5_DarkExplosion_648: 2804530659691949444
+      Sword_Epic_Hit5_DarkExplosion_649: -2249502526033192412
+      Sword_Epic_Hit5_DarkExplosion_65: -7014442727725766312
+      Sword_Epic_Hit5_DarkExplosion_650: -6258152546843306981
+      Sword_Epic_Hit5_DarkExplosion_651: 8674322705872118728
+      Sword_Epic_Hit5_DarkExplosion_652: -435343344485136004
+      Sword_Epic_Hit5_DarkExplosion_653: -2202923364153978699
+      Sword_Epic_Hit5_DarkExplosion_654: -2745794448298856216
+      Sword_Epic_Hit5_DarkExplosion_655: -2569188170532476943
+      Sword_Epic_Hit5_DarkExplosion_656: -6440383320080309193
+      Sword_Epic_Hit5_DarkExplosion_657: 7449650360233378864
+      Sword_Epic_Hit5_DarkExplosion_658: 7975866312634703199
+      Sword_Epic_Hit5_DarkExplosion_659: 2959175666251965479
+      Sword_Epic_Hit5_DarkExplosion_66: 8057255771203135748
+      Sword_Epic_Hit5_DarkExplosion_660: 8214025849173969963
+      Sword_Epic_Hit5_DarkExplosion_661: -5674682365987549703
+      Sword_Epic_Hit5_DarkExplosion_662: 5334093636688604103
+      Sword_Epic_Hit5_DarkExplosion_663: -8706903147011555744
+      Sword_Epic_Hit5_DarkExplosion_664: 7373889954994826697
+      Sword_Epic_Hit5_DarkExplosion_665: 8602223282342709882
+      Sword_Epic_Hit5_DarkExplosion_666: 8671670665969353239
+      Sword_Epic_Hit5_DarkExplosion_667: -3861163854386174429
+      Sword_Epic_Hit5_DarkExplosion_668: -1127195777810588712
+      Sword_Epic_Hit5_DarkExplosion_669: -6312793863860277737
+      Sword_Epic_Hit5_DarkExplosion_67: 1763813497345656262
+      Sword_Epic_Hit5_DarkExplosion_670: -2892975467852679527
+      Sword_Epic_Hit5_DarkExplosion_671: -1897920680979888909
+      Sword_Epic_Hit5_DarkExplosion_672: 7151544648571781291
+      Sword_Epic_Hit5_DarkExplosion_673: 533549581482786154
+      Sword_Epic_Hit5_DarkExplosion_674: 2520588519539366225
+      Sword_Epic_Hit5_DarkExplosion_675: 4020007123787299484
+      Sword_Epic_Hit5_DarkExplosion_676: 1497377410026619033
+      Sword_Epic_Hit5_DarkExplosion_677: -2972746372341646370
+      Sword_Epic_Hit5_DarkExplosion_678: -7310364747458759921
+      Sword_Epic_Hit5_DarkExplosion_679: 4264416728936892908
+      Sword_Epic_Hit5_DarkExplosion_68: -2330708752109843188
+      Sword_Epic_Hit5_DarkExplosion_680: 8381089844140138285
+      Sword_Epic_Hit5_DarkExplosion_681: -5689040087804969178
+      Sword_Epic_Hit5_DarkExplosion_682: 3693688514269949681
+      Sword_Epic_Hit5_DarkExplosion_683: 1299532279764201282
+      Sword_Epic_Hit5_DarkExplosion_684: 6888940922105060608
+      Sword_Epic_Hit5_DarkExplosion_685: -2207573596571671720
+      Sword_Epic_Hit5_DarkExplosion_686: -4932572235766298492
+      Sword_Epic_Hit5_DarkExplosion_687: 6941634404329177185
+      Sword_Epic_Hit5_DarkExplosion_688: 2878200546252196697
+      Sword_Epic_Hit5_DarkExplosion_689: 6118456473315284147
+      Sword_Epic_Hit5_DarkExplosion_69: -2827991904871523346
+      Sword_Epic_Hit5_DarkExplosion_690: 3507148171114506677
+      Sword_Epic_Hit5_DarkExplosion_691: -8790975089577791354
+      Sword_Epic_Hit5_DarkExplosion_692: 920231687914654335
+      Sword_Epic_Hit5_DarkExplosion_693: -1007615390222667606
+      Sword_Epic_Hit5_DarkExplosion_694: 2720486553164570308
+      Sword_Epic_Hit5_DarkExplosion_695: 3680325574889640064
+      Sword_Epic_Hit5_DarkExplosion_696: 7657537257513550159
+      Sword_Epic_Hit5_DarkExplosion_697: 2311229412338155009
+      Sword_Epic_Hit5_DarkExplosion_698: -3054655578973190120
+      Sword_Epic_Hit5_DarkExplosion_699: 9207152291306992482
+      Sword_Epic_Hit5_DarkExplosion_7: 7660516458547825221
+      Sword_Epic_Hit5_DarkExplosion_70: -5991179527983539033
+      Sword_Epic_Hit5_DarkExplosion_700: 8067381631756506708
+      Sword_Epic_Hit5_DarkExplosion_701: 8213007945028542583
+      Sword_Epic_Hit5_DarkExplosion_702: 2897520324207553111
+      Sword_Epic_Hit5_DarkExplosion_703: -2283694332810596708
+      Sword_Epic_Hit5_DarkExplosion_704: -4995043818861327951
+      Sword_Epic_Hit5_DarkExplosion_705: 5873349043813281674
+      Sword_Epic_Hit5_DarkExplosion_706: 2413113023798350311
+      Sword_Epic_Hit5_DarkExplosion_707: -5062830209165900360
+      Sword_Epic_Hit5_DarkExplosion_708: 1030926647410160664
+      Sword_Epic_Hit5_DarkExplosion_709: -9046410617283230380
+      Sword_Epic_Hit5_DarkExplosion_71: 1532346702866670989
+      Sword_Epic_Hit5_DarkExplosion_710: -113013786557435516
+      Sword_Epic_Hit5_DarkExplosion_711: 7649729629519950473
+      Sword_Epic_Hit5_DarkExplosion_712: -3446628810446584033
+      Sword_Epic_Hit5_DarkExplosion_713: 3068061752434195649
+      Sword_Epic_Hit5_DarkExplosion_714: -8071353711609378125
+      Sword_Epic_Hit5_DarkExplosion_715: -6016174087887473253
+      Sword_Epic_Hit5_DarkExplosion_716: -92240174594006875
+      Sword_Epic_Hit5_DarkExplosion_717: -625491016565415579
+      Sword_Epic_Hit5_DarkExplosion_718: -2171605666171197063
+      Sword_Epic_Hit5_DarkExplosion_719: -3498538292818905925
+      Sword_Epic_Hit5_DarkExplosion_72: -6500522470562734751
+      Sword_Epic_Hit5_DarkExplosion_720: -8477287364085387562
+      Sword_Epic_Hit5_DarkExplosion_721: 2835436875208647194
+      Sword_Epic_Hit5_DarkExplosion_722: 5257359598187250735
+      Sword_Epic_Hit5_DarkExplosion_723: 558158638185261904
+      Sword_Epic_Hit5_DarkExplosion_724: -240856789830667741
+      Sword_Epic_Hit5_DarkExplosion_725: -4989057149634115489
+      Sword_Epic_Hit5_DarkExplosion_726: -2931520814285697431
+      Sword_Epic_Hit5_DarkExplosion_727: 433468983405504662
+      Sword_Epic_Hit5_DarkExplosion_728: -385561027949214035
+      Sword_Epic_Hit5_DarkExplosion_729: 2568092079973068000
+      Sword_Epic_Hit5_DarkExplosion_73: -3852489506636674943
+      Sword_Epic_Hit5_DarkExplosion_730: 5558283064237583473
+      Sword_Epic_Hit5_DarkExplosion_731: 1790977852948757832
+      Sword_Epic_Hit5_DarkExplosion_732: 6168670470505663584
+      Sword_Epic_Hit5_DarkExplosion_733: 1929769656839501690
+      Sword_Epic_Hit5_DarkExplosion_734: 2574102770659962967
+      Sword_Epic_Hit5_DarkExplosion_735: 4681481778096416983
+      Sword_Epic_Hit5_DarkExplosion_736: 5596405599653332075
+      Sword_Epic_Hit5_DarkExplosion_737: -389242687099458918
+      Sword_Epic_Hit5_DarkExplosion_738: -2750417669311624902
+      Sword_Epic_Hit5_DarkExplosion_739: -6663819819020209811
+      Sword_Epic_Hit5_DarkExplosion_74: 5209014663480233339
+      Sword_Epic_Hit5_DarkExplosion_740: -8572635666700989099
+      Sword_Epic_Hit5_DarkExplosion_741: 9107751544135554051
+      Sword_Epic_Hit5_DarkExplosion_742: -6332116094382166121
+      Sword_Epic_Hit5_DarkExplosion_743: -3647470178579600509
+      Sword_Epic_Hit5_DarkExplosion_744: 2838966182765286971
+      Sword_Epic_Hit5_DarkExplosion_745: -230577243074039233
+      Sword_Epic_Hit5_DarkExplosion_746: -4707041360705900978
+      Sword_Epic_Hit5_DarkExplosion_747: 1820492513511994866
+      Sword_Epic_Hit5_DarkExplosion_748: 6356792696496682148
+      Sword_Epic_Hit5_DarkExplosion_749: -6821001127878263156
+      Sword_Epic_Hit5_DarkExplosion_75: -6227818418368110985
+      Sword_Epic_Hit5_DarkExplosion_750: -3488649938685174799
+      Sword_Epic_Hit5_DarkExplosion_751: -189514623809736594
+      Sword_Epic_Hit5_DarkExplosion_752: -6888836313506413162
+      Sword_Epic_Hit5_DarkExplosion_753: 3766689578265809227
+      Sword_Epic_Hit5_DarkExplosion_754: 2054977225633104265
+      Sword_Epic_Hit5_DarkExplosion_755: 7449032866204440282
+      Sword_Epic_Hit5_DarkExplosion_756: -1282995869121227348
+      Sword_Epic_Hit5_DarkExplosion_757: 1694767239731324106
+      Sword_Epic_Hit5_DarkExplosion_758: 2938614523757729012
+      Sword_Epic_Hit5_DarkExplosion_759: -7231941248817126910
+      Sword_Epic_Hit5_DarkExplosion_76: -1408913630077457980
+      Sword_Epic_Hit5_DarkExplosion_760: 588616331485063628
+      Sword_Epic_Hit5_DarkExplosion_761: 2545744063957031326
+      Sword_Epic_Hit5_DarkExplosion_762: -6725804272718682512
+      Sword_Epic_Hit5_DarkExplosion_763: 4708253110402265264
+      Sword_Epic_Hit5_DarkExplosion_764: 5269374145363558825
+      Sword_Epic_Hit5_DarkExplosion_765: 8009244836827604095
+      Sword_Epic_Hit5_DarkExplosion_766: 3787006333661020716
+      Sword_Epic_Hit5_DarkExplosion_767: -2034113354647147317
+      Sword_Epic_Hit5_DarkExplosion_768: 2427499536870233522
+      Sword_Epic_Hit5_DarkExplosion_769: 6378512011898978002
+      Sword_Epic_Hit5_DarkExplosion_77: -4798355033550640432
+      Sword_Epic_Hit5_DarkExplosion_770: 16920690837278150
+      Sword_Epic_Hit5_DarkExplosion_771: 5641095344073418192
+      Sword_Epic_Hit5_DarkExplosion_78: 3595474267978810017
+      Sword_Epic_Hit5_DarkExplosion_79: 7011522608451063082
+      Sword_Epic_Hit5_DarkExplosion_8: -7138050955321482988
+      Sword_Epic_Hit5_DarkExplosion_80: 6916313077556934858
+      Sword_Epic_Hit5_DarkExplosion_81: -7873915871706906051
+      Sword_Epic_Hit5_DarkExplosion_82: 6938418206944890828
+      Sword_Epic_Hit5_DarkExplosion_83: -6861233944383464783
+      Sword_Epic_Hit5_DarkExplosion_84: -7508580634081550572
+      Sword_Epic_Hit5_DarkExplosion_85: 687061695518589734
+      Sword_Epic_Hit5_DarkExplosion_86: -448428537435967245
+      Sword_Epic_Hit5_DarkExplosion_87: -1863110138854374245
+      Sword_Epic_Hit5_DarkExplosion_88: -6812203643780548755
+      Sword_Epic_Hit5_DarkExplosion_89: 6354985739051458983
+      Sword_Epic_Hit5_DarkExplosion_9: -1538078298752112895
+      Sword_Epic_Hit5_DarkExplosion_90: 2693872135054998431
+      Sword_Epic_Hit5_DarkExplosion_91: -9002802058430456622
+      Sword_Epic_Hit5_DarkExplosion_92: -8019386919417568208
+      Sword_Epic_Hit5_DarkExplosion_93: 440225745308916291
+      Sword_Epic_Hit5_DarkExplosion_94: 7349826056157508259
+      Sword_Epic_Hit5_DarkExplosion_95: -1945621136537521257
+      Sword_Epic_Hit5_DarkExplosion_96: 1157666373529256681
+      Sword_Epic_Hit5_DarkExplosion_97: -6433376614204474726
+      Sword_Epic_Hit5_DarkExplosion_98: -16508895752941396
+      Sword_Epic_Hit5_DarkExplosion_99: -1771873547566807398
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

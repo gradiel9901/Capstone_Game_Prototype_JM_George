@@ -1,0 +1,3798 @@
+fileFormatVersion: 2
+guid: 3c4b31cf82ac6fc42bcd6e7783dd409c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5138991787137073464
+    second: Spirit_Phoenix_Breath_0
+  - first:
+      213: 7417124360267955469
+    second: Spirit_Phoenix_Breath_1
+  - first:
+      213: -854718923123350022
+    second: Spirit_Phoenix_Breath_2
+  - first:
+      213: -927291803156974112
+    second: Spirit_Phoenix_Breath_3
+  - first:
+      213: -3688682392768362798
+    second: Spirit_Phoenix_Breath_4
+  - first:
+      213: 6787165767764680982
+    second: Spirit_Phoenix_Breath_5
+  - first:
+      213: -7501579513299562906
+    second: Spirit_Phoenix_Breath_6
+  - first:
+      213: 2948656549334597069
+    second: Spirit_Phoenix_Breath_7
+  - first:
+      213: -4058585033627373777
+    second: Spirit_Phoenix_Breath_8
+  - first:
+      213: -5182747423196862439
+    second: Spirit_Phoenix_Breath_9
+  - first:
+      213: 4526534323038760325
+    second: Spirit_Phoenix_Breath_10
+  - first:
+      213: -8547936801217186733
+    second: Spirit_Phoenix_Breath_11
+  - first:
+      213: 25535980410790913
+    second: Spirit_Phoenix_Breath_12
+  - first:
+      213: -3118932020872297280
+    second: Spirit_Phoenix_Breath_13
+  - first:
+      213: -2187205621610914991
+    second: Spirit_Phoenix_Breath_14
+  - first:
+      213: -5905566621467032304
+    second: Spirit_Phoenix_Breath_15
+  - first:
+      213: 6073502846714676901
+    second: Spirit_Phoenix_Breath_16
+  - first:
+      213: 2856624619085110911
+    second: Spirit_Phoenix_Breath_17
+  - first:
+      213: 5557705169586835883
+    second: Spirit_Phoenix_Breath_18
+  - first:
+      213: -3346577240752085530
+    second: Spirit_Phoenix_Breath_19
+  - first:
+      213: -3328729950255242795
+    second: Spirit_Phoenix_Breath_20
+  - first:
+      213: -233140300077258409
+    second: Spirit_Phoenix_Breath_21
+  - first:
+      213: 4580504916430524983
+    second: Spirit_Phoenix_Breath_22
+  - first:
+      213: -8270898502940120261
+    second: Spirit_Phoenix_Breath_23
+  - first:
+      213: 6569923641912988850
+    second: Spirit_Phoenix_Breath_24
+  - first:
+      213: -930623982366502346
+    second: Spirit_Phoenix_Breath_25
+  - first:
+      213: -416038324685061797
+    second: Spirit_Phoenix_Breath_26
+  - first:
+      213: -6900286063057350541
+    second: Spirit_Phoenix_Breath_27
+  - first:
+      213: -1905426403024775507
+    second: Spirit_Phoenix_Breath_28
+  - first:
+      213: -755811993226481865
+    second: Spirit_Phoenix_Breath_29
+  - first:
+      213: -4727788629166706700
+    second: Spirit_Phoenix_Breath_30
+  - first:
+      213: 6399583322080985559
+    second: Spirit_Phoenix_Breath_31
+  - first:
+      213: -5150023210892434756
+    second: Spirit_Phoenix_Breath_32
+  - first:
+      213: -3719199838318002577
+    second: Spirit_Phoenix_Breath_33
+  - first:
+      213: 1584588911577241211
+    second: Spirit_Phoenix_Breath_34
+  - first:
+      213: -7568016503957542266
+    second: Spirit_Phoenix_Breath_35
+  - first:
+      213: 4765101061166753504
+    second: Spirit_Phoenix_Breath_36
+  - first:
+      213: -6122445744995876779
+    second: Spirit_Phoenix_Breath_37
+  - first:
+      213: 7377365963721614758
+    second: Spirit_Phoenix_Breath_38
+  - first:
+      213: 7734063013424163105
+    second: Spirit_Phoenix_Breath_39
+  - first:
+      213: -8902266044500939159
+    second: Spirit_Phoenix_Breath_40
+  - first:
+      213: 2461782231912138679
+    second: Spirit_Phoenix_Breath_41
+  - first:
+      213: -3846478086326193080
+    second: Spirit_Phoenix_Breath_42
+  - first:
+      213: 3570958708170827437
+    second: Spirit_Phoenix_Breath_43
+  - first:
+      213: -9072594905320035236
+    second: Spirit_Phoenix_Breath_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a213f8048e1a2e24d9f88a24e13f81b1
+      internalID: -1875527600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_001
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 085e75720d727074c8c6eedadd17d67d
+      internalID: -1672715502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_002
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24be98aa3c99e7e4b933c54b3d60d556
+      internalID: 886725720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_003
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edb9ea30d1336954cbe09a3a1404f0aa
+      internalID: 1299529386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_004
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad92d75c9f553994e8ee884bb7d6b3fc
+      internalID: 718040319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_005
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39ddcdbfbdcd3714f89f771be93d9aa8
+      internalID: -1810471993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_006
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cacab948dcf417d498e554714449e9b6
+      internalID: -54994834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_007
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b39e079a25bc63f42b3eafbc8e2b1a75
+      internalID: 491384272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_008
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfb9e3365fdef3f4aab1f18303b83205
+      internalID: -1622821974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_009
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13bae12763cf25d479bdede9552382a0
+      internalID: 1184259253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_010
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 304df28aa7d9dd44b931744e957a4185
+      internalID: -296252260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_011
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d59e1488402dd49886d5b5268fc577
+      internalID: 723636553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_012
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c624cf3be775aa247949a458a52437d7
+      internalID: -250084978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_013
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe572b6664715d345955bde16bdccd3a
+      internalID: -555979699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_014
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 2560
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5dcd47329db45d4f9a3b582a62805fc
+      internalID: 1385598838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d27d5b4adc2e517429cf41f550a19a04
+      internalID: -2060571980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_016
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af96540bc8e61a542a2990802a15a6d3
+      internalID: -718911171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_017
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c074446f13081148b929898d6121a6e
+      internalID: -1445163015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_018
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc336c0fae54b724783b6c97ea1bb627
+      internalID: -1727146929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_019
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4d771fa1075c1f4cb9e5a86ca104ed7
+      internalID: -2100126147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_020
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2d2554a478ff3749ba5ccf3aecb4fb1
+      internalID: 1521561083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_021
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1863ac2bf52175a4898489d3a00da2f7
+      internalID: -1964109001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_022
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5263458aa93efe04f9e2be4c0c580138
+      internalID: 1605836446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_023
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b86f9699629ffd64c87ed5d8ba019c78
+      internalID: 1231956906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_024
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3be1297acb13264c9858dbe7eb668de
+      internalID: 1380601632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_025
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4a78be5581befa4395e52edb1a82615
+      internalID: 1293529217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_026
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1caf901a59c1984496dd62e0d74dcef
+      internalID: -2096812037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_027
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 430db4d5603b838458c1af9085270ca0
+      internalID: -965495340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_028
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9dd829777c2db44e99be37e410dbf12
+      internalID: 454631334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_029
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 2304
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b23a598e1b61014db8484bfe7ce9242
+      internalID: 499757816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9473d3517df1e2f48b31a5d840dd4087
+      internalID: 908984038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_031
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99d1384e9f615f4408a395dc3eebc0d5
+      internalID: -1404687659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_032
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc2452dfa4dd21540873dd4c72d5ffef
+      internalID: -497132661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_033
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff2c66988294c741b485c8ef56b2fb5
+      internalID: 54525853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_034
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f63cfacf83f3bab47a2fdb6f03fd48b2
+      internalID: -34448846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_035
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92a5fce7dfe34074bbe067c9dfdc7304
+      internalID: 703320539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_036
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3989809bbd89814bbc3d7aa785feb38
+      internalID: 1413582562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_037
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba675914cc302ad4f987e0048c489859
+      internalID: 406524837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_038
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 595e267cf38a10e479e2f01be49ce341
+      internalID: 1238411125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_039
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb0f305365b7c494dbd85b761663ddb6
+      internalID: 1921977627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_040
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 038dd1b303cad284683c4c901de44edd
+      internalID: 471577322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_041
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9397c5d3ef71338439a53aebed60e123
+      internalID: -1446946851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_042
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0019a6433645d9946bf39f2dd3c0ecfa
+      internalID: 470430043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_043
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 412c53b6169bdb747a6c4f4eefe85bd5
+      internalID: 1542413744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_044
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 2048
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e93ce743dd71fad4fa2cb8e65bff6ed5
+      internalID: 17099984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f3f34dbf6ad82944baf1cd4ad300086
+      internalID: 1741832526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_046
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac27477a8a3285a408a0a6dd7ac89b7f
+      internalID: -1008096551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_047
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ef52bc97863a754986affe4353b82f1
+      internalID: -14301144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_048
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1d51529b5984994b93636c3f6a3e294
+      internalID: 528445570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_049
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdebbc5dafe5c494cac9ec23e6c964b1
+      internalID: 1894371019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_050
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2245871abc315846a81b9e135917391
+      internalID: -2017417926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_051
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21bcbf4648083a548ab5b9e352ef7e6d
+      internalID: 1351736022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_052
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a789176945442804b9d7a6808620bb60
+      internalID: -1193392278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_053
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9f65733b24fb45409944c20ea1695cd
+      internalID: -1922703724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_054
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1461c0c412f7dc647b2b135f9e960db8
+      internalID: 640577081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_055
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9add4d44cc232aa4bbc3bcb0e0a35317
+      internalID: 1213034755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_056
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 369f98920081a5242a98fa7a5e1df2da
+      internalID: 1939764151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_057
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f773167c13e32b840bc04c17b1da4090
+      internalID: 169041215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_058
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c29c1dae895d3ae459def0b46de12429
+      internalID: 1335244230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_059
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 1792
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b0bc11353bf92940b6ee7908551e4ef
+      internalID: 1594049829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 778890ddbd4ecc64ba423c50a25fa9d7
+      internalID: -1865785656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_061
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc8f18a21098aa84d83e9d35331bfe1b
+      internalID: -470224634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_062
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6149e05e5b1e654419e319f9d438963c
+      internalID: -964399090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_063
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3567a4140a525a4ea144ba99cea0e7f
+      internalID: -406415852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_064
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c13eb0cbfc468b49a58c56eae0ee068
+      internalID: -1006203568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_065
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fc48c4ec0e82e347be4a6798b286088
+      internalID: 2103011915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_066
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 916b04f890b11364eae4d915812fe96f
+      internalID: 186259853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_067
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5279a24c0c1aac49b7976a18f484847
+      internalID: -2088720525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_068
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce7daa32c581e06419df800fa08e14bb
+      internalID: 673524923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_069
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2724454b2c053354cbb8a8dd3d2e111b
+      internalID: -1539571707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_070
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6fce3f09a621d04280afb342576d1f1
+      internalID: 113330466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_071
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4989b57bb8eb254faeb8a36fdf5e2cd
+      internalID: 591789751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_072
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c07567682a3270478bdc0975971859d
+      internalID: -973704916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_073
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f1e61667b721844cb08de66320e397c
+      internalID: 368910950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_074
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 1536
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec5ce8e40aa8cc4e8737e2f2221ccda
+      internalID: 2142579922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_075
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f4fef933d5663d4e9d181c9b49e4641
+      internalID: 1553201723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_076
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db302007f13aab4458fa6b366497ff10
+      internalID: 421444495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_077
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 108dfe1c018cd8b41b8ff8f23326b850
+      internalID: -1019714795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_078
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1f6a1089338b1c44b65db5a72915f8f
+      internalID: -328950629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_079
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b3cb97c4661b464ea468e60290a950b
+      internalID: 349994257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_080
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf56603ed2bbda54c8007526ec0b5edc
+      internalID: -1184095846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_081
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 750546b3bb0eea24da76546c7dcee9e0
+      internalID: 2129260850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_082
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98b185e362be0d94e84886433b72f910
+      internalID: -646614025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_083
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf906927b6ae8c47b87e6cb202e8f5e
+      internalID: -798036931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_084
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c251fd45dbd71e488e7e3070b563cf0
+      internalID: -940277115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_085
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f525cf43792126d44ac396f11ec27957
+      internalID: 1522861451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_086
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01f9a446ad398274f9f691d1e2ddf8f9
+      internalID: -918929893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_087
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f98f5d1321b03544e9040439479c0545
+      internalID: -502281474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_088
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c87997d413e03ae41bec29eb5069ead3
+      internalID: -1320266800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_089
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 1280
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c83cbaf2ed951a24b9babf788202df6e
+      internalID: 124712793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 113c84705fd09b34ca2a6879e84134eb
+      internalID: 2009303389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_091
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cb084853f32e7a47abeca30b93a0f4c
+      internalID: 1235025507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_092
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2fe5122fecda2b46a7be75ca45ba7e3
+      internalID: 771432442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_093
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 921f2905185e7b14d861f5e8fa64e773
+      internalID: -177316104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_094
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8da33b5af58cca4c8e1a60bdfd4ed06
+      internalID: 1052044153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_095
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f62d8449e4c34c84db2e832c84a88259
+      internalID: -29296889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_096
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e14ad18326ec54a408c1430e1ddef847
+      internalID: -1089232313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_097
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd4f205805788cf4d930342510324208
+      internalID: -1151461469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_098
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8aef3670370f8f4d817fc058212ac65
+      internalID: 733019195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_099
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd024cf0198dd52419a11adbf5592901
+      internalID: -1837002479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_100
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7bc57fc9143e174a9d7a9bd7623894c
+      internalID: -1661059136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_101
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7bc8fa38f515ff4bb6e523925463dd7
+      internalID: 128841882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_102
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f993d99fac7e1f4e8328b1dbb632576
+      internalID: -1643486986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_103
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 675766600f0963545897ecf6d1d6ec3a
+      internalID: 1750509671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_104
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 1024
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f14dc7729994d48bd90f728fbe2882
+      internalID: -822156553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdc45f4adfff20741a81c00e14adc66b
+      internalID: 1676727341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_106
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7fa4695c624aec4b863154e51952772
+      internalID: -912226473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_107
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6178dd10b5613d54f9ad2e627d408a5a
+      internalID: -975692677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_108
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f787a3fd763b7244f9fc2024875c79f2
+      internalID: 787892741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_109
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8dfeab4f4b5cb940898cc1c0060ccdc
+      internalID: -159845881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_110
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef0cdd07ca53bb14a9c8ddf76a83e5f4
+      internalID: 1539537380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_111
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49098645fae5ac84d9199c1aa9ec5554
+      internalID: 96456172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_112
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bacabbd321cd06f4e9a2fe10db0bd641
+      internalID: 1478838253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_113
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2195ea190be75554db27923bf89df1f1
+      internalID: -1066230666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_114
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af34ca759f10ebb42be81e81f100f920
+      internalID: 1808694272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_115
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 771ac899e5c7eff42be9e75741c5c766
+      internalID: 848695765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_116
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 268aee3398c461e49946b1562fe2551b
+      internalID: 1412254298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_117
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42f7fc0a723eaa146a9c5e473725f5f3
+      internalID: -2007410512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_118
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a9ce54d7a69dce438c8d75a3e79d126
+      internalID: -226720731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_119
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 768
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83b50c7f494192e4792b2b132494f500
+      internalID: -2058180330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51f53597cd71c041a9717c6842c69b2
+      internalID: -37966276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_121
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c68638bbef219df4880dc777ab59b2c5
+      internalID: -1898796018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_122
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d06e8b41699ec01449ec1035fc0868c4
+      internalID: -1953766260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_123
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2f225491ca457945aebd541af77db9b
+      internalID: -1758133498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_124
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5277ed12ee406ab47972e022b647ebff
+      internalID: 141048110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_125
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ded45649fab7e0241a2a7cef26797792
+      internalID: -658700573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_126
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b219b85bfcd84194b9c5b729b52bd76e
+      internalID: 1173081680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_127
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b8bfd0d53d46e64aa11f3f99afdc411
+      internalID: -1003039289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_128
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc339e2da9cba2e42a179ae6321dcebb
+      internalID: -1176978178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_129
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ecae769bd7ee94449c37162527345fa
+      internalID: 1167799872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_130
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a611b39bfbcb646a109ad8ce2fc4c9
+      internalID: 1507663586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_131
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01b2f99e3eacfc44ca243b6fb756bc57
+      internalID: 1712566796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_132
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852a59584e76cfc4ebc4abd6d286950f
+      internalID: 1436585767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_133
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cffa8856f5f56614ca1069fb7df13495
+      internalID: 1284116643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_134
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 512
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d634496a1497c164f869c60e5c9a596f
+      internalID: 1186606351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_135
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214554c9c2c25a7489d3d55c94ecfe24
+      internalID: 2044722808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_136
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a80334b717904f49898d84587c29941
+      internalID: -234406641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_137
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5f71ce7d898b59479346f604414de9c
+      internalID: -1801022460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_138
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65789c2e4d67c7143906be16f81410ff
+      internalID: 878320960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_139
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55af900daac78b439f1390b79525846
+      internalID: -1459955459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_140
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa95dc5f361618a45a1e5cb0d0c9e2ec
+      internalID: -1029822286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_141
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bccfbe4d51a4b1a4697dbaef9c0c3151
+      internalID: 2046728663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_142
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 779640dba1f30c84885887fdd7f9d020
+      internalID: -2101113958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_143
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b977f9e2163c53f4f84b859952dfc455
+      internalID: 373169050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_144
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13c609614922fe64cb7ee123d2460c2f
+      internalID: 1376993270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_145
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6dd730cd95dbd74fafebda62e4f41cd
+      internalID: -1556916294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_146
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe0cb709ac9d9fc408a8c6a451e5664d
+      internalID: 845481603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_147
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a78cf35f46a11543bf1897c1c4f4cc1
+      internalID: 49783860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_148
+      rect:
+        serializedVersion: 2
+        x: 2392
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4133591901c16a4888325bb91d49c69
+      internalID: -654541318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_149
+      rect:
+        serializedVersion: 2
+        x: 2576
+        y: 256
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852b16bdb095cec428ae4c6cbf3cadee
+      internalID: 1729682429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Breath_150
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 184
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.09375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89d4d2f366d163541952c356ae1a130d
+      internalID: -1551233316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4c0f6f7bf98d476428bd1a79dd8aaa1d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spirit_Phoenix_Breath_0: -5138991787137073464
+      Spirit_Phoenix_Breath_000: -1875527600
+      Spirit_Phoenix_Breath_001: -1672715502
+      Spirit_Phoenix_Breath_002: 886725720
+      Spirit_Phoenix_Breath_003: 1299529386
+      Spirit_Phoenix_Breath_004: 718040319
+      Spirit_Phoenix_Breath_005: -1810471993
+      Spirit_Phoenix_Breath_006: -54994834
+      Spirit_Phoenix_Breath_007: 491384272
+      Spirit_Phoenix_Breath_008: -1622821974
+      Spirit_Phoenix_Breath_009: 1184259253
+      Spirit_Phoenix_Breath_010: -296252260
+      Spirit_Phoenix_Breath_011: 723636553
+      Spirit_Phoenix_Breath_012: -250084978
+      Spirit_Phoenix_Breath_013: -555979699
+      Spirit_Phoenix_Breath_014: 1385598838
+      Spirit_Phoenix_Breath_015: -2060571980
+      Spirit_Phoenix_Breath_016: -718911171
+      Spirit_Phoenix_Breath_017: -1445163015
+      Spirit_Phoenix_Breath_018: -1727146929
+      Spirit_Phoenix_Breath_019: -2100126147
+      Spirit_Phoenix_Breath_020: 1521561083
+      Spirit_Phoenix_Breath_021: -1964109001
+      Spirit_Phoenix_Breath_022: 1605836446
+      Spirit_Phoenix_Breath_023: 1231956906
+      Spirit_Phoenix_Breath_024: 1380601632
+      Spirit_Phoenix_Breath_025: 1293529217
+      Spirit_Phoenix_Breath_026: -2096812037
+      Spirit_Phoenix_Breath_027: -965495340
+      Spirit_Phoenix_Breath_028: 454631334
+      Spirit_Phoenix_Breath_029: 499757816
+      Spirit_Phoenix_Breath_030: 908984038
+      Spirit_Phoenix_Breath_031: -1404687659
+      Spirit_Phoenix_Breath_032: -497132661
+      Spirit_Phoenix_Breath_033: 54525853
+      Spirit_Phoenix_Breath_034: -34448846
+      Spirit_Phoenix_Breath_035: 703320539
+      Spirit_Phoenix_Breath_036: 1413582562
+      Spirit_Phoenix_Breath_037: 406524837
+      Spirit_Phoenix_Breath_038: 1238411125
+      Spirit_Phoenix_Breath_039: 1921977627
+      Spirit_Phoenix_Breath_040: 471577322
+      Spirit_Phoenix_Breath_041: -1446946851
+      Spirit_Phoenix_Breath_042: 470430043
+      Spirit_Phoenix_Breath_043: 1542413744
+      Spirit_Phoenix_Breath_044: 17099984
+      Spirit_Phoenix_Breath_045: 1741832526
+      Spirit_Phoenix_Breath_046: -1008096551
+      Spirit_Phoenix_Breath_047: -14301144
+      Spirit_Phoenix_Breath_048: 528445570
+      Spirit_Phoenix_Breath_049: 1894371019
+      Spirit_Phoenix_Breath_050: -2017417926
+      Spirit_Phoenix_Breath_051: 1351736022
+      Spirit_Phoenix_Breath_052: -1193392278
+      Spirit_Phoenix_Breath_053: -1922703724
+      Spirit_Phoenix_Breath_054: 640577081
+      Spirit_Phoenix_Breath_055: 1213034755
+      Spirit_Phoenix_Breath_056: 1939764151
+      Spirit_Phoenix_Breath_057: 169041215
+      Spirit_Phoenix_Breath_058: 1335244230
+      Spirit_Phoenix_Breath_059: 1594049829
+      Spirit_Phoenix_Breath_060: -1865785656
+      Spirit_Phoenix_Breath_061: -470224634
+      Spirit_Phoenix_Breath_062: -964399090
+      Spirit_Phoenix_Breath_063: -406415852
+      Spirit_Phoenix_Breath_064: -1006203568
+      Spirit_Phoenix_Breath_065: 2103011915
+      Spirit_Phoenix_Breath_066: 186259853
+      Spirit_Phoenix_Breath_067: -2088720525
+      Spirit_Phoenix_Breath_068: 673524923
+      Spirit_Phoenix_Breath_069: -1539571707
+      Spirit_Phoenix_Breath_070: 113330466
+      Spirit_Phoenix_Breath_071: 591789751
+      Spirit_Phoenix_Breath_072: -973704916
+      Spirit_Phoenix_Breath_073: 368910950
+      Spirit_Phoenix_Breath_074: 2142579922
+      Spirit_Phoenix_Breath_075: 1553201723
+      Spirit_Phoenix_Breath_076: 421444495
+      Spirit_Phoenix_Breath_077: -1019714795
+      Spirit_Phoenix_Breath_078: -328950629
+      Spirit_Phoenix_Breath_079: 349994257
+      Spirit_Phoenix_Breath_080: -1184095846
+      Spirit_Phoenix_Breath_081: 2129260850
+      Spirit_Phoenix_Breath_082: -646614025
+      Spirit_Phoenix_Breath_083: -798036931
+      Spirit_Phoenix_Breath_084: -940277115
+      Spirit_Phoenix_Breath_085: 1522861451
+      Spirit_Phoenix_Breath_086: -918929893
+      Spirit_Phoenix_Breath_087: -502281474
+      Spirit_Phoenix_Breath_088: -1320266800
+      Spirit_Phoenix_Breath_089: 124712793
+      Spirit_Phoenix_Breath_090: 2009303389
+      Spirit_Phoenix_Breath_091: 1235025507
+      Spirit_Phoenix_Breath_092: 771432442
+      Spirit_Phoenix_Breath_093: -177316104
+      Spirit_Phoenix_Breath_094: 1052044153
+      Spirit_Phoenix_Breath_095: -29296889
+      Spirit_Phoenix_Breath_096: -1089232313
+      Spirit_Phoenix_Breath_097: -1151461469
+      Spirit_Phoenix_Breath_098: 733019195
+      Spirit_Phoenix_Breath_099: -1837002479
+      Spirit_Phoenix_Breath_1: 7417124360267955469
+      Spirit_Phoenix_Breath_10: 4526534323038760325
+      Spirit_Phoenix_Breath_100: -1661059136
+      Spirit_Phoenix_Breath_101: 128841882
+      Spirit_Phoenix_Breath_102: -1643486986
+      Spirit_Phoenix_Breath_103: 1750509671
+      Spirit_Phoenix_Breath_104: -822156553
+      Spirit_Phoenix_Breath_105: 1676727341
+      Spirit_Phoenix_Breath_106: -912226473
+      Spirit_Phoenix_Breath_107: -975692677
+      Spirit_Phoenix_Breath_108: 787892741
+      Spirit_Phoenix_Breath_109: -159845881
+      Spirit_Phoenix_Breath_11: -8547936801217186733
+      Spirit_Phoenix_Breath_110: 1539537380
+      Spirit_Phoenix_Breath_111: 96456172
+      Spirit_Phoenix_Breath_112: 1478838253
+      Spirit_Phoenix_Breath_113: -1066230666
+      Spirit_Phoenix_Breath_114: 1808694272
+      Spirit_Phoenix_Breath_115: 848695765
+      Spirit_Phoenix_Breath_116: 1412254298
+      Spirit_Phoenix_Breath_117: -2007410512
+      Spirit_Phoenix_Breath_118: -226720731
+      Spirit_Phoenix_Breath_119: -2058180330
+      Spirit_Phoenix_Breath_12: 25535980410790913
+      Spirit_Phoenix_Breath_120: -37966276
+      Spirit_Phoenix_Breath_121: -1898796018
+      Spirit_Phoenix_Breath_122: -1953766260
+      Spirit_Phoenix_Breath_123: -1758133498
+      Spirit_Phoenix_Breath_124: 141048110
+      Spirit_Phoenix_Breath_125: -658700573
+      Spirit_Phoenix_Breath_126: 1173081680
+      Spirit_Phoenix_Breath_127: -1003039289
+      Spirit_Phoenix_Breath_128: -1176978178
+      Spirit_Phoenix_Breath_129: 1167799872
+      Spirit_Phoenix_Breath_13: -3118932020872297280
+      Spirit_Phoenix_Breath_130: 1507663586
+      Spirit_Phoenix_Breath_131: 1712566796
+      Spirit_Phoenix_Breath_132: 1436585767
+      Spirit_Phoenix_Breath_133: 1284116643
+      Spirit_Phoenix_Breath_134: 1186606351
+      Spirit_Phoenix_Breath_135: 2044722808
+      Spirit_Phoenix_Breath_136: -234406641
+      Spirit_Phoenix_Breath_137: -1801022460
+      Spirit_Phoenix_Breath_138: 878320960
+      Spirit_Phoenix_Breath_139: -1459955459
+      Spirit_Phoenix_Breath_14: -2187205621610914991
+      Spirit_Phoenix_Breath_140: -1029822286
+      Spirit_Phoenix_Breath_141: 2046728663
+      Spirit_Phoenix_Breath_142: -2101113958
+      Spirit_Phoenix_Breath_143: 373169050
+      Spirit_Phoenix_Breath_144: 1376993270
+      Spirit_Phoenix_Breath_145: -1556916294
+      Spirit_Phoenix_Breath_146: 845481603
+      Spirit_Phoenix_Breath_147: 49783860
+      Spirit_Phoenix_Breath_148: -654541318
+      Spirit_Phoenix_Breath_149: 1729682429
+      Spirit_Phoenix_Breath_15: -5905566621467032304
+      Spirit_Phoenix_Breath_150: -1551233316
+      Spirit_Phoenix_Breath_16: 6073502846714676901
+      Spirit_Phoenix_Breath_17: 2856624619085110911
+      Spirit_Phoenix_Breath_18: 5557705169586835883
+      Spirit_Phoenix_Breath_19: -3346577240752085530
+      Spirit_Phoenix_Breath_2: -854718923123350022
+      Spirit_Phoenix_Breath_20: -3328729950255242795
+      Spirit_Phoenix_Breath_21: -233140300077258409
+      Spirit_Phoenix_Breath_22: 4580504916430524983
+      Spirit_Phoenix_Breath_23: -8270898502940120261
+      Spirit_Phoenix_Breath_24: 6569923641912988850
+      Spirit_Phoenix_Breath_25: -930623982366502346
+      Spirit_Phoenix_Breath_26: -416038324685061797
+      Spirit_Phoenix_Breath_27: -6900286063057350541
+      Spirit_Phoenix_Breath_28: -1905426403024775507
+      Spirit_Phoenix_Breath_29: -755811993226481865
+      Spirit_Phoenix_Breath_3: -927291803156974112
+      Spirit_Phoenix_Breath_30: -4727788629166706700
+      Spirit_Phoenix_Breath_31: 6399583322080985559
+      Spirit_Phoenix_Breath_32: -5150023210892434756
+      Spirit_Phoenix_Breath_33: -3719199838318002577
+      Spirit_Phoenix_Breath_34: 1584588911577241211
+      Spirit_Phoenix_Breath_35: -7568016503957542266
+      Spirit_Phoenix_Breath_36: 4765101061166753504
+      Spirit_Phoenix_Breath_37: -6122445744995876779
+      Spirit_Phoenix_Breath_38: 7377365963721614758
+      Spirit_Phoenix_Breath_39: 7734063013424163105
+      Spirit_Phoenix_Breath_4: -3688682392768362798
+      Spirit_Phoenix_Breath_40: -8902266044500939159
+      Spirit_Phoenix_Breath_41: 2461782231912138679
+      Spirit_Phoenix_Breath_42: -3846478086326193080
+      Spirit_Phoenix_Breath_43: 3570958708170827437
+      Spirit_Phoenix_Breath_44: -9072594905320035236
+      Spirit_Phoenix_Breath_5: 6787165767764680982
+      Spirit_Phoenix_Breath_6: -7501579513299562906
+      Spirit_Phoenix_Breath_7: 2948656549334597069
+      Spirit_Phoenix_Breath_8: -4058585033627373777
+      Spirit_Phoenix_Breath_9: -5182747423196862439
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

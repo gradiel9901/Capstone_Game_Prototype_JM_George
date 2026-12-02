@@ -1,0 +1,1523 @@
+fileFormatVersion: 2
+guid: 606ff38c27bd66c48b0164ce625c4cd8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5937618670968848863
+    second: Sword_Leg_Hit1_Sweep_0
+  - first:
+      213: 2270892544193823122
+    second: Sword_Leg_Hit1_Sweep_1
+  - first:
+      213: 5589401756871593378
+    second: Sword_Leg_Hit1_Sweep_2
+  - first:
+      213: -3787683773136394309
+    second: Sword_Leg_Hit1_Sweep_3
+  - first:
+      213: -7714758399838812605
+    second: Sword_Leg_Hit1_Sweep_4
+  - first:
+      213: -5861445165168304498
+    second: Sword_Leg_Hit1_Sweep_5
+  - first:
+      213: -1056517694718594538
+    second: Sword_Leg_Hit1_Sweep_6
+  - first:
+      213: -8023449135335064591
+    second: Sword_Leg_Hit1_Sweep_7
+  - first:
+      213: -3978555955719866213
+    second: Sword_Leg_Hit1_Sweep_8
+  - first:
+      213: 3577496399127784525
+    second: Sword_Leg_Hit1_Sweep_9
+  - first:
+      213: 2753468467756336296
+    second: Sword_Leg_Hit1_Sweep_10
+  - first:
+      213: -5818675437019727249
+    second: Sword_Leg_Hit1_Sweep_11
+  - first:
+      213: 4334437226424556897
+    second: Sword_Leg_Hit1_Sweep_12
+  - first:
+      213: -3669991367341476692
+    second: Sword_Leg_Hit1_Sweep_13
+  - first:
+      213: -622877001057581076
+    second: Sword_Leg_Hit1_Sweep_14
+  - first:
+      213: -6234435050561464635
+    second: Sword_Leg_Hit1_Sweep_15
+  - first:
+      213: -4825468086831196465
+    second: Sword_Leg_Hit1_Sweep_16
+  - first:
+      213: -4996741414385841919
+    second: Sword_Leg_Hit1_Sweep_17
+  - first:
+      213: -8513381529518728135
+    second: Sword_Leg_Hit1_Sweep_18
+  - first:
+      213: 6555985802404837237
+    second: Sword_Leg_Hit1_Sweep_19
+  - first:
+      213: 1049861395230914364
+    second: Sword_Leg_Hit1_Sweep_20
+  - first:
+      213: -6752996568035191428
+    second: Sword_Leg_Hit1_Sweep_21
+  - first:
+      213: -3987696295396810415
+    second: Sword_Leg_Hit1_Sweep_22
+  - first:
+      213: -5782285963531604139
+    second: Sword_Leg_Hit1_Sweep_23
+  - first:
+      213: -1888537513442796185
+    second: Sword_Leg_Hit1_Sweep_24
+  - first:
+      213: -7881157541661330555
+    second: Sword_Leg_Hit1_Sweep_25
+  - first:
+      213: -577075377617440448
+    second: Sword_Leg_Hit1_Sweep_26
+  - first:
+      213: -5803426070282263366
+    second: Sword_Leg_Hit1_Sweep_27
+  - first:
+      213: -2899014834522481923
+    second: Sword_Leg_Hit1_Sweep_28
+  - first:
+      213: -988670785339704260
+    second: Sword_Leg_Hit1_Sweep_29
+  - first:
+      213: 7223597412982432809
+    second: Sword_Leg_Hit1_Sweep_30
+  - first:
+      213: -8948713986368897682
+    second: Sword_Leg_Hit1_Sweep_31
+  - first:
+      213: 8497122603654933102
+    second: Sword_Leg_Hit1_Sweep_32
+  - first:
+      213: -3853472073258909245
+    second: Sword_Leg_Hit1_Sweep_33
+  - first:
+      213: -6912566959955615716
+    second: Sword_Leg_Hit1_Sweep_34
+  - first:
+      213: 3520815675959483885
+    second: Sword_Leg_Hit1_Sweep_35
+  - first:
+      213: -5388523104200394610
+    second: Sword_Leg_Hit1_Sweep_36
+  - first:
+      213: 3423564166267276718
+    second: Sword_Leg_Hit1_Sweep_37
+  - first:
+      213: -2594883475082152104
+    second: Sword_Leg_Hit1_Sweep_38
+  - first:
+      213: 8805890249496308477
+    second: Sword_Leg_Hit1_Sweep_39
+  - first:
+      213: -2337429325170362578
+    second: Sword_Leg_Hit1_Sweep_40
+  - first:
+      213: 2882668139518008047
+    second: Sword_Leg_Hit1_Sweep_41
+  - first:
+      213: -1354542454437976375
+    second: Sword_Leg_Hit1_Sweep_42
+  - first:
+      213: -670257844278418421
+    second: Sword_Leg_Hit1_Sweep_43
+  - first:
+      213: 8580049003698766975
+    second: Sword_Leg_Hit1_Sweep_44
+  - first:
+      213: 6197786955081667549
+    second: Sword_Leg_Hit1_Sweep_45
+  - first:
+      213: -4299228806476939408
+    second: Sword_Leg_Hit1_Sweep_46
+  - first:
+      213: -423194299799379339
+    second: Sword_Leg_Hit1_Sweep_47
+  - first:
+      213: -2282278612031765578
+    second: Sword_Leg_Hit1_Sweep_48
+  - first:
+      213: -3715139306638678997
+    second: Sword_Leg_Hit1_Sweep_49
+  - first:
+      213: 5068745776887008732
+    second: Sword_Leg_Hit1_Sweep_50
+  - first:
+      213: 8575486705756077119
+    second: Sword_Leg_Hit1_Sweep_51
+  - first:
+      213: -7620815647447306898
+    second: Sword_Leg_Hit1_Sweep_52
+  - first:
+      213: 1702913909048819959
+    second: Sword_Leg_Hit1_Sweep_53
+  - first:
+      213: -1610663617160497682
+    second: Sword_Leg_Hit1_Sweep_54
+  - first:
+      213: 6455105604953330555
+    second: Sword_Leg_Hit1_Sweep_55
+  - first:
+      213: 4798180026399387950
+    second: Sword_Leg_Hit1_Sweep_56
+  - first:
+      213: 3000210679444327635
+    second: Sword_Leg_Hit1_Sweep_57
+  - first:
+      213: -1175835097132121879
+    second: Sword_Leg_Hit1_Sweep_58
+  - first:
+      213: 6019080505704155464
+    second: Sword_Leg_Hit1_Sweep_59
+  - first:
+      213: -1628156168946792805
+    second: Sword_Leg_Hit1_Sweep_60
+  - first:
+      213: -8824749599349506314
+    second: Sword_Leg_Hit1_Sweep_61
+  - first:
+      213: -8549813044057234962
+    second: Sword_Leg_Hit1_Sweep_62
+  - first:
+      213: -7647988494587641851
+    second: Sword_Leg_Hit1_Sweep_63
+  - first:
+      213: 8663156070395299695
+    second: Sword_Leg_Hit1_Sweep_64
+  - first:
+      213: 3139166891794845349
+    second: Sword_Leg_Hit1_Sweep_65
+  - first:
+      213: 9127324286375119046
+    second: Sword_Leg_Hit1_Sweep_66
+  - first:
+      213: -8659075050322909779
+    second: Sword_Leg_Hit1_Sweep_67
+  - first:
+      213: 4579106120830699299
+    second: Sword_Leg_Hit1_Sweep_68
+  - first:
+      213: 4963072196726679713
+    second: Sword_Leg_Hit1_Sweep_69
+  - first:
+      213: 9181063543266769248
+    second: Sword_Leg_Hit1_Sweep_70
+  - first:
+      213: -8694408500256862394
+    second: Sword_Leg_Hit1_Sweep_71
+  - first:
+      213: -8359019485409621430
+    second: Sword_Leg_Hit1_Sweep_72
+  - first:
+      213: -823231268308168653
+    second: Sword_Leg_Hit1_Sweep_73
+  - first:
+      213: -7162922496283411892
+    second: Sword_Leg_Hit1_Sweep_74
+  - first:
+      213: 8323587915631289580
+    second: Sword_Leg_Hit1_Sweep_75
+  - first:
+      213: 5804696204092762709
+    second: Sword_Leg_Hit1_Sweep_76
+  - first:
+      213: 854764525483132104
+    second: Sword_Leg_Hit1_Sweep_77
+  - first:
+      213: 377224295888246267
+    second: Sword_Leg_Hit1_Sweep_78
+  - first:
+      213: 5418802776529982033
+    second: Sword_Leg_Hit1_Sweep_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 42
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 756
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c0dfc0e02b9e4428d05bdcb6c03099
+      internalID: 647753727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_001
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 756
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c5ea3f2d824a2d4db60ff998b542b3c
+      internalID: -605891478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_002
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 756
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96dbf37701f73e34986457f1c9c7e4cc
+      internalID: 928313332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_003
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 756
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9bbba39386df4844860cc9e85bfa153
+      internalID: -2117202970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_004
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 756
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63c841806bad2ff40b1607fc3f06c065
+      internalID: 686365195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 781baf158ad679a4e81b05bb08313402
+      internalID: -1118809211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_006
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 672
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3d9f4da310b4e54eaddd362458ed1a5
+      internalID: 1869257726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_007
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 672
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e0b74bd34f78864f98400ee29cee1d0
+      internalID: -1036563203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_008
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 672
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e8a283e8d98c524b836f702b6243619
+      internalID: 1908691921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_009
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 672
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf18b18fbb5a45c45b46f5cd14941c13
+      internalID: 63832935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 588
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e28399bdd84e03478236c4e4c26a94a
+      internalID: -596959275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_011
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 588
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d352ff32f0e21cf46a38a7e21c69a0e0
+      internalID: 1974891033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_012
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 588
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7eca1b4f71388c40a39b10e4f46ea1f
+      internalID: 1163146561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_013
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 588
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3e062ba8ebc35945bc2cffcc274e6bd
+      internalID: -297868543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_014
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 588
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39dc4b0f687de8e46a6039c60549327a
+      internalID: 245845007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 504
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7935315fd83aa324084a0029eb4bda65
+      internalID: 2109870248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_016
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 504
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 492e915deddfb7243aece56eca12b795
+      internalID: 1352301393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_017
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 504
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28387aaee48a21340b0a47f917ac2023
+      internalID: 1392007573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_018
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 504
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6695bd50ca04c154da24ddf838f707d4
+      internalID: 1070514376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_019
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 504
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc42bbc9aafc1a848a720f5465531b33
+      internalID: 891022671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 420
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddaef35940c31904294e08255e6bf15f
+      internalID: 622937706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_021
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 420
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb91753ccf4d3ac498dd79ac28fb451b
+      internalID: -145697817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_022
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 420
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a0df5070570b7a4a973f22ea7da39b5
+      internalID: 920888583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_023
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 420
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aaebcd5f6fcb544695e1d2ce63bd09e
+      internalID: -1267326681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_024
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 420
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a21fb0efa2bdc6d44b76902802ed8108
+      internalID: -346027764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c6c21e7b8ce0284d8ac82739e625a4c
+      internalID: -1045282096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_026
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 336
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab4ed6172ec13c4dab94b6550c62b40
+      internalID: -1667153276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_027
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 336
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69dde8cbfcc1fe84ebd8558ad0ff9721
+      internalID: 446032458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_028
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 336
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 042918144927888448a0800b0674c093
+      internalID: -89659616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_029
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 336
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 362ee082f0ffa8c47baf66fc1e5a0336
+      internalID: -482569550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 252
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c1d742707ab77044b68f7cba9f8779c
+      internalID: 1752892208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_031
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 252
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d03016b4905fc3e4f902b001ae4feeca
+      internalID: 193906777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_032
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 252
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9508876d7ff8aef48b7b5965ecb18b55
+      internalID: -91119228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_033
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 252
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb192ce74f62c2e4b940776bbf387a77
+      internalID: -1118605061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_034
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 252
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6c6ea8de7524f145a352cfa1d6ca42c
+      internalID: 1033381080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e49e091cd6487940a0ba8b238f1a5c6
+      internalID: 352746977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_036
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 168
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce414a740bb3334995afa88cc05c438
+      internalID: 1754935604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_037
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 168
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d69b18c4794eca4b8e3ec01e9082235
+      internalID: 1170977143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_038
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 168
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aedf016837d47dd4ca9e623faaedd115
+      internalID: -308216681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_039
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 168
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71b5fb3e3201a8647baf21504a74aa34
+      internalID: -1435851017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 84
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7255397e9b1ec6b4c9bc91bcc1c6caf6
+      internalID: 799743890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_041
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 84
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cc5826a8f2cf264aa57096f3a908c46
+      internalID: 2140282848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_042
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 84
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f16a8c9cb97b43d4180efbc6c01699eb
+      internalID: -1341743911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_043
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 84
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfaf33599f71f9b499223878d78ba201
+      internalID: 706879318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_044
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 84
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35f0b6abd65d832488685e48e43a0b29
+      internalID: -1735733348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit1_Sweep_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 216
+        height: 84
+      alignment: 9
+      pivot: {x: 0.4814815, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 146a61677d109c04499d480c096c3cb6
+      internalID: 1203619742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ea5b0bffee61cb848bfff5907424c907
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Leg_Hit1_Sweep_0: -5937618670968848863
+      Sword_Leg_Hit1_Sweep_000: 647753727
+      Sword_Leg_Hit1_Sweep_001: -605891478
+      Sword_Leg_Hit1_Sweep_002: 928313332
+      Sword_Leg_Hit1_Sweep_003: -2117202970
+      Sword_Leg_Hit1_Sweep_004: 686365195
+      Sword_Leg_Hit1_Sweep_005: -1118809211
+      Sword_Leg_Hit1_Sweep_006: 1869257726
+      Sword_Leg_Hit1_Sweep_007: -1036563203
+      Sword_Leg_Hit1_Sweep_008: 1908691921
+      Sword_Leg_Hit1_Sweep_009: 63832935
+      Sword_Leg_Hit1_Sweep_010: -596959275
+      Sword_Leg_Hit1_Sweep_011: 1974891033
+      Sword_Leg_Hit1_Sweep_012: 1163146561
+      Sword_Leg_Hit1_Sweep_013: -297868543
+      Sword_Leg_Hit1_Sweep_014: 245845007
+      Sword_Leg_Hit1_Sweep_015: 2109870248
+      Sword_Leg_Hit1_Sweep_016: 1352301393
+      Sword_Leg_Hit1_Sweep_017: 1392007573
+      Sword_Leg_Hit1_Sweep_018: 1070514376
+      Sword_Leg_Hit1_Sweep_019: 891022671
+      Sword_Leg_Hit1_Sweep_020: 622937706
+      Sword_Leg_Hit1_Sweep_021: -145697817
+      Sword_Leg_Hit1_Sweep_022: 920888583
+      Sword_Leg_Hit1_Sweep_023: -1267326681
+      Sword_Leg_Hit1_Sweep_024: -346027764
+      Sword_Leg_Hit1_Sweep_025: -1045282096
+      Sword_Leg_Hit1_Sweep_026: -1667153276
+      Sword_Leg_Hit1_Sweep_027: 446032458
+      Sword_Leg_Hit1_Sweep_028: -89659616
+      Sword_Leg_Hit1_Sweep_029: -482569550
+      Sword_Leg_Hit1_Sweep_030: 1752892208
+      Sword_Leg_Hit1_Sweep_031: 193906777
+      Sword_Leg_Hit1_Sweep_032: -91119228
+      Sword_Leg_Hit1_Sweep_033: -1118605061
+      Sword_Leg_Hit1_Sweep_034: 1033381080
+      Sword_Leg_Hit1_Sweep_035: 352746977
+      Sword_Leg_Hit1_Sweep_036: 1754935604
+      Sword_Leg_Hit1_Sweep_037: 1170977143
+      Sword_Leg_Hit1_Sweep_038: -308216681
+      Sword_Leg_Hit1_Sweep_039: -1435851017
+      Sword_Leg_Hit1_Sweep_040: 799743890
+      Sword_Leg_Hit1_Sweep_041: 2140282848
+      Sword_Leg_Hit1_Sweep_042: -1341743911
+      Sword_Leg_Hit1_Sweep_043: 706879318
+      Sword_Leg_Hit1_Sweep_044: -1735733348
+      Sword_Leg_Hit1_Sweep_045: 1203619742
+      Sword_Leg_Hit1_Sweep_1: 2270892544193823122
+      Sword_Leg_Hit1_Sweep_10: 2753468467756336296
+      Sword_Leg_Hit1_Sweep_11: -5818675437019727249
+      Sword_Leg_Hit1_Sweep_12: 4334437226424556897
+      Sword_Leg_Hit1_Sweep_13: -3669991367341476692
+      Sword_Leg_Hit1_Sweep_14: -622877001057581076
+      Sword_Leg_Hit1_Sweep_15: -6234435050561464635
+      Sword_Leg_Hit1_Sweep_16: -4825468086831196465
+      Sword_Leg_Hit1_Sweep_17: -4996741414385841919
+      Sword_Leg_Hit1_Sweep_18: -8513381529518728135
+      Sword_Leg_Hit1_Sweep_19: 6555985802404837237
+      Sword_Leg_Hit1_Sweep_2: 5589401756871593378
+      Sword_Leg_Hit1_Sweep_20: 1049861395230914364
+      Sword_Leg_Hit1_Sweep_21: -6752996568035191428
+      Sword_Leg_Hit1_Sweep_22: -3987696295396810415
+      Sword_Leg_Hit1_Sweep_23: -5782285963531604139
+      Sword_Leg_Hit1_Sweep_24: -1888537513442796185
+      Sword_Leg_Hit1_Sweep_25: -7881157541661330555
+      Sword_Leg_Hit1_Sweep_26: -577075377617440448
+      Sword_Leg_Hit1_Sweep_27: -5803426070282263366
+      Sword_Leg_Hit1_Sweep_28: -2899014834522481923
+      Sword_Leg_Hit1_Sweep_29: -988670785339704260
+      Sword_Leg_Hit1_Sweep_3: -3787683773136394309
+      Sword_Leg_Hit1_Sweep_30: 7223597412982432809
+      Sword_Leg_Hit1_Sweep_31: -8948713986368897682
+      Sword_Leg_Hit1_Sweep_32: 8497122603654933102
+      Sword_Leg_Hit1_Sweep_33: -3853472073258909245
+      Sword_Leg_Hit1_Sweep_34: -6912566959955615716
+      Sword_Leg_Hit1_Sweep_35: 3520815675959483885
+      Sword_Leg_Hit1_Sweep_36: -5388523104200394610
+      Sword_Leg_Hit1_Sweep_37: 3423564166267276718
+      Sword_Leg_Hit1_Sweep_38: -2594883475082152104
+      Sword_Leg_Hit1_Sweep_39: 8805890249496308477
+      Sword_Leg_Hit1_Sweep_4: -7714758399838812605
+      Sword_Leg_Hit1_Sweep_40: -2337429325170362578
+      Sword_Leg_Hit1_Sweep_41: 2882668139518008047
+      Sword_Leg_Hit1_Sweep_42: -1354542454437976375
+      Sword_Leg_Hit1_Sweep_43: -670257844278418421
+      Sword_Leg_Hit1_Sweep_44: 8580049003698766975
+      Sword_Leg_Hit1_Sweep_45: 6197786955081667549
+      Sword_Leg_Hit1_Sweep_46: -4299228806476939408
+      Sword_Leg_Hit1_Sweep_47: -423194299799379339
+      Sword_Leg_Hit1_Sweep_48: -2282278612031765578
+      Sword_Leg_Hit1_Sweep_49: -3715139306638678997
+      Sword_Leg_Hit1_Sweep_5: -5861445165168304498
+      Sword_Leg_Hit1_Sweep_50: 5068745776887008732
+      Sword_Leg_Hit1_Sweep_51: 8575486705756077119
+      Sword_Leg_Hit1_Sweep_52: -7620815647447306898
+      Sword_Leg_Hit1_Sweep_53: 1702913909048819959
+      Sword_Leg_Hit1_Sweep_54: -1610663617160497682
+      Sword_Leg_Hit1_Sweep_55: 6455105604953330555
+      Sword_Leg_Hit1_Sweep_56: 4798180026399387950
+      Sword_Leg_Hit1_Sweep_57: 3000210679444327635
+      Sword_Leg_Hit1_Sweep_58: -1175835097132121879
+      Sword_Leg_Hit1_Sweep_59: 6019080505704155464
+      Sword_Leg_Hit1_Sweep_6: -1056517694718594538
+      Sword_Leg_Hit1_Sweep_60: -1628156168946792805
+      Sword_Leg_Hit1_Sweep_61: -8824749599349506314
+      Sword_Leg_Hit1_Sweep_62: -8549813044057234962
+      Sword_Leg_Hit1_Sweep_63: -7647988494587641851
+      Sword_Leg_Hit1_Sweep_64: 8663156070395299695
+      Sword_Leg_Hit1_Sweep_65: 3139166891794845349
+      Sword_Leg_Hit1_Sweep_66: 9127324286375119046
+      Sword_Leg_Hit1_Sweep_67: -8659075050322909779
+      Sword_Leg_Hit1_Sweep_68: 4579106120830699299
+      Sword_Leg_Hit1_Sweep_69: 4963072196726679713
+      Sword_Leg_Hit1_Sweep_7: -8023449135335064591
+      Sword_Leg_Hit1_Sweep_70: 9181063543266769248
+      Sword_Leg_Hit1_Sweep_71: -8694408500256862394
+      Sword_Leg_Hit1_Sweep_72: -8359019485409621430
+      Sword_Leg_Hit1_Sweep_73: -823231268308168653
+      Sword_Leg_Hit1_Sweep_74: -7162922496283411892
+      Sword_Leg_Hit1_Sweep_75: 8323587915631289580
+      Sword_Leg_Hit1_Sweep_76: 5804696204092762709
+      Sword_Leg_Hit1_Sweep_77: 854764525483132104
+      Sword_Leg_Hit1_Sweep_78: 377224295888246267
+      Sword_Leg_Hit1_Sweep_79: 5418802776529982033
+      Sword_Leg_Hit1_Sweep_8: -3978555955719866213
+      Sword_Leg_Hit1_Sweep_9: 3577496399127784525
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

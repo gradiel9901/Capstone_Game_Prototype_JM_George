@@ -1,0 +1,1018 @@
+fileFormatVersion: 2
+guid: 7e43e7a66fce81f489bfdbcb922f441c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1475970460718241247
+    second: Sword_Basic_Hit2_Uppercut_0
+  - first:
+      213: -6647926632828388977
+    second: Sword_Basic_Hit2_Uppercut_1
+  - first:
+      213: 3050366780956006188
+    second: Sword_Basic_Hit2_Uppercut_2
+  - first:
+      213: 443737979449241115
+    second: Sword_Basic_Hit2_Uppercut_3
+  - first:
+      213: -8856086626924871703
+    second: Sword_Basic_Hit2_Uppercut_4
+  - first:
+      213: 9185923636682919225
+    second: Sword_Basic_Hit2_Uppercut_5
+  - first:
+      213: -2615487634367936625
+    second: Sword_Basic_Hit2_Uppercut_6
+  - first:
+      213: 467835262704826877
+    second: Sword_Basic_Hit2_Uppercut_7
+  - first:
+      213: -4363420682795348006
+    second: Sword_Basic_Hit2_Uppercut_8
+  - first:
+      213: -4632215011695868339
+    second: Sword_Basic_Hit2_Uppercut_9
+  - first:
+      213: 4044034562856270841
+    second: Sword_Basic_Hit2_Uppercut_10
+  - first:
+      213: -153301087301323666
+    second: Sword_Basic_Hit2_Uppercut_11
+  - first:
+      213: -6413132390408546963
+    second: Sword_Basic_Hit2_Uppercut_12
+  - first:
+      213: -2490312168121234242
+    second: Sword_Basic_Hit2_Uppercut_13
+  - first:
+      213: 8453712825933219674
+    second: Sword_Basic_Hit2_Uppercut_14
+  - first:
+      213: -2421505301292472005
+    second: Sword_Basic_Hit2_Uppercut_15
+  - first:
+      213: -71496582249792539
+    second: Sword_Basic_Hit2_Uppercut_16
+  - first:
+      213: 6484564553759171986
+    second: Sword_Basic_Hit2_Uppercut_17
+  - first:
+      213: 8054733181979597575
+    second: Sword_Basic_Hit2_Uppercut_18
+  - first:
+      213: 7427802902491216237
+    second: Sword_Basic_Hit2_Uppercut_19
+  - first:
+      213: -3927937831096550386
+    second: Sword_Basic_Hit2_Uppercut_20
+  - first:
+      213: -8950313654410443298
+    second: Sword_Basic_Hit2_Uppercut_21
+  - first:
+      213: 7647104536851553655
+    second: Sword_Basic_Hit2_Uppercut_22
+  - first:
+      213: 8784938744963917037
+    second: Sword_Basic_Hit2_Uppercut_23
+  - first:
+      213: 3877976326266919489
+    second: Sword_Basic_Hit2_Uppercut_24
+  - first:
+      213: -3875325849918541528
+    second: Sword_Basic_Hit2_Uppercut_25
+  - first:
+      213: -751546191901267506
+    second: Sword_Basic_Hit2_Uppercut_26
+  - first:
+      213: 7876627761929558335
+    second: Sword_Basic_Hit2_Uppercut_27
+  - first:
+      213: 5397567535482655936
+    second: Sword_Basic_Hit2_Uppercut_28
+  - first:
+      213: 2223000128464631167
+    second: Sword_Basic_Hit2_Uppercut_29
+  - first:
+      213: -7111003723472977139
+    second: Sword_Basic_Hit2_Uppercut_30
+  - first:
+      213: -7422125313055530129
+    second: Sword_Basic_Hit2_Uppercut_31
+  - first:
+      213: 8911329016375307913
+    second: Sword_Basic_Hit2_Uppercut_32
+  - first:
+      213: -5581290972027261177
+    second: Sword_Basic_Hit2_Uppercut_33
+  - first:
+      213: -6804769614376002288
+    second: Sword_Basic_Hit2_Uppercut_34
+  - first:
+      213: -9076270414378154350
+    second: Sword_Basic_Hit2_Uppercut_35
+  - first:
+      213: 7705059515187669410
+    second: Sword_Basic_Hit2_Uppercut_36
+  - first:
+      213: 4633247907151629694
+    second: Sword_Basic_Hit2_Uppercut_37
+  - first:
+      213: -9198282323214584180
+    second: Sword_Basic_Hit2_Uppercut_38
+  - first:
+      213: -6501785959067977837
+    second: Sword_Basic_Hit2_Uppercut_39
+  - first:
+      213: -2737750126963558204
+    second: Sword_Basic_Hit2_Uppercut_40
+  - first:
+      213: -6339977456064589114
+    second: Sword_Basic_Hit2_Uppercut_41
+  - first:
+      213: -2222715779833430542
+    second: Sword_Basic_Hit2_Uppercut_42
+  - first:
+      213: 8816755825882230920
+    second: Sword_Basic_Hit2_Uppercut_43
+  - first:
+      213: -7636851593441118491
+    second: Sword_Basic_Hit2_Uppercut_44
+  - first:
+      213: 8072534807534261829
+    second: Sword_Basic_Hit2_Uppercut_45
+  - first:
+      213: 1160621409485871910
+    second: Sword_Basic_Hit2_Uppercut_46
+  - first:
+      213: 3787280963607240264
+    second: Sword_Basic_Hit2_Uppercut_47
+  - first:
+      213: -2093571798483905890
+    second: Sword_Basic_Hit2_Uppercut_48
+  - first:
+      213: 645661733860163823
+    second: Sword_Basic_Hit2_Uppercut_49
+  - first:
+      213: 8216107228165383728
+    second: Sword_Basic_Hit2_Uppercut_50
+  - first:
+      213: -5380848195957353715
+    second: Sword_Basic_Hit2_Uppercut_51
+  - first:
+      213: -4230958742826768073
+    second: Sword_Basic_Hit2_Uppercut_52
+  - first:
+      213: 2717666661760768145
+    second: Sword_Basic_Hit2_Uppercut_53
+  - first:
+      213: 58175292822376192
+    second: Sword_Basic_Hit2_Uppercut_54
+  - first:
+      213: -4424572400096515561
+    second: Sword_Basic_Hit2_Uppercut_55
+  - first:
+      213: 1480809798966642107
+    second: Sword_Basic_Hit2_Uppercut_56
+  - first:
+      213: -6180593882614733273
+    second: Sword_Basic_Hit2_Uppercut_57
+  - first:
+      213: 6183948074380071100
+    second: Sword_Basic_Hit2_Uppercut_58
+  - first:
+      213: -2660583152726665922
+    second: Sword_Basic_Hit2_Uppercut_59
+  - first:
+      213: 4740605080979323187
+    second: Sword_Basic_Hit2_Uppercut_60
+  - first:
+      213: -8755641583427828267
+    second: Sword_Basic_Hit2_Uppercut_61
+  - first:
+      213: 6485588620633268049
+    second: Sword_Basic_Hit2_Uppercut_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 026213e0d8f34ef4c98a65e70538b0d5
+      internalID: -1936887935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_001
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc9021b8d8778fb4a9943b9b07ec4af8
+      internalID: -268592464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_002
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16eaa66be6bb8404eaf9ca92f71e8ba5
+      internalID: -917382006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_003
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fc3f92e37968d34dbedd430488d9eaf
+      internalID: 1773736447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_004
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 008853a0e3378fe43a19843880bf9602
+      internalID: -294985911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_005
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 512
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d69644b1f379a44abd8cce0e07a199f
+      internalID: 1271876225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a1e42071a5699140970e2dc996a64a4
+      internalID: 1216323077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_007
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad4501b612d9cef41b66da07aefdcffa
+      internalID: 793773700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_008
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f0e4fa0467f58b4e885857d98d1733a
+      internalID: -1464034191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_009
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e51c34cc032b9a24f9e60acd3d702ce1
+      internalID: -1509654466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_010
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2edfd27cbcc3983489cf4327592134c8
+      internalID: 859541172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_011
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 384
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4e70c0c01e3db48b643dd92883a823
+      internalID: 606225318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09d403bf00d12544899634f892763968
+      internalID: 1618657729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_013
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 552f01c59c9277945b84227187a7a390
+      internalID: 913829329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_014
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7477de3268dc6414aac682f8b045eaef
+      internalID: -1424698820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_015
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1367c644b174ef24d99407e726ee3e92
+      internalID: -908924811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_016
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 777e7b1bc375a774fb1ddaa765d92fa6
+      internalID: -807615310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_017
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 256
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 037eaf5bfff5ab943834b200b08c358e
+      internalID: 1331025739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9128839db43d9cf45bc44141290cc9b2
+      internalID: -412737867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_019
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7724247cd5d1254da45d02b973def85
+      internalID: -1701028517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_020
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30e1f11144c87eb4fa4737f58f7d64cb
+      internalID: -1641758352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_021
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc581d266b2d9d641ac5f1a2fece4617
+      internalID: 2055589595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_022
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f9e90b548501ec41b2f208c4d2d7d37
+      internalID: -1132110060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_023
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 128
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f410d07d6c033f345a5450ee38ebb0cd
+      internalID: -30774313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 566be6ad6af6b5c4a82aab60e52c9c58
+      internalID: 520716483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_025
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 0
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79e67cedd7d0e1d4fb7fa4fdac4b0ecb
+      internalID: 1559647527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_Hit2_Uppercut_026
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 132
+        height: 128
+      alignment: 9
+      pivot: {x: 0.36363637, y: 0.140625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b642b639b6e700a428bb5af3954a9ed0
+      internalID: -476374041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7df363cab05bfb3478d80411e9000d97
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Basic_Hit2_Uppercut_0: -1475970460718241247
+      Sword_Basic_Hit2_Uppercut_000: -1936887935
+      Sword_Basic_Hit2_Uppercut_001: -268592464
+      Sword_Basic_Hit2_Uppercut_002: -917382006
+      Sword_Basic_Hit2_Uppercut_003: 1773736447
+      Sword_Basic_Hit2_Uppercut_004: -294985911
+      Sword_Basic_Hit2_Uppercut_005: 1271876225
+      Sword_Basic_Hit2_Uppercut_006: 1216323077
+      Sword_Basic_Hit2_Uppercut_007: 793773700
+      Sword_Basic_Hit2_Uppercut_008: -1464034191
+      Sword_Basic_Hit2_Uppercut_009: -1509654466
+      Sword_Basic_Hit2_Uppercut_010: 859541172
+      Sword_Basic_Hit2_Uppercut_011: 606225318
+      Sword_Basic_Hit2_Uppercut_012: 1618657729
+      Sword_Basic_Hit2_Uppercut_013: 913829329
+      Sword_Basic_Hit2_Uppercut_014: -1424698820
+      Sword_Basic_Hit2_Uppercut_015: -908924811
+      Sword_Basic_Hit2_Uppercut_016: -807615310
+      Sword_Basic_Hit2_Uppercut_017: 1331025739
+      Sword_Basic_Hit2_Uppercut_018: -412737867
+      Sword_Basic_Hit2_Uppercut_019: -1701028517
+      Sword_Basic_Hit2_Uppercut_020: -1641758352
+      Sword_Basic_Hit2_Uppercut_021: 2055589595
+      Sword_Basic_Hit2_Uppercut_022: -1132110060
+      Sword_Basic_Hit2_Uppercut_023: -30774313
+      Sword_Basic_Hit2_Uppercut_024: 520716483
+      Sword_Basic_Hit2_Uppercut_025: 1559647527
+      Sword_Basic_Hit2_Uppercut_026: -476374041
+      Sword_Basic_Hit2_Uppercut_1: -6647926632828388977
+      Sword_Basic_Hit2_Uppercut_10: 4044034562856270841
+      Sword_Basic_Hit2_Uppercut_11: -153301087301323666
+      Sword_Basic_Hit2_Uppercut_12: -6413132390408546963
+      Sword_Basic_Hit2_Uppercut_13: -2490312168121234242
+      Sword_Basic_Hit2_Uppercut_14: 8453712825933219674
+      Sword_Basic_Hit2_Uppercut_15: -2421505301292472005
+      Sword_Basic_Hit2_Uppercut_16: -71496582249792539
+      Sword_Basic_Hit2_Uppercut_17: 6484564553759171986
+      Sword_Basic_Hit2_Uppercut_18: 8054733181979597575
+      Sword_Basic_Hit2_Uppercut_19: 7427802902491216237
+      Sword_Basic_Hit2_Uppercut_2: 3050366780956006188
+      Sword_Basic_Hit2_Uppercut_20: -3927937831096550386
+      Sword_Basic_Hit2_Uppercut_21: -8950313654410443298
+      Sword_Basic_Hit2_Uppercut_22: 7647104536851553655
+      Sword_Basic_Hit2_Uppercut_23: 8784938744963917037
+      Sword_Basic_Hit2_Uppercut_24: 3877976326266919489
+      Sword_Basic_Hit2_Uppercut_25: -3875325849918541528
+      Sword_Basic_Hit2_Uppercut_26: -751546191901267506
+      Sword_Basic_Hit2_Uppercut_27: 7876627761929558335
+      Sword_Basic_Hit2_Uppercut_28: 5397567535482655936
+      Sword_Basic_Hit2_Uppercut_29: 2223000128464631167
+      Sword_Basic_Hit2_Uppercut_3: 443737979449241115
+      Sword_Basic_Hit2_Uppercut_30: -7111003723472977139
+      Sword_Basic_Hit2_Uppercut_31: -7422125313055530129
+      Sword_Basic_Hit2_Uppercut_32: 8911329016375307913
+      Sword_Basic_Hit2_Uppercut_33: -5581290972027261177
+      Sword_Basic_Hit2_Uppercut_34: -6804769614376002288
+      Sword_Basic_Hit2_Uppercut_35: -9076270414378154350
+      Sword_Basic_Hit2_Uppercut_36: 7705059515187669410
+      Sword_Basic_Hit2_Uppercut_37: 4633247907151629694
+      Sword_Basic_Hit2_Uppercut_38: -9198282323214584180
+      Sword_Basic_Hit2_Uppercut_39: -6501785959067977837
+      Sword_Basic_Hit2_Uppercut_4: -8856086626924871703
+      Sword_Basic_Hit2_Uppercut_40: -2737750126963558204
+      Sword_Basic_Hit2_Uppercut_41: -6339977456064589114
+      Sword_Basic_Hit2_Uppercut_42: -2222715779833430542
+      Sword_Basic_Hit2_Uppercut_43: 8816755825882230920
+      Sword_Basic_Hit2_Uppercut_44: -7636851593441118491
+      Sword_Basic_Hit2_Uppercut_45: 8072534807534261829
+      Sword_Basic_Hit2_Uppercut_46: 1160621409485871910
+      Sword_Basic_Hit2_Uppercut_47: 3787280963607240264
+      Sword_Basic_Hit2_Uppercut_48: -2093571798483905890
+      Sword_Basic_Hit2_Uppercut_49: 645661733860163823
+      Sword_Basic_Hit2_Uppercut_5: 9185923636682919225
+      Sword_Basic_Hit2_Uppercut_50: 8216107228165383728
+      Sword_Basic_Hit2_Uppercut_51: -5380848195957353715
+      Sword_Basic_Hit2_Uppercut_52: -4230958742826768073
+      Sword_Basic_Hit2_Uppercut_53: 2717666661760768145
+      Sword_Basic_Hit2_Uppercut_54: 58175292822376192
+      Sword_Basic_Hit2_Uppercut_55: -4424572400096515561
+      Sword_Basic_Hit2_Uppercut_56: 1480809798966642107
+      Sword_Basic_Hit2_Uppercut_57: -6180593882614733273
+      Sword_Basic_Hit2_Uppercut_58: 6183948074380071100
+      Sword_Basic_Hit2_Uppercut_59: -2660583152726665922
+      Sword_Basic_Hit2_Uppercut_6: -2615487634367936625
+      Sword_Basic_Hit2_Uppercut_60: 4740605080979323187
+      Sword_Basic_Hit2_Uppercut_61: -8755641583427828267
+      Sword_Basic_Hit2_Uppercut_62: 6485588620633268049
+      Sword_Basic_Hit2_Uppercut_7: 467835262704826877
+      Sword_Basic_Hit2_Uppercut_8: -4363420682795348006
+      Sword_Basic_Hit2_Uppercut_9: -4632215011695868339
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

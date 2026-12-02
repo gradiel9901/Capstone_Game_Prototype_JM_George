@@ -16,9 +16,28 @@ public class SwordCombatVfx : MonoBehaviour
     private static Sprite cachedSpinRing;
     private static Sprite cachedStarFlash;
     private static Sprite cachedJudgmentLine;
+    private static readonly Dictionary<string, GameObject> pixelFxCache = new Dictionary<string, GameObject>();
+    private static int activeHitStopId = 0;
+    private static bool isApplicationQuitting = false;
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        isApplicationQuitting = false;
+        activeHitStopId = 0;
+        runner = null;
+        pixelFxCache.Clear();
+    }
+
+    private void OnApplicationQuit()
+    {
+        isApplicationQuitting = true;
+        Time.timeScale = 1f;
+    }
 
     private static SwordCombatVfx EnsureRunner()
     {
+        if (isApplicationQuitting || !Application.isPlaying) return null;
         if (runner == null)
         {
             var go = new GameObject("SwordCombatVfxRunner");
@@ -26,6 +45,80 @@ public class SwordCombatVfx : MonoBehaviour
             runner = go.AddComponent<SwordCombatVfx>();
         }
         return runner;
+    }
+
+    private void OnDestroy()
+    {
+        if (runner == this)
+        {
+            Time.timeScale = 1f;
+            runner = null;
+        }
+    }
+
+    /// <summary>
+    /// Overlap-safe micro hit-stop (game-feel skill): slows Time.timeScale briefly and restores via real time.
+    /// </summary>
+    public static void TriggerHitStop(float duration, float slowScale = 0.08f)
+    {
+        if (duration <= 0.001f || isApplicationQuitting || !Application.isPlaying) return;
+        var r = EnsureRunner();
+        if (r != null) r.StartCoroutine(HitStopRoutine(duration, slowScale));
+    }
+
+    private static IEnumerator HitStopRoutine(float duration, float slowScale)
+    {
+        int myId = ++activeHitStopId;
+        Time.timeScale = Mathf.Clamp(slowScale, 0.02f, 0.5f);
+        yield return new WaitForSecondsRealtime(duration);
+        if (myId == activeHitStopId)
+        {
+            Time.timeScale = 1f;
+        }
+    }
+
+    /// <summary>
+    /// Spawns a PixelFX prefab from Assets/Resources/PixelFX/<prefabName>.prefab with crisp directional orientation.
+    /// </summary>
+    public static GameObject SpawnPixelFx(
+        string prefabName,
+        Vector3 worldPos,
+        Vector2 dir,
+        float scale = 1f,
+        bool rotateToDir = true,
+        float speedMult = 1f,
+        Color? tint = null)
+    {
+        if (isApplicationQuitting || !Application.isPlaying) return null;
+        if (!pixelFxCache.TryGetValue(prefabName, out var prefab) || prefab == null)
+        {
+            prefab = Resources.Load<GameObject>("PixelFX/" + prefabName);
+            pixelFxCache[prefabName] = prefab;
+        }
+        if (prefab == null) return null;
+
+        Vector2 d = dir.sqrMagnitude > 0.0001f ? dir.normalized : Vector2.right;
+        Quaternion rot = rotateToDir
+            ? Quaternion.Euler(0f, 0f, Mathf.Atan2(d.y, d.x) * Mathf.Rad2Deg)
+            : Quaternion.identity;
+
+        var inst = Instantiate(prefab, worldPos, rot);
+        float sy = (rotateToDir && d.x < -0.05f) ? -scale : scale;
+        inst.transform.localScale = new Vector3(scale, sy, 1f);
+
+        if (tint.HasValue)
+        {
+            var sr = inst.GetComponent<SpriteRenderer>();
+            if (sr != null) sr.color = tint.Value;
+        }
+
+        if (speedMult > 0.05f && Mathf.Abs(speedMult - 1f) > 0.01f)
+        {
+            var anim = inst.GetComponent<Animator>();
+            if (anim != null) anim.speed = speedMult;
+        }
+
+        return inst;
     }
 
     // =========================================================================
@@ -188,7 +281,8 @@ public class SwordCombatVfx : MonoBehaviour
     }
 
     // =========================================================================
-    // 1. BASIC SWORD — Disciplined Steel & Azure Wind
+    // 1. BASIC SWORD — Disciplined Knight (3-Hit Steel & Azure Style)
+    //    Hit 1: Crisp Steel Slash -> Hit 2: Rising Uppercut -> Hit 3: Piercing Wind-Lance Thrust
     // =========================================================================
 
     public static void PlayBasicSwordStep(int stepIdx, Vector3 playerPos, Vector2 dir, int stepDamage)
@@ -200,38 +294,34 @@ public class SwordCombatVfx : MonoBehaviour
 
         switch (stepIdx)
         {
-            case 0: // Clean horizontal steel cleave
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.25f, 1f, steel, azure, 0.16f, 0f));
-                MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 0.95f), steel, azure, 8, ParticleShapeKind.SharpSpark);
+            case 0: // Hit 1: Disciplined horizontal steel slash
+                if (SpawnPixelFx("Sword_Basic_Hit1_Slash", center + (Vector3)(d * 0.45f), d, 0.95f, true, 1.35f) == null)
+                    EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.25f, 1f, steel, azure, 0.16f, 0f));
+                MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 0.90f), steel, azure, 7, ParticleShapeKind.SharpSpark);
                 break;
 
-            case 1: // Reverse rising steel cut
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.32f, -1f, azure, Color.white, 0.16f, 12f));
-                MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 1.0f), azure, Color.white, 10, ParticleShapeKind.SharpSpark);
+            case 1: // Hit 2: Rising steel uppercut
+                if (SpawnPixelFx("Sword_Basic_Hit2_Uppercut", center + (Vector3)(d * 0.45f), d, 0.95f, true, 1.30f) == null)
+                    EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.32f, -1f, azure, Color.white, 0.16f, 12f));
+                MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 0.95f), azure, Color.white, 9, ParticleShapeKind.SharpSpark);
                 break;
 
-            case 2: // Piercing wind-lance thrust
-                EnsureRunner().StartCoroutine(ThrustLanceRoutine(center, d, 1.45f, steel, azure, 0.18f));
-                MagicCastVfx.SpawnImpactRing(center - (Vector3)(d * 0.25f), 0.95f, azure, 0.18f);
-                break;
-
-            case 3: // 360-degree steel cyclone spin cut
-                EnsureRunner().StartCoroutine(SpinRingRoutine(center, 1.55f, steel, azure, 0.22f, -720f));
-                MagicCastVfx.SpawnImpactBurst(center, steel, azure, 14, ParticleShapeKind.SharpSpark);
-                break;
-
-            default: // Sky-splitting overhead cleave + short Steel Wind Wave
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.65f, 1f, Color.white, azure, 0.22f, 0f));
-                EnsureRunner().StartCoroutine(StarFlashRoutine(center + (Vector3)(d * 1.15f), 1.1f, Color.white, 0.20f));
+            default: // Hit 3 (Finisher): Piercing Wind-Lance Thrust + Steel Wind Wave
+                if (SpawnPixelFx("Sword_Basic_Hit3_Thrust", center + (Vector3)(d * 0.35f), d, 1.05f, true, 1.25f) == null)
+                    EnsureRunner().StartCoroutine(ThrustLanceRoutine(center, d, 1.45f, steel, azure, 0.18f));
+                SpawnPixelFx("Sword_Impact_Crit", center + (Vector3)(d * 1.35f), d, 0.72f, false, 1.35f);
+                TriggerHitStop(0.042f, 0.12f);
                 EnsureRunner().StartCoroutine(TravellingSlashWaveRoutine(
-                    center + (Vector3)(d * 0.85f), d, 4.2f, 15f, 1.25f,
-                    Mathf.Max(1, Mathf.RoundToInt(stepDamage * 0.55f)), azure, Color.white));
+                    center + (Vector3)(d * 0.85f), d, 4.4f, 15f, 1.15f,
+                    Mathf.Max(1, Mathf.RoundToInt(stepDamage * 0.50f)), azure, Color.white));
                 break;
         }
     }
 
     // =========================================================================
-    // 2. EPIC SWORD (DUAL CUTLASSES) — Acrobatic Twin-Blade Dark-Flame Assassin
+    // 2. EPIC SWORD (DUAL CUTLASSES) — Shadow Corsair Assassin (5-Hit Flurry Style)
+    //    Hit 1: Twin X-Cross -> Hit 2: Cutlass Flurry -> Hit 3: Raking Claw Dash
+    //    -> Hit 4: 360° Cutlass Spin -> Hit 5: Eclipse Dark-Flame Detonation
     // =========================================================================
 
     public static void PlayDualCutlassStep(int stepIdx, Vector3 playerPos, Vector2 dir, int stepDamage, bool isBlackFlame)
@@ -241,48 +331,50 @@ public class SwordCombatVfx : MonoBehaviour
         Color primary = isBlackFlame ? new Color(1f, 0.20f, 0.56f, 0.98f) : new Color(0.76f, 0.26f, 1f, 0.95f);
         Color secondary = isBlackFlame ? new Color(0.16f, 0.04f, 0.24f, 0.96f) : new Color(1f, 0.30f, 0.64f, 0.92f);
         Color core = isBlackFlame ? new Color(1f, 0.72f, 0.88f, 1f) : new Color(0.95f, 0.84f, 1f, 1f);
-        float boost = isBlackFlame ? 1.22f : 1.0f;
+        float boost = isBlackFlame ? 1.18f : 1.0f;
 
         switch (stepIdx)
         {
-            case 0: // Hit 1: Twin-Snap X-Cross Slash (2 rapid crossing cutlass arcs + intersection glint)
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.30f * boost, 1f, primary, core, 0.15f, 24f));
-                EnsureRunner().StartCoroutine(DelayedSweepArcRoutine(center, d, 1.30f * boost, -1f, secondary, primary, 0.15f, -24f, 0.045f));
-                EnsureRunner().StartCoroutine(StarFlashRoutine(center + (Vector3)(d * 1.05f), 0.95f * boost, core, 0.18f));
+            case 0: // Hit 1: Instant Twin-Blade X-Cross
+                if (SpawnPixelFx("Sword_Epic_Hit1_DoubleSlash", center + (Vector3)(d * 0.50f), d, 0.95f * boost, true, 1.55f) == null)
+                    EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.30f * boost, 1f, primary, core, 0.15f, 24f));
+                MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 1.0f), primary, core, 10, ParticleShapeKind.FlameWisp);
                 break;
 
-            case 1: // Hit 2: Triple Cutlass Flurry (3 staggered ultra-fast diagonal ribbons)
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.25f * boost, 1f, primary, core, 0.13f, 28f));
-                EnsureRunner().StartCoroutine(DelayedSweepArcRoutine(center, d, 1.35f * boost, -1f, secondary, core, 0.13f, -28f, 0.04f));
-                EnsureRunner().StartCoroutine(DelayedSweepArcRoutine(center, d, 1.42f * boost, 1f, core, primary, 0.15f, 0f, 0.08f));
-                MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 1.05f), primary, secondary, 14, ParticleShapeKind.FlameWisp);
+            case 1: // Hit 2: Blistering Cutlass Flurry
+                if (SpawnPixelFx("Sword_Epic_Hit2_Flurry", center + (Vector3)(d * 0.55f), d, 0.98f * boost, true, 1.60f) == null)
+                    EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.35f * boost, -1f, secondary, core, 0.13f, -28f));
+                MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 1.05f), primary, secondary, 12, ParticleShapeKind.FlameWisp);
                 break;
 
-            case 2: // Hit 3: Phantom Corkscrew Dash (3 afterimage rings + twin spiral arcs)
+            case 2: // Hit 3: Raking Shadow Dash-Cut + Phantom Rings
                 EnsureRunner().StartCoroutine(PhantomDashRingsRoutine(center, d, primary, secondary, 3));
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center + (Vector3)(d * 0.45f), d, 1.45f * boost, 1f, primary, core, 0.17f, 15f));
-                EnsureRunner().StartCoroutine(DelayedSweepArcRoutine(center + (Vector3)(d * 0.75f), d, 1.45f * boost, -1f, secondary, core, 0.17f, -15f, 0.05f));
+                if (SpawnPixelFx("Sword_Epic_Hit3_ClawDash", center + (Vector3)(d * 0.65f), d, 1.05f * boost, true, 1.45f) == null)
+                    EnsureRunner().StartCoroutine(SweepArcRoutine(center + (Vector3)(d * 0.45f), d, 1.45f * boost, 1f, primary, core, 0.17f, 15f));
                 break;
 
-            case 3: // Hit 4: Crimson Scissor-Rip (wide converging pincer-X + dark star-burst)
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.62f * boost, 1f, primary, core, 0.19f, 38f));
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.62f * boost, -1f, secondary, core, 0.19f, -38f));
-                EnsureRunner().StartCoroutine(StarFlashRoutine(center + (Vector3)(d * 1.2f), 1.35f * boost, primary, 0.24f));
-                MagicCastVfx.SpawnImpactRing(center + (Vector3)(d * 1.2f), 1.45f * boost, primary, 0.22f);
-                MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 1.2f), primary, secondary, 18, ParticleShapeKind.FlameWisp);
+            case 3: // Hit 4: Acrobatic 360° Twin-Cutlass Cyclone Spin
+                if (SpawnPixelFx("Sword_Epic_Hit4_SpinCut", center, d, 1.08f * boost, false, 1.45f) == null)
+                    EnsureRunner().StartCoroutine(SpinRingRoutine(center, 1.6f * boost, primary, core, 0.20f, -860f));
+                MagicCastVfx.SpawnImpactBurst(center, primary, secondary, 16, ParticleShapeKind.FlameWisp);
                 break;
 
-            default: // Hit 5: Eclipse Thousand-Cuts (5-slash Judgement-Cut web + Dark-Flame shockwave)
-                Vector2 webCenter = (Vector2)center + d * 1.65f;
+            default: // Hit 5 (Finisher): Eclipse Dark-Flame Detonation + Judgement-Cut Web
+                Vector2 webCenter = (Vector2)center + d * 1.45f;
+                SpawnPixelFx("Sword_Epic_Hit5_DarkExplosion", (Vector3)webCenter, d, 0.88f * boost, false, 1.55f);
+                SpawnPixelFx("Sword_Epic_Hit1_DoubleSlash", (Vector3)webCenter, d, 1.15f * boost, true, 1.35f);
+                TriggerHitStop(0.062f, 0.08f);
                 EnsureRunner().StartCoroutine(JudgementCutWebRoutine(
-                    webCenter, 1.85f * boost, Mathf.Max(1, Mathf.RoundToInt(stepDamage * 0.45f)),
+                    webCenter, 1.65f * boost, Mathf.Max(1, Mathf.RoundToInt(stepDamage * 0.42f)),
                     primary, secondary, core));
                 break;
         }
     }
 
     // =========================================================================
-    // 3. LEGENDARY SWORD (EXCALIBUR GREATSWORD) — Weightless Radiant Sovereign
+    // 3. LEGENDARY SWORD (EXCALIBUR GREATSWORD) — Radiant Sovereign (4-Hit Style)
+    //    Hit 1: Wide Sovereign Sweep -> Hit 2: Royal Golden X-Cleave
+    //    -> Hit 3: Sacred Heavy Cleave -> Hit 4: EXCALIBUR SMITE + HOLY PILLAR!
     // =========================================================================
 
     public static void PlayExcaliburStep(int stepIdx, Vector3 playerPos, Vector2 dir, int stepDamage, bool isHolyArmor)
@@ -292,48 +384,101 @@ public class SwordCombatVfx : MonoBehaviour
         Color gold = new Color(1f, 0.88f, 0.34f, 0.98f);
         Color holyWhite = new Color(1f, 0.99f, 0.88f, 1f);
         Color skyAzure = new Color(0.55f, 0.92f, 1f, 0.95f);
-        float boost = isHolyArmor ? 1.22f : 1.0f;
+        float boost = isHolyArmor ? 1.18f : 1.0f;
 
         switch (stepIdx)
         {
-            case 0: // Hit 1: Weightless Sovereign Sweep (massive, effortless golden crescent)
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.72f * boost, 1f, gold, holyWhite, 0.18f, 0f));
-                EnsureRunner().StartCoroutine(DelayedSweepArcRoutine(center, d, 1.50f * boost, 1f, skyAzure, holyWhite, 0.16f, 0f, 0.03f));
-                MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 1.2f), gold, holyWhite, 12, ParticleShapeKind.SharpSpark);
+            case 0: // Hit 1: Wide Sovereign Sweep
+                if (SpawnPixelFx("Sword_Leg_Hit1_Sweep", center + (Vector3)(d * 0.55f), d, 1.08f * boost, true, 1.40f) == null)
+                    EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.72f * boost, 1f, gold, holyWhite, 0.18f, 0f));
+                MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 1.15f), gold, holyWhite, 12, ParticleShapeKind.SharpSpark);
                 break;
 
-            case 1: // Hit 2: Radiant Rising Arc + Celestial 4-Point Star-Crest
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.80f * boost, -1f, holyWhite, gold, 0.18f, 14f));
-                EnsureRunner().StartCoroutine(StarFlashRoutine(center + (Vector3)(d * 1.35f) + new Vector3(0f, 0.28f, 0f), 1.45f * boost, holyWhite, 0.24f));
+            case 1: // Hit 2: Royal Golden Crossing Cleave
+                if (SpawnPixelFx("Sword_Leg_Hit2_Cross", center + (Vector3)(d * 0.60f), d, 1.12f * boost, true, 1.35f) == null)
+                    EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.80f * boost, -1f, holyWhite, gold, 0.18f, 14f));
                 MagicCastVfx.SpawnImpactBurst(center + (Vector3)(d * 1.25f), gold, skyAzure, 14, ParticleShapeKind.SharpSpark);
                 break;
 
-            case 2: // Hit 3: Excalibur Flash-Step Sword-Light Lance
-                EnsureRunner().StartCoroutine(ThrustLanceRoutine(center, d, 2.05f * boost, gold, holyWhite, 0.20f));
-                MagicCastVfx.SpawnCastSigil(center + (Vector3)(d * 0.2f), 1.15f * boost, gold, 0.24f, 17);
+            case 2: // Hit 3: Sacred Overhead Heavy Cleave + Travelling Golden Wave
+                if (SpawnPixelFx("Sword_Leg_Hit3_SacredCleave", center + (Vector3)(d * 0.65f), d, 1.10f * boost, true, 1.50f) == null)
+                    EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 1.95f * boost, 1f, gold, holyWhite, 0.22f, 0f));
+                TriggerHitStop(0.048f, 0.10f);
                 EnsureRunner().StartCoroutine(TravellingSlashWaveRoutine(
-                    center + (Vector3)(d * 0.9f), d, 5.2f, 20f, 1.35f * boost,
+                    center + (Vector3)(d * 0.90f), d, 5.4f, 20f, 1.35f * boost,
                     Mathf.Max(1, Mathf.RoundToInt(stepDamage * 0.45f)), gold, holyWhite));
                 break;
 
-            case 3: // Hit 4: Ring of the Chosen (360° Weightless Golden Halo + Sacred Ground Circle)
-                EnsureRunner().StartCoroutine(SpinRingRoutine(center, 2.05f * boost, gold, holyWhite, 0.24f, -960f));
-                MagicCastVfx.SpawnCastSigil(playerPos + new Vector3(0f, -0.1f, 0f), 2.15f * boost, skyAzure, 0.34f, 6);
-                MagicCastVfx.SpawnImpactBurst(center, gold, skyAzure, 20, ParticleShapeKind.SharpSpark);
-                break;
-
-            default: // Hit 5: EXCALIBUR — Promised Victory Sword-Beam Wave!
-                EnsureRunner().StartCoroutine(SweepArcRoutine(center, d, 2.25f * boost, 1f, holyWhite, gold, 0.24f, 0f));
-                EnsureRunner().StartCoroutine(StarFlashRoutine(center + (Vector3)(d * 0.9f), 1.95f * boost, holyWhite, 0.28f));
-                MagicCastVfx.SpawnCastSigil(playerPos + new Vector3(0f, -0.1f, 0f), 2.4f * boost, gold, 0.42f, 6);
+            default: // Hit 4 (Finisher): EXCALIBUR — Heavenly Smite + Sacred Pillar + Sword-Beam!
+                Vector3 smitePos = center + (Vector3)(d * 1.75f);
+                SpawnPixelFx("Sword_Leg_Hit4_Smite", smitePos, d, 0.96f * boost, false, 1.55f);
+                SpawnPixelFx("Sword_Leg_Hit4_Pillar", smitePos + (Vector3)(d * 1.4f), d, 0.85f * boost, false, 1.65f);
+                TriggerHitStop(0.082f, 0.06f);
+                MagicCastVfx.SpawnCastSigil(playerPos + new Vector3(0f, -0.1f, 0f), 2.2f * boost, gold, 0.38f, 6);
                 MagicCastVfx.SpawnMagicBeam(
-                    center + (Vector3)(d * 0.55f), d, 7.5f * boost, 1.55f * boost,
+                    center + (Vector3)(d * 0.55f), d, 7.2f * boost, 1.45f * boost,
                     Mathf.Max(1, Mathf.RoundToInt(stepDamage * 0.65f)),
-                    gold, holyWhite, 0.36f, ParticleShapeKind.SharpSpark);
-                // 3 heavenly light pillars erupting along the Excalibur beam path
-                EnsureRunner().StartCoroutine(ExcaliburLightPillarsRoutine(center, d, gold, holyWhite, 3));
+                    gold, holyWhite, 0.34f, ParticleShapeKind.SharpSpark);
                 break;
         }
+    }
+
+    // =========================================================================
+    // 4. DEDICATED PIXELFX SKILL VFX (Q & E) FOR EACH SWORD TIER
+    // =========================================================================
+
+    public static void PlaySkillQVfx(SwordSkillTheme theme, Vector3 playerPos, Vector2 dir, bool ultActive)
+    {
+        Vector2 d = dir.sqrMagnitude > 0.0001f ? dir.normalized : Vector2.right;
+        Vector3 center = playerPos + new Vector3(0f, 0.25f, 0f);
+        float boost = ultActive ? 1.20f : 1.0f;
+
+        if (theme == SwordSkillTheme.LegendaryHoly)
+        {
+            SpawnPixelFx("Sword_Leg_SkillQ_HolyLight", playerPos + new Vector3(0f, 0.1f, 0f), d, 0.95f * boost, false, 1.45f);
+            if (ultActive)
+            {
+                SpawnPixelFx("Sword_Leg_Hit4_Smite", center + (Vector3)(d * 1.4f), d, 1.0f, false, 1.50f);
+                TriggerHitStop(0.065f, 0.08f);
+            }
+        }
+        else if (theme == SwordSkillTheme.EpicDarkFlame)
+        {
+            SpawnPixelFx("Sword_Epic_SkillQ_DarkReap", center + (Vector3)(d * 0.55f), d, 1.12f * boost, true, 1.55f);
+            if (ultActive)
+                SpawnPixelFx("Sword_Epic_Hit5_DarkExplosion", center + (Vector3)(d * 1.25f), d, 0.78f, false, 1.65f);
+            TriggerHitStop(0.055f, 0.09f);
+        }
+        else
+        {
+            SpawnPixelFx("Sword_Basic_SkillQ_Cleave", center + (Vector3)(d * 0.55f), d, 1.05f, true, 1.55f);
+            TriggerHitStop(0.052f, 0.10f);
+        }
+    }
+
+    public static void PlaySkillEVfx(SwordSkillTheme theme, Vector3 playerPos)
+    {
+        Vector3 center = playerPos + new Vector3(0f, 0.15f, 0f);
+        if (theme == SwordSkillTheme.LegendaryHoly)
+        {
+            SpawnPixelFx("Sword_Leg_SkillE_SeraphWings", center, Vector2.right, 1.05f, false, 1.35f);
+            TriggerHitStop(0.055f, 0.12f);
+        }
+        else if (theme == SwordSkillTheme.EpicDarkFlame)
+        {
+            SpawnPixelFx("Sword_Epic_SkillE_BlackFlame", center, Vector2.right, 1.15f, false, 1.25f);
+            SpawnPixelFx("Sword_Epic_Hit5_DarkExplosion", center, Vector2.right, 0.85f, false, 1.55f);
+            TriggerHitStop(0.055f, 0.12f);
+        }
+        else
+        {
+            SpawnPixelFx("Sword_Basic_SkillE_Whirlwind", center, Vector2.right, 1.18f, false, 1.35f);
+        }
+    }
+
+    public static void PlayWhirlwindPulse(Vector3 playerPos)
+    {
+        SpawnPixelFx("Sword_Basic_SkillE_Whirlwind", playerPos + new Vector3(0f, 0.15f, 0f), Vector2.right, 1.15f, false, 1.45f);
     }
 
     // =========================================================================

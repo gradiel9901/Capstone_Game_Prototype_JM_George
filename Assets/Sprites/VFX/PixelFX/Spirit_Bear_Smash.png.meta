@@ -1,0 +1,2968 @@
+fileFormatVersion: 2
+guid: 6c1f17da3a2d8ab4da126bb74568498f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -173630379614540781
+    second: Spirit_Bear_Smash_0
+  - first:
+      213: -7637431934760093730
+    second: Spirit_Bear_Smash_1
+  - first:
+      213: -6613587207177681680
+    second: Spirit_Bear_Smash_2
+  - first:
+      213: -8377939796557948648
+    second: Spirit_Bear_Smash_3
+  - first:
+      213: 829062934113291643
+    second: Spirit_Bear_Smash_4
+  - first:
+      213: -794510483754552681
+    second: Spirit_Bear_Smash_5
+  - first:
+      213: 8272173607848361273
+    second: Spirit_Bear_Smash_6
+  - first:
+      213: 7718885106717316109
+    second: Spirit_Bear_Smash_7
+  - first:
+      213: 3768028841698462004
+    second: Spirit_Bear_Smash_8
+  - first:
+      213: -8642800523461534032
+    second: Spirit_Bear_Smash_9
+  - first:
+      213: 1831046468094866560
+    second: Spirit_Bear_Smash_10
+  - first:
+      213: 7615417054132606684
+    second: Spirit_Bear_Smash_11
+  - first:
+      213: 5049321267162391914
+    second: Spirit_Bear_Smash_12
+  - first:
+      213: 5989964065630206698
+    second: Spirit_Bear_Smash_13
+  - first:
+      213: 6774642476232038235
+    second: Spirit_Bear_Smash_14
+  - first:
+      213: -641886523271228315
+    second: Spirit_Bear_Smash_15
+  - first:
+      213: 7234886532967689469
+    second: Spirit_Bear_Smash_16
+  - first:
+      213: 5720164394660532624
+    second: Spirit_Bear_Smash_17
+  - first:
+      213: 4180578207251417784
+    second: Spirit_Bear_Smash_18
+  - first:
+      213: -4752797877640577562
+    second: Spirit_Bear_Smash_19
+  - first:
+      213: -3807377615088688611
+    second: Spirit_Bear_Smash_20
+  - first:
+      213: 1411677731286640403
+    second: Spirit_Bear_Smash_21
+  - first:
+      213: -6586387211834138225
+    second: Spirit_Bear_Smash_22
+  - first:
+      213: 907230835749594321
+    second: Spirit_Bear_Smash_23
+  - first:
+      213: 8464981880040707603
+    second: Spirit_Bear_Smash_24
+  - first:
+      213: -8862213325053595117
+    second: Spirit_Bear_Smash_25
+  - first:
+      213: 8903200570481281226
+    second: Spirit_Bear_Smash_26
+  - first:
+      213: -790372086876403057
+    second: Spirit_Bear_Smash_27
+  - first:
+      213: -7843863222504787218
+    second: Spirit_Bear_Smash_28
+  - first:
+      213: -5200441600513714676
+    second: Spirit_Bear_Smash_29
+  - first:
+      213: 2873881054797500466
+    second: Spirit_Bear_Smash_30
+  - first:
+      213: -5559154609248890118
+    second: Spirit_Bear_Smash_31
+  - first:
+      213: -7924031455989884371
+    second: Spirit_Bear_Smash_32
+  - first:
+      213: 5327605795919611508
+    second: Spirit_Bear_Smash_33
+  - first:
+      213: -7910582898807122820
+    second: Spirit_Bear_Smash_34
+  - first:
+      213: 36096667421758978
+    second: Spirit_Bear_Smash_35
+  - first:
+      213: 1268205036808317449
+    second: Spirit_Bear_Smash_36
+  - first:
+      213: -3296465913657551002
+    second: Spirit_Bear_Smash_37
+  - first:
+      213: -552857564571494615
+    second: Spirit_Bear_Smash_38
+  - first:
+      213: 1281359439477175424
+    second: Spirit_Bear_Smash_39
+  - first:
+      213: -5029371692023471793
+    second: Spirit_Bear_Smash_40
+  - first:
+      213: 5478654801465309276
+    second: Spirit_Bear_Smash_41
+  - first:
+      213: 6455863259485930281
+    second: Spirit_Bear_Smash_42
+  - first:
+      213: 1368080491323912788
+    second: Spirit_Bear_Smash_43
+  - first:
+      213: 1800493320994054632
+    second: Spirit_Bear_Smash_44
+  - first:
+      213: 6615368743113895876
+    second: Spirit_Bear_Smash_45
+  - first:
+      213: -25012488764884047
+    second: Spirit_Bear_Smash_46
+  - first:
+      213: 1707703588075420131
+    second: Spirit_Bear_Smash_47
+  - first:
+      213: -8948330172820694327
+    second: Spirit_Bear_Smash_48
+  - first:
+      213: 4685895466234129034
+    second: Spirit_Bear_Smash_49
+  - first:
+      213: 4257354359538121827
+    second: Spirit_Bear_Smash_50
+  - first:
+      213: -469235262249123320
+    second: Spirit_Bear_Smash_51
+  - first:
+      213: -7881071087825699303
+    second: Spirit_Bear_Smash_52
+  - first:
+      213: -2120909385932369588
+    second: Spirit_Bear_Smash_53
+  - first:
+      213: 6484641047264281024
+    second: Spirit_Bear_Smash_54
+  - first:
+      213: 4618145080780609960
+    second: Spirit_Bear_Smash_55
+  - first:
+      213: 6342064886596946841
+    second: Spirit_Bear_Smash_56
+  - first:
+      213: 7341702554136013951
+    second: Spirit_Bear_Smash_57
+  - first:
+      213: 5202976360361668403
+    second: Spirit_Bear_Smash_58
+  - first:
+      213: 6831234171351046462
+    second: Spirit_Bear_Smash_59
+  - first:
+      213: -4149074488138865979
+    second: Spirit_Bear_Smash_60
+  - first:
+      213: -7579549067655955832
+    second: Spirit_Bear_Smash_61
+  - first:
+      213: -6287018474121604557
+    second: Spirit_Bear_Smash_62
+  - first:
+      213: 7632354131622419525
+    second: Spirit_Bear_Smash_63
+  - first:
+      213: -4521583385975229137
+    second: Spirit_Bear_Smash_64
+  - first:
+      213: -3453723353308394804
+    second: Spirit_Bear_Smash_65
+  - first:
+      213: -171000544812730220
+    second: Spirit_Bear_Smash_66
+  - first:
+      213: -7903812119868640409
+    second: Spirit_Bear_Smash_67
+  - first:
+      213: 5954829100938630234
+    second: Spirit_Bear_Smash_68
+  - first:
+      213: 8223259711746200544
+    second: Spirit_Bear_Smash_69
+  - first:
+      213: -691174722737372167
+    second: Spirit_Bear_Smash_70
+  - first:
+      213: -4447638869142369696
+    second: Spirit_Bear_Smash_71
+  - first:
+      213: 8259281202916978652
+    second: Spirit_Bear_Smash_72
+  - first:
+      213: -4043771125855258708
+    second: Spirit_Bear_Smash_73
+  - first:
+      213: -177042267882985747
+    second: Spirit_Bear_Smash_74
+  - first:
+      213: 7680958750092391453
+    second: Spirit_Bear_Smash_75
+  - first:
+      213: -1276979856392657859
+    second: Spirit_Bear_Smash_76
+  - first:
+      213: 4032825734093561100
+    second: Spirit_Bear_Smash_77
+  - first:
+      213: -2238686358055991207
+    second: Spirit_Bear_Smash_78
+  - first:
+      213: 3691012964596412609
+    second: Spirit_Bear_Smash_79
+  - first:
+      213: -4174312842738129033
+    second: Spirit_Bear_Smash_80
+  - first:
+      213: -5661605392360388733
+    second: Spirit_Bear_Smash_81
+  - first:
+      213: -4163533966869639158
+    second: Spirit_Bear_Smash_82
+  - first:
+      213: -4745360885716185644
+    second: Spirit_Bear_Smash_83
+  - first:
+      213: 1639821989700693933
+    second: Spirit_Bear_Smash_84
+  - first:
+      213: -1248762647212345870
+    second: Spirit_Bear_Smash_85
+  - first:
+      213: -954531019459206798
+    second: Spirit_Bear_Smash_86
+  - first:
+      213: 343056131262422652
+    second: Spirit_Bear_Smash_87
+  - first:
+      213: 5967953709273704706
+    second: Spirit_Bear_Smash_88
+  - first:
+      213: 7996924856066676039
+    second: Spirit_Bear_Smash_89
+  - first:
+      213: -6286006313685917774
+    second: Spirit_Bear_Smash_90
+  - first:
+      213: -2046705735394489622
+    second: Spirit_Bear_Smash_91
+  - first:
+      213: -2814400098062969763
+    second: Spirit_Bear_Smash_92
+  - first:
+      213: 8802817019600288062
+    second: Spirit_Bear_Smash_93
+  - first:
+      213: -3690797434369802580
+    second: Spirit_Bear_Smash_94
+  - first:
+      213: 8616447410079806347
+    second: Spirit_Bear_Smash_95
+  - first:
+      213: 924816390659507820
+    second: Spirit_Bear_Smash_96
+  - first:
+      213: 728046977505634621
+    second: Spirit_Bear_Smash_97
+  - first:
+      213: -7223834151416460316
+    second: Spirit_Bear_Smash_98
+  - first:
+      213: -8562106881168531113
+    second: Spirit_Bear_Smash_99
+  - first:
+      213: -3155033914850221018
+    second: Spirit_Bear_Smash_100
+  - first:
+      213: -1110564774045067799
+    second: Spirit_Bear_Smash_101
+  - first:
+      213: -8686405692629068314
+    second: Spirit_Bear_Smash_102
+  - first:
+      213: -8141441728312222427
+    second: Spirit_Bear_Smash_103
+  - first:
+      213: -852273318621944951
+    second: Spirit_Bear_Smash_104
+  - first:
+      213: 4633893698093269446
+    second: Spirit_Bear_Smash_105
+  - first:
+      213: -8701843756890365469
+    second: Spirit_Bear_Smash_106
+  - first:
+      213: -8604032763861997762
+    second: Spirit_Bear_Smash_107
+  - first:
+      213: -3865485416691626272
+    second: Spirit_Bear_Smash_108
+  - first:
+      213: -6813543165581730758
+    second: Spirit_Bear_Smash_109
+  - first:
+      213: 2146867119280796714
+    second: Spirit_Bear_Smash_110
+  - first:
+      213: -8164200784773193329
+    second: Spirit_Bear_Smash_111
+  - first:
+      213: 3150417653862749545
+    second: Spirit_Bear_Smash_112
+  - first:
+      213: -5750263328766473729
+    second: Spirit_Bear_Smash_113
+  - first:
+      213: 7456047340737408141
+    second: Spirit_Bear_Smash_114
+  - first:
+      213: 1078048293876756134
+    second: Spirit_Bear_Smash_115
+  - first:
+      213: -7530783766303803887
+    second: Spirit_Bear_Smash_116
+  - first:
+      213: -4725852956429427465
+    second: Spirit_Bear_Smash_117
+  - first:
+      213: -6858377484617860280
+    second: Spirit_Bear_Smash_118
+  - first:
+      213: 116951707634920313
+    second: Spirit_Bear_Smash_119
+  - first:
+      213: -8692521824311206653
+    second: Spirit_Bear_Smash_120
+  - first:
+      213: -3866773822373223825
+    second: Spirit_Bear_Smash_121
+  - first:
+      213: 4617853889251709149
+    second: Spirit_Bear_Smash_122
+  - first:
+      213: 8017382590118592892
+    second: Spirit_Bear_Smash_123
+  - first:
+      213: 7972118882959412376
+    second: Spirit_Bear_Smash_124
+  - first:
+      213: 1820901866546672975
+    second: Spirit_Bear_Smash_125
+  - first:
+      213: -5519429918990927647
+    second: Spirit_Bear_Smash_126
+  - first:
+      213: 4049992071619795202
+    second: Spirit_Bear_Smash_127
+  - first:
+      213: 7635195032410157917
+    second: Spirit_Bear_Smash_128
+  - first:
+      213: 1776520335981244495
+    second: Spirit_Bear_Smash_129
+  - first:
+      213: -769266975169898702
+    second: Spirit_Bear_Smash_130
+  - first:
+      213: -1549079616534145072
+    second: Spirit_Bear_Smash_131
+  - first:
+      213: 7620733677697920205
+    second: Spirit_Bear_Smash_132
+  - first:
+      213: -5409728877126223965
+    second: Spirit_Bear_Smash_133
+  - first:
+      213: 2238319643899784067
+    second: Spirit_Bear_Smash_134
+  - first:
+      213: -119541823282940893
+    second: Spirit_Bear_Smash_135
+  - first:
+      213: 6876725204497571366
+    second: Spirit_Bear_Smash_136
+  - first:
+      213: 17871269295059863
+    second: Spirit_Bear_Smash_137
+  - first:
+      213: 6444190722986968932
+    second: Spirit_Bear_Smash_138
+  - first:
+      213: 7688377966076742224
+    second: Spirit_Bear_Smash_139
+  - first:
+      213: 2297526856422248002
+    second: Spirit_Bear_Smash_140
+  - first:
+      213: 5521593405742354039
+    second: Spirit_Bear_Smash_141
+  - first:
+      213: -2222438320095553001
+    second: Spirit_Bear_Smash_142
+  - first:
+      213: -7435787212201170514
+    second: Spirit_Bear_Smash_143
+  - first:
+      213: -3287145608434953371
+    second: Spirit_Bear_Smash_144
+  - first:
+      213: 3553141481925552200
+    second: Spirit_Bear_Smash_145
+  - first:
+      213: -5321462229668375122
+    second: Spirit_Bear_Smash_146
+  - first:
+      213: 2889720107271028491
+    second: Spirit_Bear_Smash_147
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10ad27b808ad08348b2fb3befe6495dd
+      internalID: 969975261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_001
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8625ee338cd7a2d46b6ebed3a26cefd7
+      internalID: 1814288616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_002
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b917db1f10658be45a6e756e2e3b3262
+      internalID: -299730687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_003
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ee56af58fa11954db30031412f059ab
+      internalID: 431751885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4619c9d4703422f45af40f56e1f2d32f
+      internalID: 1388840194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_005
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 563464c78cf2a684e88f1c794ede3bc1
+      internalID: -1330296334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_006
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b76af4b192834945aa977c4cf0dd0bb
+      internalID: 2022054522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_007
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36454038aaa077743b591f5b0dc509ba
+      internalID: -572084780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_008
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 2080
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47ad70e4b2a0280468ee852bf1c10d58
+      internalID: -1652448371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c79580d0c9d8edb419193d5f63760318
+      internalID: 826744751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_010
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e01a67e2c096c945b28cf88bdd90f86
+      internalID: -320734082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_011
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f8f1ce2ca7f8e43a17b2c41f7d26f2
+      internalID: 1391517588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_012
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e0119e022fa83247b28465c572d5e9b
+      internalID: -711760533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_013
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1728bfd444176584582130da00f4ebfe
+      internalID: -712884673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_014
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0a7d3d9bc7044840a613634b8670952
+      internalID: 1084444607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_015
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05c2e493c0f56de4b9d40e6dff048adc
+      internalID: -2045472133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_016
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de842eb3c9f2e084197e2b4716b386b9
+      internalID: 1843678735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_017
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1872
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8c0b054f2ced24f858d8f5e1fe0e76
+      internalID: -737624787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5038bd7536bc14a46beeab274f0801c9
+      internalID: -147369993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_019
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1376aa33aae2cce4dab7baecd91cd37d
+      internalID: -1876884150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_020
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26ad80d85cbdecd4b869405db0753cea
+      internalID: -284803557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_021
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8bcb5ecbcc9c6945a4be49e63c59f96
+      internalID: 213384559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_022
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b169f9b02c18c2646a747d3621655910
+      internalID: 518194315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_023
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02a10796d19d0db41b9abca823708e17
+      internalID: 768906175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_024
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 754fa28f58d3e6142bd213a6260cc124
+      internalID: -1264787689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_025
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04b38f01421560c498316e0f62cdba9c
+      internalID: 2000450611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_026
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1664
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ee8a01800b19c943bd805ff1c455e2c
+      internalID: -595218625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbdec7108a6667d45bd40bd5f9e211d9
+      internalID: 2076742129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_028
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4b0fc10aff00064ead14d93c045c1d8
+      internalID: 1651826122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_029
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 413b7b44a35c62644adec93c02a296b7
+      internalID: 335450271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_030
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20e70b8eb02f5c54c99a2fb21b9d2329
+      internalID: -1845452812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_031
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99390b624a330a44d834f4d35d8fa476
+      internalID: 1113143445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_032
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a734747c01e5ae34ea4e964ccdfe2164
+      internalID: 579424019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_033
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba1c6a15a0d95a448a2ef34a3eec8b2e
+      internalID: -954194407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_034
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd4bdc3affee23a4fa8e92c2fa7f80ed
+      internalID: -115838001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_035
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1456
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f498b7b83cf465e40bff8614ac57877c
+      internalID: -490597588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eda1bed75ed97e747b58201959de6413
+      internalID: 2085857108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_037
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cfc59bcf1c222843bfa7d14ce2bbc2a
+      internalID: 1293462100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_038
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb0a35194b1e9c14d8edc60e6586cfcf
+      internalID: 390334671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_039
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb27313a3a2e3442a4550613bae61bd
+      internalID: 1845727299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_040
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 737ea20e0f914e6419911349e91af1c1
+      internalID: 471428145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_041
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93efe136c713f8e4182dea9e1c958628
+      internalID: 1912965848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_042
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1b001da4276b8a4398ec2b9de9f3ba7
+      internalID: 1474831056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_043
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09371c1a9f4b2e948b4de99a994f435b
+      internalID: 912737598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_044
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1248
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c504b76b990c24845bfa19b26d36842d
+      internalID: 1444226807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae8c92aadebcb5045933f9d36ab7cce5
+      internalID: 1674531835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_046
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f33ec1e8e3e8514686885e35846e872
+      internalID: 346962503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_047
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1f3232728801bb4394cf6e8d0417ca8
+      internalID: 1030913233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_048
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 747f6dbdb34fd244dac2b9e718e3b8cf
+      internalID: -732093848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_049
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3491e60f8c098949ba626cd2c685a69
+      internalID: -646445627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_050
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dc18d63205cd464abf2882bdd03e62b
+      internalID: -2142264865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_051
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad5e16b6a40e26849822244f046548fa
+      internalID: 516850874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_052
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95ba334cd8dd9f94fa9fc24a1ac78985
+      internalID: -198462707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_053
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1040
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38b054cd60629b443a14b95dc87eb4f3
+      internalID: 708053039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 659e2e654f40cee45a1135be522cdb4b
+      internalID: 1516193891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_055
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba4e7cfe1d23b774497e7a72f46547c4
+      internalID: -344480450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_056
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffde15f8d52cf1f4b8c3863d3dc720a8
+      internalID: 1842041927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_057
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39632eb8495ecbc458ab40cf4178196b
+      internalID: 1089719249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_058
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31a665ddcb6c45144ae7bc70ec466e19
+      internalID: -971805242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_059
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c64f40733b6d304887672dfa1d0894f
+      internalID: 1323153426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_060
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 369bd049bf6fbd14b9254014817cdbc9
+      internalID: -641376279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_061
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a3a987ca62fa2d4caa90541f02b3295
+      internalID: 157672634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_062
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 832
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f54b96ba6a31d6b4996550e3c39f6e68
+      internalID: -537675731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d489d543f8073c343b2dfeb78cd975fa
+      internalID: -812600962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_064
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee8cf9790038064419cf8cd56c55d495
+      internalID: 1898548517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_065
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adf6f55ce1724fe46a6f5f84d51e5c2a
+      internalID: -886819347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_066
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 834f843f05d6d1745aa0b0d26da66553
+      internalID: 1575183759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_067
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c957b40ccd92ce94d862c7dc587b836d
+      internalID: 2115029849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_068
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9179fba3b40faeb45b50d0ed18605261
+      internalID: -131244036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_069
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c265139518673fc4997c993c45c1403a
+      internalID: -773966266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_070
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42f3f41bb4200294b9d194ad8a13068e
+      internalID: -1341380852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_071
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 624
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c967ef1ad947c74c8892c4844e9dc92
+      internalID: -680557948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d000cffa868c8834ea2dafa4b4cc597f
+      internalID: 282126547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_073
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7692cbe20e006f6418e471456f1cde42
+      internalID: 58785386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_074
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d11a87d409fefdc45b72f0d755931298
+      internalID: 865596288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_075
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55609e8656f1086408b9bd5f31af227e
+      internalID: -1787934364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_076
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3c60bd6fde7b7d4fa99b0f23b010e4a
+      internalID: -1518374723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_077
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef71c92e48228d48bb0584b15f15ca7
+      internalID: -807413956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_078
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce570ceb85696cb418ac8e1a0f2147e7
+      internalID: -1970030313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_079
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd9e7ee759439ae4ca62f391946aba37
+      internalID: 1403370104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_080
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 416
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 254248bf16494d8459ee2671a1ec5914
+      internalID: 1782129024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_081
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9336c394f70c5f246a24f2daa7e9624a
+      internalID: -1199028337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_082
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1a546b50de01ec41900dc32eabd06ef
+      internalID: -1103952578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_083
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 994e71a0a2bae04419b743426456f7d6
+      internalID: -866156793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_084
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35239d6f30deb984981c9d22bf44d84b
+      internalID: -1567137933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_085
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b63d56ee6695b3348934fa53e5169c96
+      internalID: 799035889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_086
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e76b8ffacbc8fde439258d64013e1ca3
+      internalID: -1607332330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_087
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f36a66b565098a340b77ae84d8233cc9
+      internalID: 1056252970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_088
+      rect:
+        serializedVersion: 2
+        x: 2016
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96a8ad46716491b4a92a65fba1e7a2ab
+      internalID: -350999507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_089
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 208
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2a605f0d2a81404db3541a8204cc8fa
+      internalID: -1227272666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06ba9482bd5bfff4d898b1a4030b6c9e
+      internalID: -796369611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_091
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32f0be4a7bf7b7a47b059194e0cdd264
+      internalID: 1810894481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_092
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e248bac6c1bf3454d8fff6c754e9fbe1
+      internalID: 1318383020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_093
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29cbc1936bd747441816c8114b324f81
+      internalID: 67507751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_094
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4c6ebafb8715d24f9954d3f73a20028
+      internalID: 1580508807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_095
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59d3acfa3afee4b44af118b1ceeec4d9
+      internalID: 494730331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Smash_096
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 288
+        height: 208
+      alignment: 9
+      pivot: {x: 0.5, y: 0.21153846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9efea97a3e780db47ab015810c74d4fa
+      internalID: -906543543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 524156645d4409d409f5b3973f3f1f41
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spirit_Bear_Smash_0: -173630379614540781
+      Spirit_Bear_Smash_000: 969975261
+      Spirit_Bear_Smash_001: 1814288616
+      Spirit_Bear_Smash_002: -299730687
+      Spirit_Bear_Smash_003: 431751885
+      Spirit_Bear_Smash_004: 1388840194
+      Spirit_Bear_Smash_005: -1330296334
+      Spirit_Bear_Smash_006: 2022054522
+      Spirit_Bear_Smash_007: -572084780
+      Spirit_Bear_Smash_008: -1652448371
+      Spirit_Bear_Smash_009: 826744751
+      Spirit_Bear_Smash_010: -320734082
+      Spirit_Bear_Smash_011: 1391517588
+      Spirit_Bear_Smash_012: -711760533
+      Spirit_Bear_Smash_013: -712884673
+      Spirit_Bear_Smash_014: 1084444607
+      Spirit_Bear_Smash_015: -2045472133
+      Spirit_Bear_Smash_016: 1843678735
+      Spirit_Bear_Smash_017: -737624787
+      Spirit_Bear_Smash_018: -147369993
+      Spirit_Bear_Smash_019: -1876884150
+      Spirit_Bear_Smash_020: -284803557
+      Spirit_Bear_Smash_021: 213384559
+      Spirit_Bear_Smash_022: 518194315
+      Spirit_Bear_Smash_023: 768906175
+      Spirit_Bear_Smash_024: -1264787689
+      Spirit_Bear_Smash_025: 2000450611
+      Spirit_Bear_Smash_026: -595218625
+      Spirit_Bear_Smash_027: 2076742129
+      Spirit_Bear_Smash_028: 1651826122
+      Spirit_Bear_Smash_029: 335450271
+      Spirit_Bear_Smash_030: -1845452812
+      Spirit_Bear_Smash_031: 1113143445
+      Spirit_Bear_Smash_032: 579424019
+      Spirit_Bear_Smash_033: -954194407
+      Spirit_Bear_Smash_034: -115838001
+      Spirit_Bear_Smash_035: -490597588
+      Spirit_Bear_Smash_036: 2085857108
+      Spirit_Bear_Smash_037: 1293462100
+      Spirit_Bear_Smash_038: 390334671
+      Spirit_Bear_Smash_039: 1845727299
+      Spirit_Bear_Smash_040: 471428145
+      Spirit_Bear_Smash_041: 1912965848
+      Spirit_Bear_Smash_042: 1474831056
+      Spirit_Bear_Smash_043: 912737598
+      Spirit_Bear_Smash_044: 1444226807
+      Spirit_Bear_Smash_045: 1674531835
+      Spirit_Bear_Smash_046: 346962503
+      Spirit_Bear_Smash_047: 1030913233
+      Spirit_Bear_Smash_048: -732093848
+      Spirit_Bear_Smash_049: -646445627
+      Spirit_Bear_Smash_050: -2142264865
+      Spirit_Bear_Smash_051: 516850874
+      Spirit_Bear_Smash_052: -198462707
+      Spirit_Bear_Smash_053: 708053039
+      Spirit_Bear_Smash_054: 1516193891
+      Spirit_Bear_Smash_055: -344480450
+      Spirit_Bear_Smash_056: 1842041927
+      Spirit_Bear_Smash_057: 1089719249
+      Spirit_Bear_Smash_058: -971805242
+      Spirit_Bear_Smash_059: 1323153426
+      Spirit_Bear_Smash_060: -641376279
+      Spirit_Bear_Smash_061: 157672634
+      Spirit_Bear_Smash_062: -537675731
+      Spirit_Bear_Smash_063: -812600962
+      Spirit_Bear_Smash_064: 1898548517
+      Spirit_Bear_Smash_065: -886819347
+      Spirit_Bear_Smash_066: 1575183759
+      Spirit_Bear_Smash_067: 2115029849
+      Spirit_Bear_Smash_068: -131244036
+      Spirit_Bear_Smash_069: -773966266
+      Spirit_Bear_Smash_070: -1341380852
+      Spirit_Bear_Smash_071: -680557948
+      Spirit_Bear_Smash_072: 282126547
+      Spirit_Bear_Smash_073: 58785386
+      Spirit_Bear_Smash_074: 865596288
+      Spirit_Bear_Smash_075: -1787934364
+      Spirit_Bear_Smash_076: -1518374723
+      Spirit_Bear_Smash_077: -807413956
+      Spirit_Bear_Smash_078: -1970030313
+      Spirit_Bear_Smash_079: 1403370104
+      Spirit_Bear_Smash_080: 1782129024
+      Spirit_Bear_Smash_081: -1199028337
+      Spirit_Bear_Smash_082: -1103952578
+      Spirit_Bear_Smash_083: -866156793
+      Spirit_Bear_Smash_084: -1567137933
+      Spirit_Bear_Smash_085: 799035889
+      Spirit_Bear_Smash_086: -1607332330
+      Spirit_Bear_Smash_087: 1056252970
+      Spirit_Bear_Smash_088: -350999507
+      Spirit_Bear_Smash_089: -1227272666
+      Spirit_Bear_Smash_090: -796369611
+      Spirit_Bear_Smash_091: 1810894481
+      Spirit_Bear_Smash_092: 1318383020
+      Spirit_Bear_Smash_093: 67507751
+      Spirit_Bear_Smash_094: 1580508807
+      Spirit_Bear_Smash_095: 494730331
+      Spirit_Bear_Smash_096: -906543543
+      Spirit_Bear_Smash_1: -7637431934760093730
+      Spirit_Bear_Smash_10: 1831046468094866560
+      Spirit_Bear_Smash_100: -3155033914850221018
+      Spirit_Bear_Smash_101: -1110564774045067799
+      Spirit_Bear_Smash_102: -8686405692629068314
+      Spirit_Bear_Smash_103: -8141441728312222427
+      Spirit_Bear_Smash_104: -852273318621944951
+      Spirit_Bear_Smash_105: 4633893698093269446
+      Spirit_Bear_Smash_106: -8701843756890365469
+      Spirit_Bear_Smash_107: -8604032763861997762
+      Spirit_Bear_Smash_108: -3865485416691626272
+      Spirit_Bear_Smash_109: -6813543165581730758
+      Spirit_Bear_Smash_11: 7615417054132606684
+      Spirit_Bear_Smash_110: 2146867119280796714
+      Spirit_Bear_Smash_111: -8164200784773193329
+      Spirit_Bear_Smash_112: 3150417653862749545
+      Spirit_Bear_Smash_113: -5750263328766473729
+      Spirit_Bear_Smash_114: 7456047340737408141
+      Spirit_Bear_Smash_115: 1078048293876756134
+      Spirit_Bear_Smash_116: -7530783766303803887
+      Spirit_Bear_Smash_117: -4725852956429427465
+      Spirit_Bear_Smash_118: -6858377484617860280
+      Spirit_Bear_Smash_119: 116951707634920313
+      Spirit_Bear_Smash_12: 5049321267162391914
+      Spirit_Bear_Smash_120: -8692521824311206653
+      Spirit_Bear_Smash_121: -3866773822373223825
+      Spirit_Bear_Smash_122: 4617853889251709149
+      Spirit_Bear_Smash_123: 8017382590118592892
+      Spirit_Bear_Smash_124: 7972118882959412376
+      Spirit_Bear_Smash_125: 1820901866546672975
+      Spirit_Bear_Smash_126: -5519429918990927647
+      Spirit_Bear_Smash_127: 4049992071619795202
+      Spirit_Bear_Smash_128: 7635195032410157917
+      Spirit_Bear_Smash_129: 1776520335981244495
+      Spirit_Bear_Smash_13: 5989964065630206698
+      Spirit_Bear_Smash_130: -769266975169898702
+      Spirit_Bear_Smash_131: -1549079616534145072
+      Spirit_Bear_Smash_132: 7620733677697920205
+      Spirit_Bear_Smash_133: -5409728877126223965
+      Spirit_Bear_Smash_134: 2238319643899784067
+      Spirit_Bear_Smash_135: -119541823282940893
+      Spirit_Bear_Smash_136: 6876725204497571366
+      Spirit_Bear_Smash_137: 17871269295059863
+      Spirit_Bear_Smash_138: 6444190722986968932
+      Spirit_Bear_Smash_139: 7688377966076742224
+      Spirit_Bear_Smash_14: 6774642476232038235
+      Spirit_Bear_Smash_140: 2297526856422248002
+      Spirit_Bear_Smash_141: 5521593405742354039
+      Spirit_Bear_Smash_142: -2222438320095553001
+      Spirit_Bear_Smash_143: -7435787212201170514
+      Spirit_Bear_Smash_144: -3287145608434953371
+      Spirit_Bear_Smash_145: 3553141481925552200
+      Spirit_Bear_Smash_146: -5321462229668375122
+      Spirit_Bear_Smash_147: 2889720107271028491
+      Spirit_Bear_Smash_15: -641886523271228315
+      Spirit_Bear_Smash_16: 7234886532967689469
+      Spirit_Bear_Smash_17: 5720164394660532624
+      Spirit_Bear_Smash_18: 4180578207251417784
+      Spirit_Bear_Smash_19: -4752797877640577562
+      Spirit_Bear_Smash_2: -6613587207177681680
+      Spirit_Bear_Smash_20: -3807377615088688611
+      Spirit_Bear_Smash_21: 1411677731286640403
+      Spirit_Bear_Smash_22: -6586387211834138225
+      Spirit_Bear_Smash_23: 907230835749594321
+      Spirit_Bear_Smash_24: 8464981880040707603
+      Spirit_Bear_Smash_25: -8862213325053595117
+      Spirit_Bear_Smash_26: 8903200570481281226
+      Spirit_Bear_Smash_27: -790372086876403057
+      Spirit_Bear_Smash_28: -7843863222504787218
+      Spirit_Bear_Smash_29: -5200441600513714676
+      Spirit_Bear_Smash_3: -8377939796557948648
+      Spirit_Bear_Smash_30: 2873881054797500466
+      Spirit_Bear_Smash_31: -5559154609248890118
+      Spirit_Bear_Smash_32: -7924031455989884371
+      Spirit_Bear_Smash_33: 5327605795919611508
+      Spirit_Bear_Smash_34: -7910582898807122820
+      Spirit_Bear_Smash_35: 36096667421758978
+      Spirit_Bear_Smash_36: 1268205036808317449
+      Spirit_Bear_Smash_37: -3296465913657551002
+      Spirit_Bear_Smash_38: -552857564571494615
+      Spirit_Bear_Smash_39: 1281359439477175424
+      Spirit_Bear_Smash_4: 829062934113291643
+      Spirit_Bear_Smash_40: -5029371692023471793
+      Spirit_Bear_Smash_41: 5478654801465309276
+      Spirit_Bear_Smash_42: 6455863259485930281
+      Spirit_Bear_Smash_43: 1368080491323912788
+      Spirit_Bear_Smash_44: 1800493320994054632
+      Spirit_Bear_Smash_45: 6615368743113895876
+      Spirit_Bear_Smash_46: -25012488764884047
+      Spirit_Bear_Smash_47: 1707703588075420131
+      Spirit_Bear_Smash_48: -8948330172820694327
+      Spirit_Bear_Smash_49: 4685895466234129034
+      Spirit_Bear_Smash_5: -794510483754552681
+      Spirit_Bear_Smash_50: 4257354359538121827
+      Spirit_Bear_Smash_51: -469235262249123320
+      Spirit_Bear_Smash_52: -7881071087825699303
+      Spirit_Bear_Smash_53: -2120909385932369588
+      Spirit_Bear_Smash_54: 6484641047264281024
+      Spirit_Bear_Smash_55: 4618145080780609960
+      Spirit_Bear_Smash_56: 6342064886596946841
+      Spirit_Bear_Smash_57: 7341702554136013951
+      Spirit_Bear_Smash_58: 5202976360361668403
+      Spirit_Bear_Smash_59: 6831234171351046462
+      Spirit_Bear_Smash_6: 8272173607848361273
+      Spirit_Bear_Smash_60: -4149074488138865979
+      Spirit_Bear_Smash_61: -7579549067655955832
+      Spirit_Bear_Smash_62: -6287018474121604557
+      Spirit_Bear_Smash_63: 7632354131622419525
+      Spirit_Bear_Smash_64: -4521583385975229137
+      Spirit_Bear_Smash_65: -3453723353308394804
+      Spirit_Bear_Smash_66: -171000544812730220
+      Spirit_Bear_Smash_67: -7903812119868640409
+      Spirit_Bear_Smash_68: 5954829100938630234
+      Spirit_Bear_Smash_69: 8223259711746200544
+      Spirit_Bear_Smash_7: 7718885106717316109
+      Spirit_Bear_Smash_70: -691174722737372167
+      Spirit_Bear_Smash_71: -4447638869142369696
+      Spirit_Bear_Smash_72: 8259281202916978652
+      Spirit_Bear_Smash_73: -4043771125855258708
+      Spirit_Bear_Smash_74: -177042267882985747
+      Spirit_Bear_Smash_75: 7680958750092391453
+      Spirit_Bear_Smash_76: -1276979856392657859
+      Spirit_Bear_Smash_77: 4032825734093561100
+      Spirit_Bear_Smash_78: -2238686358055991207
+      Spirit_Bear_Smash_79: 3691012964596412609
+      Spirit_Bear_Smash_8: 3768028841698462004
+      Spirit_Bear_Smash_80: -4174312842738129033
+      Spirit_Bear_Smash_81: -5661605392360388733
+      Spirit_Bear_Smash_82: -4163533966869639158
+      Spirit_Bear_Smash_83: -4745360885716185644
+      Spirit_Bear_Smash_84: 1639821989700693933
+      Spirit_Bear_Smash_85: -1248762647212345870
+      Spirit_Bear_Smash_86: -954531019459206798
+      Spirit_Bear_Smash_87: 343056131262422652
+      Spirit_Bear_Smash_88: 5967953709273704706
+      Spirit_Bear_Smash_89: 7996924856066676039
+      Spirit_Bear_Smash_9: -8642800523461534032
+      Spirit_Bear_Smash_90: -6286006313685917774
+      Spirit_Bear_Smash_91: -2046705735394489622
+      Spirit_Bear_Smash_92: -2814400098062969763
+      Spirit_Bear_Smash_93: 8802817019600288062
+      Spirit_Bear_Smash_94: -3690797434369802580
+      Spirit_Bear_Smash_95: 8616447410079806347
+      Spirit_Bear_Smash_96: 924816390659507820
+      Spirit_Bear_Smash_97: 728046977505634621
+      Spirit_Bear_Smash_98: -7223834151416460316
+      Spirit_Bear_Smash_99: -8562106881168531113
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

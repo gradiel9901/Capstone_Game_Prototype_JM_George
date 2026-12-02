@@ -1,0 +1,4023 @@
+fileFormatVersion: 2
+guid: 452d3ec400e2b6b4081ff12a983eecc0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3465193950012371004
+    second: Staff_Leg_HexSigil_0
+  - first:
+      213: 8766843120249139279
+    second: Staff_Leg_HexSigil_1
+  - first:
+      213: 4239500574184406422
+    second: Staff_Leg_HexSigil_2
+  - first:
+      213: 6907153765905900512
+    second: Staff_Leg_HexSigil_3
+  - first:
+      213: -2381457803327584392
+    second: Staff_Leg_HexSigil_4
+  - first:
+      213: -9034818859673891239
+    second: Staff_Leg_HexSigil_5
+  - first:
+      213: -9147902981478166800
+    second: Staff_Leg_HexSigil_6
+  - first:
+      213: 2001731163436196125
+    second: Staff_Leg_HexSigil_7
+  - first:
+      213: -3102627822821973431
+    second: Staff_Leg_HexSigil_8
+  - first:
+      213: 3576229966771229430
+    second: Staff_Leg_HexSigil_9
+  - first:
+      213: 2382036053662820927
+    second: Staff_Leg_HexSigil_10
+  - first:
+      213: 5484636544991458782
+    second: Staff_Leg_HexSigil_11
+  - first:
+      213: 4369385474094846377
+    second: Staff_Leg_HexSigil_12
+  - first:
+      213: -5170750342488509109
+    second: Staff_Leg_HexSigil_13
+  - first:
+      213: -8100266969571401645
+    second: Staff_Leg_HexSigil_14
+  - first:
+      213: -8957506578040204553
+    second: Staff_Leg_HexSigil_15
+  - first:
+      213: 5970959798839476359
+    second: Staff_Leg_HexSigil_16
+  - first:
+      213: -2564909390608970685
+    second: Staff_Leg_HexSigil_17
+  - first:
+      213: -8403561186878421715
+    second: Staff_Leg_HexSigil_18
+  - first:
+      213: 3230291494141473167
+    second: Staff_Leg_HexSigil_19
+  - first:
+      213: -1973568533437532050
+    second: Staff_Leg_HexSigil_20
+  - first:
+      213: 5297038039030755966
+    second: Staff_Leg_HexSigil_21
+  - first:
+      213: 316279840074738516
+    second: Staff_Leg_HexSigil_22
+  - first:
+      213: 3151784627168939153
+    second: Staff_Leg_HexSigil_23
+  - first:
+      213: 8571897874616298851
+    second: Staff_Leg_HexSigil_24
+  - first:
+      213: -7535101430947865861
+    second: Staff_Leg_HexSigil_25
+  - first:
+      213: 4331384648870332104
+    second: Staff_Leg_HexSigil_26
+  - first:
+      213: -7694453025608112922
+    second: Staff_Leg_HexSigil_27
+  - first:
+      213: -8670328830334491125
+    second: Staff_Leg_HexSigil_28
+  - first:
+      213: 7025794749729409884
+    second: Staff_Leg_HexSigil_29
+  - first:
+      213: -7397007022311944903
+    second: Staff_Leg_HexSigil_30
+  - first:
+      213: 327965567962362248
+    second: Staff_Leg_HexSigil_31
+  - first:
+      213: 9113615230337637869
+    second: Staff_Leg_HexSigil_32
+  - first:
+      213: 7559287469144926610
+    second: Staff_Leg_HexSigil_33
+  - first:
+      213: -8990982176468985513
+    second: Staff_Leg_HexSigil_34
+  - first:
+      213: 2695799156924756513
+    second: Staff_Leg_HexSigil_35
+  - first:
+      213: 1986085169593154283
+    second: Staff_Leg_HexSigil_36
+  - first:
+      213: -4258699166783973439
+    second: Staff_Leg_HexSigil_37
+  - first:
+      213: 1341810891233811140
+    second: Staff_Leg_HexSigil_38
+  - first:
+      213: 189187227380228365
+    second: Staff_Leg_HexSigil_39
+  - first:
+      213: -8318224728814161152
+    second: Staff_Leg_HexSigil_40
+  - first:
+      213: -5043702797677210715
+    second: Staff_Leg_HexSigil_41
+  - first:
+      213: 5906421861368179914
+    second: Staff_Leg_HexSigil_42
+  - first:
+      213: -5727749691623432772
+    second: Staff_Leg_HexSigil_43
+  - first:
+      213: 3969451345979450351
+    second: Staff_Leg_HexSigil_44
+  - first:
+      213: 274042606714068401
+    second: Staff_Leg_HexSigil_45
+  - first:
+      213: 3652853411522502947
+    second: Staff_Leg_HexSigil_46
+  - first:
+      213: -1717131555090351562
+    second: Staff_Leg_HexSigil_47
+  - first:
+      213: -2267695169677082222
+    second: Staff_Leg_HexSigil_48
+  - first:
+      213: -4452889015279861250
+    second: Staff_Leg_HexSigil_49
+  - first:
+      213: 2200290157094787873
+    second: Staff_Leg_HexSigil_50
+  - first:
+      213: -326755912825496039
+    second: Staff_Leg_HexSigil_51
+  - first:
+      213: -972404595289495759
+    second: Staff_Leg_HexSigil_52
+  - first:
+      213: -4939610106069993528
+    second: Staff_Leg_HexSigil_53
+  - first:
+      213: -1346424000461674143
+    second: Staff_Leg_HexSigil_54
+  - first:
+      213: -34431135395711093
+    second: Staff_Leg_HexSigil_55
+  - first:
+      213: 1357319014859337185
+    second: Staff_Leg_HexSigil_56
+  - first:
+      213: 339828066205794735
+    second: Staff_Leg_HexSigil_57
+  - first:
+      213: -8071863540409028678
+    second: Staff_Leg_HexSigil_58
+  - first:
+      213: -4479099044186901633
+    second: Staff_Leg_HexSigil_59
+  - first:
+      213: 4536387495334662530
+    second: Staff_Leg_HexSigil_60
+  - first:
+      213: 757730571827869937
+    second: Staff_Leg_HexSigil_61
+  - first:
+      213: -7741500905405623608
+    second: Staff_Leg_HexSigil_62
+  - first:
+      213: 8816399436990330410
+    second: Staff_Leg_HexSigil_63
+  - first:
+      213: 4609441177528128681
+    second: Staff_Leg_HexSigil_64
+  - first:
+      213: 3506452947545385714
+    second: Staff_Leg_HexSigil_65
+  - first:
+      213: -8359955805955289454
+    second: Staff_Leg_HexSigil_66
+  - first:
+      213: 2608992831970104770
+    second: Staff_Leg_HexSigil_67
+  - first:
+      213: 608129730224488365
+    second: Staff_Leg_HexSigil_68
+  - first:
+      213: -6348414092122599206
+    second: Staff_Leg_HexSigil_69
+  - first:
+      213: -7496615507932420394
+    second: Staff_Leg_HexSigil_70
+  - first:
+      213: -3098408126854363573
+    second: Staff_Leg_HexSigil_71
+  - first:
+      213: 5473635974117985205
+    second: Staff_Leg_HexSigil_72
+  - first:
+      213: 1704487970428002463
+    second: Staff_Leg_HexSigil_73
+  - first:
+      213: 3454216322260853932
+    second: Staff_Leg_HexSigil_74
+  - first:
+      213: -6408449659130400120
+    second: Staff_Leg_HexSigil_75
+  - first:
+      213: 3004264772290197220
+    second: Staff_Leg_HexSigil_76
+  - first:
+      213: -4304213746872251331
+    second: Staff_Leg_HexSigil_77
+  - first:
+      213: 175291095211573391
+    second: Staff_Leg_HexSigil_78
+  - first:
+      213: -2141682098002748242
+    second: Staff_Leg_HexSigil_79
+  - first:
+      213: 8382039347957309108
+    second: Staff_Leg_HexSigil_80
+  - first:
+      213: 2709779799571350080
+    second: Staff_Leg_HexSigil_81
+  - first:
+      213: 3754000002500845892
+    second: Staff_Leg_HexSigil_82
+  - first:
+      213: 1231677294298765101
+    second: Staff_Leg_HexSigil_83
+  - first:
+      213: -1004441916552469887
+    second: Staff_Leg_HexSigil_84
+  - first:
+      213: 7999759150457665378
+    second: Staff_Leg_HexSigil_85
+  - first:
+      213: -8753755881304424923
+    second: Staff_Leg_HexSigil_86
+  - first:
+      213: -5293782679359061210
+    second: Staff_Leg_HexSigil_87
+  - first:
+      213: 106156690017416730
+    second: Staff_Leg_HexSigil_88
+  - first:
+      213: -8571999788229108565
+    second: Staff_Leg_HexSigil_89
+  - first:
+      213: 3915262516086276158
+    second: Staff_Leg_HexSigil_90
+  - first:
+      213: -289916042844188899
+    second: Staff_Leg_HexSigil_91
+  - first:
+      213: -71467427457665693
+    second: Staff_Leg_HexSigil_92
+  - first:
+      213: 231958737219800324
+    second: Staff_Leg_HexSigil_93
+  - first:
+      213: 6066528699928232359
+    second: Staff_Leg_HexSigil_94
+  - first:
+      213: -5725748424946874395
+    second: Staff_Leg_HexSigil_95
+  - first:
+      213: -1037089525798161758
+    second: Staff_Leg_HexSigil_96
+  - first:
+      213: 5549758441099095539
+    second: Staff_Leg_HexSigil_97
+  - first:
+      213: 2407039853889692814
+    second: Staff_Leg_HexSigil_98
+  - first:
+      213: 4570450308020425553
+    second: Staff_Leg_HexSigil_99
+  - first:
+      213: -853760869983635539
+    second: Staff_Leg_HexSigil_100
+  - first:
+      213: 109974066786687755
+    second: Staff_Leg_HexSigil_101
+  - first:
+      213: 8642568966857078992
+    second: Staff_Leg_HexSigil_102
+  - first:
+      213: 4627438701473941991
+    second: Staff_Leg_HexSigil_103
+  - first:
+      213: -1690078464286325926
+    second: Staff_Leg_HexSigil_104
+  - first:
+      213: -9068834860119271737
+    second: Staff_Leg_HexSigil_105
+  - first:
+      213: -1531465812710303904
+    second: Staff_Leg_HexSigil_106
+  - first:
+      213: -9144140394457306919
+    second: Staff_Leg_HexSigil_107
+  - first:
+      213: 1236917156406895730
+    second: Staff_Leg_HexSigil_108
+  - first:
+      213: 7316363401581891971
+    second: Staff_Leg_HexSigil_109
+  - first:
+      213: 3525087228814471934
+    second: Staff_Leg_HexSigil_110
+  - first:
+      213: 5548159438450038239
+    second: Staff_Leg_HexSigil_111
+  - first:
+      213: -733026682323603826
+    second: Staff_Leg_HexSigil_112
+  - first:
+      213: -3846400892107228837
+    second: Staff_Leg_HexSigil_113
+  - first:
+      213: -6508128234132152327
+    second: Staff_Leg_HexSigil_114
+  - first:
+      213: -575212652501176144
+    second: Staff_Leg_HexSigil_115
+  - first:
+      213: -1483778938269524207
+    second: Staff_Leg_HexSigil_116
+  - first:
+      213: 4606951096707706543
+    second: Staff_Leg_HexSigil_117
+  - first:
+      213: -4879632771361548270
+    second: Staff_Leg_HexSigil_118
+  - first:
+      213: -7796788722166154217
+    second: Staff_Leg_HexSigil_119
+  - first:
+      213: 6553800132333680060
+    second: Staff_Leg_HexSigil_120
+  - first:
+      213: -6819045637013151236
+    second: Staff_Leg_HexSigil_121
+  - first:
+      213: -4532048836198399582
+    second: Staff_Leg_HexSigil_122
+  - first:
+      213: -9182120496876021586
+    second: Staff_Leg_HexSigil_123
+  - first:
+      213: 743613816167341292
+    second: Staff_Leg_HexSigil_124
+  - first:
+      213: 8651418531938968643
+    second: Staff_Leg_HexSigil_125
+  - first:
+      213: 8052279836573580222
+    second: Staff_Leg_HexSigil_126
+  - first:
+      213: -6986250679334261292
+    second: Staff_Leg_HexSigil_127
+  - first:
+      213: 4099214062759183213
+    second: Staff_Leg_HexSigil_128
+  - first:
+      213: -9001651054577525120
+    second: Staff_Leg_HexSigil_129
+  - first:
+      213: -8054801555802040435
+    second: Staff_Leg_HexSigil_130
+  - first:
+      213: -2862514899705836012
+    second: Staff_Leg_HexSigil_131
+  - first:
+      213: -3808466148632402659
+    second: Staff_Leg_HexSigil_132
+  - first:
+      213: -1212171684565548729
+    second: Staff_Leg_HexSigil_133
+  - first:
+      213: -568804129356178997
+    second: Staff_Leg_HexSigil_134
+  - first:
+      213: -1282336937062524280
+    second: Staff_Leg_HexSigil_135
+  - first:
+      213: 2380586969380707933
+    second: Staff_Leg_HexSigil_136
+  - first:
+      213: 2945387605745438516
+    second: Staff_Leg_HexSigil_137
+  - first:
+      213: 2731936619024730758
+    second: Staff_Leg_HexSigil_138
+  - first:
+      213: -2221826264491049993
+    second: Staff_Leg_HexSigil_139
+  - first:
+      213: 3024899876411435494
+    second: Staff_Leg_HexSigil_140
+  - first:
+      213: 6669594309993267283
+    second: Staff_Leg_HexSigil_141
+  - first:
+      213: -7198830136086508344
+    second: Staff_Leg_HexSigil_142
+  - first:
+      213: 207625701978772167
+    second: Staff_Leg_HexSigil_143
+  - first:
+      213: -7705896658965669486
+    second: Staff_Leg_HexSigil_144
+  - first:
+      213: -4321456367900904032
+    second: Staff_Leg_HexSigil_145
+  - first:
+      213: -2049876807736235355
+    second: Staff_Leg_HexSigil_146
+  - first:
+      213: -1822105176242390476
+    second: Staff_Leg_HexSigil_147
+  - first:
+      213: -3234131697448401115
+    second: Staff_Leg_HexSigil_148
+  - first:
+      213: -4656590984696984259
+    second: Staff_Leg_HexSigil_149
+  - first:
+      213: 4506789920304024786
+    second: Staff_Leg_HexSigil_150
+  - first:
+      213: 6433817509886478888
+    second: Staff_Leg_HexSigil_151
+  - first:
+      213: 5805376674679365465
+    second: Staff_Leg_HexSigil_152
+  - first:
+      213: -3881253389025461133
+    second: Staff_Leg_HexSigil_153
+  - first:
+      213: -9101655776627530961
+    second: Staff_Leg_HexSigil_154
+  - first:
+      213: 1125607344629966279
+    second: Staff_Leg_HexSigil_155
+  - first:
+      213: 2581218538353053743
+    second: Staff_Leg_HexSigil_156
+  - first:
+      213: 1026648844510506654
+    second: Staff_Leg_HexSigil_157
+  - first:
+      213: -9151470660510178630
+    second: Staff_Leg_HexSigil_158
+  - first:
+      213: -9211623610421629206
+    second: Staff_Leg_HexSigil_159
+  - first:
+      213: -477346052266702229
+    second: Staff_Leg_HexSigil_160
+  - first:
+      213: -3807837154655363833
+    second: Staff_Leg_HexSigil_161
+  - first:
+      213: 2210999278947667895
+    second: Staff_Leg_HexSigil_162
+  - first:
+      213: 2649248079280191213
+    second: Staff_Leg_HexSigil_163
+  - first:
+      213: 1677563609015339656
+    second: Staff_Leg_HexSigil_164
+  - first:
+      213: 6454308799658218271
+    second: Staff_Leg_HexSigil_165
+  - first:
+      213: -1669300398270004606
+    second: Staff_Leg_HexSigil_166
+  - first:
+      213: 3407580308407374237
+    second: Staff_Leg_HexSigil_167
+  - first:
+      213: -661964928206946077
+    second: Staff_Leg_HexSigil_168
+  - first:
+      213: 5238757709820132260
+    second: Staff_Leg_HexSigil_169
+  - first:
+      213: 1219555384012849949
+    second: Staff_Leg_HexSigil_170
+  - first:
+      213: -5568062203795823004
+    second: Staff_Leg_HexSigil_171
+  - first:
+      213: 3715682111750179587
+    second: Staff_Leg_HexSigil_172
+  - first:
+      213: -9149617393584114433
+    second: Staff_Leg_HexSigil_173
+  - first:
+      213: -4823215635430300613
+    second: Staff_Leg_HexSigil_174
+  - first:
+      213: 7018252976612325145
+    second: Staff_Leg_HexSigil_175
+  - first:
+      213: -5874614576319393539
+    second: Staff_Leg_HexSigil_176
+  - first:
+      213: 5467926001627400494
+    second: Staff_Leg_HexSigil_177
+  - first:
+      213: 222414405464026581
+    second: Staff_Leg_HexSigil_178
+  - first:
+      213: 3540903422149497380
+    second: Staff_Leg_HexSigil_179
+  - first:
+      213: -3033278633799557935
+    second: Staff_Leg_HexSigil_180
+  - first:
+      213: 4579789444364146518
+    second: Staff_Leg_HexSigil_181
+  - first:
+      213: -1242534928261592106
+    second: Staff_Leg_HexSigil_182
+  - first:
+      213: -7988266713323013616
+    second: Staff_Leg_HexSigil_183
+  - first:
+      213: -7943878735252628179
+    second: Staff_Leg_HexSigil_184
+  - first:
+      213: -6857091737775224103
+    second: Staff_Leg_HexSigil_185
+  - first:
+      213: 4088307920437405415
+    second: Staff_Leg_HexSigil_186
+  - first:
+      213: -8083527034048420953
+    second: Staff_Leg_HexSigil_187
+  - first:
+      213: 1544953519562861792
+    second: Staff_Leg_HexSigil_188
+  - first:
+      213: 4751119676394918994
+    second: Staff_Leg_HexSigil_189
+  - first:
+      213: -8844170337430801336
+    second: Staff_Leg_HexSigil_190
+  - first:
+      213: 67123795413887934
+    second: Staff_Leg_HexSigil_191
+  - first:
+      213: 2892592477240313962
+    second: Staff_Leg_HexSigil_192
+  - first:
+      213: 8279038659435874086
+    second: Staff_Leg_HexSigil_193
+  - first:
+      213: 3342803187537470457
+    second: Staff_Leg_HexSigil_194
+  - first:
+      213: -6528452740152751839
+    second: Staff_Leg_HexSigil_195
+  - first:
+      213: -8562871301902531945
+    second: Staff_Leg_HexSigil_196
+  - first:
+      213: -2964001261088009906
+    second: Staff_Leg_HexSigil_197
+  - first:
+      213: 5058080639231840924
+    second: Staff_Leg_HexSigil_198
+  - first:
+      213: 3946573437136145696
+    second: Staff_Leg_HexSigil_199
+  - first:
+      213: 6198759615409620817
+    second: Staff_Leg_HexSigil_200
+  - first:
+      213: -5436307391502795025
+    second: Staff_Leg_HexSigil_201
+  - first:
+      213: -2849134478032501537
+    second: Staff_Leg_HexSigil_202
+  - first:
+      213: -8194971930802858553
+    second: Staff_Leg_HexSigil_203
+  - first:
+      213: 8074620076353529144
+    second: Staff_Leg_HexSigil_204
+  - first:
+      213: 7141044072929525662
+    second: Staff_Leg_HexSigil_205
+  - first:
+      213: -6857630507724280390
+    second: Staff_Leg_HexSigil_206
+  - first:
+      213: 1486882958421055101
+    second: Staff_Leg_HexSigil_207
+  - first:
+      213: 8912120313709990170
+    second: Staff_Leg_HexSigil_208
+  - first:
+      213: -1441637114504767122
+    second: Staff_Leg_HexSigil_209
+  - first:
+      213: 1451530918723024281
+    second: Staff_Leg_HexSigil_210
+  - first:
+      213: -8530433766158316118
+    second: Staff_Leg_HexSigil_211
+  - first:
+      213: 8914229309879758442
+    second: Staff_Leg_HexSigil_212
+  - first:
+      213: 4113490050842490370
+    second: Staff_Leg_HexSigil_213
+  - first:
+      213: 806769970414179738
+    second: Staff_Leg_HexSigil_214
+  - first:
+      213: 1401587160972852237
+    second: Staff_Leg_HexSigil_215
+  - first:
+      213: -2283964323605757472
+    second: Staff_Leg_HexSigil_216
+  - first:
+      213: -1855192016873275382
+    second: Staff_Leg_HexSigil_217
+  - first:
+      213: -5997824933074342772
+    second: Staff_Leg_HexSigil_218
+  - first:
+      213: -483873220259724243
+    second: Staff_Leg_HexSigil_219
+  - first:
+      213: 996337623263190026
+    second: Staff_Leg_HexSigil_220
+  - first:
+      213: -2790278476680674226
+    second: Staff_Leg_HexSigil_221
+  - first:
+      213: 4231582890547553773
+    second: Staff_Leg_HexSigil_222
+  - first:
+      213: 6895816975492221049
+    second: Staff_Leg_HexSigil_223
+  - first:
+      213: 617975877694562615
+    second: Staff_Leg_HexSigil_224
+  - first:
+      213: -6772814931431893566
+    second: Staff_Leg_HexSigil_225
+  - first:
+      213: 8477338532250762543
+    second: Staff_Leg_HexSigil_226
+  - first:
+      213: 6529532714500318275
+    second: Staff_Leg_HexSigil_227
+  - first:
+      213: -8397304812814483237
+    second: Staff_Leg_HexSigil_228
+  - first:
+      213: -8562155356777719891
+    second: Staff_Leg_HexSigil_229
+  - first:
+      213: 6208305956117341278
+    second: Staff_Leg_HexSigil_230
+  - first:
+      213: -6999513913291414976
+    second: Staff_Leg_HexSigil_231
+  - first:
+      213: 121803988245143347
+    second: Staff_Leg_HexSigil_232
+  - first:
+      213: -5220179607532431309
+    second: Staff_Leg_HexSigil_233
+  - first:
+      213: 1516897328990004738
+    second: Staff_Leg_HexSigil_234
+  - first:
+      213: -7906132936203416868
+    second: Staff_Leg_HexSigil_235
+  - first:
+      213: 5012122027919374589
+    second: Staff_Leg_HexSigil_236
+  - first:
+      213: 2145701507828142065
+    second: Staff_Leg_HexSigil_237
+  - first:
+      213: 2161972834440647813
+    second: Staff_Leg_HexSigil_238
+  - first:
+      213: -1776985629054830198
+    second: Staff_Leg_HexSigil_239
+  - first:
+      213: -7640781652029786853
+    second: Staff_Leg_HexSigil_240
+  - first:
+      213: 9218294856570165389
+    second: Staff_Leg_HexSigil_241
+  - first:
+      213: 6760370503501895664
+    second: Staff_Leg_HexSigil_242
+  - first:
+      213: 6131003670611394545
+    second: Staff_Leg_HexSigil_243
+  - first:
+      213: -6454130675261414253
+    second: Staff_Leg_HexSigil_244
+  - first:
+      213: 8772932723123417350
+    second: Staff_Leg_HexSigil_245
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1abc032022f4d064ea20e08defdc6d6d
+      internalID: -2138679561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_001
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9304f9d35d3a2fb4aacfc4cc1d5a690a
+      internalID: -1287108797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_002
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f83ecf9a7ecb14da56ce26fdd369ba
+      internalID: 527462108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_003
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac7e8dcda2645647b3899a70a0b6947
+      internalID: -1035612890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_004
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76983492a4ad37c44ba1504851d53fc8
+      internalID: 1643157472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_005
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9b087e17d8c9034ba669ffc16b21b0a
+      internalID: -1121134926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_006
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d2ca8cdcefd1184eb710e699dc36326
+      internalID: 2007934695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_007
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bced3584ec747ea45914f6e625aa9300
+      internalID: 861893738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_008
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2684c4269aeba74428f8218306776f72
+      internalID: -2106516655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_009
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1536
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e294f055794e3404c9454c837ab5f9c8
+      internalID: -1884597062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c488344f533d9c348804d5a5439a2c67
+      internalID: -1762492275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_011
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0971430ae447be84595684e150a77be2
+      internalID: 1682120818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_012
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eec195f6575636a44a0ab00118e94b18
+      internalID: 619531718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_013
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b171d28fda99eb64a80839ec71314c55
+      internalID: 1227799383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_014
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a81a2e137bed1144da0304708df82df9
+      internalID: -994961484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_015
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 025c2e5c858720b488c05fa115b60dd4
+      internalID: 274851201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_016
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e18c8c64cbc8be548a97115b22a904fc
+      internalID: 809955248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_017
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33f5cbb46f3e55749ad26c59c8c8eea5
+      internalID: 1374818808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_018
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4a7c00197fd4e545a5b8ebc060331a5
+      internalID: -1729663758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_019
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1408
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58575e40325e30d429a0393fd903bacc
+      internalID: -23766827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a043adfac7bc4cf4eb6ee259e41a32d3
+      internalID: 90833462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_021
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce5e0a32b02da543860395ec89bbf19
+      internalID: 8833032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_022
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bedf0e0dba195f40825fe4d3edf19d1
+      internalID: -335440724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_023
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8643593d73e9843498a9cf3cc82232a5
+      internalID: 1973928126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_024
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a87d0781686bf24f9234ab776b3b794
+      internalID: 307790964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_025
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b16290cb75308a4295af1df506f9d3f
+      internalID: -1709888952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_026
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b2f29428f1c3cf46a014b2567ffb7b8
+      internalID: 1554173733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_027
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b1c0607e743d4b4aa8c450736949b68
+      internalID: -1477387702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_028
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fe8bf996a9b5cc449170c656773f041
+      internalID: -909876470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_029
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1280
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3df45e87ce58a74ca4b6f977fb974ee
+      internalID: -112634475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a52ac3522099344ea4925556d6b5992
+      internalID: -336533220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_031
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8993f4d4907f2554e877a7b677824946
+      internalID: 1735033504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_032
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fefc553c8600de64ea4eed0fecbc7d1a
+      internalID: 855823011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_033
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3355bd72388c5a94d942752022e7249a
+      internalID: -1190926873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_034
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61313b57a12eb7440ae218f9f3970ff4
+      internalID: 1465724347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_035
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c12564cbf3a8cb34d94bebea46bd1cb4
+      internalID: 419080006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_036
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 140070e8bb918204fb4d999ddbb5a275
+      internalID: 2007488624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_037
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b8b2d2e7281d6840b67bc506df5f302
+      internalID: 697505661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_038
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57855622d45ddf34981969c63db2629d
+      internalID: 827509138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_039
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1152
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 101c47bbdb648bb40a436f9dcd7ec1dc
+      internalID: -740100276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f707fed58ab0e584f8bf0ee6d6cfb98d
+      internalID: -1709415875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_041
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f990acd401afd0641a00e0f2f9aaa840
+      internalID: -1638236847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_042
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d90dc170f78ea34a948ef67377205c3
+      internalID: 1703778881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_043
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f629b9823a2dc5140ae88da1fa2e369a
+      internalID: -1970981105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_044
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61529f36b9a605443932a917e0fac9a7
+      internalID: -1477449052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_045
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9d18710aefb6fe4d93c4219ccd77b0b
+      internalID: -1658525235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_046
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80a2f245fc4933e489d7f03fc4cb340e
+      internalID: -1506397493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_047
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ea7c3b735413a3408740bf6e021354d
+      internalID: 778010592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_048
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd4291475cdc21b4db0382d8761f91b9
+      internalID: -1373331025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_049
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 1024
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b4ab7ee6eea1244a8f31fb6d9e3a43f
+      internalID: 1573228154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f07c4d6c790831845b4798a82aa56f17
+      internalID: 860899231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_051
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d11f247754c7522408cd19f5517210bf
+      internalID: 965213577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_052
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a12179524cb73004abfa0eb764c8c4b3
+      internalID: -1570001518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_053
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6284937f8df66d14fb396ae68ee9a461
+      internalID: -1600341403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_054
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdc8cfb535ecde14387390df3e6e893f
+      internalID: -569865389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_055
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a6fb3193801a8b4fa7bde645f833a0f
+      internalID: 1601429047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_056
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b14f3bd7921dcff41bfb605a2ccc755a
+      internalID: -609545279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_057
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e478b46a86242a349b04bdc2397f63a4
+      internalID: 1295345056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_058
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131df87f944547e4d80c059008f9f65b
+      internalID: 317559445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_059
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 896
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce2ff0fbfc489f94b9230cb8091b618c
+      internalID: 2051976332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2334244d7914be94a9197d9420133886
+      internalID: 1091503237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_061
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbf1532268bafa94eb0932d6c3f79029
+      internalID: 164717045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_062
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 492d66bce2fb24349b34123a3f5b031c
+      internalID: 627603500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_063
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab7a1b1aed97e754fb128c95818e32fd
+      internalID: 1796115903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_064
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcb4d1f5f71cc5f449ceedfdadbe8fc9
+      internalID: 279561048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_065
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fc4f8b736d93ac4fbf2685dc058de46
+      internalID: 786732590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_066
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4703a591e7841f4449c70510d9861b74
+      internalID: 229994771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_067
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f00c37bb4a2492443a834ace9e8f24c6
+      internalID: -1094543791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_068
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c16c3c8a188def4f86d052beae1d557
+      internalID: -558332432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_069
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 768
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 107ff8585b5528342a506e8fc000c473
+      internalID: 1996653374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b8c109a2030044f9b9f9f7a2ad7bcd
+      internalID: 1447172383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_071
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba9b89c2fd2b4cd409afd35976fc2726
+      internalID: 523748679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_072
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623d732919c7d534e91542d4804f214a
+      internalID: 355057921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_073
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eac9a0081c91ed459a2942fcc579760
+      internalID: 2043506178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_074
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a17f70f81c6577842a059fa6c3382b95
+      internalID: -1620130579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_075
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 685bef819a9c4e14bb043761cc2620f8
+      internalID: -584128820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_076
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38960f53b60ec5f4e8f5d62745524a75
+      internalID: 673072254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_077
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8bede801dfe92a41b069d04759a261a
+      internalID: 340881372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_078
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4a9209b59941e941b31b4f8a928e912
+      internalID: 1348552797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_079
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 640
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcff3e6109e8b5046bf97f7e71cf19ad
+      internalID: 1712363574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98148fb9dc2dcff43b19be04088bf231
+      internalID: -407095825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_081
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8846bed97a8891a4480e3f1f0ab0790a
+      internalID: 1409692027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_082
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aefcfc4eda02ec2499ba90ba127c7b53
+      internalID: 386209651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_083
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78b673cf794dc9a4c9a910f945175e21
+      internalID: 146688660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_084
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 908b7d1138d347545a7a2fed825867bf
+      internalID: 296126263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_085
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1366b2654297e2c44aa9a70c6c02acf7
+      internalID: -1924573717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_086
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 953d9a8bb9974704eb47da4bd8d1eba8
+      internalID: 257335253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_087
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2d706e2cf0372c42a416665a686b468
+      internalID: 2006906875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_088
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55c161174175f7843b41e9551a3e7795
+      internalID: 1345987883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_089
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 512
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 556d3e1f57eef164b97177281eb1ac41
+      internalID: -1342438174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24bfa698b62e1a64795d8337eb265e16
+      internalID: 1106205148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_091
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbdd6b94dfadf4d47bf7af39df30b6a5
+      internalID: 266105855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_092
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70402216b300c3049938523e794f540f
+      internalID: -953587534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_093
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 408cc3b787994ba46b8005651f680f47
+      internalID: -1740453229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_094
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 915477cb330ad3147ad0e6010d91e4cd
+      internalID: -503269291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_095
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 597917f010964bb4d821b7de9711dcd6
+      internalID: 763494464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_096
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f51eecc67f224e6439a2d5b272c19dff
+      internalID: -1867119940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_097
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e748638cf784454780a4eba9e931667
+      internalID: -1739955706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_098
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 416a0b83e5bd1264fb2274a71de9d57e
+      internalID: 1261996568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_099
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 384
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df68b3d315bccfe428f64ac60067619f
+      internalID: -1184023838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86584a4d65c45a04f9a6a1570664cafb
+      internalID: -853760869983635539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_101
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1619cbaa85593b349b192b7272e30b7d
+      internalID: 109974066786687755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_102
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 792d524c5cdd91e40b0e772076708218
+      internalID: 8642568966857078992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_103
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0a41a492a2260e41af0cc87b8948a70
+      internalID: 4627438701473941991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_104
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 988603a5d237bb54e9f01938be91363c
+      internalID: -1690078464286325926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_105
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8c8240f1236ec045b874ca6b1199056
+      internalID: -9068834860119271737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_106
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00d7e0484baeca243b27b6d989a22a71
+      internalID: -1531465812710303904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_107
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bae2a8dc89e65e448175cd9b61fa4ef
+      internalID: -9144140394457306919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_108
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2abe0b1a2236ee841a1467e9c33c6042
+      internalID: 1236917156406895730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_109
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 256
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ca994ed1b966f445bc56a9bb20d23e4
+      internalID: 7316363401581891971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1e997e0cb7ae704c96fbacc03c3ba0e
+      internalID: 3525087228814471934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_111
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66746b9a0f1db9d49a5a2ccbfdb5ae3c
+      internalID: 5548159438450038239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_112
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46dc6f910bb9a5a4d9a09835ecdb6735
+      internalID: -733026682323603826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_113
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56e8931b3cf94954eacb07866668d083
+      internalID: -3846400892107228837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_114
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0ca6fbb5f37ea441a2c2f1fcbb3f7fa
+      internalID: -6508128234132152327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_115
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41efe152074bfef4abc7de55d7f2b980
+      internalID: -575212652501176144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_116
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eb90e30942310c4ca96df579576cb3d
+      internalID: -1483778938269524207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_117
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf0617ebd301abe4093edaac4a93f974
+      internalID: 4606951096707706543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_118
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86684fb3703d7b54fbfbe24782e56907
+      internalID: -4879632771361548270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_119
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 128
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e7491331e07cfd48aa6bee413047591
+      internalID: -7796788722166154217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b036b8c48a4f5c48969bb0b29ba50b8
+      internalID: 6553800132333680060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_121
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f39e607f6f2fa4e42a51bbba27b5b54b
+      internalID: -6819045637013151236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_122
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 769b8affcdc7cb9418a7e00117edefe3
+      internalID: -4532048836198399582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_123
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 272e4d646b0a5fb44ba26d50435e518a
+      internalID: -9182120496876021586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_124
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc2a13c776397be4c9b29a59c7c0436f
+      internalID: 743613816167341292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_125
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ea7aaa0a7bdd2a4ea594517df3cfbcf
+      internalID: 8651418531938968643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_HexSigil_126
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 0
+        width: 168
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d85bdf531d1cc041bb79508679ce5cb
+      internalID: 8052279836573580222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4773224d46809d446a12057bda88f4ac
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Leg_HexSigil_0: -3465193950012371004
+      Staff_Leg_HexSigil_000: -2138679561
+      Staff_Leg_HexSigil_001: -1287108797
+      Staff_Leg_HexSigil_002: 527462108
+      Staff_Leg_HexSigil_003: -1035612890
+      Staff_Leg_HexSigil_004: 1643157472
+      Staff_Leg_HexSigil_005: -1121134926
+      Staff_Leg_HexSigil_006: 2007934695
+      Staff_Leg_HexSigil_007: 861893738
+      Staff_Leg_HexSigil_008: -2106516655
+      Staff_Leg_HexSigil_009: -1884597062
+      Staff_Leg_HexSigil_010: -1762492275
+      Staff_Leg_HexSigil_011: 1682120818
+      Staff_Leg_HexSigil_012: 619531718
+      Staff_Leg_HexSigil_013: 1227799383
+      Staff_Leg_HexSigil_014: -994961484
+      Staff_Leg_HexSigil_015: 274851201
+      Staff_Leg_HexSigil_016: 809955248
+      Staff_Leg_HexSigil_017: 1374818808
+      Staff_Leg_HexSigil_018: -1729663758
+      Staff_Leg_HexSigil_019: -23766827
+      Staff_Leg_HexSigil_020: 90833462
+      Staff_Leg_HexSigil_021: 8833032
+      Staff_Leg_HexSigil_022: -335440724
+      Staff_Leg_HexSigil_023: 1973928126
+      Staff_Leg_HexSigil_024: 307790964
+      Staff_Leg_HexSigil_025: -1709888952
+      Staff_Leg_HexSigil_026: 1554173733
+      Staff_Leg_HexSigil_027: -1477387702
+      Staff_Leg_HexSigil_028: -909876470
+      Staff_Leg_HexSigil_029: -112634475
+      Staff_Leg_HexSigil_030: -336533220
+      Staff_Leg_HexSigil_031: 1735033504
+      Staff_Leg_HexSigil_032: 855823011
+      Staff_Leg_HexSigil_033: -1190926873
+      Staff_Leg_HexSigil_034: 1465724347
+      Staff_Leg_HexSigil_035: 419080006
+      Staff_Leg_HexSigil_036: 2007488624
+      Staff_Leg_HexSigil_037: 697505661
+      Staff_Leg_HexSigil_038: 827509138
+      Staff_Leg_HexSigil_039: -740100276
+      Staff_Leg_HexSigil_040: -1709415875
+      Staff_Leg_HexSigil_041: -1638236847
+      Staff_Leg_HexSigil_042: 1703778881
+      Staff_Leg_HexSigil_043: -1970981105
+      Staff_Leg_HexSigil_044: -1477449052
+      Staff_Leg_HexSigil_045: -1658525235
+      Staff_Leg_HexSigil_046: -1506397493
+      Staff_Leg_HexSigil_047: 778010592
+      Staff_Leg_HexSigil_048: -1373331025
+      Staff_Leg_HexSigil_049: 1573228154
+      Staff_Leg_HexSigil_050: 860899231
+      Staff_Leg_HexSigil_051: 965213577
+      Staff_Leg_HexSigil_052: -1570001518
+      Staff_Leg_HexSigil_053: -1600341403
+      Staff_Leg_HexSigil_054: -569865389
+      Staff_Leg_HexSigil_055: 1601429047
+      Staff_Leg_HexSigil_056: -609545279
+      Staff_Leg_HexSigil_057: 1295345056
+      Staff_Leg_HexSigil_058: 317559445
+      Staff_Leg_HexSigil_059: 2051976332
+      Staff_Leg_HexSigil_060: 1091503237
+      Staff_Leg_HexSigil_061: 164717045
+      Staff_Leg_HexSigil_062: 627603500
+      Staff_Leg_HexSigil_063: 1796115903
+      Staff_Leg_HexSigil_064: 279561048
+      Staff_Leg_HexSigil_065: 786732590
+      Staff_Leg_HexSigil_066: 229994771
+      Staff_Leg_HexSigil_067: -1094543791
+      Staff_Leg_HexSigil_068: -558332432
+      Staff_Leg_HexSigil_069: 1996653374
+      Staff_Leg_HexSigil_070: 1447172383
+      Staff_Leg_HexSigil_071: 523748679
+      Staff_Leg_HexSigil_072: 355057921
+      Staff_Leg_HexSigil_073: 2043506178
+      Staff_Leg_HexSigil_074: -1620130579
+      Staff_Leg_HexSigil_075: -584128820
+      Staff_Leg_HexSigil_076: 673072254
+      Staff_Leg_HexSigil_077: 340881372
+      Staff_Leg_HexSigil_078: 1348552797
+      Staff_Leg_HexSigil_079: 1712363574
+      Staff_Leg_HexSigil_080: -407095825
+      Staff_Leg_HexSigil_081: 1409692027
+      Staff_Leg_HexSigil_082: 386209651
+      Staff_Leg_HexSigil_083: 146688660
+      Staff_Leg_HexSigil_084: 296126263
+      Staff_Leg_HexSigil_085: -1924573717
+      Staff_Leg_HexSigil_086: 257335253
+      Staff_Leg_HexSigil_087: 2006906875
+      Staff_Leg_HexSigil_088: 1345987883
+      Staff_Leg_HexSigil_089: -1342438174
+      Staff_Leg_HexSigil_090: 1106205148
+      Staff_Leg_HexSigil_091: 266105855
+      Staff_Leg_HexSigil_092: -953587534
+      Staff_Leg_HexSigil_093: -1740453229
+      Staff_Leg_HexSigil_094: -503269291
+      Staff_Leg_HexSigil_095: 763494464
+      Staff_Leg_HexSigil_096: -1867119940
+      Staff_Leg_HexSigil_097: -1739955706
+      Staff_Leg_HexSigil_098: 1261996568
+      Staff_Leg_HexSigil_099: -1184023838
+      Staff_Leg_HexSigil_1: 8766843120249139279
+      Staff_Leg_HexSigil_10: 2382036053662820927
+      Staff_Leg_HexSigil_100: -853760869983635539
+      Staff_Leg_HexSigil_101: 109974066786687755
+      Staff_Leg_HexSigil_102: 8642568966857078992
+      Staff_Leg_HexSigil_103: 4627438701473941991
+      Staff_Leg_HexSigil_104: -1690078464286325926
+      Staff_Leg_HexSigil_105: -9068834860119271737
+      Staff_Leg_HexSigil_106: -1531465812710303904
+      Staff_Leg_HexSigil_107: -9144140394457306919
+      Staff_Leg_HexSigil_108: 1236917156406895730
+      Staff_Leg_HexSigil_109: 7316363401581891971
+      Staff_Leg_HexSigil_11: 5484636544991458782
+      Staff_Leg_HexSigil_110: 3525087228814471934
+      Staff_Leg_HexSigil_111: 5548159438450038239
+      Staff_Leg_HexSigil_112: -733026682323603826
+      Staff_Leg_HexSigil_113: -3846400892107228837
+      Staff_Leg_HexSigil_114: -6508128234132152327
+      Staff_Leg_HexSigil_115: -575212652501176144
+      Staff_Leg_HexSigil_116: -1483778938269524207
+      Staff_Leg_HexSigil_117: 4606951096707706543
+      Staff_Leg_HexSigil_118: -4879632771361548270
+      Staff_Leg_HexSigil_119: -7796788722166154217
+      Staff_Leg_HexSigil_12: 4369385474094846377
+      Staff_Leg_HexSigil_120: 6553800132333680060
+      Staff_Leg_HexSigil_121: -6819045637013151236
+      Staff_Leg_HexSigil_122: -4532048836198399582
+      Staff_Leg_HexSigil_123: -9182120496876021586
+      Staff_Leg_HexSigil_124: 743613816167341292
+      Staff_Leg_HexSigil_125: 8651418531938968643
+      Staff_Leg_HexSigil_126: 8052279836573580222
+      Staff_Leg_HexSigil_127: -6986250679334261292
+      Staff_Leg_HexSigil_128: 4099214062759183213
+      Staff_Leg_HexSigil_129: -9001651054577525120
+      Staff_Leg_HexSigil_13: -5170750342488509109
+      Staff_Leg_HexSigil_130: -8054801555802040435
+      Staff_Leg_HexSigil_131: -2862514899705836012
+      Staff_Leg_HexSigil_132: -3808466148632402659
+      Staff_Leg_HexSigil_133: -1212171684565548729
+      Staff_Leg_HexSigil_134: -568804129356178997
+      Staff_Leg_HexSigil_135: -1282336937062524280
+      Staff_Leg_HexSigil_136: 2380586969380707933
+      Staff_Leg_HexSigil_137: 2945387605745438516
+      Staff_Leg_HexSigil_138: 2731936619024730758
+      Staff_Leg_HexSigil_139: -2221826264491049993
+      Staff_Leg_HexSigil_14: -8100266969571401645
+      Staff_Leg_HexSigil_140: 3024899876411435494
+      Staff_Leg_HexSigil_141: 6669594309993267283
+      Staff_Leg_HexSigil_142: -7198830136086508344
+      Staff_Leg_HexSigil_143: 207625701978772167
+      Staff_Leg_HexSigil_144: -7705896658965669486
+      Staff_Leg_HexSigil_145: -4321456367900904032
+      Staff_Leg_HexSigil_146: -2049876807736235355
+      Staff_Leg_HexSigil_147: -1822105176242390476
+      Staff_Leg_HexSigil_148: -3234131697448401115
+      Staff_Leg_HexSigil_149: -4656590984696984259
+      Staff_Leg_HexSigil_15: -8957506578040204553
+      Staff_Leg_HexSigil_150: 4506789920304024786
+      Staff_Leg_HexSigil_151: 6433817509886478888
+      Staff_Leg_HexSigil_152: 5805376674679365465
+      Staff_Leg_HexSigil_153: -3881253389025461133
+      Staff_Leg_HexSigil_154: -9101655776627530961
+      Staff_Leg_HexSigil_155: 1125607344629966279
+      Staff_Leg_HexSigil_156: 2581218538353053743
+      Staff_Leg_HexSigil_157: 1026648844510506654
+      Staff_Leg_HexSigil_158: -9151470660510178630
+      Staff_Leg_HexSigil_159: -9211623610421629206
+      Staff_Leg_HexSigil_16: 5970959798839476359
+      Staff_Leg_HexSigil_160: -477346052266702229
+      Staff_Leg_HexSigil_161: -3807837154655363833
+      Staff_Leg_HexSigil_162: 2210999278947667895
+      Staff_Leg_HexSigil_163: 2649248079280191213
+      Staff_Leg_HexSigil_164: 1677563609015339656
+      Staff_Leg_HexSigil_165: 6454308799658218271
+      Staff_Leg_HexSigil_166: -1669300398270004606
+      Staff_Leg_HexSigil_167: 3407580308407374237
+      Staff_Leg_HexSigil_168: -661964928206946077
+      Staff_Leg_HexSigil_169: 5238757709820132260
+      Staff_Leg_HexSigil_17: -2564909390608970685
+      Staff_Leg_HexSigil_170: 1219555384012849949
+      Staff_Leg_HexSigil_171: -5568062203795823004
+      Staff_Leg_HexSigil_172: 3715682111750179587
+      Staff_Leg_HexSigil_173: -9149617393584114433
+      Staff_Leg_HexSigil_174: -4823215635430300613
+      Staff_Leg_HexSigil_175: 7018252976612325145
+      Staff_Leg_HexSigil_176: -5874614576319393539
+      Staff_Leg_HexSigil_177: 5467926001627400494
+      Staff_Leg_HexSigil_178: 222414405464026581
+      Staff_Leg_HexSigil_179: 3540903422149497380
+      Staff_Leg_HexSigil_18: -8403561186878421715
+      Staff_Leg_HexSigil_180: -3033278633799557935
+      Staff_Leg_HexSigil_181: 4579789444364146518
+      Staff_Leg_HexSigil_182: -1242534928261592106
+      Staff_Leg_HexSigil_183: -7988266713323013616
+      Staff_Leg_HexSigil_184: -7943878735252628179
+      Staff_Leg_HexSigil_185: -6857091737775224103
+      Staff_Leg_HexSigil_186: 4088307920437405415
+      Staff_Leg_HexSigil_187: -8083527034048420953
+      Staff_Leg_HexSigil_188: 1544953519562861792
+      Staff_Leg_HexSigil_189: 4751119676394918994
+      Staff_Leg_HexSigil_19: 3230291494141473167
+      Staff_Leg_HexSigil_190: -8844170337430801336
+      Staff_Leg_HexSigil_191: 67123795413887934
+      Staff_Leg_HexSigil_192: 2892592477240313962
+      Staff_Leg_HexSigil_193: 8279038659435874086
+      Staff_Leg_HexSigil_194: 3342803187537470457
+      Staff_Leg_HexSigil_195: -6528452740152751839
+      Staff_Leg_HexSigil_196: -8562871301902531945
+      Staff_Leg_HexSigil_197: -2964001261088009906
+      Staff_Leg_HexSigil_198: 5058080639231840924
+      Staff_Leg_HexSigil_199: 3946573437136145696
+      Staff_Leg_HexSigil_2: 4239500574184406422
+      Staff_Leg_HexSigil_20: -1973568533437532050
+      Staff_Leg_HexSigil_200: 6198759615409620817
+      Staff_Leg_HexSigil_201: -5436307391502795025
+      Staff_Leg_HexSigil_202: -2849134478032501537
+      Staff_Leg_HexSigil_203: -8194971930802858553
+      Staff_Leg_HexSigil_204: 8074620076353529144
+      Staff_Leg_HexSigil_205: 7141044072929525662
+      Staff_Leg_HexSigil_206: -6857630507724280390
+      Staff_Leg_HexSigil_207: 1486882958421055101
+      Staff_Leg_HexSigil_208: 8912120313709990170
+      Staff_Leg_HexSigil_209: -1441637114504767122
+      Staff_Leg_HexSigil_21: 5297038039030755966
+      Staff_Leg_HexSigil_210: 1451530918723024281
+      Staff_Leg_HexSigil_211: -8530433766158316118
+      Staff_Leg_HexSigil_212: 8914229309879758442
+      Staff_Leg_HexSigil_213: 4113490050842490370
+      Staff_Leg_HexSigil_214: 806769970414179738
+      Staff_Leg_HexSigil_215: 1401587160972852237
+      Staff_Leg_HexSigil_216: -2283964323605757472
+      Staff_Leg_HexSigil_217: -1855192016873275382
+      Staff_Leg_HexSigil_218: -5997824933074342772
+      Staff_Leg_HexSigil_219: -483873220259724243
+      Staff_Leg_HexSigil_22: 316279840074738516
+      Staff_Leg_HexSigil_220: 996337623263190026
+      Staff_Leg_HexSigil_221: -2790278476680674226
+      Staff_Leg_HexSigil_222: 4231582890547553773
+      Staff_Leg_HexSigil_223: 6895816975492221049
+      Staff_Leg_HexSigil_224: 617975877694562615
+      Staff_Leg_HexSigil_225: -6772814931431893566
+      Staff_Leg_HexSigil_226: 8477338532250762543
+      Staff_Leg_HexSigil_227: 6529532714500318275
+      Staff_Leg_HexSigil_228: -8397304812814483237
+      Staff_Leg_HexSigil_229: -8562155356777719891
+      Staff_Leg_HexSigil_23: 3151784627168939153
+      Staff_Leg_HexSigil_230: 6208305956117341278
+      Staff_Leg_HexSigil_231: -6999513913291414976
+      Staff_Leg_HexSigil_232: 121803988245143347
+      Staff_Leg_HexSigil_233: -5220179607532431309
+      Staff_Leg_HexSigil_234: 1516897328990004738
+      Staff_Leg_HexSigil_235: -7906132936203416868
+      Staff_Leg_HexSigil_236: 5012122027919374589
+      Staff_Leg_HexSigil_237: 2145701507828142065
+      Staff_Leg_HexSigil_238: 2161972834440647813
+      Staff_Leg_HexSigil_239: -1776985629054830198
+      Staff_Leg_HexSigil_24: 8571897874616298851
+      Staff_Leg_HexSigil_240: -7640781652029786853
+      Staff_Leg_HexSigil_241: 9218294856570165389
+      Staff_Leg_HexSigil_242: 6760370503501895664
+      Staff_Leg_HexSigil_243: 6131003670611394545
+      Staff_Leg_HexSigil_244: -6454130675261414253
+      Staff_Leg_HexSigil_245: 8772932723123417350
+      Staff_Leg_HexSigil_25: -7535101430947865861
+      Staff_Leg_HexSigil_26: 4331384648870332104
+      Staff_Leg_HexSigil_27: -7694453025608112922
+      Staff_Leg_HexSigil_28: -8670328830334491125
+      Staff_Leg_HexSigil_29: 7025794749729409884
+      Staff_Leg_HexSigil_3: 6907153765905900512
+      Staff_Leg_HexSigil_30: -7397007022311944903
+      Staff_Leg_HexSigil_31: 327965567962362248
+      Staff_Leg_HexSigil_32: 9113615230337637869
+      Staff_Leg_HexSigil_33: 7559287469144926610
+      Staff_Leg_HexSigil_34: -8990982176468985513
+      Staff_Leg_HexSigil_35: 2695799156924756513
+      Staff_Leg_HexSigil_36: 1986085169593154283
+      Staff_Leg_HexSigil_37: -4258699166783973439
+      Staff_Leg_HexSigil_38: 1341810891233811140
+      Staff_Leg_HexSigil_39: 189187227380228365
+      Staff_Leg_HexSigil_4: -2381457803327584392
+      Staff_Leg_HexSigil_40: -8318224728814161152
+      Staff_Leg_HexSigil_41: -5043702797677210715
+      Staff_Leg_HexSigil_42: 5906421861368179914
+      Staff_Leg_HexSigil_43: -5727749691623432772
+      Staff_Leg_HexSigil_44: 3969451345979450351
+      Staff_Leg_HexSigil_45: 274042606714068401
+      Staff_Leg_HexSigil_46: 3652853411522502947
+      Staff_Leg_HexSigil_47: -1717131555090351562
+      Staff_Leg_HexSigil_48: -2267695169677082222
+      Staff_Leg_HexSigil_49: -4452889015279861250
+      Staff_Leg_HexSigil_5: -9034818859673891239
+      Staff_Leg_HexSigil_50: 2200290157094787873
+      Staff_Leg_HexSigil_51: -326755912825496039
+      Staff_Leg_HexSigil_52: -972404595289495759
+      Staff_Leg_HexSigil_53: -4939610106069993528
+      Staff_Leg_HexSigil_54: -1346424000461674143
+      Staff_Leg_HexSigil_55: -34431135395711093
+      Staff_Leg_HexSigil_56: 1357319014859337185
+      Staff_Leg_HexSigil_57: 339828066205794735
+      Staff_Leg_HexSigil_58: -8071863540409028678
+      Staff_Leg_HexSigil_59: -4479099044186901633
+      Staff_Leg_HexSigil_6: -9147902981478166800
+      Staff_Leg_HexSigil_60: 4536387495334662530
+      Staff_Leg_HexSigil_61: 757730571827869937
+      Staff_Leg_HexSigil_62: -7741500905405623608
+      Staff_Leg_HexSigil_63: 8816399436990330410
+      Staff_Leg_HexSigil_64: 4609441177528128681
+      Staff_Leg_HexSigil_65: 3506452947545385714
+      Staff_Leg_HexSigil_66: -8359955805955289454
+      Staff_Leg_HexSigil_67: 2608992831970104770
+      Staff_Leg_HexSigil_68: 608129730224488365
+      Staff_Leg_HexSigil_69: -6348414092122599206
+      Staff_Leg_HexSigil_7: 2001731163436196125
+      Staff_Leg_HexSigil_70: -7496615507932420394
+      Staff_Leg_HexSigil_71: -3098408126854363573
+      Staff_Leg_HexSigil_72: 5473635974117985205
+      Staff_Leg_HexSigil_73: 1704487970428002463
+      Staff_Leg_HexSigil_74: 3454216322260853932
+      Staff_Leg_HexSigil_75: -6408449659130400120
+      Staff_Leg_HexSigil_76: 3004264772290197220
+      Staff_Leg_HexSigil_77: -4304213746872251331
+      Staff_Leg_HexSigil_78: 175291095211573391
+      Staff_Leg_HexSigil_79: -2141682098002748242
+      Staff_Leg_HexSigil_8: -3102627822821973431
+      Staff_Leg_HexSigil_80: 8382039347957309108
+      Staff_Leg_HexSigil_81: 2709779799571350080
+      Staff_Leg_HexSigil_82: 3754000002500845892
+      Staff_Leg_HexSigil_83: 1231677294298765101
+      Staff_Leg_HexSigil_84: -1004441916552469887
+      Staff_Leg_HexSigil_85: 7999759150457665378
+      Staff_Leg_HexSigil_86: -8753755881304424923
+      Staff_Leg_HexSigil_87: -5293782679359061210
+      Staff_Leg_HexSigil_88: 106156690017416730
+      Staff_Leg_HexSigil_89: -8571999788229108565
+      Staff_Leg_HexSigil_9: 3576229966771229430
+      Staff_Leg_HexSigil_90: 3915262516086276158
+      Staff_Leg_HexSigil_91: -289916042844188899
+      Staff_Leg_HexSigil_92: -71467427457665693
+      Staff_Leg_HexSigil_93: 231958737219800324
+      Staff_Leg_HexSigil_94: 6066528699928232359
+      Staff_Leg_HexSigil_95: -5725748424946874395
+      Staff_Leg_HexSigil_96: -1037089525798161758
+      Staff_Leg_HexSigil_97: 5549758441099095539
+      Staff_Leg_HexSigil_98: 2407039853889692814
+      Staff_Leg_HexSigil_99: 4570450308020425553
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

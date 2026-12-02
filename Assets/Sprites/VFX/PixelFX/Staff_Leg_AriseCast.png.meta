@@ -1,0 +1,3761 @@
+fileFormatVersion: 2
+guid: 7b12f3a1147617549ace9dc7e527f042
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7748625064696328408
+    second: Staff_Leg_AriseCast_0
+  - first:
+      213: -936856163854370415
+    second: Staff_Leg_AriseCast_1
+  - first:
+      213: -509332189105200299
+    second: Staff_Leg_AriseCast_2
+  - first:
+      213: -6028327229734593958
+    second: Staff_Leg_AriseCast_3
+  - first:
+      213: 4261835643867073547
+    second: Staff_Leg_AriseCast_4
+  - first:
+      213: -4697241117740750851
+    second: Staff_Leg_AriseCast_5
+  - first:
+      213: 866580105727542690
+    second: Staff_Leg_AriseCast_6
+  - first:
+      213: 403706406343796911
+    second: Staff_Leg_AriseCast_7
+  - first:
+      213: -3674833035546523003
+    second: Staff_Leg_AriseCast_8
+  - first:
+      213: 1369838520530939678
+    second: Staff_Leg_AriseCast_9
+  - first:
+      213: -4580777172888313850
+    second: Staff_Leg_AriseCast_10
+  - first:
+      213: -7242343568370326310
+    second: Staff_Leg_AriseCast_11
+  - first:
+      213: -1626897508698049050
+    second: Staff_Leg_AriseCast_12
+  - first:
+      213: 4477793883984181004
+    second: Staff_Leg_AriseCast_13
+  - first:
+      213: 8178262625996127140
+    second: Staff_Leg_AriseCast_14
+  - first:
+      213: 2715586317634552077
+    second: Staff_Leg_AriseCast_15
+  - first:
+      213: -435834016080266832
+    second: Staff_Leg_AriseCast_16
+  - first:
+      213: 5151934690441058589
+    second: Staff_Leg_AriseCast_17
+  - first:
+      213: -3879988928358000432
+    second: Staff_Leg_AriseCast_18
+  - first:
+      213: -5729923972999287943
+    second: Staff_Leg_AriseCast_19
+  - first:
+      213: -4136707596440061878
+    second: Staff_Leg_AriseCast_20
+  - first:
+      213: 7170778708560206974
+    second: Staff_Leg_AriseCast_21
+  - first:
+      213: 8037295920778659719
+    second: Staff_Leg_AriseCast_22
+  - first:
+      213: -7695399905528074999
+    second: Staff_Leg_AriseCast_23
+  - first:
+      213: 3388026017746171384
+    second: Staff_Leg_AriseCast_24
+  - first:
+      213: 8125505122779294126
+    second: Staff_Leg_AriseCast_25
+  - first:
+      213: 4743156418543885767
+    second: Staff_Leg_AriseCast_26
+  - first:
+      213: -1582327714274284305
+    second: Staff_Leg_AriseCast_27
+  - first:
+      213: 1506448897495298288
+    second: Staff_Leg_AriseCast_28
+  - first:
+      213: 3806846357986181196
+    second: Staff_Leg_AriseCast_29
+  - first:
+      213: -2817287989438037002
+    second: Staff_Leg_AriseCast_30
+  - first:
+      213: -462053039837604310
+    second: Staff_Leg_AriseCast_31
+  - first:
+      213: 2020168376796862206
+    second: Staff_Leg_AriseCast_32
+  - first:
+      213: 5183196486061111586
+    second: Staff_Leg_AriseCast_33
+  - first:
+      213: 377429710285546616
+    second: Staff_Leg_AriseCast_34
+  - first:
+      213: 7977265400152460350
+    second: Staff_Leg_AriseCast_35
+  - first:
+      213: 3559499159517295161
+    second: Staff_Leg_AriseCast_36
+  - first:
+      213: -3430859290130874755
+    second: Staff_Leg_AriseCast_37
+  - first:
+      213: -7548987597111553469
+    second: Staff_Leg_AriseCast_38
+  - first:
+      213: 70901207361932980
+    second: Staff_Leg_AriseCast_39
+  - first:
+      213: 4980117212123212239
+    second: Staff_Leg_AriseCast_40
+  - first:
+      213: -6792880581537108310
+    second: Staff_Leg_AriseCast_41
+  - first:
+      213: 6062051996664502926
+    second: Staff_Leg_AriseCast_42
+  - first:
+      213: -6748648977833672434
+    second: Staff_Leg_AriseCast_43
+  - first:
+      213: 3006451946907293833
+    second: Staff_Leg_AriseCast_44
+  - first:
+      213: -5448205796124915917
+    second: Staff_Leg_AriseCast_45
+  - first:
+      213: 6241424337032552466
+    second: Staff_Leg_AriseCast_46
+  - first:
+      213: -4360341947321857477
+    second: Staff_Leg_AriseCast_47
+  - first:
+      213: -9220801116481035070
+    second: Staff_Leg_AriseCast_48
+  - first:
+      213: 1729341215116310280
+    second: Staff_Leg_AriseCast_49
+  - first:
+      213: 6270241581992318504
+    second: Staff_Leg_AriseCast_50
+  - first:
+      213: 122499612928532299
+    second: Staff_Leg_AriseCast_51
+  - first:
+      213: -6764487995003709890
+    second: Staff_Leg_AriseCast_52
+  - first:
+      213: -3327290435926057930
+    second: Staff_Leg_AriseCast_53
+  - first:
+      213: 4290674967581809506
+    second: Staff_Leg_AriseCast_54
+  - first:
+      213: 3612801155156889185
+    second: Staff_Leg_AriseCast_55
+  - first:
+      213: 2992365300480360784
+    second: Staff_Leg_AriseCast_56
+  - first:
+      213: 60099951388891302
+    second: Staff_Leg_AriseCast_57
+  - first:
+      213: 4119232436743598000
+    second: Staff_Leg_AriseCast_58
+  - first:
+      213: -4492958346718418359
+    second: Staff_Leg_AriseCast_59
+  - first:
+      213: -7388372594172440947
+    second: Staff_Leg_AriseCast_60
+  - first:
+      213: 7768342764051996148
+    second: Staff_Leg_AriseCast_61
+  - first:
+      213: 4590042902026790778
+    second: Staff_Leg_AriseCast_62
+  - first:
+      213: -988393348569403961
+    second: Staff_Leg_AriseCast_63
+  - first:
+      213: -6780525848063086444
+    second: Staff_Leg_AriseCast_64
+  - first:
+      213: -1147376140481461052
+    second: Staff_Leg_AriseCast_65
+  - first:
+      213: -703657016806259803
+    second: Staff_Leg_AriseCast_66
+  - first:
+      213: 2049500163802894532
+    second: Staff_Leg_AriseCast_67
+  - first:
+      213: 8683885237918578544
+    second: Staff_Leg_AriseCast_68
+  - first:
+      213: -2086747398866149958
+    second: Staff_Leg_AriseCast_69
+  - first:
+      213: -3823858612079573210
+    second: Staff_Leg_AriseCast_70
+  - first:
+      213: 3980659765757559732
+    second: Staff_Leg_AriseCast_71
+  - first:
+      213: -3425802185566102860
+    second: Staff_Leg_AriseCast_72
+  - first:
+      213: 4116842273538998981
+    second: Staff_Leg_AriseCast_73
+  - first:
+      213: 8684983763567546552
+    second: Staff_Leg_AriseCast_74
+  - first:
+      213: -5807802483696349353
+    second: Staff_Leg_AriseCast_75
+  - first:
+      213: -8475024074193237112
+    second: Staff_Leg_AriseCast_76
+  - first:
+      213: 8486630635007317187
+    second: Staff_Leg_AriseCast_77
+  - first:
+      213: -361503921558637003
+    second: Staff_Leg_AriseCast_78
+  - first:
+      213: -5232423304678175154
+    second: Staff_Leg_AriseCast_79
+  - first:
+      213: -3318823701952954996
+    second: Staff_Leg_AriseCast_80
+  - first:
+      213: -4249904596590001554
+    second: Staff_Leg_AriseCast_81
+  - first:
+      213: 7613593561777840833
+    second: Staff_Leg_AriseCast_82
+  - first:
+      213: 6975352236519770976
+    second: Staff_Leg_AriseCast_83
+  - first:
+      213: -150661024090154452
+    second: Staff_Leg_AriseCast_84
+  - first:
+      213: -8027210709715305299
+    second: Staff_Leg_AriseCast_85
+  - first:
+      213: -4341907665867022918
+    second: Staff_Leg_AriseCast_86
+  - first:
+      213: -7894720998849759769
+    second: Staff_Leg_AriseCast_87
+  - first:
+      213: -4542325482075567374
+    second: Staff_Leg_AriseCast_88
+  - first:
+      213: 7869788822173300574
+    second: Staff_Leg_AriseCast_89
+  - first:
+      213: -2437284576044546384
+    second: Staff_Leg_AriseCast_90
+  - first:
+      213: 3856662137692011836
+    second: Staff_Leg_AriseCast_91
+  - first:
+      213: 3952451465930367280
+    second: Staff_Leg_AriseCast_92
+  - first:
+      213: 4212862116342342462
+    second: Staff_Leg_AriseCast_93
+  - first:
+      213: -3728330249271728301
+    second: Staff_Leg_AriseCast_94
+  - first:
+      213: -2189886210443756550
+    second: Staff_Leg_AriseCast_95
+  - first:
+      213: -3179622315194363285
+    second: Staff_Leg_AriseCast_96
+  - first:
+      213: -3780405040879566046
+    second: Staff_Leg_AriseCast_97
+  - first:
+      213: 7050373148596272720
+    second: Staff_Leg_AriseCast_98
+  - first:
+      213: -8450779043479453583
+    second: Staff_Leg_AriseCast_99
+  - first:
+      213: -3655720351453778975
+    second: Staff_Leg_AriseCast_100
+  - first:
+      213: -1321938922273823956
+    second: Staff_Leg_AriseCast_101
+  - first:
+      213: -3212736969608560119
+    second: Staff_Leg_AriseCast_102
+  - first:
+      213: 5895969049756142626
+    second: Staff_Leg_AriseCast_103
+  - first:
+      213: 4650260086088378997
+    second: Staff_Leg_AriseCast_104
+  - first:
+      213: -768862107692737246
+    second: Staff_Leg_AriseCast_105
+  - first:
+      213: 6494795023506010294
+    second: Staff_Leg_AriseCast_106
+  - first:
+      213: 7284958698968231755
+    second: Staff_Leg_AriseCast_107
+  - first:
+      213: -4383397696655756891
+    second: Staff_Leg_AriseCast_108
+  - first:
+      213: -216943288988076468
+    second: Staff_Leg_AriseCast_109
+  - first:
+      213: -4573421034542692465
+    second: Staff_Leg_AriseCast_110
+  - first:
+      213: -7883248933485694015
+    second: Staff_Leg_AriseCast_111
+  - first:
+      213: 1390542290593432880
+    second: Staff_Leg_AriseCast_112
+  - first:
+      213: -3965926800132573987
+    second: Staff_Leg_AriseCast_113
+  - first:
+      213: 7385962612254823473
+    second: Staff_Leg_AriseCast_114
+  - first:
+      213: -3510403229866192022
+    second: Staff_Leg_AriseCast_115
+  - first:
+      213: 1409415047754515571
+    second: Staff_Leg_AriseCast_116
+  - first:
+      213: 2186003577852567261
+    second: Staff_Leg_AriseCast_117
+  - first:
+      213: 5699854054908422749
+    second: Staff_Leg_AriseCast_118
+  - first:
+      213: -6420365219071469981
+    second: Staff_Leg_AriseCast_119
+  - first:
+      213: -2541987998283050387
+    second: Staff_Leg_AriseCast_120
+  - first:
+      213: 7477004665975781403
+    second: Staff_Leg_AriseCast_121
+  - first:
+      213: -7518941581115029365
+    second: Staff_Leg_AriseCast_122
+  - first:
+      213: 8581266847517142016
+    second: Staff_Leg_AriseCast_123
+  - first:
+      213: 9037630738968973106
+    second: Staff_Leg_AriseCast_124
+  - first:
+      213: 223073605901560020
+    second: Staff_Leg_AriseCast_125
+  - first:
+      213: 3537718039521534060
+    second: Staff_Leg_AriseCast_126
+  - first:
+      213: -3641115627924716455
+    second: Staff_Leg_AriseCast_127
+  - first:
+      213: -8813077981567574080
+    second: Staff_Leg_AriseCast_128
+  - first:
+      213: 3139331389649687160
+    second: Staff_Leg_AriseCast_129
+  - first:
+      213: -820513590002727768
+    second: Staff_Leg_AriseCast_130
+  - first:
+      213: -9192982698669547377
+    second: Staff_Leg_AriseCast_131
+  - first:
+      213: -1528771568725168078
+    second: Staff_Leg_AriseCast_132
+  - first:
+      213: -3550670649084601823
+    second: Staff_Leg_AriseCast_133
+  - first:
+      213: -1956044967839690433
+    second: Staff_Leg_AriseCast_134
+  - first:
+      213: 6312241387970030638
+    second: Staff_Leg_AriseCast_135
+  - first:
+      213: -7914802156842223869
+    second: Staff_Leg_AriseCast_136
+  - first:
+      213: 3417264849933741191
+    second: Staff_Leg_AriseCast_137
+  - first:
+      213: 7393016940790292452
+    second: Staff_Leg_AriseCast_138
+  - first:
+      213: 4802754955889079184
+    second: Staff_Leg_AriseCast_139
+  - first:
+      213: -8725516284802671518
+    second: Staff_Leg_AriseCast_140
+  - first:
+      213: 6070020845672342626
+    second: Staff_Leg_AriseCast_141
+  - first:
+      213: -8000482460940835110
+    second: Staff_Leg_AriseCast_142
+  - first:
+      213: 1148187336740268520
+    second: Staff_Leg_AriseCast_143
+  - first:
+      213: -8056357618249690845
+    second: Staff_Leg_AriseCast_144
+  - first:
+      213: -902304978068428670
+    second: Staff_Leg_AriseCast_145
+  - first:
+      213: -2630360633556213646
+    second: Staff_Leg_AriseCast_146
+  - first:
+      213: -3319369240816552564
+    second: Staff_Leg_AriseCast_147
+  - first:
+      213: -4446089422779517494
+    second: Staff_Leg_AriseCast_148
+  - first:
+      213: -8553824669808553964
+    second: Staff_Leg_AriseCast_149
+  - first:
+      213: -1058506296529825245
+    second: Staff_Leg_AriseCast_150
+  - first:
+      213: -7451798469888614416
+    second: Staff_Leg_AriseCast_151
+  - first:
+      213: -5724158649897828520
+    second: Staff_Leg_AriseCast_152
+  - first:
+      213: 5438007191560924096
+    second: Staff_Leg_AriseCast_153
+  - first:
+      213: 7252298596916220413
+    second: Staff_Leg_AriseCast_154
+  - first:
+      213: -6244422464726392427
+    second: Staff_Leg_AriseCast_155
+  - first:
+      213: 3601949239156933874
+    second: Staff_Leg_AriseCast_156
+  - first:
+      213: 6184976552692469210
+    second: Staff_Leg_AriseCast_157
+  - first:
+      213: 656401712770542492
+    second: Staff_Leg_AriseCast_158
+  - first:
+      213: 6324151877972104472
+    second: Staff_Leg_AriseCast_159
+  - first:
+      213: -3545148069195112525
+    second: Staff_Leg_AriseCast_160
+  - first:
+      213: -8168789747664568286
+    second: Staff_Leg_AriseCast_161
+  - first:
+      213: 6435106225822730131
+    second: Staff_Leg_AriseCast_162
+  - first:
+      213: -2581574872242681123
+    second: Staff_Leg_AriseCast_163
+  - first:
+      213: -732187843344151071
+    second: Staff_Leg_AriseCast_164
+  - first:
+      213: 8021052249845657345
+    second: Staff_Leg_AriseCast_165
+  - first:
+      213: 2558366501925897801
+    second: Staff_Leg_AriseCast_166
+  - first:
+      213: 2148590235872763932
+    second: Staff_Leg_AriseCast_167
+  - first:
+      213: 7449800006790426314
+    second: Staff_Leg_AriseCast_168
+  - first:
+      213: 1901980870969671335
+    second: Staff_Leg_AriseCast_169
+  - first:
+      213: 1015074267461337390
+    second: Staff_Leg_AriseCast_170
+  - first:
+      213: 566725255486947318
+    second: Staff_Leg_AriseCast_171
+  - first:
+      213: -4684418332895170051
+    second: Staff_Leg_AriseCast_172
+  - first:
+      213: 1756947679481968859
+    second: Staff_Leg_AriseCast_173
+  - first:
+      213: 4306435418885582344
+    second: Staff_Leg_AriseCast_174
+  - first:
+      213: -4072680808399587472
+    second: Staff_Leg_AriseCast_175
+  - first:
+      213: -8174734952018862045
+    second: Staff_Leg_AriseCast_176
+  - first:
+      213: 613465096860940015
+    second: Staff_Leg_AriseCast_177
+  - first:
+      213: 4771122987924330175
+    second: Staff_Leg_AriseCast_178
+  - first:
+      213: -4311468991216459276
+    second: Staff_Leg_AriseCast_179
+  - first:
+      213: 7159748613904800922
+    second: Staff_Leg_AriseCast_180
+  - first:
+      213: -8602252473312555621
+    second: Staff_Leg_AriseCast_181
+  - first:
+      213: 8526091079726812397
+    second: Staff_Leg_AriseCast_182
+  - first:
+      213: -2652197889333451939
+    second: Staff_Leg_AriseCast_183
+  - first:
+      213: -7264549949599000751
+    second: Staff_Leg_AriseCast_184
+  - first:
+      213: 1850414006058526374
+    second: Staff_Leg_AriseCast_185
+  - first:
+      213: 1683498154647775571
+    second: Staff_Leg_AriseCast_186
+  - first:
+      213: -3754751534158326367
+    second: Staff_Leg_AriseCast_187
+  - first:
+      213: -7038411253890040143
+    second: Staff_Leg_AriseCast_188
+  - first:
+      213: -4660281036194460303
+    second: Staff_Leg_AriseCast_189
+  - first:
+      213: -1206677353329521603
+    second: Staff_Leg_AriseCast_190
+  - first:
+      213: 4912206195370082182
+    second: Staff_Leg_AriseCast_191
+  - first:
+      213: 3928098984625872404
+    second: Staff_Leg_AriseCast_192
+  - first:
+      213: 2527460619242891695
+    second: Staff_Leg_AriseCast_193
+  - first:
+      213: 7179323185381111295
+    second: Staff_Leg_AriseCast_194
+  - first:
+      213: 7424107364751593941
+    second: Staff_Leg_AriseCast_195
+  - first:
+      213: -5726145864461539205
+    second: Staff_Leg_AriseCast_196
+  - first:
+      213: -7223631731250361888
+    second: Staff_Leg_AriseCast_197
+  - first:
+      213: 3537786759656369004
+    second: Staff_Leg_AriseCast_198
+  - first:
+      213: 9186748050296366933
+    second: Staff_Leg_AriseCast_199
+  - first:
+      213: 7071976405718341943
+    second: Staff_Leg_AriseCast_200
+  - first:
+      213: -80693382087414530
+    second: Staff_Leg_AriseCast_201
+  - first:
+      213: 3105569360113009409
+    second: Staff_Leg_AriseCast_202
+  - first:
+      213: -7804859574290861811
+    second: Staff_Leg_AriseCast_203
+  - first:
+      213: 4549095442610882515
+    second: Staff_Leg_AriseCast_204
+  - first:
+      213: 150490630139804199
+    second: Staff_Leg_AriseCast_205
+  - first:
+      213: -679220478592350972
+    second: Staff_Leg_AriseCast_206
+  - first:
+      213: -7862935590534564998
+    second: Staff_Leg_AriseCast_207
+  - first:
+      213: -7752102433299568950
+    second: Staff_Leg_AriseCast_208
+  - first:
+      213: -3201446723280411610
+    second: Staff_Leg_AriseCast_209
+  - first:
+      213: 8896434332927420126
+    second: Staff_Leg_AriseCast_210
+  - first:
+      213: 2748304881949312352
+    second: Staff_Leg_AriseCast_211
+  - first:
+      213: 5820035042348517890
+    second: Staff_Leg_AriseCast_212
+  - first:
+      213: 5813300404567175633
+    second: Staff_Leg_AriseCast_213
+  - first:
+      213: -6899881190122111223
+    second: Staff_Leg_AriseCast_214
+  - first:
+      213: -8672005121625113157
+    second: Staff_Leg_AriseCast_215
+  - first:
+      213: 1077254947087941268
+    second: Staff_Leg_AriseCast_216
+  - first:
+      213: 5077200743047822389
+    second: Staff_Leg_AriseCast_217
+  - first:
+      213: -3142415651043182924
+    second: Staff_Leg_AriseCast_218
+  - first:
+      213: 7497213906824581405
+    second: Staff_Leg_AriseCast_219
+  - first:
+      213: -4755591554181900615
+    second: Staff_Leg_AriseCast_220
+  - first:
+      213: 5916739436368790420
+    second: Staff_Leg_AriseCast_221
+  - first:
+      213: 5334983443389108536
+    second: Staff_Leg_AriseCast_222
+  - first:
+      213: 3562436548792179258
+    second: Staff_Leg_AriseCast_223
+  - first:
+      213: -1419904784417255436
+    second: Staff_Leg_AriseCast_224
+  - first:
+      213: 8365850365040084886
+    second: Staff_Leg_AriseCast_225
+  - first:
+      213: 5335249164209871128
+    second: Staff_Leg_AriseCast_226
+  - first:
+      213: -8048232709960365488
+    second: Staff_Leg_AriseCast_227
+  - first:
+      213: 6513601909130140111
+    second: Staff_Leg_AriseCast_228
+  - first:
+      213: 43054908561065983
+    second: Staff_Leg_AriseCast_229
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 42
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7572712defb1cc645ac8a17ab2b10cde
+      internalID: 1056451983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_001
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cae7cfcc6a6f03a4c943e393e54e988c
+      internalID: 566426920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_002
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3826b4bd285e466438a7f1ef8ffba570
+      internalID: 1621821186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_003
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479f9530b66cfb549943d519cfd15f60
+      internalID: -437490834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_004
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e683ce784efba9e41aec2f75e9b5bf99
+      internalID: -1065657487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_005
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 592f616049e18d14a85faa98124972dd
+      internalID: 442252014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_006
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 035d5924f6dd51442a1d4a3838674da4
+      internalID: -311475202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_007
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c833d9de771417e4cb15a16274ae0282
+      internalID: 168574448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_008
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d2132ff7bf150a44961ec1926ce12e7
+      internalID: 1246658618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_009
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc00531369a62f145b82a533fb3b31ad
+      internalID: -1093045199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_010
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de6e1000d8332934f85ad8f3cc07c3b3
+      internalID: 1054094899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_011
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1980
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c1883b75068fe642a411871aefade8b
+      internalID: -982010717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a40c256258da42499de0e9f3b40a4bf
+      internalID: 130689115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_013
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9dc986df69b04942b47de7692d8f040
+      internalID: -1601142797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_014
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bde61a72f5f60044b6822f7624db5b0
+      internalID: -106791507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_015
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1d1a12d6ddc4254092876afae7fac89
+      internalID: -724122953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_016
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91d62843e85339545aa9e23c23558dff
+      internalID: -1930017840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_017
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e29727936fe6cd8429f03b334f8355e8
+      internalID: -971655682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_018
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bd7c6c9a6fa4cc49978bb195df74e22
+      internalID: -1438790502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_019
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fdf6032754974d46ab0f8d11d21c312
+      internalID: -1812213630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_020
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 187e0c7ed079b6c4f9adebe1fb0899e0
+      internalID: -1659093972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_021
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57881fda1f2059d418baeba0cd44970c
+      internalID: 1119620945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_022
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e41f4f8ecce20e84ea74424d6d4a5ddd
+      internalID: -1387780742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_023
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1760
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4c5fb36299be6a4e90f600c92127e5c
+      internalID: -767079637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a09e60e2d697ede40926afad701de370
+      internalID: -837970672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_025
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca3c515438a53c148bdfef4ba135fa7f
+      internalID: 618449173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_026
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfece0bc2d1186d40b6daf373f364e29
+      internalID: -1782734003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_027
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0294ca9dd891cdb48bf42f48f4a2e352
+      internalID: -1370025870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_028
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8376056888815ee43ae490a8c129a660
+      internalID: -483763573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_029
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cce7c97b9849e7d45a75aa3da4fad4f7
+      internalID: 1548509742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_030
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd6b62da8c21e4649ac36d91f1d113a2
+      internalID: -1923064251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_031
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4893a304ed56c3741800a15c72dbb83d
+      internalID: 597660960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_032
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e54c5d8cf8e2c1f4e99bde1bec2e8519
+      internalID: -1206768415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_033
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b670eb7c448c484bac3afac0449b6ae
+      internalID: -1747623135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_034
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6f0a712da0a14e41bc7e38c830b3d52
+      internalID: -1045339879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_035
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1540
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75745dda66c05c0498812273b5cba697
+      internalID: 2117995771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae711beca52f08148b4331435b0d0840
+      internalID: 632424405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_037
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78cbce9e35edfb548aa89a9e185cc57a
+      internalID: -1367880895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_038
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e844f9b003a624eb007e44dd09b9b8
+      internalID: -852650604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_039
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67c0e85d582d55a44b98c991ed5bb8c2
+      internalID: -621450799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_040
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ec5849d166612e49b50d623833213c9
+      internalID: -1381023015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_041
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdf356b80500294468c77d7c48ae6ea0
+      internalID: -611692603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_042
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18d03f32dc075284ea8fe0495b898f81
+      internalID: 952481827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_043
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc866a9094d906459455b6524dc704f
+      internalID: 815146267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_044
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4431e35e586a0a847b94edc97255972d
+      internalID: -1395096411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_045
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 315ebdfbe59ca7f4cac36b375e41530f
+      internalID: 1691435648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_046
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23db53450f9699443829987dfde078c9
+      internalID: -624266590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_047
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1320
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 980ee72149c27724fa02bff38c13bbe6
+      internalID: -1696023662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad4e56fcfb752024d8e9a08260271e91
+      internalID: 757573874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_049
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea234ece82f9e804693bc33f4fdf7adb
+      internalID: 1841297988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_050
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe5970b8e14fd93458382b7573d1bfa8
+      internalID: -188607013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_051
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 943f10c365011164695320b752ec9dfa
+      internalID: -1574166408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_052
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bf366efacd1b8f45be66a0f6d2f3986
+      internalID: -845953019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_053
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36d21aa48b44c1a43bff634d4ce365a4
+      internalID: -309408060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_054
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5b0f94214c18984a95d6ef91d46b63a
+      internalID: 130197656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_055
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85d9881b961066b4f8ae61c13ca2f2ec
+      internalID: 1839619945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_056
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdfa7ad5948eb10469e89f341c8f2ded
+      internalID: -1306789271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_057
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 498559c6182af4b49985ae2a1eb43e5a
+      internalID: -1257240167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_058
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6da830cf7a5a8144ba9ebcba84fb7220
+      internalID: 1845151998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_059
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 1100
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5879c492be63a54a908bca9fe039803
+      internalID: 848949630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ca767d0639d9a746a3a281f8bac8837
+      internalID: -1392998019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_061
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2af19a6d4305ac4e80ce4aa20ebaaec
+      internalID: -1589189985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_062
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c8e76454506361418cecb1d90eb3949
+      internalID: 1025827296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_063
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4658727c4c1462a4d9ffa16c6c49d8f4
+      internalID: 2115968239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_064
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e076e2b3f72c3074a8b4161f8adb6db3
+      internalID: 2021686811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_065
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c02876543e2280c48a63a3a78d850351
+      internalID: 1931915719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_066
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49fbeb5bbbfcefe4ea7f15537e84c666
+      internalID: 374792990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_067
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8509c198fdca04145b83ac29a8f17f3f
+      internalID: -440753796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_068
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9baff21c42e0f54099906971d384271
+      internalID: -1586760906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_069
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d6b5dc596b3a2b408a2eb628798c00c
+      internalID: -1054692864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_070
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc18606a28a41484e8cb9b3a43a64f7e
+      internalID: 1391026451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_071
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 880
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 976929ab076080f4e865e5ee1d2e75e5
+      internalID: 865257986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8eed1009b1a437141b2c8c2045acfff4
+      internalID: 95143322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_073
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a404b08e6f33444ab5e4cee36c93971
+      internalID: -1277082206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_074
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffbf7690385bd114eb9827ee2f60b9d3
+      internalID: 954922180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_075
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b0a3d652d65bf488480fa854d8f96b
+      internalID: 374962971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_076
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22b2a882b0782864da5a30588d8a471e
+      internalID: 2106966344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_077
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 519f784e30415764fab4b748299b7a37
+      internalID: -1668453357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_078
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcd978854e0761949ba16f14d0cb752d
+      internalID: 1570664343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_079
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c58f21b8b17f17479512e1180c5ac21
+      internalID: 1254225788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_080
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac0beb087a5ce0044ba1b57fc7149f58
+      internalID: -1357862547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_081
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 769d4226329455245b16923c33ac77a8
+      internalID: 1021374234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_082
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366fdf4d054c7074d895168c1f2925d2
+      internalID: 1685032799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_083
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 660
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6e3b461c787e5940999328579383d24
+      internalID: -1375100294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dd2c16fa56080f41be24d13f164b895
+      internalID: 1320948424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_085
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96c34325f0edb91478ec5d569a6a9b0b
+      internalID: -2026314312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_086
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a36ba39e3664bd541bc96be7542b4c3b
+      internalID: 1201186361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_087
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc41af0fe0488a744a381b07031131ff
+      internalID: 2008743525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_088
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 855ae3d98bc135d4090bb4193ef1cf7a
+      internalID: -264142349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_089
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1f88d26274943b42b51942d238480db
+      internalID: -2093823475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_090
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8ec90760368d5a4d9d949a4fd82475a
+      internalID: -339378200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_091
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6a1e926cce8b974e89c904abcc64306
+      internalID: 1060890803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_092
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e75d82f0542207a4498116924554edd6
+      internalID: 2087716451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_093
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d21c5bf869788d84491cfe256e3b173d
+      internalID: -894966147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_094
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdac90d53bc95b3418199226b8cf92ca
+      internalID: 1737707922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_095
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 440
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14874072bfa61454c8f9855e906dd7f4
+      internalID: 1230484867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_096
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee452c5d2a9998248ae57cacb480fe40
+      internalID: -698086825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_097
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e22ab08ff8d3d6b4dbac18b5894782cb
+      internalID: -742391744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_098
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac1dcb14fd3f8fe4e8e36f33b3e8b51a
+      internalID: 2074668848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_099
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3dc03f90c28bb84684ba079ddf5893c
+      internalID: -43099697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_100
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f12afbee968163c429a85ea01dfadd6f
+      internalID: -3655720351453778975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_101
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51a7e76cd4d82664b929d8580f67d14a
+      internalID: -1321938922273823956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_102
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 761af5198d978114b8ca26d8a49b696a
+      internalID: -3212736969608560119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_103
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b37addec231a0345826a9766a47efd2
+      internalID: 5895969049756142626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_104
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176673511d25e2443812ac32f44e08fe
+      internalID: 4650260086088378997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_105
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a956049039e937b46a7e83495a0bf06a
+      internalID: -768862107692737246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_106
+      rect:
+        serializedVersion: 2
+        x: 2000
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f48036c1e2963145b5da1b439df0f32
+      internalID: 6494795023506010294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_107
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 220
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef27593b0bbc52428bff37dcb326cfb
+      internalID: 7284958698968231755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 264bc01331467354f8d715e4b769c84f
+      internalID: -4383397696655756891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_109
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d10b6f3aa8cb71d41bb5c5f757850551
+      internalID: -216943288988076468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_110
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a281225214db4ce4b98b161c2608bf0e
+      internalID: -4573421034542692465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_111
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1147006f4dd88e04ab5482cbb67015db
+      internalID: -7883248933485694015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_112
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00e8102584e50b44399509202cc715a0
+      internalID: 1390542290593432880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_113
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f65f3adb630c2146a2e9bcf50991f7f
+      internalID: -3965926800132573987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_114
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9c912677fc346041a51514841aa1d00
+      internalID: 7385962612254823473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_115
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4a4ab621e948b1428628001860d61e1
+      internalID: -3510403229866192022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_116
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a860d6116c943dc4ea7efcd0cfb98dbb
+      internalID: 1409415047754515571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AriseCast_117
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 0
+        width: 200
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12727273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de7be18c4f2cac24891d54a7ebc21709
+      internalID: 2186003577852567261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8fcd250cc59b12848b7899ca48e98956
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Leg_AriseCast_0: -7748625064696328408
+      Staff_Leg_AriseCast_000: 1056451983
+      Staff_Leg_AriseCast_001: 566426920
+      Staff_Leg_AriseCast_002: 1621821186
+      Staff_Leg_AriseCast_003: -437490834
+      Staff_Leg_AriseCast_004: -1065657487
+      Staff_Leg_AriseCast_005: 442252014
+      Staff_Leg_AriseCast_006: -311475202
+      Staff_Leg_AriseCast_007: 168574448
+      Staff_Leg_AriseCast_008: 1246658618
+      Staff_Leg_AriseCast_009: -1093045199
+      Staff_Leg_AriseCast_010: 1054094899
+      Staff_Leg_AriseCast_011: -982010717
+      Staff_Leg_AriseCast_012: 130689115
+      Staff_Leg_AriseCast_013: -1601142797
+      Staff_Leg_AriseCast_014: -106791507
+      Staff_Leg_AriseCast_015: -724122953
+      Staff_Leg_AriseCast_016: -1930017840
+      Staff_Leg_AriseCast_017: -971655682
+      Staff_Leg_AriseCast_018: -1438790502
+      Staff_Leg_AriseCast_019: -1812213630
+      Staff_Leg_AriseCast_020: -1659093972
+      Staff_Leg_AriseCast_021: 1119620945
+      Staff_Leg_AriseCast_022: -1387780742
+      Staff_Leg_AriseCast_023: -767079637
+      Staff_Leg_AriseCast_024: -837970672
+      Staff_Leg_AriseCast_025: 618449173
+      Staff_Leg_AriseCast_026: -1782734003
+      Staff_Leg_AriseCast_027: -1370025870
+      Staff_Leg_AriseCast_028: -483763573
+      Staff_Leg_AriseCast_029: 1548509742
+      Staff_Leg_AriseCast_030: -1923064251
+      Staff_Leg_AriseCast_031: 597660960
+      Staff_Leg_AriseCast_032: -1206768415
+      Staff_Leg_AriseCast_033: -1747623135
+      Staff_Leg_AriseCast_034: -1045339879
+      Staff_Leg_AriseCast_035: 2117995771
+      Staff_Leg_AriseCast_036: 632424405
+      Staff_Leg_AriseCast_037: -1367880895
+      Staff_Leg_AriseCast_038: -852650604
+      Staff_Leg_AriseCast_039: -621450799
+      Staff_Leg_AriseCast_040: -1381023015
+      Staff_Leg_AriseCast_041: -611692603
+      Staff_Leg_AriseCast_042: 952481827
+      Staff_Leg_AriseCast_043: 815146267
+      Staff_Leg_AriseCast_044: -1395096411
+      Staff_Leg_AriseCast_045: 1691435648
+      Staff_Leg_AriseCast_046: -624266590
+      Staff_Leg_AriseCast_047: -1696023662
+      Staff_Leg_AriseCast_048: 757573874
+      Staff_Leg_AriseCast_049: 1841297988
+      Staff_Leg_AriseCast_050: -188607013
+      Staff_Leg_AriseCast_051: -1574166408
+      Staff_Leg_AriseCast_052: -845953019
+      Staff_Leg_AriseCast_053: -309408060
+      Staff_Leg_AriseCast_054: 130197656
+      Staff_Leg_AriseCast_055: 1839619945
+      Staff_Leg_AriseCast_056: -1306789271
+      Staff_Leg_AriseCast_057: -1257240167
+      Staff_Leg_AriseCast_058: 1845151998
+      Staff_Leg_AriseCast_059: 848949630
+      Staff_Leg_AriseCast_060: -1392998019
+      Staff_Leg_AriseCast_061: -1589189985
+      Staff_Leg_AriseCast_062: 1025827296
+      Staff_Leg_AriseCast_063: 2115968239
+      Staff_Leg_AriseCast_064: 2021686811
+      Staff_Leg_AriseCast_065: 1931915719
+      Staff_Leg_AriseCast_066: 374792990
+      Staff_Leg_AriseCast_067: -440753796
+      Staff_Leg_AriseCast_068: -1586760906
+      Staff_Leg_AriseCast_069: -1054692864
+      Staff_Leg_AriseCast_070: 1391026451
+      Staff_Leg_AriseCast_071: 865257986
+      Staff_Leg_AriseCast_072: 95143322
+      Staff_Leg_AriseCast_073: -1277082206
+      Staff_Leg_AriseCast_074: 954922180
+      Staff_Leg_AriseCast_075: 374962971
+      Staff_Leg_AriseCast_076: 2106966344
+      Staff_Leg_AriseCast_077: -1668453357
+      Staff_Leg_AriseCast_078: 1570664343
+      Staff_Leg_AriseCast_079: 1254225788
+      Staff_Leg_AriseCast_080: -1357862547
+      Staff_Leg_AriseCast_081: 1021374234
+      Staff_Leg_AriseCast_082: 1685032799
+      Staff_Leg_AriseCast_083: -1375100294
+      Staff_Leg_AriseCast_084: 1320948424
+      Staff_Leg_AriseCast_085: -2026314312
+      Staff_Leg_AriseCast_086: 1201186361
+      Staff_Leg_AriseCast_087: 2008743525
+      Staff_Leg_AriseCast_088: -264142349
+      Staff_Leg_AriseCast_089: -2093823475
+      Staff_Leg_AriseCast_090: -339378200
+      Staff_Leg_AriseCast_091: 1060890803
+      Staff_Leg_AriseCast_092: 2087716451
+      Staff_Leg_AriseCast_093: -894966147
+      Staff_Leg_AriseCast_094: 1737707922
+      Staff_Leg_AriseCast_095: 1230484867
+      Staff_Leg_AriseCast_096: -698086825
+      Staff_Leg_AriseCast_097: -742391744
+      Staff_Leg_AriseCast_098: 2074668848
+      Staff_Leg_AriseCast_099: -43099697
+      Staff_Leg_AriseCast_1: -936856163854370415
+      Staff_Leg_AriseCast_10: -4580777172888313850
+      Staff_Leg_AriseCast_100: -3655720351453778975
+      Staff_Leg_AriseCast_101: -1321938922273823956
+      Staff_Leg_AriseCast_102: -3212736969608560119
+      Staff_Leg_AriseCast_103: 5895969049756142626
+      Staff_Leg_AriseCast_104: 4650260086088378997
+      Staff_Leg_AriseCast_105: -768862107692737246
+      Staff_Leg_AriseCast_106: 6494795023506010294
+      Staff_Leg_AriseCast_107: 7284958698968231755
+      Staff_Leg_AriseCast_108: -4383397696655756891
+      Staff_Leg_AriseCast_109: -216943288988076468
+      Staff_Leg_AriseCast_11: -7242343568370326310
+      Staff_Leg_AriseCast_110: -4573421034542692465
+      Staff_Leg_AriseCast_111: -7883248933485694015
+      Staff_Leg_AriseCast_112: 1390542290593432880
+      Staff_Leg_AriseCast_113: -3965926800132573987
+      Staff_Leg_AriseCast_114: 7385962612254823473
+      Staff_Leg_AriseCast_115: -3510403229866192022
+      Staff_Leg_AriseCast_116: 1409415047754515571
+      Staff_Leg_AriseCast_117: 2186003577852567261
+      Staff_Leg_AriseCast_118: 5699854054908422749
+      Staff_Leg_AriseCast_119: -6420365219071469981
+      Staff_Leg_AriseCast_12: -1626897508698049050
+      Staff_Leg_AriseCast_120: -2541987998283050387
+      Staff_Leg_AriseCast_121: 7477004665975781403
+      Staff_Leg_AriseCast_122: -7518941581115029365
+      Staff_Leg_AriseCast_123: 8581266847517142016
+      Staff_Leg_AriseCast_124: 9037630738968973106
+      Staff_Leg_AriseCast_125: 223073605901560020
+      Staff_Leg_AriseCast_126: 3537718039521534060
+      Staff_Leg_AriseCast_127: -3641115627924716455
+      Staff_Leg_AriseCast_128: -8813077981567574080
+      Staff_Leg_AriseCast_129: 3139331389649687160
+      Staff_Leg_AriseCast_13: 4477793883984181004
+      Staff_Leg_AriseCast_130: -820513590002727768
+      Staff_Leg_AriseCast_131: -9192982698669547377
+      Staff_Leg_AriseCast_132: -1528771568725168078
+      Staff_Leg_AriseCast_133: -3550670649084601823
+      Staff_Leg_AriseCast_134: -1956044967839690433
+      Staff_Leg_AriseCast_135: 6312241387970030638
+      Staff_Leg_AriseCast_136: -7914802156842223869
+      Staff_Leg_AriseCast_137: 3417264849933741191
+      Staff_Leg_AriseCast_138: 7393016940790292452
+      Staff_Leg_AriseCast_139: 4802754955889079184
+      Staff_Leg_AriseCast_14: 8178262625996127140
+      Staff_Leg_AriseCast_140: -8725516284802671518
+      Staff_Leg_AriseCast_141: 6070020845672342626
+      Staff_Leg_AriseCast_142: -8000482460940835110
+      Staff_Leg_AriseCast_143: 1148187336740268520
+      Staff_Leg_AriseCast_144: -8056357618249690845
+      Staff_Leg_AriseCast_145: -902304978068428670
+      Staff_Leg_AriseCast_146: -2630360633556213646
+      Staff_Leg_AriseCast_147: -3319369240816552564
+      Staff_Leg_AriseCast_148: -4446089422779517494
+      Staff_Leg_AriseCast_149: -8553824669808553964
+      Staff_Leg_AriseCast_15: 2715586317634552077
+      Staff_Leg_AriseCast_150: -1058506296529825245
+      Staff_Leg_AriseCast_151: -7451798469888614416
+      Staff_Leg_AriseCast_152: -5724158649897828520
+      Staff_Leg_AriseCast_153: 5438007191560924096
+      Staff_Leg_AriseCast_154: 7252298596916220413
+      Staff_Leg_AriseCast_155: -6244422464726392427
+      Staff_Leg_AriseCast_156: 3601949239156933874
+      Staff_Leg_AriseCast_157: 6184976552692469210
+      Staff_Leg_AriseCast_158: 656401712770542492
+      Staff_Leg_AriseCast_159: 6324151877972104472
+      Staff_Leg_AriseCast_16: -435834016080266832
+      Staff_Leg_AriseCast_160: -3545148069195112525
+      Staff_Leg_AriseCast_161: -8168789747664568286
+      Staff_Leg_AriseCast_162: 6435106225822730131
+      Staff_Leg_AriseCast_163: -2581574872242681123
+      Staff_Leg_AriseCast_164: -732187843344151071
+      Staff_Leg_AriseCast_165: 8021052249845657345
+      Staff_Leg_AriseCast_166: 2558366501925897801
+      Staff_Leg_AriseCast_167: 2148590235872763932
+      Staff_Leg_AriseCast_168: 7449800006790426314
+      Staff_Leg_AriseCast_169: 1901980870969671335
+      Staff_Leg_AriseCast_17: 5151934690441058589
+      Staff_Leg_AriseCast_170: 1015074267461337390
+      Staff_Leg_AriseCast_171: 566725255486947318
+      Staff_Leg_AriseCast_172: -4684418332895170051
+      Staff_Leg_AriseCast_173: 1756947679481968859
+      Staff_Leg_AriseCast_174: 4306435418885582344
+      Staff_Leg_AriseCast_175: -4072680808399587472
+      Staff_Leg_AriseCast_176: -8174734952018862045
+      Staff_Leg_AriseCast_177: 613465096860940015
+      Staff_Leg_AriseCast_178: 4771122987924330175
+      Staff_Leg_AriseCast_179: -4311468991216459276
+      Staff_Leg_AriseCast_18: -3879988928358000432
+      Staff_Leg_AriseCast_180: 7159748613904800922
+      Staff_Leg_AriseCast_181: -8602252473312555621
+      Staff_Leg_AriseCast_182: 8526091079726812397
+      Staff_Leg_AriseCast_183: -2652197889333451939
+      Staff_Leg_AriseCast_184: -7264549949599000751
+      Staff_Leg_AriseCast_185: 1850414006058526374
+      Staff_Leg_AriseCast_186: 1683498154647775571
+      Staff_Leg_AriseCast_187: -3754751534158326367
+      Staff_Leg_AriseCast_188: -7038411253890040143
+      Staff_Leg_AriseCast_189: -4660281036194460303
+      Staff_Leg_AriseCast_19: -5729923972999287943
+      Staff_Leg_AriseCast_190: -1206677353329521603
+      Staff_Leg_AriseCast_191: 4912206195370082182
+      Staff_Leg_AriseCast_192: 3928098984625872404
+      Staff_Leg_AriseCast_193: 2527460619242891695
+      Staff_Leg_AriseCast_194: 7179323185381111295
+      Staff_Leg_AriseCast_195: 7424107364751593941
+      Staff_Leg_AriseCast_196: -5726145864461539205
+      Staff_Leg_AriseCast_197: -7223631731250361888
+      Staff_Leg_AriseCast_198: 3537786759656369004
+      Staff_Leg_AriseCast_199: 9186748050296366933
+      Staff_Leg_AriseCast_2: -509332189105200299
+      Staff_Leg_AriseCast_20: -4136707596440061878
+      Staff_Leg_AriseCast_200: 7071976405718341943
+      Staff_Leg_AriseCast_201: -80693382087414530
+      Staff_Leg_AriseCast_202: 3105569360113009409
+      Staff_Leg_AriseCast_203: -7804859574290861811
+      Staff_Leg_AriseCast_204: 4549095442610882515
+      Staff_Leg_AriseCast_205: 150490630139804199
+      Staff_Leg_AriseCast_206: -679220478592350972
+      Staff_Leg_AriseCast_207: -7862935590534564998
+      Staff_Leg_AriseCast_208: -7752102433299568950
+      Staff_Leg_AriseCast_209: -3201446723280411610
+      Staff_Leg_AriseCast_21: 7170778708560206974
+      Staff_Leg_AriseCast_210: 8896434332927420126
+      Staff_Leg_AriseCast_211: 2748304881949312352
+      Staff_Leg_AriseCast_212: 5820035042348517890
+      Staff_Leg_AriseCast_213: 5813300404567175633
+      Staff_Leg_AriseCast_214: -6899881190122111223
+      Staff_Leg_AriseCast_215: -8672005121625113157
+      Staff_Leg_AriseCast_216: 1077254947087941268
+      Staff_Leg_AriseCast_217: 5077200743047822389
+      Staff_Leg_AriseCast_218: -3142415651043182924
+      Staff_Leg_AriseCast_219: 7497213906824581405
+      Staff_Leg_AriseCast_22: 8037295920778659719
+      Staff_Leg_AriseCast_220: -4755591554181900615
+      Staff_Leg_AriseCast_221: 5916739436368790420
+      Staff_Leg_AriseCast_222: 5334983443389108536
+      Staff_Leg_AriseCast_223: 3562436548792179258
+      Staff_Leg_AriseCast_224: -1419904784417255436
+      Staff_Leg_AriseCast_225: 8365850365040084886
+      Staff_Leg_AriseCast_226: 5335249164209871128
+      Staff_Leg_AriseCast_227: -8048232709960365488
+      Staff_Leg_AriseCast_228: 6513601909130140111
+      Staff_Leg_AriseCast_229: 43054908561065983
+      Staff_Leg_AriseCast_23: -7695399905528074999
+      Staff_Leg_AriseCast_24: 3388026017746171384
+      Staff_Leg_AriseCast_25: 8125505122779294126
+      Staff_Leg_AriseCast_26: 4743156418543885767
+      Staff_Leg_AriseCast_27: -1582327714274284305
+      Staff_Leg_AriseCast_28: 1506448897495298288
+      Staff_Leg_AriseCast_29: 3806846357986181196
+      Staff_Leg_AriseCast_3: -6028327229734593958
+      Staff_Leg_AriseCast_30: -2817287989438037002
+      Staff_Leg_AriseCast_31: -462053039837604310
+      Staff_Leg_AriseCast_32: 2020168376796862206
+      Staff_Leg_AriseCast_33: 5183196486061111586
+      Staff_Leg_AriseCast_34: 377429710285546616
+      Staff_Leg_AriseCast_35: 7977265400152460350
+      Staff_Leg_AriseCast_36: 3559499159517295161
+      Staff_Leg_AriseCast_37: -3430859290130874755
+      Staff_Leg_AriseCast_38: -7548987597111553469
+      Staff_Leg_AriseCast_39: 70901207361932980
+      Staff_Leg_AriseCast_4: 4261835643867073547
+      Staff_Leg_AriseCast_40: 4980117212123212239
+      Staff_Leg_AriseCast_41: -6792880581537108310
+      Staff_Leg_AriseCast_42: 6062051996664502926
+      Staff_Leg_AriseCast_43: -6748648977833672434
+      Staff_Leg_AriseCast_44: 3006451946907293833
+      Staff_Leg_AriseCast_45: -5448205796124915917
+      Staff_Leg_AriseCast_46: 6241424337032552466
+      Staff_Leg_AriseCast_47: -4360341947321857477
+      Staff_Leg_AriseCast_48: -9220801116481035070
+      Staff_Leg_AriseCast_49: 1729341215116310280
+      Staff_Leg_AriseCast_5: -4697241117740750851
+      Staff_Leg_AriseCast_50: 6270241581992318504
+      Staff_Leg_AriseCast_51: 122499612928532299
+      Staff_Leg_AriseCast_52: -6764487995003709890
+      Staff_Leg_AriseCast_53: -3327290435926057930
+      Staff_Leg_AriseCast_54: 4290674967581809506
+      Staff_Leg_AriseCast_55: 3612801155156889185
+      Staff_Leg_AriseCast_56: 2992365300480360784
+      Staff_Leg_AriseCast_57: 60099951388891302
+      Staff_Leg_AriseCast_58: 4119232436743598000
+      Staff_Leg_AriseCast_59: -4492958346718418359
+      Staff_Leg_AriseCast_6: 866580105727542690
+      Staff_Leg_AriseCast_60: -7388372594172440947
+      Staff_Leg_AriseCast_61: 7768342764051996148
+      Staff_Leg_AriseCast_62: 4590042902026790778
+      Staff_Leg_AriseCast_63: -988393348569403961
+      Staff_Leg_AriseCast_64: -6780525848063086444
+      Staff_Leg_AriseCast_65: -1147376140481461052
+      Staff_Leg_AriseCast_66: -703657016806259803
+      Staff_Leg_AriseCast_67: 2049500163802894532
+      Staff_Leg_AriseCast_68: 8683885237918578544
+      Staff_Leg_AriseCast_69: -2086747398866149958
+      Staff_Leg_AriseCast_7: 403706406343796911
+      Staff_Leg_AriseCast_70: -3823858612079573210
+      Staff_Leg_AriseCast_71: 3980659765757559732
+      Staff_Leg_AriseCast_72: -3425802185566102860
+      Staff_Leg_AriseCast_73: 4116842273538998981
+      Staff_Leg_AriseCast_74: 8684983763567546552
+      Staff_Leg_AriseCast_75: -5807802483696349353
+      Staff_Leg_AriseCast_76: -8475024074193237112
+      Staff_Leg_AriseCast_77: 8486630635007317187
+      Staff_Leg_AriseCast_78: -361503921558637003
+      Staff_Leg_AriseCast_79: -5232423304678175154
+      Staff_Leg_AriseCast_8: -3674833035546523003
+      Staff_Leg_AriseCast_80: -3318823701952954996
+      Staff_Leg_AriseCast_81: -4249904596590001554
+      Staff_Leg_AriseCast_82: 7613593561777840833
+      Staff_Leg_AriseCast_83: 6975352236519770976
+      Staff_Leg_AriseCast_84: -150661024090154452
+      Staff_Leg_AriseCast_85: -8027210709715305299
+      Staff_Leg_AriseCast_86: -4341907665867022918
+      Staff_Leg_AriseCast_87: -7894720998849759769
+      Staff_Leg_AriseCast_88: -4542325482075567374
+      Staff_Leg_AriseCast_89: 7869788822173300574
+      Staff_Leg_AriseCast_9: 1369838520530939678
+      Staff_Leg_AriseCast_90: -2437284576044546384
+      Staff_Leg_AriseCast_91: 3856662137692011836
+      Staff_Leg_AriseCast_92: 3952451465930367280
+      Staff_Leg_AriseCast_93: 4212862116342342462
+      Staff_Leg_AriseCast_94: -3728330249271728301
+      Staff_Leg_AriseCast_95: -2189886210443756550
+      Staff_Leg_AriseCast_96: -3179622315194363285
+      Staff_Leg_AriseCast_97: -3780405040879566046
+      Staff_Leg_AriseCast_98: 7050373148596272720
+      Staff_Leg_AriseCast_99: -8450779043479453583
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

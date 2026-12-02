@@ -1,0 +1,2728 @@
+fileFormatVersion: 2
+guid: c87f87b701a60394585887277a901ba0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6816507124792632206
+    second: Bow_Leg_BloodTendrils_0
+  - first:
+      213: -4942947497050575227
+    second: Bow_Leg_BloodTendrils_1
+  - first:
+      213: 1149974639395990826
+    second: Bow_Leg_BloodTendrils_2
+  - first:
+      213: -8376817820070020021
+    second: Bow_Leg_BloodTendrils_3
+  - first:
+      213: 7798961069184794278
+    second: Bow_Leg_BloodTendrils_4
+  - first:
+      213: -6482779252195813511
+    second: Bow_Leg_BloodTendrils_5
+  - first:
+      213: -8109039329593812032
+    second: Bow_Leg_BloodTendrils_6
+  - first:
+      213: 8255523351307744922
+    second: Bow_Leg_BloodTendrils_7
+  - first:
+      213: 650089183991408054
+    second: Bow_Leg_BloodTendrils_8
+  - first:
+      213: -8657512047583725730
+    second: Bow_Leg_BloodTendrils_9
+  - first:
+      213: 5554888934974123796
+    second: Bow_Leg_BloodTendrils_10
+  - first:
+      213: 7205726765101032319
+    second: Bow_Leg_BloodTendrils_11
+  - first:
+      213: 1347171675729781819
+    second: Bow_Leg_BloodTendrils_12
+  - first:
+      213: -6330149336670324473
+    second: Bow_Leg_BloodTendrils_13
+  - first:
+      213: -4581134746606132741
+    second: Bow_Leg_BloodTendrils_14
+  - first:
+      213: 9121287599881217076
+    second: Bow_Leg_BloodTendrils_15
+  - first:
+      213: -9179966819610169236
+    second: Bow_Leg_BloodTendrils_16
+  - first:
+      213: -1672738366429178110
+    second: Bow_Leg_BloodTendrils_17
+  - first:
+      213: 2571938099989364698
+    second: Bow_Leg_BloodTendrils_18
+  - first:
+      213: 9041116263219460801
+    second: Bow_Leg_BloodTendrils_19
+  - first:
+      213: 6083397860584100036
+    second: Bow_Leg_BloodTendrils_20
+  - first:
+      213: 7756434582158739592
+    second: Bow_Leg_BloodTendrils_21
+  - first:
+      213: 7356317885133484520
+    second: Bow_Leg_BloodTendrils_22
+  - first:
+      213: -4284452370167152990
+    second: Bow_Leg_BloodTendrils_23
+  - first:
+      213: 6856725225572221482
+    second: Bow_Leg_BloodTendrils_24
+  - first:
+      213: 116048105859882500
+    second: Bow_Leg_BloodTendrils_25
+  - first:
+      213: 8655258285940420408
+    second: Bow_Leg_BloodTendrils_26
+  - first:
+      213: -6494631289130802489
+    second: Bow_Leg_BloodTendrils_27
+  - first:
+      213: -8956282298212810754
+    second: Bow_Leg_BloodTendrils_28
+  - first:
+      213: 2400277884665534715
+    second: Bow_Leg_BloodTendrils_29
+  - first:
+      213: 4128152107513857289
+    second: Bow_Leg_BloodTendrils_30
+  - first:
+      213: 8880949973953964025
+    second: Bow_Leg_BloodTendrils_31
+  - first:
+      213: -799009109022153703
+    second: Bow_Leg_BloodTendrils_32
+  - first:
+      213: 1846402275084336281
+    second: Bow_Leg_BloodTendrils_33
+  - first:
+      213: -8638510042724665204
+    second: Bow_Leg_BloodTendrils_34
+  - first:
+      213: -2214301461368954105
+    second: Bow_Leg_BloodTendrils_35
+  - first:
+      213: -3147870260287109674
+    second: Bow_Leg_BloodTendrils_36
+  - first:
+      213: 1140783125015091088
+    second: Bow_Leg_BloodTendrils_37
+  - first:
+      213: -7415982109193604722
+    second: Bow_Leg_BloodTendrils_38
+  - first:
+      213: -5209358392309056810
+    second: Bow_Leg_BloodTendrils_39
+  - first:
+      213: -6870961930481115828
+    second: Bow_Leg_BloodTendrils_40
+  - first:
+      213: 4671700918798755079
+    second: Bow_Leg_BloodTendrils_41
+  - first:
+      213: 2124715931952986288
+    second: Bow_Leg_BloodTendrils_42
+  - first:
+      213: 4352195156514971627
+    second: Bow_Leg_BloodTendrils_43
+  - first:
+      213: 8285047879158768266
+    second: Bow_Leg_BloodTendrils_44
+  - first:
+      213: -564035248614104447
+    second: Bow_Leg_BloodTendrils_45
+  - first:
+      213: 5905528261677843411
+    second: Bow_Leg_BloodTendrils_46
+  - first:
+      213: 3298448071585507044
+    second: Bow_Leg_BloodTendrils_47
+  - first:
+      213: 3319926655555739862
+    second: Bow_Leg_BloodTendrils_48
+  - first:
+      213: 179897681779998954
+    second: Bow_Leg_BloodTendrils_49
+  - first:
+      213: 1970674706470922352
+    second: Bow_Leg_BloodTendrils_50
+  - first:
+      213: -2300874901326805304
+    second: Bow_Leg_BloodTendrils_51
+  - first:
+      213: 8990086960030352683
+    second: Bow_Leg_BloodTendrils_52
+  - first:
+      213: -3065223708930569644
+    second: Bow_Leg_BloodTendrils_53
+  - first:
+      213: 1441087466527844319
+    second: Bow_Leg_BloodTendrils_54
+  - first:
+      213: 5641963921296828052
+    second: Bow_Leg_BloodTendrils_55
+  - first:
+      213: 6005794256692690859
+    second: Bow_Leg_BloodTendrils_56
+  - first:
+      213: -8867912182553810722
+    second: Bow_Leg_BloodTendrils_57
+  - first:
+      213: 2673753416590791690
+    second: Bow_Leg_BloodTendrils_58
+  - first:
+      213: 9223300389406607292
+    second: Bow_Leg_BloodTendrils_59
+  - first:
+      213: 2248337071298835317
+    second: Bow_Leg_BloodTendrils_60
+  - first:
+      213: -5630320375146585213
+    second: Bow_Leg_BloodTendrils_61
+  - first:
+      213: 5380075297151030520
+    second: Bow_Leg_BloodTendrils_62
+  - first:
+      213: 6958094781398131501
+    second: Bow_Leg_BloodTendrils_63
+  - first:
+      213: -6458802579187490960
+    second: Bow_Leg_BloodTendrils_64
+  - first:
+      213: 7386165129265512381
+    second: Bow_Leg_BloodTendrils_65
+  - first:
+      213: -3966316624493290454
+    second: Bow_Leg_BloodTendrils_66
+  - first:
+      213: -3320810940653414753
+    second: Bow_Leg_BloodTendrils_67
+  - first:
+      213: 7359920826944702783
+    second: Bow_Leg_BloodTendrils_68
+  - first:
+      213: 2931848495714881814
+    second: Bow_Leg_BloodTendrils_69
+  - first:
+      213: 1607465822936731982
+    second: Bow_Leg_BloodTendrils_70
+  - first:
+      213: 1397352252136655648
+    second: Bow_Leg_BloodTendrils_71
+  - first:
+      213: -6329247540444156406
+    second: Bow_Leg_BloodTendrils_72
+  - first:
+      213: 5075344784705984017
+    second: Bow_Leg_BloodTendrils_73
+  - first:
+      213: 4359052276928076585
+    second: Bow_Leg_BloodTendrils_74
+  - first:
+      213: 6361499373743871189
+    second: Bow_Leg_BloodTendrils_75
+  - first:
+      213: 1704844116335106171
+    second: Bow_Leg_BloodTendrils_76
+  - first:
+      213: 5424880314949853287
+    second: Bow_Leg_BloodTendrils_77
+  - first:
+      213: -4312791088847046540
+    second: Bow_Leg_BloodTendrils_78
+  - first:
+      213: -5333381379729210782
+    second: Bow_Leg_BloodTendrils_79
+  - first:
+      213: 5756982769347697751
+    second: Bow_Leg_BloodTendrils_80
+  - first:
+      213: 315738592211739997
+    second: Bow_Leg_BloodTendrils_81
+  - first:
+      213: -4847808889403042648
+    second: Bow_Leg_BloodTendrils_82
+  - first:
+      213: -726439850212201734
+    second: Bow_Leg_BloodTendrils_83
+  - first:
+      213: 4258168791493897247
+    second: Bow_Leg_BloodTendrils_84
+  - first:
+      213: 2730415672682478651
+    second: Bow_Leg_BloodTendrils_85
+  - first:
+      213: -4281772956498972171
+    second: Bow_Leg_BloodTendrils_86
+  - first:
+      213: 6909700687583485908
+    second: Bow_Leg_BloodTendrils_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cccf554082410db4b862212ffe65b4c8
+      internalID: -1648670772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f99d31023965adf4282e8876d1cd2e49
+      internalID: 1037870215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d623327a003c22848bb0d2affff7651d
+      internalID: 627591830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 460243f2fdbc5d94490035876e9cb6e1
+      internalID: -1521735943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e85f0fd9b64e8894b836953bdc27118f
+      internalID: 264753351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4342bb06d5f7c9d4ba631f0b2868dc8b
+      internalID: 973767092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_006
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e44334b59f870544f8b6c8108b62eed4
+      internalID: -328639772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_007
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe2b324bb5e1e94695c67986430b98f
+      internalID: 1806280378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ec90c11af776c047af7659d0d1cc2e6
+      internalID: 718478763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_009
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0901c8ed40d57641a65f8bdbfa60a96
+      internalID: -1773795900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_010
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2f100c3c11b9bf418281db4cfdde687
+      internalID: 1485497964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_011
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af908bd3b21cbde4dbe47c5759de8d54
+      internalID: 414679309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_012
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b901ba4e9ac1d4290b07329ca2b3fb
+      internalID: 542379499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_013
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b89402bae3db144b3ee6556c1a2c8d
+      internalID: 1904686718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_014
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c53efdd580a66ba40ada3dbedf7b2478
+      internalID: -1835134567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_015
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 208bf0dfd36b42d4fa0dbf3eba91d408
+      internalID: -1240154001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba0516308f7e80048a8dc6c4d549619f
+      internalID: -330036934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_017
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbed7cc648de6384a83fc291224f3ef6
+      internalID: 785947923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_018
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 067104d43ee051b48bb114a1c04bbf19
+      internalID: -1750387169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_019
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0249f7ddf73363845af3823a02163ac9
+      internalID: -1047818274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_020
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 502546d0f44edfe4e8268d7fdeb4fad6
+      internalID: -2024805451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_021
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 349a75136f589aa40a9f979611b9207e
+      internalID: -1923543736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_022
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 936bd9a3e0e48c54db630475559f534e
+      internalID: -2039851137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_023
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daf673484fd54124a9b2e539fd8a8656
+      internalID: -1251010568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57f116567dd336c4f83ef20bac1e1948
+      internalID: -1391110105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_025
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf4c646a9bf95ca48a5b9c03e22ccae7
+      internalID: -1058400853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_026
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dd17252d5a94ec49afbfc5fe4aa0870
+      internalID: -222881672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_027
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8365556ed490b5469dbc0f92b455c03
+      internalID: -190748050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_028
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 577d02778e0151a47ac92e8155712057
+      internalID: -8995793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_029
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c42e9cd8a9237e4ea34060c03d83439
+      internalID: 1481256569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_030
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2f892f9ae54afc4aa8d112005caf7e7
+      internalID: -1579933516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_031
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6780e8ea777f0d2449cac7492905ccc5
+      internalID: 1711590783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9b7a10929ffb49439bd68cb036732b3
+      internalID: 849088694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_033
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15ae4c1c9ec86fc45869bdace5d0e312
+      internalID: -802820301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_034
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3aea3b5692111f49a96f3c6cb9ef3fd
+      internalID: 717229680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_035
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3363c937b700325449bdfe3d69d47fa9
+      internalID: -83805346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_036
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82ee676ec807108408da1ab112992c47
+      internalID: -663419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_037
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e723549936f3b7d4fa257ee81f952ed7
+      internalID: -1753184153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_038
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcad4fca7b40c9f4c84e79ba8a10b99d
+      internalID: -266423520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_039
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fea71de799c019941a5b557506caad49
+      internalID: 967010519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f8c0cb83947a5458427d46720e9eee
+      internalID: 1533788497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_041
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375e61ebd219dde4aa8d9be2a4cf17e3
+      internalID: -1030614286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_042
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df5cc60f583c8c247bd38d3aae34a9ee
+      internalID: -1924410955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_043
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5b9671bce9180c4c89f9adad671f275
+      internalID: -1472105167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_044
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d87781546335e90438cd9d861472702e
+      internalID: -93304943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_045
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f85b5fe6d8604c64a83515db450abb62
+      internalID: -952338664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_046
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67a348909e4ec28469aea42ddc09bb32
+      internalID: -1636139180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_047
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5363be0f7f0bfac49a8c7f2dab09c10f
+      internalID: 1553461569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e01daaeafe2a494da2ed881f0d581fe
+      internalID: 888308033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_049
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d949f7113db7df143807c2f6c2380f10
+      internalID: 1491527937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_050
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93887d78c405f754a94f81917ce89621
+      internalID: 570611844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_051
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a6991dab5c0293468fe6813ef81cfc8
+      internalID: 737180826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_052
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a8b22cedc1e3b9449b567b6351acd61
+      internalID: 1659969613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_053
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4358aa5e447104241955f04391430849
+      internalID: -1153960540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_054
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec78cf664d48b964c984cc78a7d89325
+      internalID: 830290708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_055
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3a04977778852148b12560a0f6728fa
+      internalID: 1046502956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 609d29731f4e7b44b8d219ec9c081175
+      internalID: -1153001327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_057
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91612be0122e8bd4ba4873a4fad0f40b
+      internalID: -1849770724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_058
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9fe128382d124c4f8d26532c78ffe2d
+      internalID: 1119981797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_059
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ba0e7ea39b95cf499c4ff0f0cb81c10
+      internalID: -1147547781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_060
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 848a07c5ac3220d41a13c338cc6a8704
+      internalID: 1675315667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_061
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b52740155f18b0a44a47994f7d680fc3
+      internalID: -1476395431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_062
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93c17c4110a203c458c6eacbde3e3db0
+      internalID: -1476953552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_063
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a98f66e58447ec5479b9e149c6407155
+      internalID: 405485165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_064
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 483c963999dfc1c43939c270b763676e
+      internalID: -852777495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_065
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff55b3042b6ca0d4b90096765a2dbf17
+      internalID: -266439045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_066
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7959cf66eda2a147b22c7a7270fb1fa
+      internalID: 153886790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_067
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ddd22aa858d7554e9f8ee7b3e986842
+      internalID: 1953455610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_068
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aace430510327ad4c9c2199f2fc7a516
+      internalID: -1107951123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_069
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9749e3c44b9a9740b1c61058b9bf9d6
+      internalID: -520891040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_070
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 621d69ab159cae645a0a7324d261b2ab
+      internalID: -1382479693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_071
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e0cc2f285a8224448739324b49a5b57
+      internalID: 1983498086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7df58731ec0cac74c9c493f3776c91a0
+      internalID: 1099923118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_073
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4432cab0963e8e428159a5c6bff047f
+      internalID: 657463306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_074
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f24c391fc247b4aa4f3fbc946c8141
+      internalID: -1502487668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_075
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89fc47af303d1514b8f926a1755a8b89
+      internalID: 333427123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_076
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec0ef16110d864243a2f08988e734306
+      internalID: 1498249696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_077
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e06f6f084c158764b9167590c2773fe5
+      internalID: -1847551055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_078
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 335f9ddaa164f8249b73df27ae1cccae
+      internalID: 1318220218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_079
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e84c49cc39ccea40ab5f30f0c62e1db
+      internalID: -1052604580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b44781141b70f418bb244110b4307e
+      internalID: -2000637729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_081
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c2299c887fac14c832a7f06bb4c31b
+      internalID: 1360330058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_082
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 302a8ad9e4d6d2e40aa8fa3b16c6003a
+      internalID: -904629872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_083
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6b51bf4f14f8374e8590100f340b4f5
+      internalID: -881170535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_084
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14ee6ed6d3b593f4695352d5975d5b81
+      internalID: -1049341929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_085
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34b92e469b9b4374a855936ab4f7fb80
+      internalID: 1844571543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_086
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a11f96c5bbc8bd74fb21e1637d6e457f
+      internalID: -1618198475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_087
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79123337979b0a74b9bd71035265e44d
+      internalID: -747561384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3c9cd5f53533dc4b971ff318977ccba
+      internalID: -289117725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_089
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2d9a109a3ce5eb40afc64acc649add4
+      internalID: 1083004391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_090
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc440bdb5b84864396e4137d5540c13
+      internalID: -1101139979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_091
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 722657a72ba81784eb48ebb3edc55915
+      internalID: 2073915601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_092
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ee36bb579746314cb0d5e30305b46e8
+      internalID: -338553550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_093
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aed2702742739514b84440a5e576a606
+      internalID: 91976223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_094
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15db3f0c1172f7243b0772c01ad902d0
+      internalID: -2062262078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_095
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d183dc66564cb14191cfd6e13e92c1b
+      internalID: -1256401502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodTendrils_096
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c889ed469b518c499476f992ea8a8bf
+      internalID: 972684901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ae60f14f944cae54b9e3b207279f9426
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Leg_BloodTendrils_0: -6816507124792632206
+      Bow_Leg_BloodTendrils_000: -1648670772
+      Bow_Leg_BloodTendrils_001: 1037870215
+      Bow_Leg_BloodTendrils_002: 627591830
+      Bow_Leg_BloodTendrils_003: -1521735943
+      Bow_Leg_BloodTendrils_004: 264753351
+      Bow_Leg_BloodTendrils_005: 973767092
+      Bow_Leg_BloodTendrils_006: -328639772
+      Bow_Leg_BloodTendrils_007: 1806280378
+      Bow_Leg_BloodTendrils_008: 718478763
+      Bow_Leg_BloodTendrils_009: -1773795900
+      Bow_Leg_BloodTendrils_010: 1485497964
+      Bow_Leg_BloodTendrils_011: 414679309
+      Bow_Leg_BloodTendrils_012: 542379499
+      Bow_Leg_BloodTendrils_013: 1904686718
+      Bow_Leg_BloodTendrils_014: -1835134567
+      Bow_Leg_BloodTendrils_015: -1240154001
+      Bow_Leg_BloodTendrils_016: -330036934
+      Bow_Leg_BloodTendrils_017: 785947923
+      Bow_Leg_BloodTendrils_018: -1750387169
+      Bow_Leg_BloodTendrils_019: -1047818274
+      Bow_Leg_BloodTendrils_020: -2024805451
+      Bow_Leg_BloodTendrils_021: -1923543736
+      Bow_Leg_BloodTendrils_022: -2039851137
+      Bow_Leg_BloodTendrils_023: -1251010568
+      Bow_Leg_BloodTendrils_024: -1391110105
+      Bow_Leg_BloodTendrils_025: -1058400853
+      Bow_Leg_BloodTendrils_026: -222881672
+      Bow_Leg_BloodTendrils_027: -190748050
+      Bow_Leg_BloodTendrils_028: -8995793
+      Bow_Leg_BloodTendrils_029: 1481256569
+      Bow_Leg_BloodTendrils_030: -1579933516
+      Bow_Leg_BloodTendrils_031: 1711590783
+      Bow_Leg_BloodTendrils_032: 849088694
+      Bow_Leg_BloodTendrils_033: -802820301
+      Bow_Leg_BloodTendrils_034: 717229680
+      Bow_Leg_BloodTendrils_035: -83805346
+      Bow_Leg_BloodTendrils_036: -663419
+      Bow_Leg_BloodTendrils_037: -1753184153
+      Bow_Leg_BloodTendrils_038: -266423520
+      Bow_Leg_BloodTendrils_039: 967010519
+      Bow_Leg_BloodTendrils_040: 1533788497
+      Bow_Leg_BloodTendrils_041: -1030614286
+      Bow_Leg_BloodTendrils_042: -1924410955
+      Bow_Leg_BloodTendrils_043: -1472105167
+      Bow_Leg_BloodTendrils_044: -93304943
+      Bow_Leg_BloodTendrils_045: -952338664
+      Bow_Leg_BloodTendrils_046: -1636139180
+      Bow_Leg_BloodTendrils_047: 1553461569
+      Bow_Leg_BloodTendrils_048: 888308033
+      Bow_Leg_BloodTendrils_049: 1491527937
+      Bow_Leg_BloodTendrils_050: 570611844
+      Bow_Leg_BloodTendrils_051: 737180826
+      Bow_Leg_BloodTendrils_052: 1659969613
+      Bow_Leg_BloodTendrils_053: -1153960540
+      Bow_Leg_BloodTendrils_054: 830290708
+      Bow_Leg_BloodTendrils_055: 1046502956
+      Bow_Leg_BloodTendrils_056: -1153001327
+      Bow_Leg_BloodTendrils_057: -1849770724
+      Bow_Leg_BloodTendrils_058: 1119981797
+      Bow_Leg_BloodTendrils_059: -1147547781
+      Bow_Leg_BloodTendrils_060: 1675315667
+      Bow_Leg_BloodTendrils_061: -1476395431
+      Bow_Leg_BloodTendrils_062: -1476953552
+      Bow_Leg_BloodTendrils_063: 405485165
+      Bow_Leg_BloodTendrils_064: -852777495
+      Bow_Leg_BloodTendrils_065: -266439045
+      Bow_Leg_BloodTendrils_066: 153886790
+      Bow_Leg_BloodTendrils_067: 1953455610
+      Bow_Leg_BloodTendrils_068: -1107951123
+      Bow_Leg_BloodTendrils_069: -520891040
+      Bow_Leg_BloodTendrils_070: -1382479693
+      Bow_Leg_BloodTendrils_071: 1983498086
+      Bow_Leg_BloodTendrils_072: 1099923118
+      Bow_Leg_BloodTendrils_073: 657463306
+      Bow_Leg_BloodTendrils_074: -1502487668
+      Bow_Leg_BloodTendrils_075: 333427123
+      Bow_Leg_BloodTendrils_076: 1498249696
+      Bow_Leg_BloodTendrils_077: -1847551055
+      Bow_Leg_BloodTendrils_078: 1318220218
+      Bow_Leg_BloodTendrils_079: -1052604580
+      Bow_Leg_BloodTendrils_080: -2000637729
+      Bow_Leg_BloodTendrils_081: 1360330058
+      Bow_Leg_BloodTendrils_082: -904629872
+      Bow_Leg_BloodTendrils_083: -881170535
+      Bow_Leg_BloodTendrils_084: -1049341929
+      Bow_Leg_BloodTendrils_085: 1844571543
+      Bow_Leg_BloodTendrils_086: -1618198475
+      Bow_Leg_BloodTendrils_087: -747561384
+      Bow_Leg_BloodTendrils_088: -289117725
+      Bow_Leg_BloodTendrils_089: 1083004391
+      Bow_Leg_BloodTendrils_090: -1101139979
+      Bow_Leg_BloodTendrils_091: 2073915601
+      Bow_Leg_BloodTendrils_092: -338553550
+      Bow_Leg_BloodTendrils_093: 91976223
+      Bow_Leg_BloodTendrils_094: -2062262078
+      Bow_Leg_BloodTendrils_095: -1256401502
+      Bow_Leg_BloodTendrils_096: 972684901
+      Bow_Leg_BloodTendrils_1: -4942947497050575227
+      Bow_Leg_BloodTendrils_10: 5554888934974123796
+      Bow_Leg_BloodTendrils_11: 7205726765101032319
+      Bow_Leg_BloodTendrils_12: 1347171675729781819
+      Bow_Leg_BloodTendrils_13: -6330149336670324473
+      Bow_Leg_BloodTendrils_14: -4581134746606132741
+      Bow_Leg_BloodTendrils_15: 9121287599881217076
+      Bow_Leg_BloodTendrils_16: -9179966819610169236
+      Bow_Leg_BloodTendrils_17: -1672738366429178110
+      Bow_Leg_BloodTendrils_18: 2571938099989364698
+      Bow_Leg_BloodTendrils_19: 9041116263219460801
+      Bow_Leg_BloodTendrils_2: 1149974639395990826
+      Bow_Leg_BloodTendrils_20: 6083397860584100036
+      Bow_Leg_BloodTendrils_21: 7756434582158739592
+      Bow_Leg_BloodTendrils_22: 7356317885133484520
+      Bow_Leg_BloodTendrils_23: -4284452370167152990
+      Bow_Leg_BloodTendrils_24: 6856725225572221482
+      Bow_Leg_BloodTendrils_25: 116048105859882500
+      Bow_Leg_BloodTendrils_26: 8655258285940420408
+      Bow_Leg_BloodTendrils_27: -6494631289130802489
+      Bow_Leg_BloodTendrils_28: -8956282298212810754
+      Bow_Leg_BloodTendrils_29: 2400277884665534715
+      Bow_Leg_BloodTendrils_3: -8376817820070020021
+      Bow_Leg_BloodTendrils_30: 4128152107513857289
+      Bow_Leg_BloodTendrils_31: 8880949973953964025
+      Bow_Leg_BloodTendrils_32: -799009109022153703
+      Bow_Leg_BloodTendrils_33: 1846402275084336281
+      Bow_Leg_BloodTendrils_34: -8638510042724665204
+      Bow_Leg_BloodTendrils_35: -2214301461368954105
+      Bow_Leg_BloodTendrils_36: -3147870260287109674
+      Bow_Leg_BloodTendrils_37: 1140783125015091088
+      Bow_Leg_BloodTendrils_38: -7415982109193604722
+      Bow_Leg_BloodTendrils_39: -5209358392309056810
+      Bow_Leg_BloodTendrils_4: 7798961069184794278
+      Bow_Leg_BloodTendrils_40: -6870961930481115828
+      Bow_Leg_BloodTendrils_41: 4671700918798755079
+      Bow_Leg_BloodTendrils_42: 2124715931952986288
+      Bow_Leg_BloodTendrils_43: 4352195156514971627
+      Bow_Leg_BloodTendrils_44: 8285047879158768266
+      Bow_Leg_BloodTendrils_45: -564035248614104447
+      Bow_Leg_BloodTendrils_46: 5905528261677843411
+      Bow_Leg_BloodTendrils_47: 3298448071585507044
+      Bow_Leg_BloodTendrils_48: 3319926655555739862
+      Bow_Leg_BloodTendrils_49: 179897681779998954
+      Bow_Leg_BloodTendrils_5: -6482779252195813511
+      Bow_Leg_BloodTendrils_50: 1970674706470922352
+      Bow_Leg_BloodTendrils_51: -2300874901326805304
+      Bow_Leg_BloodTendrils_52: 8990086960030352683
+      Bow_Leg_BloodTendrils_53: -3065223708930569644
+      Bow_Leg_BloodTendrils_54: 1441087466527844319
+      Bow_Leg_BloodTendrils_55: 5641963921296828052
+      Bow_Leg_BloodTendrils_56: 6005794256692690859
+      Bow_Leg_BloodTendrils_57: -8867912182553810722
+      Bow_Leg_BloodTendrils_58: 2673753416590791690
+      Bow_Leg_BloodTendrils_59: 9223300389406607292
+      Bow_Leg_BloodTendrils_6: -8109039329593812032
+      Bow_Leg_BloodTendrils_60: 2248337071298835317
+      Bow_Leg_BloodTendrils_61: -5630320375146585213
+      Bow_Leg_BloodTendrils_62: 5380075297151030520
+      Bow_Leg_BloodTendrils_63: 6958094781398131501
+      Bow_Leg_BloodTendrils_64: -6458802579187490960
+      Bow_Leg_BloodTendrils_65: 7386165129265512381
+      Bow_Leg_BloodTendrils_66: -3966316624493290454
+      Bow_Leg_BloodTendrils_67: -3320810940653414753
+      Bow_Leg_BloodTendrils_68: 7359920826944702783
+      Bow_Leg_BloodTendrils_69: 2931848495714881814
+      Bow_Leg_BloodTendrils_7: 8255523351307744922
+      Bow_Leg_BloodTendrils_70: 1607465822936731982
+      Bow_Leg_BloodTendrils_71: 1397352252136655648
+      Bow_Leg_BloodTendrils_72: -6329247540444156406
+      Bow_Leg_BloodTendrils_73: 5075344784705984017
+      Bow_Leg_BloodTendrils_74: 4359052276928076585
+      Bow_Leg_BloodTendrils_75: 6361499373743871189
+      Bow_Leg_BloodTendrils_76: 1704844116335106171
+      Bow_Leg_BloodTendrils_77: 5424880314949853287
+      Bow_Leg_BloodTendrils_78: -4312791088847046540
+      Bow_Leg_BloodTendrils_79: -5333381379729210782
+      Bow_Leg_BloodTendrils_8: 650089183991408054
+      Bow_Leg_BloodTendrils_80: 5756982769347697751
+      Bow_Leg_BloodTendrils_81: 315738592211739997
+      Bow_Leg_BloodTendrils_82: -4847808889403042648
+      Bow_Leg_BloodTendrils_83: -726439850212201734
+      Bow_Leg_BloodTendrils_84: 4258168791493897247
+      Bow_Leg_BloodTendrils_85: 2730415672682478651
+      Bow_Leg_BloodTendrils_86: -4281772956498972171
+      Bow_Leg_BloodTendrils_87: 6909700687583485908
+      Bow_Leg_BloodTendrils_9: -8657512047583725730
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

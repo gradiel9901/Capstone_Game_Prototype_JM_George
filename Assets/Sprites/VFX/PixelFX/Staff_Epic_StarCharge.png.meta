@@ -1,0 +1,1797 @@
+fileFormatVersion: 2
+guid: b7cc8d149142cc34db13cd6e22b3a640
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6349936124958343078
+    second: Staff_Epic_StarCharge_0
+  - first:
+      213: 4662274834041655503
+    second: Staff_Epic_StarCharge_1
+  - first:
+      213: 1668858465193120010
+    second: Staff_Epic_StarCharge_2
+  - first:
+      213: -7114918680387427353
+    second: Staff_Epic_StarCharge_3
+  - first:
+      213: -5173219772437422199
+    second: Staff_Epic_StarCharge_4
+  - first:
+      213: -1192192200902562347
+    second: Staff_Epic_StarCharge_5
+  - first:
+      213: -7694120688194153311
+    second: Staff_Epic_StarCharge_6
+  - first:
+      213: 3989518417831712974
+    second: Staff_Epic_StarCharge_7
+  - first:
+      213: -6854586373938781425
+    second: Staff_Epic_StarCharge_8
+  - first:
+      213: -1822272542455726050
+    second: Staff_Epic_StarCharge_9
+  - first:
+      213: -515377043814128400
+    second: Staff_Epic_StarCharge_10
+  - first:
+      213: 13483980800739683
+    second: Staff_Epic_StarCharge_11
+  - first:
+      213: -2037256779011771604
+    second: Staff_Epic_StarCharge_12
+  - first:
+      213: 2225697393414012482
+    second: Staff_Epic_StarCharge_13
+  - first:
+      213: -2649843998696316991
+    second: Staff_Epic_StarCharge_14
+  - first:
+      213: -3355860917838060211
+    second: Staff_Epic_StarCharge_15
+  - first:
+      213: -260677361501864967
+    second: Staff_Epic_StarCharge_16
+  - first:
+      213: -3914248880405856377
+    second: Staff_Epic_StarCharge_17
+  - first:
+      213: -5745179511927331005
+    second: Staff_Epic_StarCharge_18
+  - first:
+      213: 9011216022485892619
+    second: Staff_Epic_StarCharge_19
+  - first:
+      213: 4947453312382176650
+    second: Staff_Epic_StarCharge_20
+  - first:
+      213: 1499651283772096978
+    second: Staff_Epic_StarCharge_21
+  - first:
+      213: -5510774870639494733
+    second: Staff_Epic_StarCharge_22
+  - first:
+      213: 420869711828353852
+    second: Staff_Epic_StarCharge_23
+  - first:
+      213: -7226015446509924751
+    second: Staff_Epic_StarCharge_24
+  - first:
+      213: -7389780687420622265
+    second: Staff_Epic_StarCharge_25
+  - first:
+      213: 3410003507029871164
+    second: Staff_Epic_StarCharge_26
+  - first:
+      213: 652190437398048500
+    second: Staff_Epic_StarCharge_27
+  - first:
+      213: -5689573416792610041
+    second: Staff_Epic_StarCharge_28
+  - first:
+      213: 1349487212411458668
+    second: Staff_Epic_StarCharge_29
+  - first:
+      213: -8035969571564288577
+    second: Staff_Epic_StarCharge_30
+  - first:
+      213: 3738944931850124735
+    second: Staff_Epic_StarCharge_31
+  - first:
+      213: 7176031196711945423
+    second: Staff_Epic_StarCharge_32
+  - first:
+      213: -3558970517857042624
+    second: Staff_Epic_StarCharge_33
+  - first:
+      213: -1495616736818258474
+    second: Staff_Epic_StarCharge_34
+  - first:
+      213: -8156371266053378327
+    second: Staff_Epic_StarCharge_35
+  - first:
+      213: -2206565807876873331
+    second: Staff_Epic_StarCharge_36
+  - first:
+      213: -5404247785052199125
+    second: Staff_Epic_StarCharge_37
+  - first:
+      213: 7476423656514460854
+    second: Staff_Epic_StarCharge_38
+  - first:
+      213: 2869296526739682376
+    second: Staff_Epic_StarCharge_39
+  - first:
+      213: -1594668959834965727
+    second: Staff_Epic_StarCharge_40
+  - first:
+      213: 2710438455733085771
+    second: Staff_Epic_StarCharge_41
+  - first:
+      213: -5089058512592461199
+    second: Staff_Epic_StarCharge_42
+  - first:
+      213: -6044138995630111495
+    second: Staff_Epic_StarCharge_43
+  - first:
+      213: -4839671662097117674
+    second: Staff_Epic_StarCharge_44
+  - first:
+      213: -7614758154394531678
+    second: Staff_Epic_StarCharge_45
+  - first:
+      213: 7672423755492696619
+    second: Staff_Epic_StarCharge_46
+  - first:
+      213: 6555784236268672061
+    second: Staff_Epic_StarCharge_47
+  - first:
+      213: -7070315999006277783
+    second: Staff_Epic_StarCharge_48
+  - first:
+      213: 1668542750492719912
+    second: Staff_Epic_StarCharge_49
+  - first:
+      213: -360846502119395585
+    second: Staff_Epic_StarCharge_50
+  - first:
+      213: -6982292265526091965
+    second: Staff_Epic_StarCharge_51
+  - first:
+      213: 8569410636112983469
+    second: Staff_Epic_StarCharge_52
+  - first:
+      213: 8760255050796325197
+    second: Staff_Epic_StarCharge_53
+  - first:
+      213: 4246501222409150515
+    second: Staff_Epic_StarCharge_54
+  - first:
+      213: -1714659979227168698
+    second: Staff_Epic_StarCharge_55
+  - first:
+      213: -2273036849543041944
+    second: Staff_Epic_StarCharge_56
+  - first:
+      213: 9121209163908566938
+    second: Staff_Epic_StarCharge_57
+  - first:
+      213: -5301130503018942651
+    second: Staff_Epic_StarCharge_58
+  - first:
+      213: 3134588885058158096
+    second: Staff_Epic_StarCharge_59
+  - first:
+      213: -3738938714204187874
+    second: Staff_Epic_StarCharge_60
+  - first:
+      213: -4710581672944976696
+    second: Staff_Epic_StarCharge_61
+  - first:
+      213: -7478198420472360850
+    second: Staff_Epic_StarCharge_62
+  - first:
+      213: 1244769283111834331
+    second: Staff_Epic_StarCharge_63
+  - first:
+      213: -496621564183488821
+    second: Staff_Epic_StarCharge_64
+  - first:
+      213: -6637240723645393859
+    second: Staff_Epic_StarCharge_65
+  - first:
+      213: 8908671137631085415
+    second: Staff_Epic_StarCharge_66
+  - first:
+      213: 8264207431012645445
+    second: Staff_Epic_StarCharge_67
+  - first:
+      213: -7389089746296214529
+    second: Staff_Epic_StarCharge_68
+  - first:
+      213: -8496153579180138424
+    second: Staff_Epic_StarCharge_69
+  - first:
+      213: -3824890523360057710
+    second: Staff_Epic_StarCharge_70
+  - first:
+      213: -202403182359643343
+    second: Staff_Epic_StarCharge_71
+  - first:
+      213: 4894629893207468170
+    second: Staff_Epic_StarCharge_72
+  - first:
+      213: 2945834433268750873
+    second: Staff_Epic_StarCharge_73
+  - first:
+      213: 7138417462640772180
+    second: Staff_Epic_StarCharge_74
+  - first:
+      213: -8966162611707837669
+    second: Staff_Epic_StarCharge_75
+  - first:
+      213: 4967378970482817387
+    second: Staff_Epic_StarCharge_76
+  - first:
+      213: 3146299939930721157
+    second: Staff_Epic_StarCharge_77
+  - first:
+      213: -7598191134056918038
+    second: Staff_Epic_StarCharge_78
+  - first:
+      213: -2251125330973064237
+    second: Staff_Epic_StarCharge_79
+  - first:
+      213: 9113968477858442420
+    second: Staff_Epic_StarCharge_80
+  - first:
+      213: 8832078263144853918
+    second: Staff_Epic_StarCharge_81
+  - first:
+      213: -8982764855411593936
+    second: Staff_Epic_StarCharge_82
+  - first:
+      213: -8659311074305840644
+    second: Staff_Epic_StarCharge_83
+  - first:
+      213: 863785934637236060
+    second: Staff_Epic_StarCharge_84
+  - first:
+      213: 2853908879988162148
+    second: Staff_Epic_StarCharge_85
+  - first:
+      213: 3104951151106803415
+    second: Staff_Epic_StarCharge_86
+  - first:
+      213: 7635608935838968084
+    second: Staff_Epic_StarCharge_87
+  - first:
+      213: 6170746953909261377
+    second: Staff_Epic_StarCharge_88
+  - first:
+      213: 6265561323297903486
+    second: Staff_Epic_StarCharge_89
+  - first:
+      213: -2232897004755056151
+    second: Staff_Epic_StarCharge_90
+  - first:
+      213: 2733440290913471745
+    second: Staff_Epic_StarCharge_91
+  - first:
+      213: -2495350281665761587
+    second: Staff_Epic_StarCharge_92
+  - first:
+      213: -6275975447156163944
+    second: Staff_Epic_StarCharge_93
+  - first:
+      213: -2018720839930911681
+    second: Staff_Epic_StarCharge_94
+  - first:
+      213: -851951715990995048
+    second: Staff_Epic_StarCharge_95
+  - first:
+      213: 42127235425885627
+    second: Staff_Epic_StarCharge_96
+  - first:
+      213: 8217251250010408639
+    second: Staff_Epic_StarCharge_97
+  - first:
+      213: 4971690812278631433
+    second: Staff_Epic_StarCharge_98
+  - first:
+      213: -5643073105070044203
+    second: Staff_Epic_StarCharge_99
+  - first:
+      213: 7444839671970117034
+    second: Staff_Epic_StarCharge_100
+  - first:
+      213: 9009296136913264984
+    second: Staff_Epic_StarCharge_101
+  - first:
+      213: 7283999725089488472
+    second: Staff_Epic_StarCharge_102
+  - first:
+      213: 6115053721891676991
+    second: Staff_Epic_StarCharge_103
+  - first:
+      213: -7986136236583820264
+    second: Staff_Epic_StarCharge_104
+  - first:
+      213: -4683088371785088511
+    second: Staff_Epic_StarCharge_105
+  - first:
+      213: -1091467703974231696
+    second: Staff_Epic_StarCharge_106
+  - first:
+      213: -456659912408918961
+    second: Staff_Epic_StarCharge_107
+  - first:
+      213: 3316526183768053463
+    second: Staff_Epic_StarCharge_108
+  - first:
+      213: -9153103255118247038
+    second: Staff_Epic_StarCharge_109
+  - first:
+      213: 1577859083443775847
+    second: Staff_Epic_StarCharge_110
+  - first:
+      213: 2988286682518478857
+    second: Staff_Epic_StarCharge_111
+  - first:
+      213: -3536467533313010288
+    second: Staff_Epic_StarCharge_112
+  - first:
+      213: -5162716365476516285
+    second: Staff_Epic_StarCharge_113
+  - first:
+      213: 1442087167328544175
+    second: Staff_Epic_StarCharge_114
+  - first:
+      213: 7529551952115898977
+    second: Staff_Epic_StarCharge_115
+  - first:
+      213: -5159694735890080593
+    second: Staff_Epic_StarCharge_116
+  - first:
+      213: 2905457024844609988
+    second: Staff_Epic_StarCharge_117
+  - first:
+      213: 396747136367616116
+    second: Staff_Epic_StarCharge_118
+  - first:
+      213: -8973440203764112014
+    second: Staff_Epic_StarCharge_119
+  - first:
+      213: 1474327506706737502
+    second: Staff_Epic_StarCharge_120
+  - first:
+      213: 4886468608495844674
+    second: Staff_Epic_StarCharge_121
+  - first:
+      213: -8643014878996092304
+    second: Staff_Epic_StarCharge_122
+  - first:
+      213: 4520575717691992436
+    second: Staff_Epic_StarCharge_123
+  - first:
+      213: 1167937476759794940
+    second: Staff_Epic_StarCharge_124
+  - first:
+      213: 5150332570869436482
+    second: Staff_Epic_StarCharge_125
+  - first:
+      213: -4123116253216663589
+    second: Staff_Epic_StarCharge_126
+  - first:
+      213: 4599082766011812966
+    second: Staff_Epic_StarCharge_127
+  - first:
+      213: 1983447564770295147
+    second: Staff_Epic_StarCharge_128
+  - first:
+      213: 317243283771714413
+    second: Staff_Epic_StarCharge_129
+  - first:
+      213: 6047405119532742173
+    second: Staff_Epic_StarCharge_130
+  - first:
+      213: -8223736691704791337
+    second: Staff_Epic_StarCharge_131
+  - first:
+      213: 8230191894886374460
+    second: Staff_Epic_StarCharge_132
+  - first:
+      213: -6510685296181755313
+    second: Staff_Epic_StarCharge_133
+  - first:
+      213: -4764477016003161634
+    second: Staff_Epic_StarCharge_134
+  - first:
+      213: -6312421320727708873
+    second: Staff_Epic_StarCharge_135
+  - first:
+      213: -637416879509563134
+    second: Staff_Epic_StarCharge_136
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 602
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d819cbdcc68943948bb612043b86f9a2
+      internalID: 2076451798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_001
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 602
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1939f920c2c7d64c9a39a41d54c44a0
+      internalID: -2053808226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_002
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 602
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ff4d62989cd20b42887541586bd1d7e
+      internalID: -900986257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_003
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 602
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0c91330b6355e845bea5f7fb0ff70aa
+      internalID: -1108104275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_004
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 602
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f08a61eead17a9249a3b064afbce8ba6
+      internalID: -955469501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_005
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 602
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d8eb8ab27b850042ad3948159bc89ee
+      internalID: -843023022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 516
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3531a76c0df85b04ab253ba54200e03f
+      internalID: 1664623273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_007
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 516
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1d2380d17226b34da6d3e65ace39e2c
+      internalID: 492401060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_008
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 516
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70c99a02a21a42b4a91c5eb05b475986
+      internalID: -1654546994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_009
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 516
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c194b75348dbab7488a9883ca216a639
+      internalID: 547402858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_010
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 516
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dc5c42ac59a9554090047e50e42b46d
+      internalID: -936587137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_011
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 516
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e756236b3763ae24cbb46b3404bfc5a4
+      internalID: 689645961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 430
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f43b141aed4e8bc47899ef67e1f467df
+      internalID: -1414458952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_013
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 430
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f4df5cc3bf9ab949aeb7ece75856a6f
+      internalID: 1083048985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_014
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 430
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1707fd54dd6d9224bbeeb960c7762aaf
+      internalID: 1976377059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_015
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 430
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c8104292da9e76498e9c442fe7dcf36
+      internalID: -708042924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_016
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 430
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fdc85fae4e9c634abb96f9a116a9a9e
+      internalID: 228644376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_017
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 430
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb53484dc690a754baaa574fb54ffa76
+      internalID: -1677688381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 344
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7306b53a25c6f3b408fe86fe3a7c0fe3
+      internalID: -627205982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_019
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 344
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1847ab254a0af6449dc505958f92fa4
+      internalID: 1648944829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_020
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 344
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb3745eca7cc6bd40aa61381a650ff66
+      internalID: 1630892076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_021
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 344
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad37d3bff75d5f34698a949abaa9f526
+      internalID: -908937928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_022
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 344
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1906c6f110c3ec45ab1b83962bbe971
+      internalID: 1958108796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_023
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 344
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c7935b13c4383449711d7c63d4577d
+      internalID: 510309298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 258
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73c37edd4502b794f82f7ad0c159f8da
+      internalID: 2130420208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_025
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 258
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c01ab338c3edb340966a00e04cf831e
+      internalID: 1075344501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_026
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 258
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398a1b8032b866b4893e585ce2f857c6
+      internalID: 210784898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_027
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 258
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5f2be23845a3b1478704b35986f4c00
+      internalID: -1518788098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_028
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 258
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 325e1fbb3788dae4caaba9d94927c6c4
+      internalID: -815913988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_029
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 258
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c794bbededcae5345aae53226f858be2
+      internalID: 551432949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5aa696701f5c7c4abaf5efcabfadbfd
+      internalID: -299063014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_031
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 172
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de0c335805e22ff438ef45c147f2baa3
+      internalID: -116424902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_032
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 172
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 593191f420eedd946a144c4d21fe18c1
+      internalID: 382717711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_033
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 172
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f736eea3ea7a60746807a734c2040fb9
+      internalID: -1835682785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_034
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 172
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb1902491e93dfa408100ac15a422d73
+      internalID: 686519687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_035
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 172
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acffcab95fd7da443a478982f8d18375
+      internalID: -94084921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 86
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b02b1c3f4128b814a96f0649a9666563
+      internalID: -1692842597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_037
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 86
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0efb3b94724cf241b9691ea32a61792
+      internalID: -1038214511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_038
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 86
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4532226dda843f64698ed314a6026df2
+      internalID: -813100019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_039
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 86
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e40b898456d935d439f2360f1a76d8c4
+      internalID: -993804875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_040
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 86
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 186393aa38f09564289aee4cdbe82177
+      internalID: -432922215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_041
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 86
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b807fe96bd74f9245b5dfc116d8de8fe
+      internalID: 192968811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe8d5a6827e167e4ba43c9f0933361b0
+      internalID: 1360966919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_043
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96e71ed76223e30408dccdbfa61c8756
+      internalID: -844808063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_044
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6ac6d356389531449f28cf7ba052874
+      internalID: 330519658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_045
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 553c3c31aa0c9b643a35fdeaeb026ce8
+      internalID: -259398958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_046
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd70195af8600884ab6446ef489d4f0a
+      internalID: -941814810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarCharge_047
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 120
+        height: 86
+      alignment: 9
+      pivot: {x: 0.36666667, y: 0.069767445}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40cd3567150eedf42bb9a4dee1668fcc
+      internalID: -1187991447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 60b41fc725acf3e49a2850210ec8cf44
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Epic_StarCharge_0: -6349936124958343078
+      Staff_Epic_StarCharge_000: 2076451798
+      Staff_Epic_StarCharge_001: -2053808226
+      Staff_Epic_StarCharge_002: -900986257
+      Staff_Epic_StarCharge_003: -1108104275
+      Staff_Epic_StarCharge_004: -955469501
+      Staff_Epic_StarCharge_005: -843023022
+      Staff_Epic_StarCharge_006: 1664623273
+      Staff_Epic_StarCharge_007: 492401060
+      Staff_Epic_StarCharge_008: -1654546994
+      Staff_Epic_StarCharge_009: 547402858
+      Staff_Epic_StarCharge_010: -936587137
+      Staff_Epic_StarCharge_011: 689645961
+      Staff_Epic_StarCharge_012: -1414458952
+      Staff_Epic_StarCharge_013: 1083048985
+      Staff_Epic_StarCharge_014: 1976377059
+      Staff_Epic_StarCharge_015: -708042924
+      Staff_Epic_StarCharge_016: 228644376
+      Staff_Epic_StarCharge_017: -1677688381
+      Staff_Epic_StarCharge_018: -627205982
+      Staff_Epic_StarCharge_019: 1648944829
+      Staff_Epic_StarCharge_020: 1630892076
+      Staff_Epic_StarCharge_021: -908937928
+      Staff_Epic_StarCharge_022: 1958108796
+      Staff_Epic_StarCharge_023: 510309298
+      Staff_Epic_StarCharge_024: 2130420208
+      Staff_Epic_StarCharge_025: 1075344501
+      Staff_Epic_StarCharge_026: 210784898
+      Staff_Epic_StarCharge_027: -1518788098
+      Staff_Epic_StarCharge_028: -815913988
+      Staff_Epic_StarCharge_029: 551432949
+      Staff_Epic_StarCharge_030: -299063014
+      Staff_Epic_StarCharge_031: -116424902
+      Staff_Epic_StarCharge_032: 382717711
+      Staff_Epic_StarCharge_033: -1835682785
+      Staff_Epic_StarCharge_034: 686519687
+      Staff_Epic_StarCharge_035: -94084921
+      Staff_Epic_StarCharge_036: -1692842597
+      Staff_Epic_StarCharge_037: -1038214511
+      Staff_Epic_StarCharge_038: -813100019
+      Staff_Epic_StarCharge_039: -993804875
+      Staff_Epic_StarCharge_040: -432922215
+      Staff_Epic_StarCharge_041: 192968811
+      Staff_Epic_StarCharge_042: 1360966919
+      Staff_Epic_StarCharge_043: -844808063
+      Staff_Epic_StarCharge_044: 330519658
+      Staff_Epic_StarCharge_045: -259398958
+      Staff_Epic_StarCharge_046: -941814810
+      Staff_Epic_StarCharge_047: -1187991447
+      Staff_Epic_StarCharge_1: 4662274834041655503
+      Staff_Epic_StarCharge_10: -515377043814128400
+      Staff_Epic_StarCharge_100: 7444839671970117034
+      Staff_Epic_StarCharge_101: 9009296136913264984
+      Staff_Epic_StarCharge_102: 7283999725089488472
+      Staff_Epic_StarCharge_103: 6115053721891676991
+      Staff_Epic_StarCharge_104: -7986136236583820264
+      Staff_Epic_StarCharge_105: -4683088371785088511
+      Staff_Epic_StarCharge_106: -1091467703974231696
+      Staff_Epic_StarCharge_107: -456659912408918961
+      Staff_Epic_StarCharge_108: 3316526183768053463
+      Staff_Epic_StarCharge_109: -9153103255118247038
+      Staff_Epic_StarCharge_11: 13483980800739683
+      Staff_Epic_StarCharge_110: 1577859083443775847
+      Staff_Epic_StarCharge_111: 2988286682518478857
+      Staff_Epic_StarCharge_112: -3536467533313010288
+      Staff_Epic_StarCharge_113: -5162716365476516285
+      Staff_Epic_StarCharge_114: 1442087167328544175
+      Staff_Epic_StarCharge_115: 7529551952115898977
+      Staff_Epic_StarCharge_116: -5159694735890080593
+      Staff_Epic_StarCharge_117: 2905457024844609988
+      Staff_Epic_StarCharge_118: 396747136367616116
+      Staff_Epic_StarCharge_119: -8973440203764112014
+      Staff_Epic_StarCharge_12: -2037256779011771604
+      Staff_Epic_StarCharge_120: 1474327506706737502
+      Staff_Epic_StarCharge_121: 4886468608495844674
+      Staff_Epic_StarCharge_122: -8643014878996092304
+      Staff_Epic_StarCharge_123: 4520575717691992436
+      Staff_Epic_StarCharge_124: 1167937476759794940
+      Staff_Epic_StarCharge_125: 5150332570869436482
+      Staff_Epic_StarCharge_126: -4123116253216663589
+      Staff_Epic_StarCharge_127: 4599082766011812966
+      Staff_Epic_StarCharge_128: 1983447564770295147
+      Staff_Epic_StarCharge_129: 317243283771714413
+      Staff_Epic_StarCharge_13: 2225697393414012482
+      Staff_Epic_StarCharge_130: 6047405119532742173
+      Staff_Epic_StarCharge_131: -8223736691704791337
+      Staff_Epic_StarCharge_132: 8230191894886374460
+      Staff_Epic_StarCharge_133: -6510685296181755313
+      Staff_Epic_StarCharge_134: -4764477016003161634
+      Staff_Epic_StarCharge_135: -6312421320727708873
+      Staff_Epic_StarCharge_136: -637416879509563134
+      Staff_Epic_StarCharge_14: -2649843998696316991
+      Staff_Epic_StarCharge_15: -3355860917838060211
+      Staff_Epic_StarCharge_16: -260677361501864967
+      Staff_Epic_StarCharge_17: -3914248880405856377
+      Staff_Epic_StarCharge_18: -5745179511927331005
+      Staff_Epic_StarCharge_19: 9011216022485892619
+      Staff_Epic_StarCharge_2: 1668858465193120010
+      Staff_Epic_StarCharge_20: 4947453312382176650
+      Staff_Epic_StarCharge_21: 1499651283772096978
+      Staff_Epic_StarCharge_22: -5510774870639494733
+      Staff_Epic_StarCharge_23: 420869711828353852
+      Staff_Epic_StarCharge_24: -7226015446509924751
+      Staff_Epic_StarCharge_25: -7389780687420622265
+      Staff_Epic_StarCharge_26: 3410003507029871164
+      Staff_Epic_StarCharge_27: 652190437398048500
+      Staff_Epic_StarCharge_28: -5689573416792610041
+      Staff_Epic_StarCharge_29: 1349487212411458668
+      Staff_Epic_StarCharge_3: -7114918680387427353
+      Staff_Epic_StarCharge_30: -8035969571564288577
+      Staff_Epic_StarCharge_31: 3738944931850124735
+      Staff_Epic_StarCharge_32: 7176031196711945423
+      Staff_Epic_StarCharge_33: -3558970517857042624
+      Staff_Epic_StarCharge_34: -1495616736818258474
+      Staff_Epic_StarCharge_35: -8156371266053378327
+      Staff_Epic_StarCharge_36: -2206565807876873331
+      Staff_Epic_StarCharge_37: -5404247785052199125
+      Staff_Epic_StarCharge_38: 7476423656514460854
+      Staff_Epic_StarCharge_39: 2869296526739682376
+      Staff_Epic_StarCharge_4: -5173219772437422199
+      Staff_Epic_StarCharge_40: -1594668959834965727
+      Staff_Epic_StarCharge_41: 2710438455733085771
+      Staff_Epic_StarCharge_42: -5089058512592461199
+      Staff_Epic_StarCharge_43: -6044138995630111495
+      Staff_Epic_StarCharge_44: -4839671662097117674
+      Staff_Epic_StarCharge_45: -7614758154394531678
+      Staff_Epic_StarCharge_46: 7672423755492696619
+      Staff_Epic_StarCharge_47: 6555784236268672061
+      Staff_Epic_StarCharge_48: -7070315999006277783
+      Staff_Epic_StarCharge_49: 1668542750492719912
+      Staff_Epic_StarCharge_5: -1192192200902562347
+      Staff_Epic_StarCharge_50: -360846502119395585
+      Staff_Epic_StarCharge_51: -6982292265526091965
+      Staff_Epic_StarCharge_52: 8569410636112983469
+      Staff_Epic_StarCharge_53: 8760255050796325197
+      Staff_Epic_StarCharge_54: 4246501222409150515
+      Staff_Epic_StarCharge_55: -1714659979227168698
+      Staff_Epic_StarCharge_56: -2273036849543041944
+      Staff_Epic_StarCharge_57: 9121209163908566938
+      Staff_Epic_StarCharge_58: -5301130503018942651
+      Staff_Epic_StarCharge_59: 3134588885058158096
+      Staff_Epic_StarCharge_6: -7694120688194153311
+      Staff_Epic_StarCharge_60: -3738938714204187874
+      Staff_Epic_StarCharge_61: -4710581672944976696
+      Staff_Epic_StarCharge_62: -7478198420472360850
+      Staff_Epic_StarCharge_63: 1244769283111834331
+      Staff_Epic_StarCharge_64: -496621564183488821
+      Staff_Epic_StarCharge_65: -6637240723645393859
+      Staff_Epic_StarCharge_66: 8908671137631085415
+      Staff_Epic_StarCharge_67: 8264207431012645445
+      Staff_Epic_StarCharge_68: -7389089746296214529
+      Staff_Epic_StarCharge_69: -8496153579180138424
+      Staff_Epic_StarCharge_7: 3989518417831712974
+      Staff_Epic_StarCharge_70: -3824890523360057710
+      Staff_Epic_StarCharge_71: -202403182359643343
+      Staff_Epic_StarCharge_72: 4894629893207468170
+      Staff_Epic_StarCharge_73: 2945834433268750873
+      Staff_Epic_StarCharge_74: 7138417462640772180
+      Staff_Epic_StarCharge_75: -8966162611707837669
+      Staff_Epic_StarCharge_76: 4967378970482817387
+      Staff_Epic_StarCharge_77: 3146299939930721157
+      Staff_Epic_StarCharge_78: -7598191134056918038
+      Staff_Epic_StarCharge_79: -2251125330973064237
+      Staff_Epic_StarCharge_8: -6854586373938781425
+      Staff_Epic_StarCharge_80: 9113968477858442420
+      Staff_Epic_StarCharge_81: 8832078263144853918
+      Staff_Epic_StarCharge_82: -8982764855411593936
+      Staff_Epic_StarCharge_83: -8659311074305840644
+      Staff_Epic_StarCharge_84: 863785934637236060
+      Staff_Epic_StarCharge_85: 2853908879988162148
+      Staff_Epic_StarCharge_86: 3104951151106803415
+      Staff_Epic_StarCharge_87: 7635608935838968084
+      Staff_Epic_StarCharge_88: 6170746953909261377
+      Staff_Epic_StarCharge_89: 6265561323297903486
+      Staff_Epic_StarCharge_9: -1822272542455726050
+      Staff_Epic_StarCharge_90: -2232897004755056151
+      Staff_Epic_StarCharge_91: 2733440290913471745
+      Staff_Epic_StarCharge_92: -2495350281665761587
+      Staff_Epic_StarCharge_93: -6275975447156163944
+      Staff_Epic_StarCharge_94: -2018720839930911681
+      Staff_Epic_StarCharge_95: -851951715990995048
+      Staff_Epic_StarCharge_96: 42127235425885627
+      Staff_Epic_StarCharge_97: 8217251250010408639
+      Staff_Epic_StarCharge_98: 4971690812278631433
+      Staff_Epic_StarCharge_99: -5643073105070044203
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

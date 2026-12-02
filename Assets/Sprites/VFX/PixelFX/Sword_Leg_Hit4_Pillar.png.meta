@@ -1,0 +1,3465 @@
+fileFormatVersion: 2
+guid: 3ae5d787c34a4c64890ab32b9bccab93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6437688391285304269
+    second: Sword_Leg_Hit4_Pillar_0
+  - first:
+      213: -6774429487637193702
+    second: Sword_Leg_Hit4_Pillar_1
+  - first:
+      213: -2483433317828485480
+    second: Sword_Leg_Hit4_Pillar_2
+  - first:
+      213: 3644752277487342154
+    second: Sword_Leg_Hit4_Pillar_3
+  - first:
+      213: -5129683959244349354
+    second: Sword_Leg_Hit4_Pillar_4
+  - first:
+      213: -1011868449856248616
+    second: Sword_Leg_Hit4_Pillar_5
+  - first:
+      213: 6589388840215183032
+    second: Sword_Leg_Hit4_Pillar_6
+  - first:
+      213: 6283015436222434664
+    second: Sword_Leg_Hit4_Pillar_7
+  - first:
+      213: 7613524923358555069
+    second: Sword_Leg_Hit4_Pillar_8
+  - first:
+      213: -1588827521039371737
+    second: Sword_Leg_Hit4_Pillar_9
+  - first:
+      213: -5454426127018941856
+    second: Sword_Leg_Hit4_Pillar_10
+  - first:
+      213: 7491416049251185768
+    second: Sword_Leg_Hit4_Pillar_11
+  - first:
+      213: -2439149891357940114
+    second: Sword_Leg_Hit4_Pillar_12
+  - first:
+      213: -2749190084603888648
+    second: Sword_Leg_Hit4_Pillar_13
+  - first:
+      213: 5917966752510663241
+    second: Sword_Leg_Hit4_Pillar_14
+  - first:
+      213: -542244634543436272
+    second: Sword_Leg_Hit4_Pillar_15
+  - first:
+      213: -2364775793030444296
+    second: Sword_Leg_Hit4_Pillar_16
+  - first:
+      213: -892518506713947604
+    second: Sword_Leg_Hit4_Pillar_17
+  - first:
+      213: 9128349336171959870
+    second: Sword_Leg_Hit4_Pillar_18
+  - first:
+      213: 3025815995931703795
+    second: Sword_Leg_Hit4_Pillar_19
+  - first:
+      213: 7779005468109798765
+    second: Sword_Leg_Hit4_Pillar_20
+  - first:
+      213: -6839104104646943673
+    second: Sword_Leg_Hit4_Pillar_21
+  - first:
+      213: 3979885486817643547
+    second: Sword_Leg_Hit4_Pillar_22
+  - first:
+      213: -7682545055459110438
+    second: Sword_Leg_Hit4_Pillar_23
+  - first:
+      213: 4356689805430375796
+    second: Sword_Leg_Hit4_Pillar_24
+  - first:
+      213: -439555857269412840
+    second: Sword_Leg_Hit4_Pillar_25
+  - first:
+      213: -7842006683443205102
+    second: Sword_Leg_Hit4_Pillar_26
+  - first:
+      213: 1916796673665661478
+    second: Sword_Leg_Hit4_Pillar_27
+  - first:
+      213: -4782049489664982189
+    second: Sword_Leg_Hit4_Pillar_28
+  - first:
+      213: 6974236738333965241
+    second: Sword_Leg_Hit4_Pillar_29
+  - first:
+      213: -8905685862108024986
+    second: Sword_Leg_Hit4_Pillar_30
+  - first:
+      213: 1071276117208875474
+    second: Sword_Leg_Hit4_Pillar_31
+  - first:
+      213: 7089296599282686687
+    second: Sword_Leg_Hit4_Pillar_32
+  - first:
+      213: -1205101470249232419
+    second: Sword_Leg_Hit4_Pillar_33
+  - first:
+      213: -4956931721415746086
+    second: Sword_Leg_Hit4_Pillar_34
+  - first:
+      213: 6830649295248553037
+    second: Sword_Leg_Hit4_Pillar_35
+  - first:
+      213: -8012008255051998701
+    second: Sword_Leg_Hit4_Pillar_36
+  - first:
+      213: -8286725708014117421
+    second: Sword_Leg_Hit4_Pillar_37
+  - first:
+      213: 6322599645301164101
+    second: Sword_Leg_Hit4_Pillar_38
+  - first:
+      213: -1624662655088988849
+    second: Sword_Leg_Hit4_Pillar_39
+  - first:
+      213: 7099709448720746688
+    second: Sword_Leg_Hit4_Pillar_40
+  - first:
+      213: 86123561699106117
+    second: Sword_Leg_Hit4_Pillar_41
+  - first:
+      213: -5394173108040913977
+    second: Sword_Leg_Hit4_Pillar_42
+  - first:
+      213: -6311880993524907595
+    second: Sword_Leg_Hit4_Pillar_43
+  - first:
+      213: 3003249915312755510
+    second: Sword_Leg_Hit4_Pillar_44
+  - first:
+      213: -613872901601025291
+    second: Sword_Leg_Hit4_Pillar_45
+  - first:
+      213: -5016827455686216125
+    second: Sword_Leg_Hit4_Pillar_46
+  - first:
+      213: 2957638236323078806
+    second: Sword_Leg_Hit4_Pillar_47
+  - first:
+      213: -6363956699619561802
+    second: Sword_Leg_Hit4_Pillar_48
+  - first:
+      213: 3875165517961734889
+    second: Sword_Leg_Hit4_Pillar_49
+  - first:
+      213: -122658844006597723
+    second: Sword_Leg_Hit4_Pillar_50
+  - first:
+      213: 2977536131027212943
+    second: Sword_Leg_Hit4_Pillar_51
+  - first:
+      213: -656520798466294841
+    second: Sword_Leg_Hit4_Pillar_52
+  - first:
+      213: 4718309776952857565
+    second: Sword_Leg_Hit4_Pillar_53
+  - first:
+      213: 9037679180373216952
+    second: Sword_Leg_Hit4_Pillar_54
+  - first:
+      213: 6686933096084415725
+    second: Sword_Leg_Hit4_Pillar_55
+  - first:
+      213: -7823457998689487688
+    second: Sword_Leg_Hit4_Pillar_56
+  - first:
+      213: 3366228226990035168
+    second: Sword_Leg_Hit4_Pillar_57
+  - first:
+      213: -4870404181213769861
+    second: Sword_Leg_Hit4_Pillar_58
+  - first:
+      213: 5830231401280978944
+    second: Sword_Leg_Hit4_Pillar_59
+  - first:
+      213: 3866223025739693914
+    second: Sword_Leg_Hit4_Pillar_60
+  - first:
+      213: -2745393173416752619
+    second: Sword_Leg_Hit4_Pillar_61
+  - first:
+      213: -4667236585227311128
+    second: Sword_Leg_Hit4_Pillar_62
+  - first:
+      213: -7999800482503380276
+    second: Sword_Leg_Hit4_Pillar_63
+  - first:
+      213: 4069318503148197816
+    second: Sword_Leg_Hit4_Pillar_64
+  - first:
+      213: 6455003819907058743
+    second: Sword_Leg_Hit4_Pillar_65
+  - first:
+      213: -1663259048559729181
+    second: Sword_Leg_Hit4_Pillar_66
+  - first:
+      213: -2267519570426244231
+    second: Sword_Leg_Hit4_Pillar_67
+  - first:
+      213: -3742764954554015103
+    second: Sword_Leg_Hit4_Pillar_68
+  - first:
+      213: 2976267531756717427
+    second: Sword_Leg_Hit4_Pillar_69
+  - first:
+      213: -5950682719200600779
+    second: Sword_Leg_Hit4_Pillar_70
+  - first:
+      213: 8188114315673921344
+    second: Sword_Leg_Hit4_Pillar_71
+  - first:
+      213: -8064819321974583730
+    second: Sword_Leg_Hit4_Pillar_72
+  - first:
+      213: -4648118786848706911
+    second: Sword_Leg_Hit4_Pillar_73
+  - first:
+      213: -644677356801955747
+    second: Sword_Leg_Hit4_Pillar_74
+  - first:
+      213: 8906655641171530451
+    second: Sword_Leg_Hit4_Pillar_75
+  - first:
+      213: -6403456996109542154
+    second: Sword_Leg_Hit4_Pillar_76
+  - first:
+      213: -2372495304903150575
+    second: Sword_Leg_Hit4_Pillar_77
+  - first:
+      213: 5616620336112868436
+    second: Sword_Leg_Hit4_Pillar_78
+  - first:
+      213: 5925186248580381582
+    second: Sword_Leg_Hit4_Pillar_79
+  - first:
+      213: -7448550209868572888
+    second: Sword_Leg_Hit4_Pillar_80
+  - first:
+      213: -6378644032497853291
+    second: Sword_Leg_Hit4_Pillar_81
+  - first:
+      213: -6757576378001175286
+    second: Sword_Leg_Hit4_Pillar_82
+  - first:
+      213: -3446034176119733468
+    second: Sword_Leg_Hit4_Pillar_83
+  - first:
+      213: -3343376833115771993
+    second: Sword_Leg_Hit4_Pillar_84
+  - first:
+      213: 2194553009504635919
+    second: Sword_Leg_Hit4_Pillar_85
+  - first:
+      213: -2391324242462174306
+    second: Sword_Leg_Hit4_Pillar_86
+  - first:
+      213: -7556344374345329802
+    second: Sword_Leg_Hit4_Pillar_87
+  - first:
+      213: 4312245075917734761
+    second: Sword_Leg_Hit4_Pillar_88
+  - first:
+      213: 6535716862162129389
+    second: Sword_Leg_Hit4_Pillar_89
+  - first:
+      213: -6281897649475291699
+    second: Sword_Leg_Hit4_Pillar_90
+  - first:
+      213: 3515560550352544303
+    second: Sword_Leg_Hit4_Pillar_91
+  - first:
+      213: -8596510759076524970
+    second: Sword_Leg_Hit4_Pillar_92
+  - first:
+      213: -3502053425655611232
+    second: Sword_Leg_Hit4_Pillar_93
+  - first:
+      213: -8571372234758236200
+    second: Sword_Leg_Hit4_Pillar_94
+  - first:
+      213: 328765331477799257
+    second: Sword_Leg_Hit4_Pillar_95
+  - first:
+      213: 3981991331962191373
+    second: Sword_Leg_Hit4_Pillar_96
+  - first:
+      213: 2155783935240752083
+    second: Sword_Leg_Hit4_Pillar_97
+  - first:
+      213: -5877785271451659309
+    second: Sword_Leg_Hit4_Pillar_98
+  - first:
+      213: 4887303216202169118
+    second: Sword_Leg_Hit4_Pillar_99
+  - first:
+      213: -5128091908384732540
+    second: Sword_Leg_Hit4_Pillar_100
+  - first:
+      213: -6451689518128358990
+    second: Sword_Leg_Hit4_Pillar_101
+  - first:
+      213: -2331883591907410388
+    second: Sword_Leg_Hit4_Pillar_102
+  - first:
+      213: -8959779706253428781
+    second: Sword_Leg_Hit4_Pillar_103
+  - first:
+      213: 822061425673527822
+    second: Sword_Leg_Hit4_Pillar_104
+  - first:
+      213: -55402528395019695
+    second: Sword_Leg_Hit4_Pillar_105
+  - first:
+      213: -7011231596147334362
+    second: Sword_Leg_Hit4_Pillar_106
+  - first:
+      213: 6230517521132726804
+    second: Sword_Leg_Hit4_Pillar_107
+  - first:
+      213: 4312307414146014587
+    second: Sword_Leg_Hit4_Pillar_108
+  - first:
+      213: 3086842421479198624
+    second: Sword_Leg_Hit4_Pillar_109
+  - first:
+      213: 1968604855240373451
+    second: Sword_Leg_Hit4_Pillar_110
+  - first:
+      213: -1566335178866975110
+    second: Sword_Leg_Hit4_Pillar_111
+  - first:
+      213: -2131696780182055072
+    second: Sword_Leg_Hit4_Pillar_112
+  - first:
+      213: -8048763611213930712
+    second: Sword_Leg_Hit4_Pillar_113
+  - first:
+      213: -8439956923907375656
+    second: Sword_Leg_Hit4_Pillar_114
+  - first:
+      213: -1372710243574861916
+    second: Sword_Leg_Hit4_Pillar_115
+  - first:
+      213: -3655974094135940996
+    second: Sword_Leg_Hit4_Pillar_116
+  - first:
+      213: -2017641478526516972
+    second: Sword_Leg_Hit4_Pillar_117
+  - first:
+      213: -167885360329249840
+    second: Sword_Leg_Hit4_Pillar_118
+  - first:
+      213: 231729320447384893
+    second: Sword_Leg_Hit4_Pillar_119
+  - first:
+      213: -6180875634502154641
+    second: Sword_Leg_Hit4_Pillar_120
+  - first:
+      213: -6516427987920661763
+    second: Sword_Leg_Hit4_Pillar_121
+  - first:
+      213: 9006359031508501830
+    second: Sword_Leg_Hit4_Pillar_122
+  - first:
+      213: -9040509511387582794
+    second: Sword_Leg_Hit4_Pillar_123
+  - first:
+      213: 8708130688831071464
+    second: Sword_Leg_Hit4_Pillar_124
+  - first:
+      213: 5368574180546463723
+    second: Sword_Leg_Hit4_Pillar_125
+  - first:
+      213: -2007958065306865201
+    second: Sword_Leg_Hit4_Pillar_126
+  - first:
+      213: -7300970323801506338
+    second: Sword_Leg_Hit4_Pillar_127
+  - first:
+      213: 8170175599477174797
+    second: Sword_Leg_Hit4_Pillar_128
+  - first:
+      213: -121521606800729201
+    second: Sword_Leg_Hit4_Pillar_129
+  - first:
+      213: 3041727901425629025
+    second: Sword_Leg_Hit4_Pillar_130
+  - first:
+      213: 3431413886235913384
+    second: Sword_Leg_Hit4_Pillar_131
+  - first:
+      213: -8581613041784874120
+    second: Sword_Leg_Hit4_Pillar_132
+  - first:
+      213: -9107583717139314262
+    second: Sword_Leg_Hit4_Pillar_133
+  - first:
+      213: -4314678613182730187
+    second: Sword_Leg_Hit4_Pillar_134
+  - first:
+      213: -7993771565291711931
+    second: Sword_Leg_Hit4_Pillar_135
+  - first:
+      213: -6357820393304863170
+    second: Sword_Leg_Hit4_Pillar_136
+  - first:
+      213: 7207919251108947594
+    second: Sword_Leg_Hit4_Pillar_137
+  - first:
+      213: -5531492320520639484
+    second: Sword_Leg_Hit4_Pillar_138
+  - first:
+      213: 6873858791994168263
+    second: Sword_Leg_Hit4_Pillar_139
+  - first:
+      213: -478765731631293583
+    second: Sword_Leg_Hit4_Pillar_140
+  - first:
+      213: -7864862776973254251
+    second: Sword_Leg_Hit4_Pillar_141
+  - first:
+      213: -6764011809913952945
+    second: Sword_Leg_Hit4_Pillar_142
+  - first:
+      213: 5594766429496546462
+    second: Sword_Leg_Hit4_Pillar_143
+  - first:
+      213: 4247575387670392920
+    second: Sword_Leg_Hit4_Pillar_144
+  - first:
+      213: -7244485313336030110
+    second: Sword_Leg_Hit4_Pillar_145
+  - first:
+      213: 5694003063869268242
+    second: Sword_Leg_Hit4_Pillar_146
+  - first:
+      213: 581022345292591860
+    second: Sword_Leg_Hit4_Pillar_147
+  - first:
+      213: -1180550501525874017
+    second: Sword_Leg_Hit4_Pillar_148
+  - first:
+      213: -8293848697549180146
+    second: Sword_Leg_Hit4_Pillar_149
+  - first:
+      213: 7322362962378928370
+    second: Sword_Leg_Hit4_Pillar_150
+  - first:
+      213: -7407843437107326269
+    second: Sword_Leg_Hit4_Pillar_151
+  - first:
+      213: 6854224459932255773
+    second: Sword_Leg_Hit4_Pillar_152
+  - first:
+      213: 7906972737512827149
+    second: Sword_Leg_Hit4_Pillar_153
+  - first:
+      213: 6655597302952464270
+    second: Sword_Leg_Hit4_Pillar_154
+  - first:
+      213: 5618248773403782305
+    second: Sword_Leg_Hit4_Pillar_155
+  - first:
+      213: -2120114850691563943
+    second: Sword_Leg_Hit4_Pillar_156
+  - first:
+      213: -8191665154689915530
+    second: Sword_Leg_Hit4_Pillar_157
+  - first:
+      213: -1945278817226924803
+    second: Sword_Leg_Hit4_Pillar_158
+  - first:
+      213: 3392376385808515787
+    second: Sword_Leg_Hit4_Pillar_159
+  - first:
+      213: -8092963725417722961
+    second: Sword_Leg_Hit4_Pillar_160
+  - first:
+      213: 7314246834587810666
+    second: Sword_Leg_Hit4_Pillar_161
+  - first:
+      213: 9148106515896323664
+    second: Sword_Leg_Hit4_Pillar_162
+  - first:
+      213: 6152200765063534709
+    second: Sword_Leg_Hit4_Pillar_163
+  - first:
+      213: -7567092163011232028
+    second: Sword_Leg_Hit4_Pillar_164
+  - first:
+      213: -2086288845801000133
+    second: Sword_Leg_Hit4_Pillar_165
+  - first:
+      213: -1028387872300117418
+    second: Sword_Leg_Hit4_Pillar_166
+  - first:
+      213: -1613435660523968806
+    second: Sword_Leg_Hit4_Pillar_167
+  - first:
+      213: -8424513184750989491
+    second: Sword_Leg_Hit4_Pillar_168
+  - first:
+      213: -2589459623894500721
+    second: Sword_Leg_Hit4_Pillar_169
+  - first:
+      213: -6717931012213015477
+    second: Sword_Leg_Hit4_Pillar_170
+  - first:
+      213: -6335734445225368891
+    second: Sword_Leg_Hit4_Pillar_171
+  - first:
+      213: 4119372359693480963
+    second: Sword_Leg_Hit4_Pillar_172
+  - first:
+      213: -4571847670424267438
+    second: Sword_Leg_Hit4_Pillar_173
+  - first:
+      213: -593492122057414795
+    second: Sword_Leg_Hit4_Pillar_174
+  - first:
+      213: -6169458017293249706
+    second: Sword_Leg_Hit4_Pillar_175
+  - first:
+      213: -6604587411520986686
+    second: Sword_Leg_Hit4_Pillar_176
+  - first:
+      213: -6212172771280342757
+    second: Sword_Leg_Hit4_Pillar_177
+  - first:
+      213: 3416014663594250932
+    second: Sword_Leg_Hit4_Pillar_178
+  - first:
+      213: -1147407630745618478
+    second: Sword_Leg_Hit4_Pillar_179
+  - first:
+      213: 3930773000805625243
+    second: Sword_Leg_Hit4_Pillar_180
+  - first:
+      213: -6463474256210003663
+    second: Sword_Leg_Hit4_Pillar_181
+  - first:
+      213: -914453976393575808
+    second: Sword_Leg_Hit4_Pillar_182
+  - first:
+      213: -8462425111988705881
+    second: Sword_Leg_Hit4_Pillar_183
+  - first:
+      213: 2456119530452448015
+    second: Sword_Leg_Hit4_Pillar_184
+  - first:
+      213: 1638134229110890537
+    second: Sword_Leg_Hit4_Pillar_185
+  - first:
+      213: 4933820907258266482
+    second: Sword_Leg_Hit4_Pillar_186
+  - first:
+      213: -7853793496603730191
+    second: Sword_Leg_Hit4_Pillar_187
+  - first:
+      213: 1034588483443494022
+    second: Sword_Leg_Hit4_Pillar_188
+  - first:
+      213: 2622033379709143435
+    second: Sword_Leg_Hit4_Pillar_189
+  - first:
+      213: 93400835203979350
+    second: Sword_Leg_Hit4_Pillar_190
+  - first:
+      213: -6249829563802140828
+    second: Sword_Leg_Hit4_Pillar_191
+  - first:
+      213: -1429663120277424202
+    second: Sword_Leg_Hit4_Pillar_192
+  - first:
+      213: -3141586673168130885
+    second: Sword_Leg_Hit4_Pillar_193
+  - first:
+      213: 7783164833690429569
+    second: Sword_Leg_Hit4_Pillar_194
+  - first:
+      213: 2222951661004051193
+    second: Sword_Leg_Hit4_Pillar_195
+  - first:
+      213: -9162110551956204064
+    second: Sword_Leg_Hit4_Pillar_196
+  - first:
+      213: -3610268956909940333
+    second: Sword_Leg_Hit4_Pillar_197
+  - first:
+      213: 8976589409542154443
+    second: Sword_Leg_Hit4_Pillar_198
+  - first:
+      213: 7928908635124857955
+    second: Sword_Leg_Hit4_Pillar_199
+  - first:
+      213: 20373765430402356
+    second: Sword_Leg_Hit4_Pillar_200
+  - first:
+      213: -8526458762817268043
+    second: Sword_Leg_Hit4_Pillar_201
+  - first:
+      213: -112026083562343734
+    second: Sword_Leg_Hit4_Pillar_202
+  - first:
+      213: -5570014861885384204
+    second: Sword_Leg_Hit4_Pillar_203
+  - first:
+      213: -2239009674100569073
+    second: Sword_Leg_Hit4_Pillar_204
+  - first:
+      213: -2605167589061909250
+    second: Sword_Leg_Hit4_Pillar_205
+  - first:
+      213: -8437878521224944822
+    second: Sword_Leg_Hit4_Pillar_206
+  - first:
+      213: -6844481434678022859
+    second: Sword_Leg_Hit4_Pillar_207
+  - first:
+      213: 7253192864857030673
+    second: Sword_Leg_Hit4_Pillar_208
+  - first:
+      213: -8890654508423277350
+    second: Sword_Leg_Hit4_Pillar_209
+  - first:
+      213: 6288258110329750219
+    second: Sword_Leg_Hit4_Pillar_210
+  - first:
+      213: 8457055103021887673
+    second: Sword_Leg_Hit4_Pillar_211
+  - first:
+      213: -3867609096593038163
+    second: Sword_Leg_Hit4_Pillar_212
+  - first:
+      213: -5141999890714457438
+    second: Sword_Leg_Hit4_Pillar_213
+  - first:
+      213: 4085631584040677488
+    second: Sword_Leg_Hit4_Pillar_214
+  - first:
+      213: -6050666309441197507
+    second: Sword_Leg_Hit4_Pillar_215
+  - first:
+      213: 4805430467457260369
+    second: Sword_Leg_Hit4_Pillar_216
+  - first:
+      213: 6732522174897602921
+    second: Sword_Leg_Hit4_Pillar_217
+  - first:
+      213: 4007586697379458920
+    second: Sword_Leg_Hit4_Pillar_218
+  - first:
+      213: -3383343924583170000
+    second: Sword_Leg_Hit4_Pillar_219
+  - first:
+      213: 2756281994435403600
+    second: Sword_Leg_Hit4_Pillar_220
+  - first:
+      213: 4106366211525634115
+    second: Sword_Leg_Hit4_Pillar_221
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3c6b0e48fcd0924eb65687e3512cb39
+      internalID: 1213954625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_001
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5b6288476719704b9c091e74d2dac93
+      internalID: -742815382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_002
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13c7762330e51da42a5616ef47eb5932
+      internalID: 493499904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_003
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 539e7a8f7eddc7d4cb9bc370d80d80c2
+      internalID: 393894775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_004
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1443fd2a82167d54aa68b1a011b18562
+      internalID: -1537251682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_005
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c3a83986186b5c4a920cbfac71609b6
+      internalID: 1115678748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_006
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746038b5f5c607a4282d82461e821a61
+      internalID: 1900479647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_007
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a67b70b78e5a5e14aa91ed0ebc24599d
+      internalID: -2044603581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_008
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dff9d536b673634abf3324a008f5a54
+      internalID: 1348472138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_009
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22557523d83ad1b4689962accb0bc8bb
+      internalID: 1587117909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_010
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faa51ba7c2399504e9f66d376c8c784c
+      internalID: 218747711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_011
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0db97bd3fb006ea4fb1a2c26f3ca1b6c
+      internalID: 738623123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c10c874198117c4da659b869d406d55
+      internalID: 381232698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_013
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a7bbbf722336f54682f2fd929a3fca6
+      internalID: -526384002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_014
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54369978301b6fb47a6e8f0951f30f8f
+      internalID: -1546715636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_015
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6292e6fda3cd69e4e9655972a4733b7b
+      internalID: -284502056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_016
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c17d30232bbbdc84f82f9f78eece30c3
+      internalID: 1427800667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_017
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c571d18debb7e4aaf65eba6d47ea3d
+      internalID: -1066963103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_018
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eb435f12dabcfe409074a80c5ddb309
+      internalID: 1570801425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_019
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92d641403cf6cf64b885d6f9a037a5d2
+      internalID: -737234597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_020
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09687115b7e956343b18254f229c834c
+      internalID: 445835854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_021
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef4177d9f2db51f43a65613dc8613fd2
+      internalID: -1757165166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_022
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c41d7e26a02c289468d9b761ba0d5f8e
+      internalID: 864634579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_023
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a043a42ac24eeb4d9e0f1a88aed05f4
+      internalID: -1952710622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe604844e3d299348831d075eadda074
+      internalID: -1152301805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_025
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e75c706a5a050664281dd46f6b42c3c2
+      internalID: -1354150249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_026
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46232a09b71cfed49b19057cf2d3dbba
+      internalID: 722679549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_027
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 325620f9f23753949b1fe4f3897b0628
+      internalID: 1201020453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_028
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7470735caa30424593a78a171bf5b66
+      internalID: -350048538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_029
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3224fd8eee87a3419de01400d01bcc0
+      internalID: 581234776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_030
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0af4e03fae6d4bc4b9ded26c31c09c8e
+      internalID: -453148778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_031
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c16510ae88fb8434cb36a26df4ab96f1
+      internalID: 1371549767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_032
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c587bf89bbf8e44797ac6cebd0b117b
+      internalID: -1851533301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_033
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 934ee32426673d043b5996cb9dce2c77
+      internalID: -2074985839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_034
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db49d8e33a2360247b99f77a368aae3c
+      internalID: -994019358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_035
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c03f92729caf364a9a0f184d775a73c
+      internalID: 2097814873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ca20e176f4df444daaa6feed8cd3f20
+      internalID: -1351010225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_037
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0de0305b0b4026499cdc0a1c64e5474
+      internalID: -292337621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_038
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f0c4139d11319438991d4c5562af18
+      internalID: 1696996286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_039
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5c81b18f1cbc514286a8cad43a68080
+      internalID: -102075409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_040
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b98f71a4a0bcd046bb811509067c329
+      internalID: -420426979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_041
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4e79b620fa3d544bb659227f9b04a17
+      internalID: 768152439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_042
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3ef50aa97e638a49abb3bca3ff6533c
+      internalID: -678679994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_043
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99b0c3b8d55c51b4cb35277e9b8dc404
+      internalID: 890734861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_044
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf911988436fb5f43b2f1802e3e910e6
+      internalID: -2018594927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_045
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94c492d1b6a43c547b9da68b97624f46
+      internalID: 434783812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_046
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d78a9366845b0964a8e4a9239bccaba6
+      internalID: 882691154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_047
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 004fda61178935a479d0e81128ae8cbc
+      internalID: -42602720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97b96191074a9eb4995a81adc2bbd055
+      internalID: -379339772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_049
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7b871069b1ffc74bbc2a63408c1dd15
+      internalID: -68646241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_050
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccb2a80cf1e1d8e4caf6c2a0c0fc141e
+      internalID: -713265085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_051
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c549cd8cd0f783f4baafb4800c2743da
+      internalID: 1039127438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_052
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61220d6affb4b3742b98195b72aeb72f
+      internalID: 157459316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_053
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cd4f69fe546673409017b34903e403f
+      internalID: 1264024626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_054
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab4c8f247e6d82048a0361f366ee4ecb
+      internalID: 318125443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_055
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b3f995bf4fe0544a48b4b725d0d0dd
+      internalID: -1645563117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_056
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a66b1f9ae5ee8a8409aa20afb79ef212
+      internalID: -931970665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_057
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cda6b29eb2d6dbb4b9264845c18b2ef3
+      internalID: 401109340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_058
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcab1824d6b0f674cb08009081f60358
+      internalID: 1751401328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_059
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 141941b04f688004d91093ae85812aea
+      internalID: 1687081664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301d0dfd8b207ff458a1734eeba57ca9
+      internalID: -592663776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_061
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 795097d666ee4324a8cd6d30440a6e42
+      internalID: -741665725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_062
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8602eea77a736c4bafa4e92343bafd8
+      internalID: -157741184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_063
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ade90ca0d25dbe469d0e7e1909509ec
+      internalID: -625939226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_064
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35a1a11d464ace1469964ffe067440f7
+      internalID: 981168845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_065
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34266e8e811049b4f867abe1c2b23c59
+      internalID: 1881363680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_066
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d95cf3d509d94449acbdb800eb3d1f5
+      internalID: -970529932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_067
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 948ca60f6689efa44b878a7f203aa44a
+      internalID: 1579669157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_068
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76ccf46683fb24743a66aa1e16b15a12
+      internalID: -1208300843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_069
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3592c5655811cc048aaf5052a6b1120a
+      internalID: -2052790064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_070
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d408d805de78449b7d8f54c9983fa1
+      internalID: 877881273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_071
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed1c202be6ee5d54d9339bb8134b16f7
+      internalID: -508544736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c3dc6ea685b8c44086f7d59500e3c24
+      internalID: -495112249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_073
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93da9858e1359bd44b5cbfe8e42bc6cf
+      internalID: -754956223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_074
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f11c5cec7089447a5f17f8f9964931
+      internalID: 1270234044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_075
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a349dacb1b4c2df41bb5a20512acbf07
+      internalID: -2050631041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_076
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e69618ef2709fd646b2825adccd1ccfa
+      internalID: 983375734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_077
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7e9308c934f1064c91c97bea8d59153
+      internalID: 783956128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_078
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7f49dd6d523ccf489cb504e89b55605
+      internalID: 1643383010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_079
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c3baecbda63ba246b9d2efea804c35a
+      internalID: -1887638136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_080
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab4ae964e23b4a44cb80da3e5917fe0f
+      internalID: -1889979323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_081
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 027da87a95f9caf4c9ea5224043e9b03
+      internalID: -1385981275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_082
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df1c36a26e9d0a840a6ad89d0aee29fe
+      internalID: 1826698071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_083
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6db85f726aa7bb42a15ce448cf4f28a
+      internalID: -165034517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c390f88f9c9e1d47b07fadfd99ddd06
+      internalID: 1698979081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_085
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de6b9c14f9f5638449692900270d4ef9
+      internalID: -1079289744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_086
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d90472d10a8bea45a547765734ec19a
+      internalID: 730221996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_087
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2fdb3644ea69cf46a87af66bde9b8ee
+      internalID: 1173596664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_088
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d467c79ac155d4c9a1e14662be957b
+      internalID: -1193720980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_089
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 693f0f80339d1db4cb6725a5db266759
+      internalID: -387041972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_090
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 111519fef7eed3c479678fbc296af1e4
+      internalID: -2104725925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_091
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97dd12592b49a984283ed8da5e88f7ad
+      internalID: 1131321200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_092
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e466678cfc5de2a44bca5d84c0eb5cff
+      internalID: 1411339537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_093
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 996564b40f86a17478756ae28cfe55b7
+      internalID: -586263434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_094
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46b83dcbbc88c224cb15bae1b7055043
+      internalID: 66115160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_095
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5df04876c20183049a343fa1f8d81166
+      internalID: -1006969025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_096
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3ef1798f2b59e948b09b8334921ac7f
+      internalID: -895809539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_097
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d825d441ddd5e4fa689cd5b1cc23a6
+      internalID: 51974015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_098
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f623e31731ff84289040afbc966b24
+      internalID: 466591181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_099
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1485d2629a5f79f458d0ab5c5a7feb20
+      internalID: -948072840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_100
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbe6c039e14e72748b9120de5f82b051
+      internalID: -5128091908384732540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_101
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9ebba57dd789334cb96b3d8c85b1f03
+      internalID: -6451689518128358990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_102
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38138fb4ff3023243ae54c759be3f6d1
+      internalID: -2331883591907410388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_103
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9002e026e9384b408e306e311e24e2b
+      internalID: -8959779706253428781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_104
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ca1ecf2008490940afd7456170ed861
+      internalID: 822061425673527822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit4_Pillar_105
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bce18fd7db6494b4ca019db968097421
+      internalID: -55402528395019695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 093cedc55f751c64987817d6f01639c0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Leg_Hit4_Pillar_0: 6437688391285304269
+      Sword_Leg_Hit4_Pillar_000: 1213954625
+      Sword_Leg_Hit4_Pillar_001: -742815382
+      Sword_Leg_Hit4_Pillar_002: 493499904
+      Sword_Leg_Hit4_Pillar_003: 393894775
+      Sword_Leg_Hit4_Pillar_004: -1537251682
+      Sword_Leg_Hit4_Pillar_005: 1115678748
+      Sword_Leg_Hit4_Pillar_006: 1900479647
+      Sword_Leg_Hit4_Pillar_007: -2044603581
+      Sword_Leg_Hit4_Pillar_008: 1348472138
+      Sword_Leg_Hit4_Pillar_009: 1587117909
+      Sword_Leg_Hit4_Pillar_010: 218747711
+      Sword_Leg_Hit4_Pillar_011: 738623123
+      Sword_Leg_Hit4_Pillar_012: 381232698
+      Sword_Leg_Hit4_Pillar_013: -526384002
+      Sword_Leg_Hit4_Pillar_014: -1546715636
+      Sword_Leg_Hit4_Pillar_015: -284502056
+      Sword_Leg_Hit4_Pillar_016: 1427800667
+      Sword_Leg_Hit4_Pillar_017: -1066963103
+      Sword_Leg_Hit4_Pillar_018: 1570801425
+      Sword_Leg_Hit4_Pillar_019: -737234597
+      Sword_Leg_Hit4_Pillar_020: 445835854
+      Sword_Leg_Hit4_Pillar_021: -1757165166
+      Sword_Leg_Hit4_Pillar_022: 864634579
+      Sword_Leg_Hit4_Pillar_023: -1952710622
+      Sword_Leg_Hit4_Pillar_024: -1152301805
+      Sword_Leg_Hit4_Pillar_025: -1354150249
+      Sword_Leg_Hit4_Pillar_026: 722679549
+      Sword_Leg_Hit4_Pillar_027: 1201020453
+      Sword_Leg_Hit4_Pillar_028: -350048538
+      Sword_Leg_Hit4_Pillar_029: 581234776
+      Sword_Leg_Hit4_Pillar_030: -453148778
+      Sword_Leg_Hit4_Pillar_031: 1371549767
+      Sword_Leg_Hit4_Pillar_032: -1851533301
+      Sword_Leg_Hit4_Pillar_033: -2074985839
+      Sword_Leg_Hit4_Pillar_034: -994019358
+      Sword_Leg_Hit4_Pillar_035: 2097814873
+      Sword_Leg_Hit4_Pillar_036: -1351010225
+      Sword_Leg_Hit4_Pillar_037: -292337621
+      Sword_Leg_Hit4_Pillar_038: 1696996286
+      Sword_Leg_Hit4_Pillar_039: -102075409
+      Sword_Leg_Hit4_Pillar_040: -420426979
+      Sword_Leg_Hit4_Pillar_041: 768152439
+      Sword_Leg_Hit4_Pillar_042: -678679994
+      Sword_Leg_Hit4_Pillar_043: 890734861
+      Sword_Leg_Hit4_Pillar_044: -2018594927
+      Sword_Leg_Hit4_Pillar_045: 434783812
+      Sword_Leg_Hit4_Pillar_046: 882691154
+      Sword_Leg_Hit4_Pillar_047: -42602720
+      Sword_Leg_Hit4_Pillar_048: -379339772
+      Sword_Leg_Hit4_Pillar_049: -68646241
+      Sword_Leg_Hit4_Pillar_050: -713265085
+      Sword_Leg_Hit4_Pillar_051: 1039127438
+      Sword_Leg_Hit4_Pillar_052: 157459316
+      Sword_Leg_Hit4_Pillar_053: 1264024626
+      Sword_Leg_Hit4_Pillar_054: 318125443
+      Sword_Leg_Hit4_Pillar_055: -1645563117
+      Sword_Leg_Hit4_Pillar_056: -931970665
+      Sword_Leg_Hit4_Pillar_057: 401109340
+      Sword_Leg_Hit4_Pillar_058: 1751401328
+      Sword_Leg_Hit4_Pillar_059: 1687081664
+      Sword_Leg_Hit4_Pillar_060: -592663776
+      Sword_Leg_Hit4_Pillar_061: -741665725
+      Sword_Leg_Hit4_Pillar_062: -157741184
+      Sword_Leg_Hit4_Pillar_063: -625939226
+      Sword_Leg_Hit4_Pillar_064: 981168845
+      Sword_Leg_Hit4_Pillar_065: 1881363680
+      Sword_Leg_Hit4_Pillar_066: -970529932
+      Sword_Leg_Hit4_Pillar_067: 1579669157
+      Sword_Leg_Hit4_Pillar_068: -1208300843
+      Sword_Leg_Hit4_Pillar_069: -2052790064
+      Sword_Leg_Hit4_Pillar_070: 877881273
+      Sword_Leg_Hit4_Pillar_071: -508544736
+      Sword_Leg_Hit4_Pillar_072: -495112249
+      Sword_Leg_Hit4_Pillar_073: -754956223
+      Sword_Leg_Hit4_Pillar_074: 1270234044
+      Sword_Leg_Hit4_Pillar_075: -2050631041
+      Sword_Leg_Hit4_Pillar_076: 983375734
+      Sword_Leg_Hit4_Pillar_077: 783956128
+      Sword_Leg_Hit4_Pillar_078: 1643383010
+      Sword_Leg_Hit4_Pillar_079: -1887638136
+      Sword_Leg_Hit4_Pillar_080: -1889979323
+      Sword_Leg_Hit4_Pillar_081: -1385981275
+      Sword_Leg_Hit4_Pillar_082: 1826698071
+      Sword_Leg_Hit4_Pillar_083: -165034517
+      Sword_Leg_Hit4_Pillar_084: 1698979081
+      Sword_Leg_Hit4_Pillar_085: -1079289744
+      Sword_Leg_Hit4_Pillar_086: 730221996
+      Sword_Leg_Hit4_Pillar_087: 1173596664
+      Sword_Leg_Hit4_Pillar_088: -1193720980
+      Sword_Leg_Hit4_Pillar_089: -387041972
+      Sword_Leg_Hit4_Pillar_090: -2104725925
+      Sword_Leg_Hit4_Pillar_091: 1131321200
+      Sword_Leg_Hit4_Pillar_092: 1411339537
+      Sword_Leg_Hit4_Pillar_093: -586263434
+      Sword_Leg_Hit4_Pillar_094: 66115160
+      Sword_Leg_Hit4_Pillar_095: -1006969025
+      Sword_Leg_Hit4_Pillar_096: -895809539
+      Sword_Leg_Hit4_Pillar_097: 51974015
+      Sword_Leg_Hit4_Pillar_098: 466591181
+      Sword_Leg_Hit4_Pillar_099: -948072840
+      Sword_Leg_Hit4_Pillar_1: -6774429487637193702
+      Sword_Leg_Hit4_Pillar_10: -5454426127018941856
+      Sword_Leg_Hit4_Pillar_100: -5128091908384732540
+      Sword_Leg_Hit4_Pillar_101: -6451689518128358990
+      Sword_Leg_Hit4_Pillar_102: -2331883591907410388
+      Sword_Leg_Hit4_Pillar_103: -8959779706253428781
+      Sword_Leg_Hit4_Pillar_104: 822061425673527822
+      Sword_Leg_Hit4_Pillar_105: -55402528395019695
+      Sword_Leg_Hit4_Pillar_106: -7011231596147334362
+      Sword_Leg_Hit4_Pillar_107: 6230517521132726804
+      Sword_Leg_Hit4_Pillar_108: 4312307414146014587
+      Sword_Leg_Hit4_Pillar_109: 3086842421479198624
+      Sword_Leg_Hit4_Pillar_11: 7491416049251185768
+      Sword_Leg_Hit4_Pillar_110: 1968604855240373451
+      Sword_Leg_Hit4_Pillar_111: -1566335178866975110
+      Sword_Leg_Hit4_Pillar_112: -2131696780182055072
+      Sword_Leg_Hit4_Pillar_113: -8048763611213930712
+      Sword_Leg_Hit4_Pillar_114: -8439956923907375656
+      Sword_Leg_Hit4_Pillar_115: -1372710243574861916
+      Sword_Leg_Hit4_Pillar_116: -3655974094135940996
+      Sword_Leg_Hit4_Pillar_117: -2017641478526516972
+      Sword_Leg_Hit4_Pillar_118: -167885360329249840
+      Sword_Leg_Hit4_Pillar_119: 231729320447384893
+      Sword_Leg_Hit4_Pillar_12: -2439149891357940114
+      Sword_Leg_Hit4_Pillar_120: -6180875634502154641
+      Sword_Leg_Hit4_Pillar_121: -6516427987920661763
+      Sword_Leg_Hit4_Pillar_122: 9006359031508501830
+      Sword_Leg_Hit4_Pillar_123: -9040509511387582794
+      Sword_Leg_Hit4_Pillar_124: 8708130688831071464
+      Sword_Leg_Hit4_Pillar_125: 5368574180546463723
+      Sword_Leg_Hit4_Pillar_126: -2007958065306865201
+      Sword_Leg_Hit4_Pillar_127: -7300970323801506338
+      Sword_Leg_Hit4_Pillar_128: 8170175599477174797
+      Sword_Leg_Hit4_Pillar_129: -121521606800729201
+      Sword_Leg_Hit4_Pillar_13: -2749190084603888648
+      Sword_Leg_Hit4_Pillar_130: 3041727901425629025
+      Sword_Leg_Hit4_Pillar_131: 3431413886235913384
+      Sword_Leg_Hit4_Pillar_132: -8581613041784874120
+      Sword_Leg_Hit4_Pillar_133: -9107583717139314262
+      Sword_Leg_Hit4_Pillar_134: -4314678613182730187
+      Sword_Leg_Hit4_Pillar_135: -7993771565291711931
+      Sword_Leg_Hit4_Pillar_136: -6357820393304863170
+      Sword_Leg_Hit4_Pillar_137: 7207919251108947594
+      Sword_Leg_Hit4_Pillar_138: -5531492320520639484
+      Sword_Leg_Hit4_Pillar_139: 6873858791994168263
+      Sword_Leg_Hit4_Pillar_14: 5917966752510663241
+      Sword_Leg_Hit4_Pillar_140: -478765731631293583
+      Sword_Leg_Hit4_Pillar_141: -7864862776973254251
+      Sword_Leg_Hit4_Pillar_142: -6764011809913952945
+      Sword_Leg_Hit4_Pillar_143: 5594766429496546462
+      Sword_Leg_Hit4_Pillar_144: 4247575387670392920
+      Sword_Leg_Hit4_Pillar_145: -7244485313336030110
+      Sword_Leg_Hit4_Pillar_146: 5694003063869268242
+      Sword_Leg_Hit4_Pillar_147: 581022345292591860
+      Sword_Leg_Hit4_Pillar_148: -1180550501525874017
+      Sword_Leg_Hit4_Pillar_149: -8293848697549180146
+      Sword_Leg_Hit4_Pillar_15: -542244634543436272
+      Sword_Leg_Hit4_Pillar_150: 7322362962378928370
+      Sword_Leg_Hit4_Pillar_151: -7407843437107326269
+      Sword_Leg_Hit4_Pillar_152: 6854224459932255773
+      Sword_Leg_Hit4_Pillar_153: 7906972737512827149
+      Sword_Leg_Hit4_Pillar_154: 6655597302952464270
+      Sword_Leg_Hit4_Pillar_155: 5618248773403782305
+      Sword_Leg_Hit4_Pillar_156: -2120114850691563943
+      Sword_Leg_Hit4_Pillar_157: -8191665154689915530
+      Sword_Leg_Hit4_Pillar_158: -1945278817226924803
+      Sword_Leg_Hit4_Pillar_159: 3392376385808515787
+      Sword_Leg_Hit4_Pillar_16: -2364775793030444296
+      Sword_Leg_Hit4_Pillar_160: -8092963725417722961
+      Sword_Leg_Hit4_Pillar_161: 7314246834587810666
+      Sword_Leg_Hit4_Pillar_162: 9148106515896323664
+      Sword_Leg_Hit4_Pillar_163: 6152200765063534709
+      Sword_Leg_Hit4_Pillar_164: -7567092163011232028
+      Sword_Leg_Hit4_Pillar_165: -2086288845801000133
+      Sword_Leg_Hit4_Pillar_166: -1028387872300117418
+      Sword_Leg_Hit4_Pillar_167: -1613435660523968806
+      Sword_Leg_Hit4_Pillar_168: -8424513184750989491
+      Sword_Leg_Hit4_Pillar_169: -2589459623894500721
+      Sword_Leg_Hit4_Pillar_17: -892518506713947604
+      Sword_Leg_Hit4_Pillar_170: -6717931012213015477
+      Sword_Leg_Hit4_Pillar_171: -6335734445225368891
+      Sword_Leg_Hit4_Pillar_172: 4119372359693480963
+      Sword_Leg_Hit4_Pillar_173: -4571847670424267438
+      Sword_Leg_Hit4_Pillar_174: -593492122057414795
+      Sword_Leg_Hit4_Pillar_175: -6169458017293249706
+      Sword_Leg_Hit4_Pillar_176: -6604587411520986686
+      Sword_Leg_Hit4_Pillar_177: -6212172771280342757
+      Sword_Leg_Hit4_Pillar_178: 3416014663594250932
+      Sword_Leg_Hit4_Pillar_179: -1147407630745618478
+      Sword_Leg_Hit4_Pillar_18: 9128349336171959870
+      Sword_Leg_Hit4_Pillar_180: 3930773000805625243
+      Sword_Leg_Hit4_Pillar_181: -6463474256210003663
+      Sword_Leg_Hit4_Pillar_182: -914453976393575808
+      Sword_Leg_Hit4_Pillar_183: -8462425111988705881
+      Sword_Leg_Hit4_Pillar_184: 2456119530452448015
+      Sword_Leg_Hit4_Pillar_185: 1638134229110890537
+      Sword_Leg_Hit4_Pillar_186: 4933820907258266482
+      Sword_Leg_Hit4_Pillar_187: -7853793496603730191
+      Sword_Leg_Hit4_Pillar_188: 1034588483443494022
+      Sword_Leg_Hit4_Pillar_189: 2622033379709143435
+      Sword_Leg_Hit4_Pillar_19: 3025815995931703795
+      Sword_Leg_Hit4_Pillar_190: 93400835203979350
+      Sword_Leg_Hit4_Pillar_191: -6249829563802140828
+      Sword_Leg_Hit4_Pillar_192: -1429663120277424202
+      Sword_Leg_Hit4_Pillar_193: -3141586673168130885
+      Sword_Leg_Hit4_Pillar_194: 7783164833690429569
+      Sword_Leg_Hit4_Pillar_195: 2222951661004051193
+      Sword_Leg_Hit4_Pillar_196: -9162110551956204064
+      Sword_Leg_Hit4_Pillar_197: -3610268956909940333
+      Sword_Leg_Hit4_Pillar_198: 8976589409542154443
+      Sword_Leg_Hit4_Pillar_199: 7928908635124857955
+      Sword_Leg_Hit4_Pillar_2: -2483433317828485480
+      Sword_Leg_Hit4_Pillar_20: 7779005468109798765
+      Sword_Leg_Hit4_Pillar_200: 20373765430402356
+      Sword_Leg_Hit4_Pillar_201: -8526458762817268043
+      Sword_Leg_Hit4_Pillar_202: -112026083562343734
+      Sword_Leg_Hit4_Pillar_203: -5570014861885384204
+      Sword_Leg_Hit4_Pillar_204: -2239009674100569073
+      Sword_Leg_Hit4_Pillar_205: -2605167589061909250
+      Sword_Leg_Hit4_Pillar_206: -8437878521224944822
+      Sword_Leg_Hit4_Pillar_207: -6844481434678022859
+      Sword_Leg_Hit4_Pillar_208: 7253192864857030673
+      Sword_Leg_Hit4_Pillar_209: -8890654508423277350
+      Sword_Leg_Hit4_Pillar_21: -6839104104646943673
+      Sword_Leg_Hit4_Pillar_210: 6288258110329750219
+      Sword_Leg_Hit4_Pillar_211: 8457055103021887673
+      Sword_Leg_Hit4_Pillar_212: -3867609096593038163
+      Sword_Leg_Hit4_Pillar_213: -5141999890714457438
+      Sword_Leg_Hit4_Pillar_214: 4085631584040677488
+      Sword_Leg_Hit4_Pillar_215: -6050666309441197507
+      Sword_Leg_Hit4_Pillar_216: 4805430467457260369
+      Sword_Leg_Hit4_Pillar_217: 6732522174897602921
+      Sword_Leg_Hit4_Pillar_218: 4007586697379458920
+      Sword_Leg_Hit4_Pillar_219: -3383343924583170000
+      Sword_Leg_Hit4_Pillar_22: 3979885486817643547
+      Sword_Leg_Hit4_Pillar_220: 2756281994435403600
+      Sword_Leg_Hit4_Pillar_221: 4106366211525634115
+      Sword_Leg_Hit4_Pillar_23: -7682545055459110438
+      Sword_Leg_Hit4_Pillar_24: 4356689805430375796
+      Sword_Leg_Hit4_Pillar_25: -439555857269412840
+      Sword_Leg_Hit4_Pillar_26: -7842006683443205102
+      Sword_Leg_Hit4_Pillar_27: 1916796673665661478
+      Sword_Leg_Hit4_Pillar_28: -4782049489664982189
+      Sword_Leg_Hit4_Pillar_29: 6974236738333965241
+      Sword_Leg_Hit4_Pillar_3: 3644752277487342154
+      Sword_Leg_Hit4_Pillar_30: -8905685862108024986
+      Sword_Leg_Hit4_Pillar_31: 1071276117208875474
+      Sword_Leg_Hit4_Pillar_32: 7089296599282686687
+      Sword_Leg_Hit4_Pillar_33: -1205101470249232419
+      Sword_Leg_Hit4_Pillar_34: -4956931721415746086
+      Sword_Leg_Hit4_Pillar_35: 6830649295248553037
+      Sword_Leg_Hit4_Pillar_36: -8012008255051998701
+      Sword_Leg_Hit4_Pillar_37: -8286725708014117421
+      Sword_Leg_Hit4_Pillar_38: 6322599645301164101
+      Sword_Leg_Hit4_Pillar_39: -1624662655088988849
+      Sword_Leg_Hit4_Pillar_4: -5129683959244349354
+      Sword_Leg_Hit4_Pillar_40: 7099709448720746688
+      Sword_Leg_Hit4_Pillar_41: 86123561699106117
+      Sword_Leg_Hit4_Pillar_42: -5394173108040913977
+      Sword_Leg_Hit4_Pillar_43: -6311880993524907595
+      Sword_Leg_Hit4_Pillar_44: 3003249915312755510
+      Sword_Leg_Hit4_Pillar_45: -613872901601025291
+      Sword_Leg_Hit4_Pillar_46: -5016827455686216125
+      Sword_Leg_Hit4_Pillar_47: 2957638236323078806
+      Sword_Leg_Hit4_Pillar_48: -6363956699619561802
+      Sword_Leg_Hit4_Pillar_49: 3875165517961734889
+      Sword_Leg_Hit4_Pillar_5: -1011868449856248616
+      Sword_Leg_Hit4_Pillar_50: -122658844006597723
+      Sword_Leg_Hit4_Pillar_51: 2977536131027212943
+      Sword_Leg_Hit4_Pillar_52: -656520798466294841
+      Sword_Leg_Hit4_Pillar_53: 4718309776952857565
+      Sword_Leg_Hit4_Pillar_54: 9037679180373216952
+      Sword_Leg_Hit4_Pillar_55: 6686933096084415725
+      Sword_Leg_Hit4_Pillar_56: -7823457998689487688
+      Sword_Leg_Hit4_Pillar_57: 3366228226990035168
+      Sword_Leg_Hit4_Pillar_58: -4870404181213769861
+      Sword_Leg_Hit4_Pillar_59: 5830231401280978944
+      Sword_Leg_Hit4_Pillar_6: 6589388840215183032
+      Sword_Leg_Hit4_Pillar_60: 3866223025739693914
+      Sword_Leg_Hit4_Pillar_61: -2745393173416752619
+      Sword_Leg_Hit4_Pillar_62: -4667236585227311128
+      Sword_Leg_Hit4_Pillar_63: -7999800482503380276
+      Sword_Leg_Hit4_Pillar_64: 4069318503148197816
+      Sword_Leg_Hit4_Pillar_65: 6455003819907058743
+      Sword_Leg_Hit4_Pillar_66: -1663259048559729181
+      Sword_Leg_Hit4_Pillar_67: -2267519570426244231
+      Sword_Leg_Hit4_Pillar_68: -3742764954554015103
+      Sword_Leg_Hit4_Pillar_69: 2976267531756717427
+      Sword_Leg_Hit4_Pillar_7: 6283015436222434664
+      Sword_Leg_Hit4_Pillar_70: -5950682719200600779
+      Sword_Leg_Hit4_Pillar_71: 8188114315673921344
+      Sword_Leg_Hit4_Pillar_72: -8064819321974583730
+      Sword_Leg_Hit4_Pillar_73: -4648118786848706911
+      Sword_Leg_Hit4_Pillar_74: -644677356801955747
+      Sword_Leg_Hit4_Pillar_75: 8906655641171530451
+      Sword_Leg_Hit4_Pillar_76: -6403456996109542154
+      Sword_Leg_Hit4_Pillar_77: -2372495304903150575
+      Sword_Leg_Hit4_Pillar_78: 5616620336112868436
+      Sword_Leg_Hit4_Pillar_79: 5925186248580381582
+      Sword_Leg_Hit4_Pillar_8: 7613524923358555069
+      Sword_Leg_Hit4_Pillar_80: -7448550209868572888
+      Sword_Leg_Hit4_Pillar_81: -6378644032497853291
+      Sword_Leg_Hit4_Pillar_82: -6757576378001175286
+      Sword_Leg_Hit4_Pillar_83: -3446034176119733468
+      Sword_Leg_Hit4_Pillar_84: -3343376833115771993
+      Sword_Leg_Hit4_Pillar_85: 2194553009504635919
+      Sword_Leg_Hit4_Pillar_86: -2391324242462174306
+      Sword_Leg_Hit4_Pillar_87: -7556344374345329802
+      Sword_Leg_Hit4_Pillar_88: 4312245075917734761
+      Sword_Leg_Hit4_Pillar_89: 6535716862162129389
+      Sword_Leg_Hit4_Pillar_9: -1588827521039371737
+      Sword_Leg_Hit4_Pillar_90: -6281897649475291699
+      Sword_Leg_Hit4_Pillar_91: 3515560550352544303
+      Sword_Leg_Hit4_Pillar_92: -8596510759076524970
+      Sword_Leg_Hit4_Pillar_93: -3502053425655611232
+      Sword_Leg_Hit4_Pillar_94: -8571372234758236200
+      Sword_Leg_Hit4_Pillar_95: 328765331477799257
+      Sword_Leg_Hit4_Pillar_96: 3981991331962191373
+      Sword_Leg_Hit4_Pillar_97: 2155783935240752083
+      Sword_Leg_Hit4_Pillar_98: -5877785271451659309
+      Sword_Leg_Hit4_Pillar_99: 4887303216202169118
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

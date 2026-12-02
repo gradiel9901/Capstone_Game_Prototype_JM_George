@@ -76,6 +76,20 @@ public class PlayerHealth : Singleton<PlayerHealth>
         UpdateHealthSlider();
     }
 
+    public void GrantShieldAmount(int amount)
+    {
+        if (isDead || amount <= 0) return;
+        currentShield = Mathf.Min(maxHealth, currentShield + amount);
+        UpdateHealthSlider();
+    }
+
+    public void ClearShield()
+    {
+        if (currentShield <= 0) return;
+        currentShield = 0;
+        UpdateHealthSlider();
+    }
+
     public void SetBonusMaxHealth(int bonus)
     {
         int clamped = Mathf.Max(0, bonus);

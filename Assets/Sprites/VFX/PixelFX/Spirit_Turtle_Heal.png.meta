@@ -1,0 +1,2745 @@
+fileFormatVersion: 2
+guid: 9db32e124da9c46488dbe0beb82cb3b2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3886715998372760946
+    second: Spirit_Turtle_Heal_0
+  - first:
+      213: 2410223115478181472
+    second: Spirit_Turtle_Heal_1
+  - first:
+      213: -7826245114241014933
+    second: Spirit_Turtle_Heal_2
+  - first:
+      213: 7306128078641377812
+    second: Spirit_Turtle_Heal_3
+  - first:
+      213: -6812564962458262029
+    second: Spirit_Turtle_Heal_4
+  - first:
+      213: -6968074087524089377
+    second: Spirit_Turtle_Heal_5
+  - first:
+      213: -4808799848930264534
+    second: Spirit_Turtle_Heal_6
+  - first:
+      213: -5809122404291785653
+    second: Spirit_Turtle_Heal_7
+  - first:
+      213: 1692014827650142729
+    second: Spirit_Turtle_Heal_8
+  - first:
+      213: 1457039619255403046
+    second: Spirit_Turtle_Heal_9
+  - first:
+      213: -5702390484698953028
+    second: Spirit_Turtle_Heal_10
+  - first:
+      213: 5641378807692501260
+    second: Spirit_Turtle_Heal_11
+  - first:
+      213: -559741608111222564
+    second: Spirit_Turtle_Heal_12
+  - first:
+      213: -2529821579462381705
+    second: Spirit_Turtle_Heal_13
+  - first:
+      213: 6379913555065359627
+    second: Spirit_Turtle_Heal_14
+  - first:
+      213: -7058848934988975944
+    second: Spirit_Turtle_Heal_15
+  - first:
+      213: -6755103994162426641
+    second: Spirit_Turtle_Heal_16
+  - first:
+      213: -543625644695595839
+    second: Spirit_Turtle_Heal_17
+  - first:
+      213: -3121835676364732619
+    second: Spirit_Turtle_Heal_18
+  - first:
+      213: 647949250376120527
+    second: Spirit_Turtle_Heal_19
+  - first:
+      213: 6657028985874416180
+    second: Spirit_Turtle_Heal_20
+  - first:
+      213: 176231586521898447
+    second: Spirit_Turtle_Heal_21
+  - first:
+      213: 3145912008333976102
+    second: Spirit_Turtle_Heal_22
+  - first:
+      213: -3569577358422603271
+    second: Spirit_Turtle_Heal_23
+  - first:
+      213: 3636303293000453050
+    second: Spirit_Turtle_Heal_24
+  - first:
+      213: -2200197912166818009
+    second: Spirit_Turtle_Heal_25
+  - first:
+      213: 6293794845391324536
+    second: Spirit_Turtle_Heal_26
+  - first:
+      213: -3593070978350872918
+    second: Spirit_Turtle_Heal_27
+  - first:
+      213: 7365504165032307697
+    second: Spirit_Turtle_Heal_28
+  - first:
+      213: -3316755342742980079
+    second: Spirit_Turtle_Heal_29
+  - first:
+      213: 5740025345570304583
+    second: Spirit_Turtle_Heal_30
+  - first:
+      213: -6243920336781898729
+    second: Spirit_Turtle_Heal_31
+  - first:
+      213: 4494034581188675910
+    second: Spirit_Turtle_Heal_32
+  - first:
+      213: -2862627757415472667
+    second: Spirit_Turtle_Heal_33
+  - first:
+      213: -2687618407691279783
+    second: Spirit_Turtle_Heal_34
+  - first:
+      213: 2540347848080011626
+    second: Spirit_Turtle_Heal_35
+  - first:
+      213: 8679495039268175130
+    second: Spirit_Turtle_Heal_36
+  - first:
+      213: -2392542810197220003
+    second: Spirit_Turtle_Heal_37
+  - first:
+      213: 2410593704045611841
+    second: Spirit_Turtle_Heal_38
+  - first:
+      213: 797179701895666496
+    second: Spirit_Turtle_Heal_39
+  - first:
+      213: -2040878837399402293
+    second: Spirit_Turtle_Heal_40
+  - first:
+      213: 4288277680893007193
+    second: Spirit_Turtle_Heal_41
+  - first:
+      213: 5314273455311469585
+    second: Spirit_Turtle_Heal_42
+  - first:
+      213: -2014131674206935057
+    second: Spirit_Turtle_Heal_43
+  - first:
+      213: -1651197004105882658
+    second: Spirit_Turtle_Heal_44
+  - first:
+      213: 2351751825170140849
+    second: Spirit_Turtle_Heal_45
+  - first:
+      213: -930896336457123240
+    second: Spirit_Turtle_Heal_46
+  - first:
+      213: -5326031587956191163
+    second: Spirit_Turtle_Heal_47
+  - first:
+      213: -2666484722441913683
+    second: Spirit_Turtle_Heal_48
+  - first:
+      213: 467308565678809345
+    second: Spirit_Turtle_Heal_49
+  - first:
+      213: -8384537485394552296
+    second: Spirit_Turtle_Heal_50
+  - first:
+      213: -7134719134325861405
+    second: Spirit_Turtle_Heal_51
+  - first:
+      213: 5332619574786114042
+    second: Spirit_Turtle_Heal_52
+  - first:
+      213: 3638211328081683973
+    second: Spirit_Turtle_Heal_53
+  - first:
+      213: 8074230346146341130
+    second: Spirit_Turtle_Heal_54
+  - first:
+      213: 5203601962153840819
+    second: Spirit_Turtle_Heal_55
+  - first:
+      213: -1746571641213110812
+    second: Spirit_Turtle_Heal_56
+  - first:
+      213: -5715111932011899158
+    second: Spirit_Turtle_Heal_57
+  - first:
+      213: 2410441070478205646
+    second: Spirit_Turtle_Heal_58
+  - first:
+      213: 6251994864179988566
+    second: Spirit_Turtle_Heal_59
+  - first:
+      213: 2497329941860817816
+    second: Spirit_Turtle_Heal_60
+  - first:
+      213: 100953336296650604
+    second: Spirit_Turtle_Heal_61
+  - first:
+      213: 526185456913796526
+    second: Spirit_Turtle_Heal_62
+  - first:
+      213: 7128513868903723400
+    second: Spirit_Turtle_Heal_63
+  - first:
+      213: -6847788816596388999
+    second: Spirit_Turtle_Heal_64
+  - first:
+      213: 3414526617206209628
+    second: Spirit_Turtle_Heal_65
+  - first:
+      213: -4797281156140002475
+    second: Spirit_Turtle_Heal_66
+  - first:
+      213: 1451187188933918036
+    second: Spirit_Turtle_Heal_67
+  - first:
+      213: 1986934633035521138
+    second: Spirit_Turtle_Heal_68
+  - first:
+      213: 2676542777254500846
+    second: Spirit_Turtle_Heal_69
+  - first:
+      213: -3532077211635491597
+    second: Spirit_Turtle_Heal_70
+  - first:
+      213: 3702739983143185219
+    second: Spirit_Turtle_Heal_71
+  - first:
+      213: 1381126125502506199
+    second: Spirit_Turtle_Heal_72
+  - first:
+      213: 3894994665161449974
+    second: Spirit_Turtle_Heal_73
+  - first:
+      213: -7035110703195630232
+    second: Spirit_Turtle_Heal_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd4e0139143c51d428a965080915280a
+      internalID: -565323352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_001
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02bccfff10d1218429a0b3e168901719
+      internalID: -570503486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_002
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79db05fec2f2e6146b9ac72a01bfc012
+      internalID: -688783345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_003
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cda0c79d24e39449b8ab285bd81c1da
+      internalID: -14651877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_004
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9db68adf8dccb143a6251757135ee43
+      internalID: 1009765425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_005
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d18899660b08724f854ba045ba7559f
+      internalID: 1597777312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_006
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 910648c7cc1ff444c8d636291c9942d0
+      internalID: -372482011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_007
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3ed7718a1693954098faa7d8ac15fd7
+      internalID: 1615378712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_008
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f70b728e052ca464f9992789f095df15
+      internalID: -589440307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_009
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9335c2e1092bfc4ca63dac394dd182a
+      internalID: -244265199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df9ea27261413cf4991c315744f5fc2c
+      internalID: -2083977611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_011
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af6ac8e3dcfd9a64387ad9ae1218b510
+      internalID: 1282427144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_012
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce9bf3e0db757c5418da46982433cadf
+      internalID: 2067314802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_013
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8fdfca8a3258424eaa4afa969070e1e
+      internalID: -1238760740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_014
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95d5f57db516c9641ae6a7a0a4ce12cd
+      internalID: -1824738234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_015
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 099ddcae0e39a9d4cac6fb01c55fbd44
+      internalID: 1079668089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_016
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76ad5e124b76e4d46ada7fb708cb4b76
+      internalID: 1423021308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_017
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 277ed793074a9a146929b11e0f3b47f0
+      internalID: 947497207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_018
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 012a0acb032846941a2c0ec98d27e76f
+      internalID: -116480029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_019
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09714852a10b3db4eb54e7c816beda57
+      internalID: -394898360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab2ddaf330a7d2042a9976492325d02b
+      internalID: 2008701019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_021
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b160c971191414eb9ffba3f491498a
+      internalID: 1035138229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_022
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65836aa4c2b6b564fab796e0a0689d03
+      internalID: 7913236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_023
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65ee8af495f1c5f4b969b2b167aa71e7
+      internalID: -584473504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_024
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7791a965956a89247bce74ff5c9b2876
+      internalID: -2128267604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_025
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30b09aa34bb87e64487fbb8d504d2b06
+      internalID: -623254836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_026
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07c012b7c44c6614986d49db064beb01
+      internalID: -699193785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_027
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae18546b826d1df4e9b3edf24a98e53f
+      internalID: 412795991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_028
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 476343dab3f158a4e818da39d235c4ae
+      internalID: -1025992023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_029
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f31319090308db145a5e395833bbb420
+      internalID: 304114082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b8dc6c9225cb1a49b5afe53220066ee
+      internalID: -267416492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_031
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4795404939938a947a0ebb8db6f0cf41
+      internalID: 861985065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_032
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65bfc006dde66046800bbf339ada202
+      internalID: -403413961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_033
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 313a3d315dab15542a25b07c690d24bf
+      internalID: 402673194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_034
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f16a118a5ee6efa4585cad6a06ae04e3
+      internalID: -353810236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_035
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cde75983cab11514197bdc0cf6176b94
+      internalID: -411393946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_036
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0486ab3b858e8ff42885cf6d07c57709
+      internalID: -1483663444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_037
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45e11bdc3cb738641b77ab80a0337c75
+      internalID: -771362466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_038
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 678111a3916411b4dbf6fc1cb3dbf462
+      internalID: 852027054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_039
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecf8a5f8a7d32194c95a5e50a507e4c0
+      internalID: 819873546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f28e1d1c58865c40b39d1ea076468e2
+      internalID: 1060630287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_041
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d538cc0da2b8a2342aa8c4e952c083a7
+      internalID: -1825333225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_042
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88cdf669ca7cc1343b51dbe06dcf430c
+      internalID: 1651316258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_043
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 223cfe7a02e818c44bc3ba422151ec63
+      internalID: -824347798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_044
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ffd691f009644e4b8452c50e7b19b4e
+      internalID: 600671428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_045
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c87a3b638bdb06446bc483bf57eefef2
+      internalID: 708418715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_046
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6762049efb9ff0248904f1b01dd5ce96
+      internalID: 1332762240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_047
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bf3b7bc29eaed540ae7339c8b5bc7b7
+      internalID: 540591007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_048
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 439d2a2e938d10b4da0b90fe9f322753
+      internalID: -1014140186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_049
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f68122e7c6c07b945b95ec2ac7a7253e
+      internalID: 1144407404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cadcda1af37211647bd162fb60ce2889
+      internalID: -761504135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_051
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 199e32907a4168444bac065ba78ce588
+      internalID: 1469331532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_052
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2cf1656a18e3f54e94e31ef5674e19f
+      internalID: -1793206208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_053
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25e87ce07bfc194597077d727e290c9
+      internalID: 86606146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_054
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6441ebd2a1871d847b05354c02fe6325
+      internalID: -93934608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_055
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b95a61424c39645bc44c26493630cb
+      internalID: 261593056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_056
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b52364426e18c74c8222f481c356e29
+      internalID: -783621173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_057
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed4bf495410f97b4bb64fc3837cffbd7
+      internalID: 301524648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_058
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21694d090517116488a1526f9d007fee
+      internalID: 369536363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_059
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61ffc72d0998f3446a0d35900834a792
+      internalID: -1013066544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd257794ede0f564eac698b3994af27b
+      internalID: -331330878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_061
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: befe7e2c385619148bf93e40cec8959b
+      internalID: -337775208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_062
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18f93a6cc69100a49ac52e80b7dcebd8
+      internalID: -1281415537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_063
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 446324ffbd0f1bb4cb8db7e366b6650f
+      internalID: -99026763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_064
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e5efafe7aec2b14db49da7ea43a7053
+      internalID: -1646709534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_065
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3deb7027630ec847bd80c4359b722d1
+      internalID: 45742530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_066
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 724fb765c8c3969488b84937e7d6d2e5
+      internalID: -1800780199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_067
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c6be59ed5aae594c981f9ef38295a73
+      internalID: 944705301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_068
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3df6f3e86827e248a9afd63dab7c7d7
+      internalID: -1356979482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_069
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7c84a50a34abc04987bb16cbbcdadc3
+      internalID: -696548973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89e5c0286efc93409e64f29e7ce7df3
+      internalID: -1309699942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_071
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed7fc821f5cabbf44bcbb0fb40eecaf0
+      internalID: 2082352697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_072
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8845509d45d620243b8e9472bc4059fd
+      internalID: 785835896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_073
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a87681eff6edc34b8ba32562630f6e2
+      internalID: 1230408917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_074
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b16e819c5f4b1a4ea85c8ec6e715cf4
+      internalID: -954262079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_075
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 367907b57fd67b0468b48132c54418ae
+      internalID: 1086229730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_076
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a497c0652e34d0e4c91d1bb0ac751a22
+      internalID: 1239017158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_077
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da3be6f116060664f87b200c5e09ff94
+      internalID: 771435454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_078
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c830a17178595ee4bba847405806e5e8
+      internalID: -2042949615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_079
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b71864e28379644ebf2ceea64636617
+      internalID: -930122292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29e849a3ab675ce4caa29cd035fbb763
+      internalID: 72226911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_081
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83df6116c8353a14d840342acda9a90e
+      internalID: 622355305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_082
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28b4383894d6cc14780b8f63f602195d
+      internalID: 346183839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_083
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f22fc985d98411248829344ab3910319
+      internalID: 200447277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_084
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c286ef26740cca84e86e9c348d7675ae
+      internalID: 1894510629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_085
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d29d1f6ac177a8b46997dc09e3c55c69
+      internalID: -658449755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_086
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c73a8fc5bf840047b0ddea19f9d5468
+      internalID: 2047449394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_087
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46231fcafe719714ebf6b61409ab6b4a
+      internalID: 1122570909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_088
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b97644b512bd638489ea9cb3921eb4b5
+      internalID: -1152474161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_089
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b34da98358e18d544b7dfd8ece98f9aa
+      internalID: 1719283106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac412ea321d0d54797c44e07b6a2ccf
+      internalID: 1143517341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_091
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f09befb68ac540a4ba2f24d9b2d4fe2e
+      internalID: 1227675871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_092
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbb15439a6a6b1e4bafca0ca062b527d
+      internalID: -196080714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_093
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49b055affdfd1bc4c8d78f58c597648c
+      internalID: -348534357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_094
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8299cf1383a03e040a7e4dd976f57cf3
+      internalID: 844424695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_095
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ec360cda0a92d2418739fb1dd7ca88e
+      internalID: 1774697647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_096
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac60657e69195cb4eb8d1ad34e723196
+      internalID: -1006418730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_097
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecce21582e71bfe4dae592c811edefc5
+      internalID: -35787644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_098
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 952e4142a0df3e1469c1092866a6138f
+      internalID: -642940873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Heal_099
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3246e8771547c294aa3a0dbcac0e18fa
+      internalID: -1698470162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bdd1f7669e644754594370b919d19d0d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spirit_Turtle_Heal_0: 3886715998372760946
+      Spirit_Turtle_Heal_000: -565323352
+      Spirit_Turtle_Heal_001: -570503486
+      Spirit_Turtle_Heal_002: -688783345
+      Spirit_Turtle_Heal_003: -14651877
+      Spirit_Turtle_Heal_004: 1009765425
+      Spirit_Turtle_Heal_005: 1597777312
+      Spirit_Turtle_Heal_006: -372482011
+      Spirit_Turtle_Heal_007: 1615378712
+      Spirit_Turtle_Heal_008: -589440307
+      Spirit_Turtle_Heal_009: -244265199
+      Spirit_Turtle_Heal_010: -2083977611
+      Spirit_Turtle_Heal_011: 1282427144
+      Spirit_Turtle_Heal_012: 2067314802
+      Spirit_Turtle_Heal_013: -1238760740
+      Spirit_Turtle_Heal_014: -1824738234
+      Spirit_Turtle_Heal_015: 1079668089
+      Spirit_Turtle_Heal_016: 1423021308
+      Spirit_Turtle_Heal_017: 947497207
+      Spirit_Turtle_Heal_018: -116480029
+      Spirit_Turtle_Heal_019: -394898360
+      Spirit_Turtle_Heal_020: 2008701019
+      Spirit_Turtle_Heal_021: 1035138229
+      Spirit_Turtle_Heal_022: 7913236
+      Spirit_Turtle_Heal_023: -584473504
+      Spirit_Turtle_Heal_024: -2128267604
+      Spirit_Turtle_Heal_025: -623254836
+      Spirit_Turtle_Heal_026: -699193785
+      Spirit_Turtle_Heal_027: 412795991
+      Spirit_Turtle_Heal_028: -1025992023
+      Spirit_Turtle_Heal_029: 304114082
+      Spirit_Turtle_Heal_030: -267416492
+      Spirit_Turtle_Heal_031: 861985065
+      Spirit_Turtle_Heal_032: -403413961
+      Spirit_Turtle_Heal_033: 402673194
+      Spirit_Turtle_Heal_034: -353810236
+      Spirit_Turtle_Heal_035: -411393946
+      Spirit_Turtle_Heal_036: -1483663444
+      Spirit_Turtle_Heal_037: -771362466
+      Spirit_Turtle_Heal_038: 852027054
+      Spirit_Turtle_Heal_039: 819873546
+      Spirit_Turtle_Heal_040: 1060630287
+      Spirit_Turtle_Heal_041: -1825333225
+      Spirit_Turtle_Heal_042: 1651316258
+      Spirit_Turtle_Heal_043: -824347798
+      Spirit_Turtle_Heal_044: 600671428
+      Spirit_Turtle_Heal_045: 708418715
+      Spirit_Turtle_Heal_046: 1332762240
+      Spirit_Turtle_Heal_047: 540591007
+      Spirit_Turtle_Heal_048: -1014140186
+      Spirit_Turtle_Heal_049: 1144407404
+      Spirit_Turtle_Heal_050: -761504135
+      Spirit_Turtle_Heal_051: 1469331532
+      Spirit_Turtle_Heal_052: -1793206208
+      Spirit_Turtle_Heal_053: 86606146
+      Spirit_Turtle_Heal_054: -93934608
+      Spirit_Turtle_Heal_055: 261593056
+      Spirit_Turtle_Heal_056: -783621173
+      Spirit_Turtle_Heal_057: 301524648
+      Spirit_Turtle_Heal_058: 369536363
+      Spirit_Turtle_Heal_059: -1013066544
+      Spirit_Turtle_Heal_060: -331330878
+      Spirit_Turtle_Heal_061: -337775208
+      Spirit_Turtle_Heal_062: -1281415537
+      Spirit_Turtle_Heal_063: -99026763
+      Spirit_Turtle_Heal_064: -1646709534
+      Spirit_Turtle_Heal_065: 45742530
+      Spirit_Turtle_Heal_066: -1800780199
+      Spirit_Turtle_Heal_067: 944705301
+      Spirit_Turtle_Heal_068: -1356979482
+      Spirit_Turtle_Heal_069: -696548973
+      Spirit_Turtle_Heal_070: -1309699942
+      Spirit_Turtle_Heal_071: 2082352697
+      Spirit_Turtle_Heal_072: 785835896
+      Spirit_Turtle_Heal_073: 1230408917
+      Spirit_Turtle_Heal_074: -954262079
+      Spirit_Turtle_Heal_075: 1086229730
+      Spirit_Turtle_Heal_076: 1239017158
+      Spirit_Turtle_Heal_077: 771435454
+      Spirit_Turtle_Heal_078: -2042949615
+      Spirit_Turtle_Heal_079: -930122292
+      Spirit_Turtle_Heal_080: 72226911
+      Spirit_Turtle_Heal_081: 622355305
+      Spirit_Turtle_Heal_082: 346183839
+      Spirit_Turtle_Heal_083: 200447277
+      Spirit_Turtle_Heal_084: 1894510629
+      Spirit_Turtle_Heal_085: -658449755
+      Spirit_Turtle_Heal_086: 2047449394
+      Spirit_Turtle_Heal_087: 1122570909
+      Spirit_Turtle_Heal_088: -1152474161
+      Spirit_Turtle_Heal_089: 1719283106
+      Spirit_Turtle_Heal_090: 1143517341
+      Spirit_Turtle_Heal_091: 1227675871
+      Spirit_Turtle_Heal_092: -196080714
+      Spirit_Turtle_Heal_093: -348534357
+      Spirit_Turtle_Heal_094: 844424695
+      Spirit_Turtle_Heal_095: 1774697647
+      Spirit_Turtle_Heal_096: -1006418730
+      Spirit_Turtle_Heal_097: -35787644
+      Spirit_Turtle_Heal_098: -642940873
+      Spirit_Turtle_Heal_099: -1698470162
+      Spirit_Turtle_Heal_1: 2410223115478181472
+      Spirit_Turtle_Heal_10: -5702390484698953028
+      Spirit_Turtle_Heal_11: 5641378807692501260
+      Spirit_Turtle_Heal_12: -559741608111222564
+      Spirit_Turtle_Heal_13: -2529821579462381705
+      Spirit_Turtle_Heal_14: 6379913555065359627
+      Spirit_Turtle_Heal_15: -7058848934988975944
+      Spirit_Turtle_Heal_16: -6755103994162426641
+      Spirit_Turtle_Heal_17: -543625644695595839
+      Spirit_Turtle_Heal_18: -3121835676364732619
+      Spirit_Turtle_Heal_19: 647949250376120527
+      Spirit_Turtle_Heal_2: -7826245114241014933
+      Spirit_Turtle_Heal_20: 6657028985874416180
+      Spirit_Turtle_Heal_21: 176231586521898447
+      Spirit_Turtle_Heal_22: 3145912008333976102
+      Spirit_Turtle_Heal_23: -3569577358422603271
+      Spirit_Turtle_Heal_24: 3636303293000453050
+      Spirit_Turtle_Heal_25: -2200197912166818009
+      Spirit_Turtle_Heal_26: 6293794845391324536
+      Spirit_Turtle_Heal_27: -3593070978350872918
+      Spirit_Turtle_Heal_28: 7365504165032307697
+      Spirit_Turtle_Heal_29: -3316755342742980079
+      Spirit_Turtle_Heal_3: 7306128078641377812
+      Spirit_Turtle_Heal_30: 5740025345570304583
+      Spirit_Turtle_Heal_31: -6243920336781898729
+      Spirit_Turtle_Heal_32: 4494034581188675910
+      Spirit_Turtle_Heal_33: -2862627757415472667
+      Spirit_Turtle_Heal_34: -2687618407691279783
+      Spirit_Turtle_Heal_35: 2540347848080011626
+      Spirit_Turtle_Heal_36: 8679495039268175130
+      Spirit_Turtle_Heal_37: -2392542810197220003
+      Spirit_Turtle_Heal_38: 2410593704045611841
+      Spirit_Turtle_Heal_39: 797179701895666496
+      Spirit_Turtle_Heal_4: -6812564962458262029
+      Spirit_Turtle_Heal_40: -2040878837399402293
+      Spirit_Turtle_Heal_41: 4288277680893007193
+      Spirit_Turtle_Heal_42: 5314273455311469585
+      Spirit_Turtle_Heal_43: -2014131674206935057
+      Spirit_Turtle_Heal_44: -1651197004105882658
+      Spirit_Turtle_Heal_45: 2351751825170140849
+      Spirit_Turtle_Heal_46: -930896336457123240
+      Spirit_Turtle_Heal_47: -5326031587956191163
+      Spirit_Turtle_Heal_48: -2666484722441913683
+      Spirit_Turtle_Heal_49: 467308565678809345
+      Spirit_Turtle_Heal_5: -6968074087524089377
+      Spirit_Turtle_Heal_50: -8384537485394552296
+      Spirit_Turtle_Heal_51: -7134719134325861405
+      Spirit_Turtle_Heal_52: 5332619574786114042
+      Spirit_Turtle_Heal_53: 3638211328081683973
+      Spirit_Turtle_Heal_54: 8074230346146341130
+      Spirit_Turtle_Heal_55: 5203601962153840819
+      Spirit_Turtle_Heal_56: -1746571641213110812
+      Spirit_Turtle_Heal_57: -5715111932011899158
+      Spirit_Turtle_Heal_58: 2410441070478205646
+      Spirit_Turtle_Heal_59: 6251994864179988566
+      Spirit_Turtle_Heal_6: -4808799848930264534
+      Spirit_Turtle_Heal_60: 2497329941860817816
+      Spirit_Turtle_Heal_61: 100953336296650604
+      Spirit_Turtle_Heal_62: 526185456913796526
+      Spirit_Turtle_Heal_63: 7128513868903723400
+      Spirit_Turtle_Heal_64: -6847788816596388999
+      Spirit_Turtle_Heal_65: 3414526617206209628
+      Spirit_Turtle_Heal_66: -4797281156140002475
+      Spirit_Turtle_Heal_67: 1451187188933918036
+      Spirit_Turtle_Heal_68: 1986934633035521138
+      Spirit_Turtle_Heal_69: 2676542777254500846
+      Spirit_Turtle_Heal_7: -5809122404291785653
+      Spirit_Turtle_Heal_70: -3532077211635491597
+      Spirit_Turtle_Heal_71: 3702739983143185219
+      Spirit_Turtle_Heal_72: 1381126125502506199
+      Spirit_Turtle_Heal_73: 3894994665161449974
+      Spirit_Turtle_Heal_74: -7035110703195630232
+      Spirit_Turtle_Heal_8: 1692014827650142729
+      Spirit_Turtle_Heal_9: 1457039619255403046
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

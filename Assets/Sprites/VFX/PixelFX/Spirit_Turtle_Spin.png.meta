@@ -1,0 +1,968 @@
+fileFormatVersion: 2
+guid: 2376fdadb8ca58947b9ef5c89953a85f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9023736613080051684
+    second: Spirit_Turtle_Spin_0
+  - first:
+      213: -1215406651897614378
+    second: Spirit_Turtle_Spin_1
+  - first:
+      213: -5029329472286101963
+    second: Spirit_Turtle_Spin_2
+  - first:
+      213: -2427321904024854915
+    second: Spirit_Turtle_Spin_3
+  - first:
+      213: -6068228695389503035
+    second: Spirit_Turtle_Spin_4
+  - first:
+      213: 4629736892202099469
+    second: Spirit_Turtle_Spin_5
+  - first:
+      213: 7917242805657380570
+    second: Spirit_Turtle_Spin_6
+  - first:
+      213: 183268818545225830
+    second: Spirit_Turtle_Spin_7
+  - first:
+      213: 4719961950209573655
+    second: Spirit_Turtle_Spin_8
+  - first:
+      213: 8556751160624842259
+    second: Spirit_Turtle_Spin_9
+  - first:
+      213: -4757976091339248706
+    second: Spirit_Turtle_Spin_10
+  - first:
+      213: 1825165024839198704
+    second: Spirit_Turtle_Spin_11
+  - first:
+      213: 5605135858859163144
+    second: Spirit_Turtle_Spin_12
+  - first:
+      213: -3830171064070340028
+    second: Spirit_Turtle_Spin_13
+  - first:
+      213: 1311191960972377669
+    second: Spirit_Turtle_Spin_14
+  - first:
+      213: 3141563284539868975
+    second: Spirit_Turtle_Spin_15
+  - first:
+      213: -3220787718726339573
+    second: Spirit_Turtle_Spin_16
+  - first:
+      213: -8801808146062685881
+    second: Spirit_Turtle_Spin_17
+  - first:
+      213: 607457260933551152
+    second: Spirit_Turtle_Spin_18
+  - first:
+      213: -4671739478824691001
+    second: Spirit_Turtle_Spin_19
+  - first:
+      213: -3567723358480278658
+    second: Spirit_Turtle_Spin_20
+  - first:
+      213: 410848807383326489
+    second: Spirit_Turtle_Spin_21
+  - first:
+      213: -1703397768051990883
+    second: Spirit_Turtle_Spin_22
+  - first:
+      213: -7318622818171382472
+    second: Spirit_Turtle_Spin_23
+  - first:
+      213: -3621686807248860800
+    second: Spirit_Turtle_Spin_24
+  - first:
+      213: 6570582726712784423
+    second: Spirit_Turtle_Spin_25
+  - first:
+      213: -4392411559390967115
+    second: Spirit_Turtle_Spin_26
+  - first:
+      213: 647218452926184455
+    second: Spirit_Turtle_Spin_27
+  - first:
+      213: 3931578508640624806
+    second: Spirit_Turtle_Spin_28
+  - first:
+      213: -4995278275035478858
+    second: Spirit_Turtle_Spin_29
+  - first:
+      213: -4361976814854795351
+    second: Spirit_Turtle_Spin_30
+  - first:
+      213: -5768415425641992243
+    second: Spirit_Turtle_Spin_31
+  - first:
+      213: -866208170121265683
+    second: Spirit_Turtle_Spin_32
+  - first:
+      213: 7460356071667580282
+    second: Spirit_Turtle_Spin_33
+  - first:
+      213: -378253431668748231
+    second: Spirit_Turtle_Spin_34
+  - first:
+      213: -2117668653488742196
+    second: Spirit_Turtle_Spin_35
+  - first:
+      213: 2731084987863527956
+    second: Spirit_Turtle_Spin_36
+  - first:
+      213: -7318858445673563440
+    second: Spirit_Turtle_Spin_37
+  - first:
+      213: -438344328648651501
+    second: Spirit_Turtle_Spin_38
+  - first:
+      213: 2242271362049854084
+    second: Spirit_Turtle_Spin_39
+  - first:
+      213: -4062952762218538266
+    second: Spirit_Turtle_Spin_40
+  - first:
+      213: -5981607837481365574
+    second: Spirit_Turtle_Spin_41
+  - first:
+      213: -6660415264798155973
+    second: Spirit_Turtle_Spin_42
+  - first:
+      213: -2221832375153839289
+    second: Spirit_Turtle_Spin_43
+  - first:
+      213: 4617271694261043474
+    second: Spirit_Turtle_Spin_44
+  - first:
+      213: 2641582514397178625
+    second: Spirit_Turtle_Spin_45
+  - first:
+      213: 678862869016196211
+    second: Spirit_Turtle_Spin_46
+  - first:
+      213: 5138133879304054687
+    second: Spirit_Turtle_Spin_47
+  - first:
+      213: 3965711861687315560
+    second: Spirit_Turtle_Spin_48
+  - first:
+      213: 6678601437156259277
+    second: Spirit_Turtle_Spin_49
+  - first:
+      213: 8431227596498110335
+    second: Spirit_Turtle_Spin_50
+  - first:
+      213: 2047935074494232882
+    second: Spirit_Turtle_Spin_51
+  - first:
+      213: 2343682205206689465
+    second: Spirit_Turtle_Spin_52
+  - first:
+      213: 6098346542424679864
+    second: Spirit_Turtle_Spin_53
+  - first:
+      213: -2828868032611700802
+    second: Spirit_Turtle_Spin_54
+  - first:
+      213: 1222417222906947829
+    second: Spirit_Turtle_Spin_55
+  - first:
+      213: -7955722156220845845
+    second: Spirit_Turtle_Spin_56
+  - first:
+      213: 2817061845109841146
+    second: Spirit_Turtle_Spin_57
+  - first:
+      213: 8107359186381347129
+    second: Spirit_Turtle_Spin_58
+  - first:
+      213: -3323673239648978856
+    second: Spirit_Turtle_Spin_59
+  - first:
+      213: 38779820976934221
+    second: Spirit_Turtle_Spin_60
+  - first:
+      213: -8304049644856126872
+    second: Spirit_Turtle_Spin_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2fb3eba652344a41a989b28bb56495f
+      internalID: 1320715153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 370d1b692dc882141ba2e0b8c67a4482
+      internalID: 850685623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 156a85c081417fe4fa0ad147fa37b76a
+      internalID: -922786592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d110892f874b2042a22e421456bb9a3
+      internalID: -562257875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc04ec55d9c17a24b969006923eda280
+      internalID: 1585153107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_005
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74ccf7ddca7ac9346b4e2f9f4d6afc53
+      internalID: -1326868102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_006
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b6ebf4c0b896f4494752048a33a255
+      internalID: -1152115634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_007
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd72d0581c1961409d53a362aef07c8
+      internalID: -729672724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aea9808b7058794391c997aa46e2f94
+      internalID: -1401222938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_009
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 311522f5ec843de44aa9fc200ec302c5
+      internalID: 744339750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_010
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d80b476fcc594c646974927c644a75e0
+      internalID: 184887110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_011
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2891110764c8d1f4296418aa7d189c6c
+      internalID: 611236693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5fccc11d2fe4f04da6d0c6e1a4780ef
+      internalID: -694826308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cffd32bea024e0e4f96ed55a8efa64ff
+      internalID: 1585708083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2e55398e6825b549a9e4097cfb64b99
+      internalID: -210715215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80cbac66e07f1f64ba1498e6d0e63813
+      internalID: 2055460716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32a57f3720368cc4cad2ceda899f5574
+      internalID: 1303272600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_017
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7e6b71cf2efc864ca465f806cec3ce7
+      internalID: -1235246239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_018
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60121978022f7db46b2771ce83682a23
+      internalID: 1200274516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_019
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a774a0d36165b409be6bc0c0c7ca88
+      internalID: -845398385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e5f7c3dab1967c40ba8f9f85a9b03c2
+      internalID: 300687002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_021
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b753df5fcebc41048b653cdb08f7ed1b
+      internalID: -1881463965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_022
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23254770332a9914293e4476c09eacf3
+      internalID: 511586925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_023
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17f035bf025967643ab3181ebf700dbd
+      internalID: 1920111621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Turtle_Spin_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a38c6dc5e218c74db7a98301429c8c3
+      internalID: -297422507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 676c2f4ca42ea2f4d801d32e80896522
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spirit_Turtle_Spin_0: -9023736613080051684
+      Spirit_Turtle_Spin_000: 1320715153
+      Spirit_Turtle_Spin_001: 850685623
+      Spirit_Turtle_Spin_002: -922786592
+      Spirit_Turtle_Spin_003: -562257875
+      Spirit_Turtle_Spin_004: 1585153107
+      Spirit_Turtle_Spin_005: -1326868102
+      Spirit_Turtle_Spin_006: -1152115634
+      Spirit_Turtle_Spin_007: -729672724
+      Spirit_Turtle_Spin_008: -1401222938
+      Spirit_Turtle_Spin_009: 744339750
+      Spirit_Turtle_Spin_010: 184887110
+      Spirit_Turtle_Spin_011: 611236693
+      Spirit_Turtle_Spin_012: -694826308
+      Spirit_Turtle_Spin_013: 1585708083
+      Spirit_Turtle_Spin_014: -210715215
+      Spirit_Turtle_Spin_015: 2055460716
+      Spirit_Turtle_Spin_016: 1303272600
+      Spirit_Turtle_Spin_017: -1235246239
+      Spirit_Turtle_Spin_018: 1200274516
+      Spirit_Turtle_Spin_019: -845398385
+      Spirit_Turtle_Spin_020: 300687002
+      Spirit_Turtle_Spin_021: -1881463965
+      Spirit_Turtle_Spin_022: 511586925
+      Spirit_Turtle_Spin_023: 1920111621
+      Spirit_Turtle_Spin_024: -297422507
+      Spirit_Turtle_Spin_1: -1215406651897614378
+      Spirit_Turtle_Spin_10: -4757976091339248706
+      Spirit_Turtle_Spin_11: 1825165024839198704
+      Spirit_Turtle_Spin_12: 5605135858859163144
+      Spirit_Turtle_Spin_13: -3830171064070340028
+      Spirit_Turtle_Spin_14: 1311191960972377669
+      Spirit_Turtle_Spin_15: 3141563284539868975
+      Spirit_Turtle_Spin_16: -3220787718726339573
+      Spirit_Turtle_Spin_17: -8801808146062685881
+      Spirit_Turtle_Spin_18: 607457260933551152
+      Spirit_Turtle_Spin_19: -4671739478824691001
+      Spirit_Turtle_Spin_2: -5029329472286101963
+      Spirit_Turtle_Spin_20: -3567723358480278658
+      Spirit_Turtle_Spin_21: 410848807383326489
+      Spirit_Turtle_Spin_22: -1703397768051990883
+      Spirit_Turtle_Spin_23: -7318622818171382472
+      Spirit_Turtle_Spin_24: -3621686807248860800
+      Spirit_Turtle_Spin_25: 6570582726712784423
+      Spirit_Turtle_Spin_26: -4392411559390967115
+      Spirit_Turtle_Spin_27: 647218452926184455
+      Spirit_Turtle_Spin_28: 3931578508640624806
+      Spirit_Turtle_Spin_29: -4995278275035478858
+      Spirit_Turtle_Spin_3: -2427321904024854915
+      Spirit_Turtle_Spin_30: -4361976814854795351
+      Spirit_Turtle_Spin_31: -5768415425641992243
+      Spirit_Turtle_Spin_32: -866208170121265683
+      Spirit_Turtle_Spin_33: 7460356071667580282
+      Spirit_Turtle_Spin_34: -378253431668748231
+      Spirit_Turtle_Spin_35: -2117668653488742196
+      Spirit_Turtle_Spin_36: 2731084987863527956
+      Spirit_Turtle_Spin_37: -7318858445673563440
+      Spirit_Turtle_Spin_38: -438344328648651501
+      Spirit_Turtle_Spin_39: 2242271362049854084
+      Spirit_Turtle_Spin_4: -6068228695389503035
+      Spirit_Turtle_Spin_40: -4062952762218538266
+      Spirit_Turtle_Spin_41: -5981607837481365574
+      Spirit_Turtle_Spin_42: -6660415264798155973
+      Spirit_Turtle_Spin_43: -2221832375153839289
+      Spirit_Turtle_Spin_44: 4617271694261043474
+      Spirit_Turtle_Spin_45: 2641582514397178625
+      Spirit_Turtle_Spin_46: 678862869016196211
+      Spirit_Turtle_Spin_47: 5138133879304054687
+      Spirit_Turtle_Spin_48: 3965711861687315560
+      Spirit_Turtle_Spin_49: 6678601437156259277
+      Spirit_Turtle_Spin_5: 4629736892202099469
+      Spirit_Turtle_Spin_50: 8431227596498110335
+      Spirit_Turtle_Spin_51: 2047935074494232882
+      Spirit_Turtle_Spin_52: 2343682205206689465
+      Spirit_Turtle_Spin_53: 6098346542424679864
+      Spirit_Turtle_Spin_54: -2828868032611700802
+      Spirit_Turtle_Spin_55: 1222417222906947829
+      Spirit_Turtle_Spin_56: -7955722156220845845
+      Spirit_Turtle_Spin_57: 2817061845109841146
+      Spirit_Turtle_Spin_58: 8107359186381347129
+      Spirit_Turtle_Spin_59: -3323673239648978856
+      Spirit_Turtle_Spin_6: 7917242805657380570
+      Spirit_Turtle_Spin_60: 38779820976934221
+      Spirit_Turtle_Spin_61: -8304049644856126872
+      Spirit_Turtle_Spin_7: 183268818545225830
+      Spirit_Turtle_Spin_8: 4719961950209573655
+      Spirit_Turtle_Spin_9: 8556751160624842259
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

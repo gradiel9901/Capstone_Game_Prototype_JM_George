@@ -151,6 +151,7 @@ public class ActiveWeapon : Singleton<ActiveWeapon>
             if (CurrentActiveWeapon is Sword swordWeapon) stepCooldown = swordWeapon.GetLastAttackCooldown();
             else if (CurrentActiveWeapon is Bow bowWeapon) stepCooldown = bowWeapon.GetLastAttackCooldown();
             else if (CurrentActiveWeapon is Staff staffWeapon) stepCooldown = staffWeapon.GetLastAttackCooldown();
+            else if (CurrentActiveWeapon is SpiritWalkersStone spiritWeapon) stepCooldown = spiritWeapon.GetLastAttackCooldown();
             AttackCooldown(stepCooldown);
         }
     }

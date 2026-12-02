@@ -1,0 +1,2359 @@
+fileFormatVersion: 2
+guid: 23adb84c7d06469438ef66b0a0e747bd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8438349297340141375
+    second: Sword_Leg_Hit3_SacredCleave_0
+  - first:
+      213: 2551470179045563335
+    second: Sword_Leg_Hit3_SacredCleave_1
+  - first:
+      213: 2891517861165167499
+    second: Sword_Leg_Hit3_SacredCleave_2
+  - first:
+      213: 495556309219574116
+    second: Sword_Leg_Hit3_SacredCleave_3
+  - first:
+      213: 9042575665256186487
+    second: Sword_Leg_Hit3_SacredCleave_4
+  - first:
+      213: 507780387254601742
+    second: Sword_Leg_Hit3_SacredCleave_5
+  - first:
+      213: -1692958698074443432
+    second: Sword_Leg_Hit3_SacredCleave_6
+  - first:
+      213: -3510972980268201102
+    second: Sword_Leg_Hit3_SacredCleave_7
+  - first:
+      213: -8376649184501000109
+    second: Sword_Leg_Hit3_SacredCleave_8
+  - first:
+      213: 6280573383723249256
+    second: Sword_Leg_Hit3_SacredCleave_9
+  - first:
+      213: 2458945279018641417
+    second: Sword_Leg_Hit3_SacredCleave_10
+  - first:
+      213: -7494921009750708733
+    second: Sword_Leg_Hit3_SacredCleave_11
+  - first:
+      213: -5824784363638599882
+    second: Sword_Leg_Hit3_SacredCleave_12
+  - first:
+      213: -1005879531589687260
+    second: Sword_Leg_Hit3_SacredCleave_13
+  - first:
+      213: -8972823196874315230
+    second: Sword_Leg_Hit3_SacredCleave_14
+  - first:
+      213: -2666909678405291881
+    second: Sword_Leg_Hit3_SacredCleave_15
+  - first:
+      213: -7627577420359649914
+    second: Sword_Leg_Hit3_SacredCleave_16
+  - first:
+      213: 8786206526005611708
+    second: Sword_Leg_Hit3_SacredCleave_17
+  - first:
+      213: -4015632481610015170
+    second: Sword_Leg_Hit3_SacredCleave_18
+  - first:
+      213: -435046615371649241
+    second: Sword_Leg_Hit3_SacredCleave_19
+  - first:
+      213: 6310355979568247911
+    second: Sword_Leg_Hit3_SacredCleave_20
+  - first:
+      213: 2105658872244602800
+    second: Sword_Leg_Hit3_SacredCleave_21
+  - first:
+      213: 7787413631862362689
+    second: Sword_Leg_Hit3_SacredCleave_22
+  - first:
+      213: 2727766142395553593
+    second: Sword_Leg_Hit3_SacredCleave_23
+  - first:
+      213: -7884018513063951751
+    second: Sword_Leg_Hit3_SacredCleave_24
+  - first:
+      213: 8903941072009393641
+    second: Sword_Leg_Hit3_SacredCleave_25
+  - first:
+      213: -4508930409127365054
+    second: Sword_Leg_Hit3_SacredCleave_26
+  - first:
+      213: -682231244978539197
+    second: Sword_Leg_Hit3_SacredCleave_27
+  - first:
+      213: 5997562621702271381
+    second: Sword_Leg_Hit3_SacredCleave_28
+  - first:
+      213: -8359759554414128136
+    second: Sword_Leg_Hit3_SacredCleave_29
+  - first:
+      213: -5470070927180758129
+    second: Sword_Leg_Hit3_SacredCleave_30
+  - first:
+      213: -8582538546013349371
+    second: Sword_Leg_Hit3_SacredCleave_31
+  - first:
+      213: -1876958679973589468
+    second: Sword_Leg_Hit3_SacredCleave_32
+  - first:
+      213: 3844368163322798905
+    second: Sword_Leg_Hit3_SacredCleave_33
+  - first:
+      213: -6180794623345529617
+    second: Sword_Leg_Hit3_SacredCleave_34
+  - first:
+      213: -7172679396963339912
+    second: Sword_Leg_Hit3_SacredCleave_35
+  - first:
+      213: 3988109590639757005
+    second: Sword_Leg_Hit3_SacredCleave_36
+  - first:
+      213: -2798413258264205831
+    second: Sword_Leg_Hit3_SacredCleave_37
+  - first:
+      213: 617983895183484732
+    second: Sword_Leg_Hit3_SacredCleave_38
+  - first:
+      213: 6564867159781250857
+    second: Sword_Leg_Hit3_SacredCleave_39
+  - first:
+      213: -7229753838061074283
+    second: Sword_Leg_Hit3_SacredCleave_40
+  - first:
+      213: -5282763275604732921
+    second: Sword_Leg_Hit3_SacredCleave_41
+  - first:
+      213: 2516982171632615667
+    second: Sword_Leg_Hit3_SacredCleave_42
+  - first:
+      213: -7814284846833538106
+    second: Sword_Leg_Hit3_SacredCleave_43
+  - first:
+      213: -8503753177919408422
+    second: Sword_Leg_Hit3_SacredCleave_44
+  - first:
+      213: -5304021382357986857
+    second: Sword_Leg_Hit3_SacredCleave_45
+  - first:
+      213: -7220029001225312342
+    second: Sword_Leg_Hit3_SacredCleave_46
+  - first:
+      213: -2272547632859577370
+    second: Sword_Leg_Hit3_SacredCleave_47
+  - first:
+      213: 3144415059757688878
+    second: Sword_Leg_Hit3_SacredCleave_48
+  - first:
+      213: -4741355326269834332
+    second: Sword_Leg_Hit3_SacredCleave_49
+  - first:
+      213: 4401360855598469788
+    second: Sword_Leg_Hit3_SacredCleave_50
+  - first:
+      213: -6801285006494694129
+    second: Sword_Leg_Hit3_SacredCleave_51
+  - first:
+      213: -1139636512875101765
+    second: Sword_Leg_Hit3_SacredCleave_52
+  - first:
+      213: -2991912798407340053
+    second: Sword_Leg_Hit3_SacredCleave_53
+  - first:
+      213: 4336193030409018102
+    second: Sword_Leg_Hit3_SacredCleave_54
+  - first:
+      213: 1264891611287453173
+    second: Sword_Leg_Hit3_SacredCleave_55
+  - first:
+      213: -4363351409046852702
+    second: Sword_Leg_Hit3_SacredCleave_56
+  - first:
+      213: 3150038240679955679
+    second: Sword_Leg_Hit3_SacredCleave_57
+  - first:
+      213: 794758768841720195
+    second: Sword_Leg_Hit3_SacredCleave_58
+  - first:
+      213: 2076940137509871905
+    second: Sword_Leg_Hit3_SacredCleave_59
+  - first:
+      213: 2253800789418124744
+    second: Sword_Leg_Hit3_SacredCleave_60
+  - first:
+      213: 4819922570313922777
+    second: Sword_Leg_Hit3_SacredCleave_61
+  - first:
+      213: 7743875301654907130
+    second: Sword_Leg_Hit3_SacredCleave_62
+  - first:
+      213: 4967823380868559040
+    second: Sword_Leg_Hit3_SacredCleave_63
+  - first:
+      213: 9072410594905147111
+    second: Sword_Leg_Hit3_SacredCleave_64
+  - first:
+      213: -4983323014746775195
+    second: Sword_Leg_Hit3_SacredCleave_65
+  - first:
+      213: 8160706116690085254
+    second: Sword_Leg_Hit3_SacredCleave_66
+  - first:
+      213: -7761645246337886759
+    second: Sword_Leg_Hit3_SacredCleave_67
+  - first:
+      213: -4584080911287384111
+    second: Sword_Leg_Hit3_SacredCleave_68
+  - first:
+      213: 7417106459763330952
+    second: Sword_Leg_Hit3_SacredCleave_69
+  - first:
+      213: 555470814984272311
+    second: Sword_Leg_Hit3_SacredCleave_70
+  - first:
+      213: -2210040895922462508
+    second: Sword_Leg_Hit3_SacredCleave_71
+  - first:
+      213: 5167011707573015473
+    second: Sword_Leg_Hit3_SacredCleave_72
+  - first:
+      213: 7398257245638802283
+    second: Sword_Leg_Hit3_SacredCleave_73
+  - first:
+      213: 5236974724840680045
+    second: Sword_Leg_Hit3_SacredCleave_74
+  - first:
+      213: -3368381227527753266
+    second: Sword_Leg_Hit3_SacredCleave_75
+  - first:
+      213: 3526309912831775597
+    second: Sword_Leg_Hit3_SacredCleave_76
+  - first:
+      213: -2913092232854261835
+    second: Sword_Leg_Hit3_SacredCleave_77
+  - first:
+      213: 6031452580392796295
+    second: Sword_Leg_Hit3_SacredCleave_78
+  - first:
+      213: -207348787390319913
+    second: Sword_Leg_Hit3_SacredCleave_79
+  - first:
+      213: -2742155365077546410
+    second: Sword_Leg_Hit3_SacredCleave_80
+  - first:
+      213: 4972941470381159856
+    second: Sword_Leg_Hit3_SacredCleave_81
+  - first:
+      213: 472702878461183303
+    second: Sword_Leg_Hit3_SacredCleave_82
+  - first:
+      213: 489490819667983219
+    second: Sword_Leg_Hit3_SacredCleave_83
+  - first:
+      213: 7528874209164890660
+    second: Sword_Leg_Hit3_SacredCleave_84
+  - first:
+      213: 9190845613048699655
+    second: Sword_Leg_Hit3_SacredCleave_85
+  - first:
+      213: 7720567648500225895
+    second: Sword_Leg_Hit3_SacredCleave_86
+  - first:
+      213: -2339893335851131774
+    second: Sword_Leg_Hit3_SacredCleave_87
+  - first:
+      213: -4319515753327599971
+    second: Sword_Leg_Hit3_SacredCleave_88
+  - first:
+      213: 4492179411643468084
+    second: Sword_Leg_Hit3_SacredCleave_89
+  - first:
+      213: -1099998517173488856
+    second: Sword_Leg_Hit3_SacredCleave_90
+  - first:
+      213: 5538653665192299613
+    second: Sword_Leg_Hit3_SacredCleave_91
+  - first:
+      213: -4684757325461206875
+    second: Sword_Leg_Hit3_SacredCleave_92
+  - first:
+      213: 8027915082086506085
+    second: Sword_Leg_Hit3_SacredCleave_93
+  - first:
+      213: 5304132400148237231
+    second: Sword_Leg_Hit3_SacredCleave_94
+  - first:
+      213: -1700942101436963871
+    second: Sword_Leg_Hit3_SacredCleave_95
+  - first:
+      213: -6344149825628476345
+    second: Sword_Leg_Hit3_SacredCleave_96
+  - first:
+      213: -6790709446191909646
+    second: Sword_Leg_Hit3_SacredCleave_97
+  - first:
+      213: 956311986509812058
+    second: Sword_Leg_Hit3_SacredCleave_98
+  - first:
+      213: -8927438212052856743
+    second: Sword_Leg_Hit3_SacredCleave_99
+  - first:
+      213: -8810094492513340765
+    second: Sword_Leg_Hit3_SacredCleave_100
+  - first:
+      213: -5783444234752527345
+    second: Sword_Leg_Hit3_SacredCleave_101
+  - first:
+      213: 7772595777544346689
+    second: Sword_Leg_Hit3_SacredCleave_102
+  - first:
+      213: -209582145367568999
+    second: Sword_Leg_Hit3_SacredCleave_103
+  - first:
+      213: -4879410485680176158
+    second: Sword_Leg_Hit3_SacredCleave_104
+  - first:
+      213: -5870988173968562439
+    second: Sword_Leg_Hit3_SacredCleave_105
+  - first:
+      213: 5862876362846433259
+    second: Sword_Leg_Hit3_SacredCleave_106
+  - first:
+      213: 4719768521695830195
+    second: Sword_Leg_Hit3_SacredCleave_107
+  - first:
+      213: 6949742105818496372
+    second: Sword_Leg_Hit3_SacredCleave_108
+  - first:
+      213: -6696813316814909591
+    second: Sword_Leg_Hit3_SacredCleave_109
+  - first:
+      213: 6971496049240227929
+    second: Sword_Leg_Hit3_SacredCleave_110
+  - first:
+      213: -6167167063114581915
+    second: Sword_Leg_Hit3_SacredCleave_111
+  - first:
+      213: 870624087540770069
+    second: Sword_Leg_Hit3_SacredCleave_112
+  - first:
+      213: -4443491879073702542
+    second: Sword_Leg_Hit3_SacredCleave_113
+  - first:
+      213: -4926771629874191920
+    second: Sword_Leg_Hit3_SacredCleave_114
+  - first:
+      213: -97900930356774898
+    second: Sword_Leg_Hit3_SacredCleave_115
+  - first:
+      213: 3508595823062495052
+    second: Sword_Leg_Hit3_SacredCleave_116
+  - first:
+      213: 2240094160658394572
+    second: Sword_Leg_Hit3_SacredCleave_117
+  - first:
+      213: 7977030250968001387
+    second: Sword_Leg_Hit3_SacredCleave_118
+  - first:
+      213: -1470749113861839317
+    second: Sword_Leg_Hit3_SacredCleave_119
+  - first:
+      213: 1291988767452172535
+    second: Sword_Leg_Hit3_SacredCleave_120
+  - first:
+      213: -4969264695401764585
+    second: Sword_Leg_Hit3_SacredCleave_121
+  - first:
+      213: -8612235429217991173
+    second: Sword_Leg_Hit3_SacredCleave_122
+  - first:
+      213: 7279311572827029773
+    second: Sword_Leg_Hit3_SacredCleave_123
+  - first:
+      213: 6978989334505197445
+    second: Sword_Leg_Hit3_SacredCleave_124
+  - first:
+      213: 3910440577865269958
+    second: Sword_Leg_Hit3_SacredCleave_125
+  - first:
+      213: 849234308763049066
+    second: Sword_Leg_Hit3_SacredCleave_126
+  - first:
+      213: 4560839626250982188
+    second: Sword_Leg_Hit3_SacredCleave_127
+  - first:
+      213: -5463568983567059861
+    second: Sword_Leg_Hit3_SacredCleave_128
+  - first:
+      213: 853923931293170320
+    second: Sword_Leg_Hit3_SacredCleave_129
+  - first:
+      213: -8324754388469755870
+    second: Sword_Leg_Hit3_SacredCleave_130
+  - first:
+      213: 4962353600813060841
+    second: Sword_Leg_Hit3_SacredCleave_131
+  - first:
+      213: -7963873805167976189
+    second: Sword_Leg_Hit3_SacredCleave_132
+  - first:
+      213: 4514540241181518757
+    second: Sword_Leg_Hit3_SacredCleave_133
+  - first:
+      213: -6392500684964705508
+    second: Sword_Leg_Hit3_SacredCleave_134
+  - first:
+      213: 4440822082024864951
+    second: Sword_Leg_Hit3_SacredCleave_135
+  - first:
+      213: -8293768921760942547
+    second: Sword_Leg_Hit3_SacredCleave_136
+  - first:
+      213: 954670744940303429
+    second: Sword_Leg_Hit3_SacredCleave_137
+  - first:
+      213: -4722702110531699846
+    second: Sword_Leg_Hit3_SacredCleave_138
+  - first:
+      213: 6194836451134034763
+    second: Sword_Leg_Hit3_SacredCleave_139
+  - first:
+      213: -5853806553967812928
+    second: Sword_Leg_Hit3_SacredCleave_140
+  - first:
+      213: -8882709360978150121
+    second: Sword_Leg_Hit3_SacredCleave_141
+  - first:
+      213: 918688281990372648
+    second: Sword_Leg_Hit3_SacredCleave_142
+  - first:
+      213: 288414806486392305
+    second: Sword_Leg_Hit3_SacredCleave_143
+  - first:
+      213: 7625767255173872783
+    second: Sword_Leg_Hit3_SacredCleave_144
+  - first:
+      213: 2798773379677893773
+    second: Sword_Leg_Hit3_SacredCleave_145
+  - first:
+      213: 15686608710449386
+    second: Sword_Leg_Hit3_SacredCleave_146
+  - first:
+      213: -1517486828425674565
+    second: Sword_Leg_Hit3_SacredCleave_147
+  - first:
+      213: -1965818613738931441
+    second: Sword_Leg_Hit3_SacredCleave_148
+  - first:
+      213: -8589200253134207984
+    second: Sword_Leg_Hit3_SacredCleave_149
+  - first:
+      213: 8249524046775467977
+    second: Sword_Leg_Hit3_SacredCleave_150
+  - first:
+      213: 4568518700817978403
+    second: Sword_Leg_Hit3_SacredCleave_151
+  - first:
+      213: 7791106176842421215
+    second: Sword_Leg_Hit3_SacredCleave_152
+  - first:
+      213: 8291699625179463187
+    second: Sword_Leg_Hit3_SacredCleave_153
+  - first:
+      213: 7295312524316168812
+    second: Sword_Leg_Hit3_SacredCleave_154
+  - first:
+      213: -4292880707593348910
+    second: Sword_Leg_Hit3_SacredCleave_155
+  - first:
+      213: -4753639555010749153
+    second: Sword_Leg_Hit3_SacredCleave_156
+  - first:
+      213: 1655594614211875581
+    second: Sword_Leg_Hit3_SacredCleave_157
+  - first:
+      213: 3006267936992914167
+    second: Sword_Leg_Hit3_SacredCleave_158
+  - first:
+      213: 7652973134545453335
+    second: Sword_Leg_Hit3_SacredCleave_159
+  - first:
+      213: -2314003908936109211
+    second: Sword_Leg_Hit3_SacredCleave_160
+  - first:
+      213: 8094262371912706772
+    second: Sword_Leg_Hit3_SacredCleave_161
+  - first:
+      213: -1858472283776241656
+    second: Sword_Leg_Hit3_SacredCleave_162
+  - first:
+      213: -5285431457531383193
+    second: Sword_Leg_Hit3_SacredCleave_163
+  - first:
+      213: -7985629280237021765
+    second: Sword_Leg_Hit3_SacredCleave_164
+  - first:
+      213: -698087393703623593
+    second: Sword_Leg_Hit3_SacredCleave_165
+  - first:
+      213: 6784187198184127225
+    second: Sword_Leg_Hit3_SacredCleave_166
+  - first:
+      213: 1684650577900826238
+    second: Sword_Leg_Hit3_SacredCleave_167
+  - first:
+      213: -6187070839555332524
+    second: Sword_Leg_Hit3_SacredCleave_168
+  - first:
+      213: 9050596061901615015
+    second: Sword_Leg_Hit3_SacredCleave_169
+  - first:
+      213: -2345637507365117024
+    second: Sword_Leg_Hit3_SacredCleave_170
+  - first:
+      213: 6584151813661303902
+    second: Sword_Leg_Hit3_SacredCleave_171
+  - first:
+      213: 4696286355838510808
+    second: Sword_Leg_Hit3_SacredCleave_172
+  - first:
+      213: 9152416885654451354
+    second: Sword_Leg_Hit3_SacredCleave_173
+  - first:
+      213: 6641977484459655847
+    second: Sword_Leg_Hit3_SacredCleave_174
+  - first:
+      213: -8345388387880003268
+    second: Sword_Leg_Hit3_SacredCleave_175
+  - first:
+      213: -6764848040307830278
+    second: Sword_Leg_Hit3_SacredCleave_176
+  - first:
+      213: 617201987435328259
+    second: Sword_Leg_Hit3_SacredCleave_177
+  - first:
+      213: -4718957244914917612
+    second: Sword_Leg_Hit3_SacredCleave_178
+  - first:
+      213: -1200690591968736007
+    second: Sword_Leg_Hit3_SacredCleave_179
+  - first:
+      213: 2652410826285972174
+    second: Sword_Leg_Hit3_SacredCleave_180
+  - first:
+      213: -2718975819685566809
+    second: Sword_Leg_Hit3_SacredCleave_181
+  - first:
+      213: 651540925849644679
+    second: Sword_Leg_Hit3_SacredCleave_182
+  - first:
+      213: -7712069516732474890
+    second: Sword_Leg_Hit3_SacredCleave_183
+  - first:
+      213: 7776410508558539165
+    second: Sword_Leg_Hit3_SacredCleave_184
+  - first:
+      213: -9043544754020334438
+    second: Sword_Leg_Hit3_SacredCleave_185
+  - first:
+      213: -1590323916401200601
+    second: Sword_Leg_Hit3_SacredCleave_186
+  - first:
+      213: -1446900388218122876
+    second: Sword_Leg_Hit3_SacredCleave_187
+  - first:
+      213: -7177305778897777539
+    second: Sword_Leg_Hit3_SacredCleave_188
+  - first:
+      213: 1770064047352713310
+    second: Sword_Leg_Hit3_SacredCleave_189
+  - first:
+      213: 5267713911851457994
+    second: Sword_Leg_Hit3_SacredCleave_190
+  - first:
+      213: 4027802644452836658
+    second: Sword_Leg_Hit3_SacredCleave_191
+  - first:
+      213: 7423700862409926438
+    second: Sword_Leg_Hit3_SacredCleave_192
+  - first:
+      213: 8083170851084749943
+    second: Sword_Leg_Hit3_SacredCleave_193
+  - first:
+      213: 5011857086715588053
+    second: Sword_Leg_Hit3_SacredCleave_194
+  - first:
+      213: 7249114125381329312
+    second: Sword_Leg_Hit3_SacredCleave_195
+  - first:
+      213: 7529584299212665995
+    second: Sword_Leg_Hit3_SacredCleave_196
+  - first:
+      213: -743453115356149370
+    second: Sword_Leg_Hit3_SacredCleave_197
+  - first:
+      213: 376147194012012219
+    second: Sword_Leg_Hit3_SacredCleave_198
+  - first:
+      213: -6901857017398556237
+    second: Sword_Leg_Hit3_SacredCleave_199
+  - first:
+      213: 5902181801387443368
+    second: Sword_Leg_Hit3_SacredCleave_200
+  - first:
+      213: 1069644674293047101
+    second: Sword_Leg_Hit3_SacredCleave_201
+  - first:
+      213: -4370503212479489644
+    second: Sword_Leg_Hit3_SacredCleave_202
+  - first:
+      213: 7999929548406654160
+    second: Sword_Leg_Hit3_SacredCleave_203
+  - first:
+      213: -1998666895610632998
+    second: Sword_Leg_Hit3_SacredCleave_204
+  - first:
+      213: -6009462089950903374
+    second: Sword_Leg_Hit3_SacredCleave_205
+  - first:
+      213: 5219950774889858889
+    second: Sword_Leg_Hit3_SacredCleave_206
+  - first:
+      213: 5059355052796782136
+    second: Sword_Leg_Hit3_SacredCleave_207
+  - first:
+      213: 6321899364459999901
+    second: Sword_Leg_Hit3_SacredCleave_208
+  - first:
+      213: -2687353792205350084
+    second: Sword_Leg_Hit3_SacredCleave_209
+  - first:
+      213: 8782854521641094445
+    second: Sword_Leg_Hit3_SacredCleave_210
+  - first:
+      213: 3795736095939685299
+    second: Sword_Leg_Hit3_SacredCleave_211
+  - first:
+      213: -3284912327891895976
+    second: Sword_Leg_Hit3_SacredCleave_212
+  - first:
+      213: -7816572754722249317
+    second: Sword_Leg_Hit3_SacredCleave_213
+  - first:
+      213: 8983976805550148764
+    second: Sword_Leg_Hit3_SacredCleave_214
+  - first:
+      213: 7262316250994524161
+    second: Sword_Leg_Hit3_SacredCleave_215
+  - first:
+      213: -7769791697066459647
+    second: Sword_Leg_Hit3_SacredCleave_216
+  - first:
+      213: 2452860286963674759
+    second: Sword_Leg_Hit3_SacredCleave_217
+  - first:
+      213: 2780416949397625729
+    second: Sword_Leg_Hit3_SacredCleave_218
+  - first:
+      213: 3833204926479784062
+    second: Sword_Leg_Hit3_SacredCleave_219
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cb25b9b28218d546b42ebe937791d65
+      internalID: -1280305470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d0c3582a53727f4296b647a60caceee
+      internalID: 1084095347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 436d904c5004d264a9595bce205b2922
+      internalID: -1056959927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 225ae472d68c15a4e88d24f7520b1ac9
+      internalID: -266921724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa65ab7cf8b86bb4f9a502a2c23e8956
+      internalID: 623478187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1044
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70be5b85e7a70ea408a8fd6aca2c2bab
+      internalID: 216207553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8adaf6ba52a9a184e8f132a611bf81a9
+      internalID: -1488877686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_007
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b47c51e82d9c47429cc4fd82cec4e0d
+      internalID: -360198710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_008
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bd970a9018ef234c82154c83be7f40d
+      internalID: 1630009074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_009
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f90bac51718c384469d9ab9f977b3073
+      internalID: 1377947843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_010
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 587d2d05f1a377240b36d21ca122a5d9
+      internalID: -1628112924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_011
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 928
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e983d4c15c68bd0489310e2d983d69b1
+      internalID: 1162277626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5839efd71be9a2542a622fb7436eeb61
+      internalID: -1606716066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54042edca1a3dd7498d12682a469a82c
+      internalID: 299627028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b39b7254b2de3f545890485d1c898a97
+      internalID: 292003212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59f17dbd57a08a34ca8a4be87c0a130d
+      internalID: 729547935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_016
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be3ae93d947bc3e40ab1b7838bd8f98d
+      internalID: -774839218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_017
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 812
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdef03d340d829945ba42dc8942bfd6a
+      internalID: -459701589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 393537f3622b33a4dbf19fd68338bd8a
+      internalID: -373871592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_019
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c99134aaa0882c4c84558adbdd8420c
+      internalID: -1534062874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_020
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdfd9c28ad16eb84aa8965388730178c
+      internalID: -93811625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_021
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de122cb41a0f6aa468fbd1ecd52f43fa
+      internalID: -643403925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_022
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b283f5fc02ee04282ef2a8900382bf
+      internalID: 502058394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_023
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 696
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 994838d5faa913b44bda82137319b434
+      internalID: -32413591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5dc20d052e7fee42867e25dde35d555
+      internalID: -1304461919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_025
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d080d042d7a1c764b8f0677ac5c40e53
+      internalID: 1424635999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_026
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d07deec635f21064d84f52ff1ae1b59e
+      internalID: -1119120494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_027
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46b8db9de0f610f4a91c01ce776990f4
+      internalID: 855533663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_028
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ce1e763fe8d06346b0c0e5c2dd19ccc
+      internalID: 1875717638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_029
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 580
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29997f2b8b0c8bb4d8307548f684b235
+      internalID: -579261676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d2a885167851a94bbe3a95382258bf6
+      internalID: 1398461928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_031
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce58a55693f874346819e439f4bc0922
+      internalID: 539870868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_032
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff2c719a732cadb42afdfd496cdbabd9
+      internalID: 1211037464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_033
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3774bd9eae1bf9c43ab4b90e474d7eb2
+      internalID: -1901279738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_034
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fd06f304db7eae4db697ce63e7dedde
+      internalID: 1881747317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_035
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 464
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bc873fa4b1dff54fb61c6ddf74e1e4d
+      internalID: -778959942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e33ec6e3f4a17f842a3073cd6ff34e00
+      internalID: 1454174077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_037
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a7a075849c801a44ad39dc523889fa2
+      internalID: 134814847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_038
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 211434a81fbe9c5488930f4da745c712
+      internalID: -494694511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_039
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84cd6706535c26b44b2fe4684cdf401e
+      internalID: 231108909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_040
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c5e3002bb76f348a6b517a65b47063
+      internalID: 379365300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_041
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 348
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69fc2c02dec8a2d4c851c3e79d368d30
+      internalID: 548407366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 951f9928963b8564c99d68ca8d5a718e
+      internalID: 778870968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_043
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47b4eea0bd1bfdc4fba888dc675618dc
+      internalID: -833832470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_044
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd5973dcdb06f8243aba2a449853bc03
+      internalID: -1823098804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_045
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c78d930ef079cb469e7e358ccf61804
+      internalID: 728169863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_046
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3218d0340deaba54ea4edd1a675da348
+      internalID: 1082600503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_047
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 232
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00f70b90d61ecab4ea548343568d36bd
+      internalID: -1045743458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b08c8f700d59cbf4b90c46e328e8f346
+      internalID: 1466650154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_049
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f839b5e6f1e460d4a8e3954e44f248fc
+      internalID: 57403690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_050
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc6eab64be533ed419f76b4085c6965b
+      internalID: -759188387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_051
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59598265a79ac904787679d62e65f1c9
+      internalID: 1636521130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_052
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7c32fac0c5e6fa448ac58dbe3d87924
+      internalID: -1553255716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_053
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 116
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df06f4ecc4f7556438e42bb80b848e0f
+      internalID: -1210117030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31fdd919a20312647a8243d4ddbae267
+      internalID: 1824696027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_055
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a6651188ec87d64592ef1057e287e20
+      internalID: -626708579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_056
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b203b4c1f0442d4d8deab8f63d5a257
+      internalID: -925930698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_Hit3_SacredCleave_057
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 208
+        height: 116
+      alignment: 9
+      pivot: {x: 0.32692307, y: 0.1724138}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 742cb0e86a71eac4483c5a452e64eaeb
+      internalID: 1458549915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3a2d2e6248e710c45bd4114cd3254e41
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Leg_Hit3_SacredCleave_0: 8438349297340141375
+      Sword_Leg_Hit3_SacredCleave_000: -1280305470
+      Sword_Leg_Hit3_SacredCleave_001: 1084095347
+      Sword_Leg_Hit3_SacredCleave_002: -1056959927
+      Sword_Leg_Hit3_SacredCleave_003: -266921724
+      Sword_Leg_Hit3_SacredCleave_004: 623478187
+      Sword_Leg_Hit3_SacredCleave_005: 216207553
+      Sword_Leg_Hit3_SacredCleave_006: -1488877686
+      Sword_Leg_Hit3_SacredCleave_007: -360198710
+      Sword_Leg_Hit3_SacredCleave_008: 1630009074
+      Sword_Leg_Hit3_SacredCleave_009: 1377947843
+      Sword_Leg_Hit3_SacredCleave_010: -1628112924
+      Sword_Leg_Hit3_SacredCleave_011: 1162277626
+      Sword_Leg_Hit3_SacredCleave_012: -1606716066
+      Sword_Leg_Hit3_SacredCleave_013: 299627028
+      Sword_Leg_Hit3_SacredCleave_014: 292003212
+      Sword_Leg_Hit3_SacredCleave_015: 729547935
+      Sword_Leg_Hit3_SacredCleave_016: -774839218
+      Sword_Leg_Hit3_SacredCleave_017: -459701589
+      Sword_Leg_Hit3_SacredCleave_018: -373871592
+      Sword_Leg_Hit3_SacredCleave_019: -1534062874
+      Sword_Leg_Hit3_SacredCleave_020: -93811625
+      Sword_Leg_Hit3_SacredCleave_021: -643403925
+      Sword_Leg_Hit3_SacredCleave_022: 502058394
+      Sword_Leg_Hit3_SacredCleave_023: -32413591
+      Sword_Leg_Hit3_SacredCleave_024: -1304461919
+      Sword_Leg_Hit3_SacredCleave_025: 1424635999
+      Sword_Leg_Hit3_SacredCleave_026: -1119120494
+      Sword_Leg_Hit3_SacredCleave_027: 855533663
+      Sword_Leg_Hit3_SacredCleave_028: 1875717638
+      Sword_Leg_Hit3_SacredCleave_029: -579261676
+      Sword_Leg_Hit3_SacredCleave_030: 1398461928
+      Sword_Leg_Hit3_SacredCleave_031: 539870868
+      Sword_Leg_Hit3_SacredCleave_032: 1211037464
+      Sword_Leg_Hit3_SacredCleave_033: -1901279738
+      Sword_Leg_Hit3_SacredCleave_034: 1881747317
+      Sword_Leg_Hit3_SacredCleave_035: -778959942
+      Sword_Leg_Hit3_SacredCleave_036: 1454174077
+      Sword_Leg_Hit3_SacredCleave_037: 134814847
+      Sword_Leg_Hit3_SacredCleave_038: -494694511
+      Sword_Leg_Hit3_SacredCleave_039: 231108909
+      Sword_Leg_Hit3_SacredCleave_040: 379365300
+      Sword_Leg_Hit3_SacredCleave_041: 548407366
+      Sword_Leg_Hit3_SacredCleave_042: 778870968
+      Sword_Leg_Hit3_SacredCleave_043: -833832470
+      Sword_Leg_Hit3_SacredCleave_044: -1823098804
+      Sword_Leg_Hit3_SacredCleave_045: 728169863
+      Sword_Leg_Hit3_SacredCleave_046: 1082600503
+      Sword_Leg_Hit3_SacredCleave_047: -1045743458
+      Sword_Leg_Hit3_SacredCleave_048: 1466650154
+      Sword_Leg_Hit3_SacredCleave_049: 57403690
+      Sword_Leg_Hit3_SacredCleave_050: -759188387
+      Sword_Leg_Hit3_SacredCleave_051: 1636521130
+      Sword_Leg_Hit3_SacredCleave_052: -1553255716
+      Sword_Leg_Hit3_SacredCleave_053: -1210117030
+      Sword_Leg_Hit3_SacredCleave_054: 1824696027
+      Sword_Leg_Hit3_SacredCleave_055: -626708579
+      Sword_Leg_Hit3_SacredCleave_056: -925930698
+      Sword_Leg_Hit3_SacredCleave_057: 1458549915
+      Sword_Leg_Hit3_SacredCleave_1: 2551470179045563335
+      Sword_Leg_Hit3_SacredCleave_10: 2458945279018641417
+      Sword_Leg_Hit3_SacredCleave_100: -8810094492513340765
+      Sword_Leg_Hit3_SacredCleave_101: -5783444234752527345
+      Sword_Leg_Hit3_SacredCleave_102: 7772595777544346689
+      Sword_Leg_Hit3_SacredCleave_103: -209582145367568999
+      Sword_Leg_Hit3_SacredCleave_104: -4879410485680176158
+      Sword_Leg_Hit3_SacredCleave_105: -5870988173968562439
+      Sword_Leg_Hit3_SacredCleave_106: 5862876362846433259
+      Sword_Leg_Hit3_SacredCleave_107: 4719768521695830195
+      Sword_Leg_Hit3_SacredCleave_108: 6949742105818496372
+      Sword_Leg_Hit3_SacredCleave_109: -6696813316814909591
+      Sword_Leg_Hit3_SacredCleave_11: -7494921009750708733
+      Sword_Leg_Hit3_SacredCleave_110: 6971496049240227929
+      Sword_Leg_Hit3_SacredCleave_111: -6167167063114581915
+      Sword_Leg_Hit3_SacredCleave_112: 870624087540770069
+      Sword_Leg_Hit3_SacredCleave_113: -4443491879073702542
+      Sword_Leg_Hit3_SacredCleave_114: -4926771629874191920
+      Sword_Leg_Hit3_SacredCleave_115: -97900930356774898
+      Sword_Leg_Hit3_SacredCleave_116: 3508595823062495052
+      Sword_Leg_Hit3_SacredCleave_117: 2240094160658394572
+      Sword_Leg_Hit3_SacredCleave_118: 7977030250968001387
+      Sword_Leg_Hit3_SacredCleave_119: -1470749113861839317
+      Sword_Leg_Hit3_SacredCleave_12: -5824784363638599882
+      Sword_Leg_Hit3_SacredCleave_120: 1291988767452172535
+      Sword_Leg_Hit3_SacredCleave_121: -4969264695401764585
+      Sword_Leg_Hit3_SacredCleave_122: -8612235429217991173
+      Sword_Leg_Hit3_SacredCleave_123: 7279311572827029773
+      Sword_Leg_Hit3_SacredCleave_124: 6978989334505197445
+      Sword_Leg_Hit3_SacredCleave_125: 3910440577865269958
+      Sword_Leg_Hit3_SacredCleave_126: 849234308763049066
+      Sword_Leg_Hit3_SacredCleave_127: 4560839626250982188
+      Sword_Leg_Hit3_SacredCleave_128: -5463568983567059861
+      Sword_Leg_Hit3_SacredCleave_129: 853923931293170320
+      Sword_Leg_Hit3_SacredCleave_13: -1005879531589687260
+      Sword_Leg_Hit3_SacredCleave_130: -8324754388469755870
+      Sword_Leg_Hit3_SacredCleave_131: 4962353600813060841
+      Sword_Leg_Hit3_SacredCleave_132: -7963873805167976189
+      Sword_Leg_Hit3_SacredCleave_133: 4514540241181518757
+      Sword_Leg_Hit3_SacredCleave_134: -6392500684964705508
+      Sword_Leg_Hit3_SacredCleave_135: 4440822082024864951
+      Sword_Leg_Hit3_SacredCleave_136: -8293768921760942547
+      Sword_Leg_Hit3_SacredCleave_137: 954670744940303429
+      Sword_Leg_Hit3_SacredCleave_138: -4722702110531699846
+      Sword_Leg_Hit3_SacredCleave_139: 6194836451134034763
+      Sword_Leg_Hit3_SacredCleave_14: -8972823196874315230
+      Sword_Leg_Hit3_SacredCleave_140: -5853806553967812928
+      Sword_Leg_Hit3_SacredCleave_141: -8882709360978150121
+      Sword_Leg_Hit3_SacredCleave_142: 918688281990372648
+      Sword_Leg_Hit3_SacredCleave_143: 288414806486392305
+      Sword_Leg_Hit3_SacredCleave_144: 7625767255173872783
+      Sword_Leg_Hit3_SacredCleave_145: 2798773379677893773
+      Sword_Leg_Hit3_SacredCleave_146: 15686608710449386
+      Sword_Leg_Hit3_SacredCleave_147: -1517486828425674565
+      Sword_Leg_Hit3_SacredCleave_148: -1965818613738931441
+      Sword_Leg_Hit3_SacredCleave_149: -8589200253134207984
+      Sword_Leg_Hit3_SacredCleave_15: -2666909678405291881
+      Sword_Leg_Hit3_SacredCleave_150: 8249524046775467977
+      Sword_Leg_Hit3_SacredCleave_151: 4568518700817978403
+      Sword_Leg_Hit3_SacredCleave_152: 7791106176842421215
+      Sword_Leg_Hit3_SacredCleave_153: 8291699625179463187
+      Sword_Leg_Hit3_SacredCleave_154: 7295312524316168812
+      Sword_Leg_Hit3_SacredCleave_155: -4292880707593348910
+      Sword_Leg_Hit3_SacredCleave_156: -4753639555010749153
+      Sword_Leg_Hit3_SacredCleave_157: 1655594614211875581
+      Sword_Leg_Hit3_SacredCleave_158: 3006267936992914167
+      Sword_Leg_Hit3_SacredCleave_159: 7652973134545453335
+      Sword_Leg_Hit3_SacredCleave_16: -7627577420359649914
+      Sword_Leg_Hit3_SacredCleave_160: -2314003908936109211
+      Sword_Leg_Hit3_SacredCleave_161: 8094262371912706772
+      Sword_Leg_Hit3_SacredCleave_162: -1858472283776241656
+      Sword_Leg_Hit3_SacredCleave_163: -5285431457531383193
+      Sword_Leg_Hit3_SacredCleave_164: -7985629280237021765
+      Sword_Leg_Hit3_SacredCleave_165: -698087393703623593
+      Sword_Leg_Hit3_SacredCleave_166: 6784187198184127225
+      Sword_Leg_Hit3_SacredCleave_167: 1684650577900826238
+      Sword_Leg_Hit3_SacredCleave_168: -6187070839555332524
+      Sword_Leg_Hit3_SacredCleave_169: 9050596061901615015
+      Sword_Leg_Hit3_SacredCleave_17: 8786206526005611708
+      Sword_Leg_Hit3_SacredCleave_170: -2345637507365117024
+      Sword_Leg_Hit3_SacredCleave_171: 6584151813661303902
+      Sword_Leg_Hit3_SacredCleave_172: 4696286355838510808
+      Sword_Leg_Hit3_SacredCleave_173: 9152416885654451354
+      Sword_Leg_Hit3_SacredCleave_174: 6641977484459655847
+      Sword_Leg_Hit3_SacredCleave_175: -8345388387880003268
+      Sword_Leg_Hit3_SacredCleave_176: -6764848040307830278
+      Sword_Leg_Hit3_SacredCleave_177: 617201987435328259
+      Sword_Leg_Hit3_SacredCleave_178: -4718957244914917612
+      Sword_Leg_Hit3_SacredCleave_179: -1200690591968736007
+      Sword_Leg_Hit3_SacredCleave_18: -4015632481610015170
+      Sword_Leg_Hit3_SacredCleave_180: 2652410826285972174
+      Sword_Leg_Hit3_SacredCleave_181: -2718975819685566809
+      Sword_Leg_Hit3_SacredCleave_182: 651540925849644679
+      Sword_Leg_Hit3_SacredCleave_183: -7712069516732474890
+      Sword_Leg_Hit3_SacredCleave_184: 7776410508558539165
+      Sword_Leg_Hit3_SacredCleave_185: -9043544754020334438
+      Sword_Leg_Hit3_SacredCleave_186: -1590323916401200601
+      Sword_Leg_Hit3_SacredCleave_187: -1446900388218122876
+      Sword_Leg_Hit3_SacredCleave_188: -7177305778897777539
+      Sword_Leg_Hit3_SacredCleave_189: 1770064047352713310
+      Sword_Leg_Hit3_SacredCleave_19: -435046615371649241
+      Sword_Leg_Hit3_SacredCleave_190: 5267713911851457994
+      Sword_Leg_Hit3_SacredCleave_191: 4027802644452836658
+      Sword_Leg_Hit3_SacredCleave_192: 7423700862409926438
+      Sword_Leg_Hit3_SacredCleave_193: 8083170851084749943
+      Sword_Leg_Hit3_SacredCleave_194: 5011857086715588053
+      Sword_Leg_Hit3_SacredCleave_195: 7249114125381329312
+      Sword_Leg_Hit3_SacredCleave_196: 7529584299212665995
+      Sword_Leg_Hit3_SacredCleave_197: -743453115356149370
+      Sword_Leg_Hit3_SacredCleave_198: 376147194012012219
+      Sword_Leg_Hit3_SacredCleave_199: -6901857017398556237
+      Sword_Leg_Hit3_SacredCleave_2: 2891517861165167499
+      Sword_Leg_Hit3_SacredCleave_20: 6310355979568247911
+      Sword_Leg_Hit3_SacredCleave_200: 5902181801387443368
+      Sword_Leg_Hit3_SacredCleave_201: 1069644674293047101
+      Sword_Leg_Hit3_SacredCleave_202: -4370503212479489644
+      Sword_Leg_Hit3_SacredCleave_203: 7999929548406654160
+      Sword_Leg_Hit3_SacredCleave_204: -1998666895610632998
+      Sword_Leg_Hit3_SacredCleave_205: -6009462089950903374
+      Sword_Leg_Hit3_SacredCleave_206: 5219950774889858889
+      Sword_Leg_Hit3_SacredCleave_207: 5059355052796782136
+      Sword_Leg_Hit3_SacredCleave_208: 6321899364459999901
+      Sword_Leg_Hit3_SacredCleave_209: -2687353792205350084
+      Sword_Leg_Hit3_SacredCleave_21: 2105658872244602800
+      Sword_Leg_Hit3_SacredCleave_210: 8782854521641094445
+      Sword_Leg_Hit3_SacredCleave_211: 3795736095939685299
+      Sword_Leg_Hit3_SacredCleave_212: -3284912327891895976
+      Sword_Leg_Hit3_SacredCleave_213: -7816572754722249317
+      Sword_Leg_Hit3_SacredCleave_214: 8983976805550148764
+      Sword_Leg_Hit3_SacredCleave_215: 7262316250994524161
+      Sword_Leg_Hit3_SacredCleave_216: -7769791697066459647
+      Sword_Leg_Hit3_SacredCleave_217: 2452860286963674759
+      Sword_Leg_Hit3_SacredCleave_218: 2780416949397625729
+      Sword_Leg_Hit3_SacredCleave_219: 3833204926479784062
+      Sword_Leg_Hit3_SacredCleave_22: 7787413631862362689
+      Sword_Leg_Hit3_SacredCleave_23: 2727766142395553593
+      Sword_Leg_Hit3_SacredCleave_24: -7884018513063951751
+      Sword_Leg_Hit3_SacredCleave_25: 8903941072009393641
+      Sword_Leg_Hit3_SacredCleave_26: -4508930409127365054
+      Sword_Leg_Hit3_SacredCleave_27: -682231244978539197
+      Sword_Leg_Hit3_SacredCleave_28: 5997562621702271381
+      Sword_Leg_Hit3_SacredCleave_29: -8359759554414128136
+      Sword_Leg_Hit3_SacredCleave_3: 495556309219574116
+      Sword_Leg_Hit3_SacredCleave_30: -5470070927180758129
+      Sword_Leg_Hit3_SacredCleave_31: -8582538546013349371
+      Sword_Leg_Hit3_SacredCleave_32: -1876958679973589468
+      Sword_Leg_Hit3_SacredCleave_33: 3844368163322798905
+      Sword_Leg_Hit3_SacredCleave_34: -6180794623345529617
+      Sword_Leg_Hit3_SacredCleave_35: -7172679396963339912
+      Sword_Leg_Hit3_SacredCleave_36: 3988109590639757005
+      Sword_Leg_Hit3_SacredCleave_37: -2798413258264205831
+      Sword_Leg_Hit3_SacredCleave_38: 617983895183484732
+      Sword_Leg_Hit3_SacredCleave_39: 6564867159781250857
+      Sword_Leg_Hit3_SacredCleave_4: 9042575665256186487
+      Sword_Leg_Hit3_SacredCleave_40: -7229753838061074283
+      Sword_Leg_Hit3_SacredCleave_41: -5282763275604732921
+      Sword_Leg_Hit3_SacredCleave_42: 2516982171632615667
+      Sword_Leg_Hit3_SacredCleave_43: -7814284846833538106
+      Sword_Leg_Hit3_SacredCleave_44: -8503753177919408422
+      Sword_Leg_Hit3_SacredCleave_45: -5304021382357986857
+      Sword_Leg_Hit3_SacredCleave_46: -7220029001225312342
+      Sword_Leg_Hit3_SacredCleave_47: -2272547632859577370
+      Sword_Leg_Hit3_SacredCleave_48: 3144415059757688878
+      Sword_Leg_Hit3_SacredCleave_49: -4741355326269834332
+      Sword_Leg_Hit3_SacredCleave_5: 507780387254601742
+      Sword_Leg_Hit3_SacredCleave_50: 4401360855598469788
+      Sword_Leg_Hit3_SacredCleave_51: -6801285006494694129
+      Sword_Leg_Hit3_SacredCleave_52: -1139636512875101765
+      Sword_Leg_Hit3_SacredCleave_53: -2991912798407340053
+      Sword_Leg_Hit3_SacredCleave_54: 4336193030409018102
+      Sword_Leg_Hit3_SacredCleave_55: 1264891611287453173
+      Sword_Leg_Hit3_SacredCleave_56: -4363351409046852702
+      Sword_Leg_Hit3_SacredCleave_57: 3150038240679955679
+      Sword_Leg_Hit3_SacredCleave_58: 794758768841720195
+      Sword_Leg_Hit3_SacredCleave_59: 2076940137509871905
+      Sword_Leg_Hit3_SacredCleave_6: -1692958698074443432
+      Sword_Leg_Hit3_SacredCleave_60: 2253800789418124744
+      Sword_Leg_Hit3_SacredCleave_61: 4819922570313922777
+      Sword_Leg_Hit3_SacredCleave_62: 7743875301654907130
+      Sword_Leg_Hit3_SacredCleave_63: 4967823380868559040
+      Sword_Leg_Hit3_SacredCleave_64: 9072410594905147111
+      Sword_Leg_Hit3_SacredCleave_65: -4983323014746775195
+      Sword_Leg_Hit3_SacredCleave_66: 8160706116690085254
+      Sword_Leg_Hit3_SacredCleave_67: -7761645246337886759
+      Sword_Leg_Hit3_SacredCleave_68: -4584080911287384111
+      Sword_Leg_Hit3_SacredCleave_69: 7417106459763330952
+      Sword_Leg_Hit3_SacredCleave_7: -3510972980268201102
+      Sword_Leg_Hit3_SacredCleave_70: 555470814984272311
+      Sword_Leg_Hit3_SacredCleave_71: -2210040895922462508
+      Sword_Leg_Hit3_SacredCleave_72: 5167011707573015473
+      Sword_Leg_Hit3_SacredCleave_73: 7398257245638802283
+      Sword_Leg_Hit3_SacredCleave_74: 5236974724840680045
+      Sword_Leg_Hit3_SacredCleave_75: -3368381227527753266
+      Sword_Leg_Hit3_SacredCleave_76: 3526309912831775597
+      Sword_Leg_Hit3_SacredCleave_77: -2913092232854261835
+      Sword_Leg_Hit3_SacredCleave_78: 6031452580392796295
+      Sword_Leg_Hit3_SacredCleave_79: -207348787390319913
+      Sword_Leg_Hit3_SacredCleave_8: -8376649184501000109
+      Sword_Leg_Hit3_SacredCleave_80: -2742155365077546410
+      Sword_Leg_Hit3_SacredCleave_81: 4972941470381159856
+      Sword_Leg_Hit3_SacredCleave_82: 472702878461183303
+      Sword_Leg_Hit3_SacredCleave_83: 489490819667983219
+      Sword_Leg_Hit3_SacredCleave_84: 7528874209164890660
+      Sword_Leg_Hit3_SacredCleave_85: 9190845613048699655
+      Sword_Leg_Hit3_SacredCleave_86: 7720567648500225895
+      Sword_Leg_Hit3_SacredCleave_87: -2339893335851131774
+      Sword_Leg_Hit3_SacredCleave_88: -4319515753327599971
+      Sword_Leg_Hit3_SacredCleave_89: 4492179411643468084
+      Sword_Leg_Hit3_SacredCleave_9: 6280573383723249256
+      Sword_Leg_Hit3_SacredCleave_90: -1099998517173488856
+      Sword_Leg_Hit3_SacredCleave_91: 5538653665192299613
+      Sword_Leg_Hit3_SacredCleave_92: -4684757325461206875
+      Sword_Leg_Hit3_SacredCleave_93: 8027915082086506085
+      Sword_Leg_Hit3_SacredCleave_94: 5304132400148237231
+      Sword_Leg_Hit3_SacredCleave_95: -1700942101436963871
+      Sword_Leg_Hit3_SacredCleave_96: -6344149825628476345
+      Sword_Leg_Hit3_SacredCleave_97: -6790709446191909646
+      Sword_Leg_Hit3_SacredCleave_98: 956311986509812058
+      Sword_Leg_Hit3_SacredCleave_99: -8927438212052856743
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

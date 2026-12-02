@@ -1,0 +1,2662 @@
+fileFormatVersion: 2
+guid: 984480d6a97d4aa4eb08c011d456c62f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3856926982606727467
+    second: Staff_Epic_StarBurst_0
+  - first:
+      213: -7032652250574837181
+    second: Staff_Epic_StarBurst_1
+  - first:
+      213: -5882557783642414888
+    second: Staff_Epic_StarBurst_2
+  - first:
+      213: 9104732962011025985
+    second: Staff_Epic_StarBurst_3
+  - first:
+      213: -7284510467247689158
+    second: Staff_Epic_StarBurst_4
+  - first:
+      213: 3654627054722698137
+    second: Staff_Epic_StarBurst_5
+  - first:
+      213: -4666928655994828281
+    second: Staff_Epic_StarBurst_6
+  - first:
+      213: 7632501737412493729
+    second: Staff_Epic_StarBurst_7
+  - first:
+      213: 5638045957815797849
+    second: Staff_Epic_StarBurst_8
+  - first:
+      213: -5651306426885126673
+    second: Staff_Epic_StarBurst_9
+  - first:
+      213: -4607146196265402265
+    second: Staff_Epic_StarBurst_10
+  - first:
+      213: -4826007107292883575
+    second: Staff_Epic_StarBurst_11
+  - first:
+      213: 3805638822300771667
+    second: Staff_Epic_StarBurst_12
+  - first:
+      213: 3565769826508150134
+    second: Staff_Epic_StarBurst_13
+  - first:
+      213: -6900326476620428606
+    second: Staff_Epic_StarBurst_14
+  - first:
+      213: -8558193992005934319
+    second: Staff_Epic_StarBurst_15
+  - first:
+      213: 6205903417639530814
+    second: Staff_Epic_StarBurst_16
+  - first:
+      213: -3439921222231911229
+    second: Staff_Epic_StarBurst_17
+  - first:
+      213: -2817738196896050785
+    second: Staff_Epic_StarBurst_18
+  - first:
+      213: 2791940453949161537
+    second: Staff_Epic_StarBurst_19
+  - first:
+      213: -8827872251176777364
+    second: Staff_Epic_StarBurst_20
+  - first:
+      213: -9084108606038844068
+    second: Staff_Epic_StarBurst_21
+  - first:
+      213: 7518202137562245642
+    second: Staff_Epic_StarBurst_22
+  - first:
+      213: 3426249850581333357
+    second: Staff_Epic_StarBurst_23
+  - first:
+      213: 7991253752365153157
+    second: Staff_Epic_StarBurst_24
+  - first:
+      213: -6550166562075073621
+    second: Staff_Epic_StarBurst_25
+  - first:
+      213: 8753587630607642144
+    second: Staff_Epic_StarBurst_26
+  - first:
+      213: 5229183709077418752
+    second: Staff_Epic_StarBurst_27
+  - first:
+      213: -9044868649928981309
+    second: Staff_Epic_StarBurst_28
+  - first:
+      213: 6850058009074665523
+    second: Staff_Epic_StarBurst_29
+  - first:
+      213: 4217579581461950092
+    second: Staff_Epic_StarBurst_30
+  - first:
+      213: 7480869484938349362
+    second: Staff_Epic_StarBurst_31
+  - first:
+      213: -4856204161422250970
+    second: Staff_Epic_StarBurst_32
+  - first:
+      213: -8078969243895793455
+    second: Staff_Epic_StarBurst_33
+  - first:
+      213: 3373912348481511578
+    second: Staff_Epic_StarBurst_34
+  - first:
+      213: -4397035936004891933
+    second: Staff_Epic_StarBurst_35
+  - first:
+      213: 7301417468936984746
+    second: Staff_Epic_StarBurst_36
+  - first:
+      213: 764005564983443092
+    second: Staff_Epic_StarBurst_37
+  - first:
+      213: 722355653701506924
+    second: Staff_Epic_StarBurst_38
+  - first:
+      213: 1185591095301466210
+    second: Staff_Epic_StarBurst_39
+  - first:
+      213: 2779169609074252627
+    second: Staff_Epic_StarBurst_40
+  - first:
+      213: -7145197381553596771
+    second: Staff_Epic_StarBurst_41
+  - first:
+      213: -7836324069761569107
+    second: Staff_Epic_StarBurst_42
+  - first:
+      213: -4636311017634162302
+    second: Staff_Epic_StarBurst_43
+  - first:
+      213: -8119631565408552908
+    second: Staff_Epic_StarBurst_44
+  - first:
+      213: -630360794540901812
+    second: Staff_Epic_StarBurst_45
+  - first:
+      213: -2008154949983228617
+    second: Staff_Epic_StarBurst_46
+  - first:
+      213: 3361392067810679414
+    second: Staff_Epic_StarBurst_47
+  - first:
+      213: 4093938395938222061
+    second: Staff_Epic_StarBurst_48
+  - first:
+      213: -4793957731756289820
+    second: Staff_Epic_StarBurst_49
+  - first:
+      213: -6895944586852689389
+    second: Staff_Epic_StarBurst_50
+  - first:
+      213: 2347642945331718719
+    second: Staff_Epic_StarBurst_51
+  - first:
+      213: 7076935882644706927
+    second: Staff_Epic_StarBurst_52
+  - first:
+      213: -4395638832365584065
+    second: Staff_Epic_StarBurst_53
+  - first:
+      213: -4216491851000529837
+    second: Staff_Epic_StarBurst_54
+  - first:
+      213: -192077897186831846
+    second: Staff_Epic_StarBurst_55
+  - first:
+      213: -5533340735399463845
+    second: Staff_Epic_StarBurst_56
+  - first:
+      213: -8938307258568241419
+    second: Staff_Epic_StarBurst_57
+  - first:
+      213: 3439157306120918910
+    second: Staff_Epic_StarBurst_58
+  - first:
+      213: 1261013015737801063
+    second: Staff_Epic_StarBurst_59
+  - first:
+      213: -3033984313283431868
+    second: Staff_Epic_StarBurst_60
+  - first:
+      213: -3066892133969974971
+    second: Staff_Epic_StarBurst_61
+  - first:
+      213: 2803689913885924123
+    second: Staff_Epic_StarBurst_62
+  - first:
+      213: 8128973060870911396
+    second: Staff_Epic_StarBurst_63
+  - first:
+      213: -3425579952313704783
+    second: Staff_Epic_StarBurst_64
+  - first:
+      213: -729090407799904496
+    second: Staff_Epic_StarBurst_65
+  - first:
+      213: -1073172005076110349
+    second: Staff_Epic_StarBurst_66
+  - first:
+      213: 5213281659878506302
+    second: Staff_Epic_StarBurst_67
+  - first:
+      213: 1321709438202022368
+    second: Staff_Epic_StarBurst_68
+  - first:
+      213: -2491122392262816072
+    second: Staff_Epic_StarBurst_69
+  - first:
+      213: 5335610242632901762
+    second: Staff_Epic_StarBurst_70
+  - first:
+      213: -8554498497294050668
+    second: Staff_Epic_StarBurst_71
+  - first:
+      213: -5602960224080353623
+    second: Staff_Epic_StarBurst_72
+  - first:
+      213: -2879992035034458826
+    second: Staff_Epic_StarBurst_73
+  - first:
+      213: 2129244673623379546
+    second: Staff_Epic_StarBurst_74
+  - first:
+      213: 4015661710972397568
+    second: Staff_Epic_StarBurst_75
+  - first:
+      213: 4402744025941863685
+    second: Staff_Epic_StarBurst_76
+  - first:
+      213: -6441316277922840800
+    second: Staff_Epic_StarBurst_77
+  - first:
+      213: -7702865343951893241
+    second: Staff_Epic_StarBurst_78
+  - first:
+      213: -3666854056754549536
+    second: Staff_Epic_StarBurst_79
+  - first:
+      213: -5847851826993835824
+    second: Staff_Epic_StarBurst_80
+  - first:
+      213: 5951745082799969469
+    second: Staff_Epic_StarBurst_81
+  - first:
+      213: -1026827711525052031
+    second: Staff_Epic_StarBurst_82
+  - first:
+      213: -5845392815604437627
+    second: Staff_Epic_StarBurst_83
+  - first:
+      213: -7818236373897353205
+    second: Staff_Epic_StarBurst_84
+  - first:
+      213: -4883855111044341830
+    second: Staff_Epic_StarBurst_85
+  - first:
+      213: 8333389426441406206
+    second: Staff_Epic_StarBurst_86
+  - first:
+      213: -4836152563426322092
+    second: Staff_Epic_StarBurst_87
+  - first:
+      213: 8236845873577577294
+    second: Staff_Epic_StarBurst_88
+  - first:
+      213: 6224877243306550217
+    second: Staff_Epic_StarBurst_89
+  - first:
+      213: 6817166139911997933
+    second: Staff_Epic_StarBurst_90
+  - first:
+      213: -3788048514927629830
+    second: Staff_Epic_StarBurst_91
+  - first:
+      213: 855668119221943006
+    second: Staff_Epic_StarBurst_92
+  - first:
+      213: 6664071259726299276
+    second: Staff_Epic_StarBurst_93
+  - first:
+      213: -5547167238587667028
+    second: Staff_Epic_StarBurst_94
+  - first:
+      213: -6109797292244594788
+    second: Staff_Epic_StarBurst_95
+  - first:
+      213: 2302214242879734920
+    second: Staff_Epic_StarBurst_96
+  - first:
+      213: -2283759674015824644
+    second: Staff_Epic_StarBurst_97
+  - first:
+      213: 8644207275197109095
+    second: Staff_Epic_StarBurst_98
+  - first:
+      213: 6659375052660020094
+    second: Staff_Epic_StarBurst_99
+  - first:
+      213: -7800279736216249447
+    second: Staff_Epic_StarBurst_100
+  - first:
+      213: 4443545083521968792
+    second: Staff_Epic_StarBurst_101
+  - first:
+      213: 6557286191955853826
+    second: Staff_Epic_StarBurst_102
+  - first:
+      213: 1439266665975156961
+    second: Staff_Epic_StarBurst_103
+  - first:
+      213: -5059806331400049529
+    second: Staff_Epic_StarBurst_104
+  - first:
+      213: -7285829346283478087
+    second: Staff_Epic_StarBurst_105
+  - first:
+      213: -3991164058869738356
+    second: Staff_Epic_StarBurst_106
+  - first:
+      213: -3847164379305396124
+    second: Staff_Epic_StarBurst_107
+  - first:
+      213: 7927467797931191286
+    second: Staff_Epic_StarBurst_108
+  - first:
+      213: 9140864659779795828
+    second: Staff_Epic_StarBurst_109
+  - first:
+      213: 3213965414443048663
+    second: Staff_Epic_StarBurst_110
+  - first:
+      213: 2434991428490280162
+    second: Staff_Epic_StarBurst_111
+  - first:
+      213: -8947642253038651856
+    second: Staff_Epic_StarBurst_112
+  - first:
+      213: 8795626808213874234
+    second: Staff_Epic_StarBurst_113
+  - first:
+      213: -4755297128317955056
+    second: Staff_Epic_StarBurst_114
+  - first:
+      213: -1802292844615297375
+    second: Staff_Epic_StarBurst_115
+  - first:
+      213: 4786418804478034867
+    second: Staff_Epic_StarBurst_116
+  - first:
+      213: -1997968730238520329
+    second: Staff_Epic_StarBurst_117
+  - first:
+      213: 3193691409807565259
+    second: Staff_Epic_StarBurst_118
+  - first:
+      213: 7186979225648532073
+    second: Staff_Epic_StarBurst_119
+  - first:
+      213: -4603709613708130319
+    second: Staff_Epic_StarBurst_120
+  - first:
+      213: -1803628672557231369
+    second: Staff_Epic_StarBurst_121
+  - first:
+      213: -3541397912142765000
+    second: Staff_Epic_StarBurst_122
+  - first:
+      213: -7420921036182685940
+    second: Staff_Epic_StarBurst_123
+  - first:
+      213: -5456673252463090944
+    second: Staff_Epic_StarBurst_124
+  - first:
+      213: 8754517599842712294
+    second: Staff_Epic_StarBurst_125
+  - first:
+      213: 1021823357450697423
+    second: Staff_Epic_StarBurst_126
+  - first:
+      213: 8813781653261379693
+    second: Staff_Epic_StarBurst_127
+  - first:
+      213: -2741396678531285335
+    second: Staff_Epic_StarBurst_128
+  - first:
+      213: 6031845539200203199
+    second: Staff_Epic_StarBurst_129
+  - first:
+      213: 8809699685342775069
+    second: Staff_Epic_StarBurst_130
+  - first:
+      213: 9099617949419385054
+    second: Staff_Epic_StarBurst_131
+  - first:
+      213: 1140214628746372943
+    second: Staff_Epic_StarBurst_132
+  - first:
+      213: 8791770429012099384
+    second: Staff_Epic_StarBurst_133
+  - first:
+      213: 1324867097307491013
+    second: Staff_Epic_StarBurst_134
+  - first:
+      213: -8855317104539790197
+    second: Staff_Epic_StarBurst_135
+  - first:
+      213: -974161841463518407
+    second: Staff_Epic_StarBurst_136
+  - first:
+      213: 6978159100578902459
+    second: Staff_Epic_StarBurst_137
+  - first:
+      213: 51392558347488483
+    second: Staff_Epic_StarBurst_138
+  - first:
+      213: 8479688961574307179
+    second: Staff_Epic_StarBurst_139
+  - first:
+      213: -2642738325215158169
+    second: Staff_Epic_StarBurst_140
+  - first:
+      213: -7658568422426890210
+    second: Staff_Epic_StarBurst_141
+  - first:
+      213: 4373127655766413933
+    second: Staff_Epic_StarBurst_142
+  - first:
+      213: -137702225275489768
+    second: Staff_Epic_StarBurst_143
+  - first:
+      213: -396951069403150026
+    second: Staff_Epic_StarBurst_144
+  - first:
+      213: -3968681804172273448
+    second: Staff_Epic_StarBurst_145
+  - first:
+      213: 7714649519621916014
+    second: Staff_Epic_StarBurst_146
+  - first:
+      213: 2686435717589230001
+    second: Staff_Epic_StarBurst_147
+  - first:
+      213: 789278516139160483
+    second: Staff_Epic_StarBurst_148
+  - first:
+      213: 4738342628092625585
+    second: Staff_Epic_StarBurst_149
+  - first:
+      213: -8994315367318547968
+    second: Staff_Epic_StarBurst_150
+  - first:
+      213: -8363494424993537376
+    second: Staff_Epic_StarBurst_151
+  - first:
+      213: -4206814736184022035
+    second: Staff_Epic_StarBurst_152
+  - first:
+      213: -4543870056691801102
+    second: Staff_Epic_StarBurst_153
+  - first:
+      213: 8324521745582487400
+    second: Staff_Epic_StarBurst_154
+  - first:
+      213: -5933072921315617647
+    second: Staff_Epic_StarBurst_155
+  - first:
+      213: -5607145380316499127
+    second: Staff_Epic_StarBurst_156
+  - first:
+      213: 2161839989948236942
+    second: Staff_Epic_StarBurst_157
+  - first:
+      213: 9158016600926248265
+    second: Staff_Epic_StarBurst_158
+  - first:
+      213: 922892970966871934
+    second: Staff_Epic_StarBurst_159
+  - first:
+      213: 685023109251659015
+    second: Staff_Epic_StarBurst_160
+  - first:
+      213: 3514278933977417977
+    second: Staff_Epic_StarBurst_161
+  - first:
+      213: -2248630593601089566
+    second: Staff_Epic_StarBurst_162
+  - first:
+      213: -7792836714785460743
+    second: Staff_Epic_StarBurst_163
+  - first:
+      213: 6215468068266151375
+    second: Staff_Epic_StarBurst_164
+  - first:
+      213: -3249321966659674530
+    second: Staff_Epic_StarBurst_165
+  - first:
+      213: 2371678617527482969
+    second: Staff_Epic_StarBurst_166
+  - first:
+      213: 4969418600689229866
+    second: Staff_Epic_StarBurst_167
+  - first:
+      213: -1756521106997313687
+    second: Staff_Epic_StarBurst_168
+  - first:
+      213: 3702208345598411889
+    second: Staff_Epic_StarBurst_169
+  - first:
+      213: 3876011535383491437
+    second: Staff_Epic_StarBurst_170
+  - first:
+      213: 866484977465173835
+    second: Staff_Epic_StarBurst_171
+  - first:
+      213: 4458542991193368939
+    second: Staff_Epic_StarBurst_172
+  - first:
+      213: 5356829128047511964
+    second: Staff_Epic_StarBurst_173
+  - first:
+      213: 275780050367289379
+    second: Staff_Epic_StarBurst_174
+  - first:
+      213: 4321593216395435022
+    second: Staff_Epic_StarBurst_175
+  - first:
+      213: -2323019073407368445
+    second: Staff_Epic_StarBurst_176
+  - first:
+      213: -1439850162621317175
+    second: Staff_Epic_StarBurst_177
+  - first:
+      213: -5552066508174445221
+    second: Staff_Epic_StarBurst_178
+  - first:
+      213: -2692286891638149807
+    second: Staff_Epic_StarBurst_179
+  - first:
+      213: -4095472024492750501
+    second: Staff_Epic_StarBurst_180
+  - first:
+      213: 5414717985431015137
+    second: Staff_Epic_StarBurst_181
+  - first:
+      213: 5228904171236665284
+    second: Staff_Epic_StarBurst_182
+  - first:
+      213: 7482404623478988514
+    second: Staff_Epic_StarBurst_183
+  - first:
+      213: -1550537999544624236
+    second: Staff_Epic_StarBurst_184
+  - first:
+      213: -2631173670240369432
+    second: Staff_Epic_StarBurst_185
+  - first:
+      213: -3191915264950115687
+    second: Staff_Epic_StarBurst_186
+  - first:
+      213: 5590878079355064850
+    second: Staff_Epic_StarBurst_187
+  - first:
+      213: -7544176183426978814
+    second: Staff_Epic_StarBurst_188
+  - first:
+      213: 3759654229395149483
+    second: Staff_Epic_StarBurst_189
+  - first:
+      213: 5900709130608026540
+    second: Staff_Epic_StarBurst_190
+  - first:
+      213: 6979311663276332005
+    second: Staff_Epic_StarBurst_191
+  - first:
+      213: -4886228423517186648
+    second: Staff_Epic_StarBurst_192
+  - first:
+      213: -5536779482632541617
+    second: Staff_Epic_StarBurst_193
+  - first:
+      213: 3911847135168001649
+    second: Staff_Epic_StarBurst_194
+  - first:
+      213: -4364236800602468508
+    second: Staff_Epic_StarBurst_195
+  - first:
+      213: 6825275025506311366
+    second: Staff_Epic_StarBurst_196
+  - first:
+      213: -4330583333066741612
+    second: Staff_Epic_StarBurst_197
+  - first:
+      213: 2537738715194948051
+    second: Staff_Epic_StarBurst_198
+  - first:
+      213: -8795125874988606068
+    second: Staff_Epic_StarBurst_199
+  - first:
+      213: -4738583887066454536
+    second: Staff_Epic_StarBurst_200
+  - first:
+      213: 6622820105142834962
+    second: Staff_Epic_StarBurst_201
+  - first:
+      213: 89770278640482660
+    second: Staff_Epic_StarBurst_202
+  - first:
+      213: 1147324465147113895
+    second: Staff_Epic_StarBurst_203
+  - first:
+      213: 5650222367438983505
+    second: Staff_Epic_StarBurst_204
+  - first:
+      213: 6385836832764381874
+    second: Staff_Epic_StarBurst_205
+  - first:
+      213: -3118256694456690851
+    second: Staff_Epic_StarBurst_206
+  - first:
+      213: 5813985875419114710
+    second: Staff_Epic_StarBurst_207
+  - first:
+      213: 6540040778757220603
+    second: Staff_Epic_StarBurst_208
+  - first:
+      213: 900366901724839579
+    second: Staff_Epic_StarBurst_209
+  - first:
+      213: 5132839212011048292
+    second: Staff_Epic_StarBurst_210
+  - first:
+      213: -3082368585143865451
+    second: Staff_Epic_StarBurst_211
+  - first:
+      213: 7488241979993536115
+    second: Staff_Epic_StarBurst_212
+  - first:
+      213: 3134871224230404709
+    second: Staff_Epic_StarBurst_213
+  - first:
+      213: 1000229846356496526
+    second: Staff_Epic_StarBurst_214
+  - first:
+      213: 2743794166631052112
+    second: Staff_Epic_StarBurst_215
+  - first:
+      213: -4235637037912105330
+    second: Staff_Epic_StarBurst_216
+  - first:
+      213: -8863855475221045164
+    second: Staff_Epic_StarBurst_217
+  - first:
+      213: 4401885528572328324
+    second: Staff_Epic_StarBurst_218
+  - first:
+      213: -1754821904619585867
+    second: Staff_Epic_StarBurst_219
+  - first:
+      213: -367781177693356887
+    second: Staff_Epic_StarBurst_220
+  - first:
+      213: -6238457553560687147
+    second: Staff_Epic_StarBurst_221
+  - first:
+      213: -5689227868121218165
+    second: Staff_Epic_StarBurst_222
+  - first:
+      213: -6635286247729934252
+    second: Staff_Epic_StarBurst_223
+  - first:
+      213: -2754110018076673509
+    second: Staff_Epic_StarBurst_224
+  - first:
+      213: 8192939686832956386
+    second: Staff_Epic_StarBurst_225
+  - first:
+      213: -3368712557636377527
+    second: Staff_Epic_StarBurst_226
+  - first:
+      213: -2406907640062142718
+    second: Staff_Epic_StarBurst_227
+  - first:
+      213: 2624631697485981616
+    second: Staff_Epic_StarBurst_228
+  - first:
+      213: -2400936465796902413
+    second: Staff_Epic_StarBurst_229
+  - first:
+      213: -525651387638320407
+    second: Staff_Epic_StarBurst_230
+  - first:
+      213: 7157124412504110845
+    second: Staff_Epic_StarBurst_231
+  - first:
+      213: 2191275513884124071
+    second: Staff_Epic_StarBurst_232
+  - first:
+      213: 7769114897845801156
+    second: Staff_Epic_StarBurst_233
+  - first:
+      213: -3858829855573493291
+    second: Staff_Epic_StarBurst_234
+  - first:
+      213: 7746742697311604556
+    second: Staff_Epic_StarBurst_235
+  - first:
+      213: -7443178468754664281
+    second: Staff_Epic_StarBurst_236
+  - first:
+      213: 2472767285270658852
+    second: Staff_Epic_StarBurst_237
+  - first:
+      213: 7111246525224346795
+    second: Staff_Epic_StarBurst_238
+  - first:
+      213: 7720606037462083
+    second: Staff_Epic_StarBurst_239
+  - first:
+      213: -8027668825519286990
+    second: Staff_Epic_StarBurst_240
+  - first:
+      213: -3023950398544037866
+    second: Staff_Epic_StarBurst_241
+  - first:
+      213: 8772548186075573402
+    second: Staff_Epic_StarBurst_242
+  - first:
+      213: 6580845409168039973
+    second: Staff_Epic_StarBurst_243
+  - first:
+      213: 1576254805422229669
+    second: Staff_Epic_StarBurst_244
+  - first:
+      213: -9001067529214366195
+    second: Staff_Epic_StarBurst_245
+  - first:
+      213: -8784219102554023667
+    second: Staff_Epic_StarBurst_246
+  - first:
+      213: -8771730145220602867
+    second: Staff_Epic_StarBurst_247
+  - first:
+      213: -212145871314780836
+    second: Staff_Epic_StarBurst_248
+  - first:
+      213: 8865611592023606266
+    second: Staff_Epic_StarBurst_249
+  - first:
+      213: -4459334083130723027
+    second: Staff_Epic_StarBurst_250
+  - first:
+      213: 9034094425883246371
+    second: Staff_Epic_StarBurst_251
+  - first:
+      213: 6403982629943864938
+    second: Staff_Epic_StarBurst_252
+  - first:
+      213: 4964931545039282090
+    second: Staff_Epic_StarBurst_253
+  - first:
+      213: -4311101507366297648
+    second: Staff_Epic_StarBurst_254
+  - first:
+      213: 3897415072501823519
+    second: Staff_Epic_StarBurst_255
+  - first:
+      213: -7369740201779106450
+    second: Staff_Epic_StarBurst_256
+  - first:
+      213: -4003529833323584579
+    second: Staff_Epic_StarBurst_257
+  - first:
+      213: -8107189478373831216
+    second: Staff_Epic_StarBurst_258
+  - first:
+      213: 3387119844164197130
+    second: Staff_Epic_StarBurst_259
+  - first:
+      213: -6015352292022129303
+    second: Staff_Epic_StarBurst_260
+  - first:
+      213: 3551371710691432440
+    second: Staff_Epic_StarBurst_261
+  - first:
+      213: 7497417851592724565
+    second: Staff_Epic_StarBurst_262
+  - first:
+      213: -5996389219809025649
+    second: Staff_Epic_StarBurst_263
+  - first:
+      213: -1813931007426858395
+    second: Staff_Epic_StarBurst_264
+  - first:
+      213: 657343402897901038
+    second: Staff_Epic_StarBurst_265
+  - first:
+      213: -8387545480544467865
+    second: Staff_Epic_StarBurst_266
+  - first:
+      213: 566856633861244729
+    second: Staff_Epic_StarBurst_267
+  - first:
+      213: -4671413481320550449
+    second: Staff_Epic_StarBurst_268
+  - first:
+      213: 4957128809341283910
+    second: Staff_Epic_StarBurst_269
+  - first:
+      213: 6343507403683074379
+    second: Staff_Epic_StarBurst_270
+  - first:
+      213: -6334527194441945951
+    second: Staff_Epic_StarBurst_271
+  - first:
+      213: 3693628008782631975
+    second: Staff_Epic_StarBurst_272
+  - first:
+      213: -779695577155058842
+    second: Staff_Epic_StarBurst_273
+  - first:
+      213: -5205558703975971126
+    second: Staff_Epic_StarBurst_274
+  - first:
+      213: -1327632667602186615
+    second: Staff_Epic_StarBurst_275
+  - first:
+      213: -6727177906064075208
+    second: Staff_Epic_StarBurst_276
+  - first:
+      213: 5988385528637710248
+    second: Staff_Epic_StarBurst_277
+  - first:
+      213: 4116591268394001561
+    second: Staff_Epic_StarBurst_278
+  - first:
+      213: -2153129081186832045
+    second: Staff_Epic_StarBurst_279
+  - first:
+      213: -1558937413656430607
+    second: Staff_Epic_StarBurst_280
+  - first:
+      213: -2631781477463294213
+    second: Staff_Epic_StarBurst_281
+  - first:
+      213: 3364617155138649363
+    second: Staff_Epic_StarBurst_282
+  - first:
+      213: 106913274744217613
+    second: Staff_Epic_StarBurst_283
+  - first:
+      213: 3580245595872322256
+    second: Staff_Epic_StarBurst_284
+  - first:
+      213: -6858777757658346470
+    second: Staff_Epic_StarBurst_285
+  - first:
+      213: 5650483147335582194
+    second: Staff_Epic_StarBurst_286
+  - first:
+      213: 8211866127357316238
+    second: Staff_Epic_StarBurst_287
+  - first:
+      213: -2229697469182865857
+    second: Staff_Epic_StarBurst_288
+  - first:
+      213: -817025687759212898
+    second: Staff_Epic_StarBurst_289
+  - first:
+      213: -9205170760129695205
+    second: Staff_Epic_StarBurst_290
+  - first:
+      213: -3911906892967429859
+    second: Staff_Epic_StarBurst_291
+  - first:
+      213: -2351781239316848187
+    second: Staff_Epic_StarBurst_292
+  - first:
+      213: -6956285826046538144
+    second: Staff_Epic_StarBurst_293
+  - first:
+      213: 8538629594519241209
+    second: Staff_Epic_StarBurst_294
+  - first:
+      213: -5635916937437834957
+    second: Staff_Epic_StarBurst_295
+  - first:
+      213: 6771092340275155436
+    second: Staff_Epic_StarBurst_296
+  - first:
+      213: -447610969707556562
+    second: Staff_Epic_StarBurst_297
+  - first:
+      213: 5887635043748551509
+    second: Staff_Epic_StarBurst_298
+  - first:
+      213: 5333844266052161246
+    second: Staff_Epic_StarBurst_299
+  - first:
+      213: 1725701741222132437
+    second: Staff_Epic_StarBurst_300
+  - first:
+      213: 5726965552602013324
+    second: Staff_Epic_StarBurst_301
+  - first:
+      213: 1465976190494719370
+    second: Staff_Epic_StarBurst_302
+  - first:
+      213: 6510412034468673481
+    second: Staff_Epic_StarBurst_303
+  - first:
+      213: -1894670039427502576
+    second: Staff_Epic_StarBurst_304
+  - first:
+      213: -7496505538274848384
+    second: Staff_Epic_StarBurst_305
+  - first:
+      213: -3984268668503351116
+    second: Staff_Epic_StarBurst_306
+  - first:
+      213: 6226538713891741100
+    second: Staff_Epic_StarBurst_307
+  - first:
+      213: 1332515383149778746
+    second: Staff_Epic_StarBurst_308
+  - first:
+      213: -2034885454057578475
+    second: Staff_Epic_StarBurst_309
+  - first:
+      213: -6979638548306520941
+    second: Staff_Epic_StarBurst_310
+  - first:
+      213: 1519486709334764289
+    second: Staff_Epic_StarBurst_311
+  - first:
+      213: 233527780978591272
+    second: Staff_Epic_StarBurst_312
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b90d339bdb1943642b7e0a7806f9b3ca
+      internalID: 1154973000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b61bf714932c9a4d84c5592e08029f8
+      internalID: 780512215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b44c2f685303f8d45ab35b8fd40b5362
+      internalID: -1104408474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fd82d59017c8344ca5f4279785216b9
+      internalID: 740640755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f47ae4b5179763f48b6007d0313987d6
+      internalID: 564501337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71664e4756ee6354cb72fc4afb1ad749
+      internalID: -258823171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_006
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0303af1c65303b40a69bd27c533d6c1
+      internalID: 150680359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2184a6e02d5111248a489155ab48fa15
+      internalID: -1911744246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_008
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5b41378a6f792a4097b6ed6cc38449b
+      internalID: 1635231777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_009
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87385a2939c0daa4fb21f4ccadbf1358
+      internalID: 797634474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_010
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c6325fb70f42c04996816532efa5c3e
+      internalID: 1851725053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_011
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71705d6dcb566a9459bbe9e650274336
+      internalID: 1727510307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_012
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2681a86c63824414390831ff9207044f
+      internalID: -912704470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_013
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99abffd9a15ae1148b3df606e3d26dfa
+      internalID: -1226234031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5b20850265082247931c4ddc89be7a7
+      internalID: 1038625121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_015
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5626fca59da02df4c9dad1b12acb156f
+      internalID: -1387108586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_016
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 871eebabf914ed4499adbfd35af83c57
+      internalID: 1591837311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_017
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb3f9b6dc696ee4e9be69fd7aea0c41
+      internalID: -1581362027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_018
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1788a2cdfce64d478dda15d901802fd
+      internalID: 161908125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_019
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 486212efd54f3ac46b585915a2c24063
+      internalID: -1183097299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_020
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abec20d723c523c4d8748fe2b2b78285
+      internalID: 36490434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5666b8b059a06fb4ca603ba5c33fa79d
+      internalID: -1506879148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_022
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67719a2c8c13ae140bb8bf5283abaa7f
+      internalID: 2040883086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_023
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1f997a0c8e0963418cc698aec973e05
+      internalID: 834216958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_024
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12f76734e2cd79a488c4ffe0b12f4fc6
+      internalID: -508622600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_025
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ece1732cb8f68479f9a37213cd50e7
+      internalID: -984611951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_026
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3112a43718eac6044a052654bca633f6
+      internalID: 1218147801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_027
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c45f0f9e7a9262944a265ee1bc0ab61e
+      internalID: 327536660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95ad53c05e965d541ad20083742ba5ef
+      internalID: -630445558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_029
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8da7869dc1d57a341b59d2e52e5d4366
+      internalID: -1110365821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_030
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51b1ae5857c91d3408faf83cd2bb6d80
+      internalID: -60587735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_031
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 871075256b2ab4d45b26fa78cd9e3e1b
+      internalID: 1605147739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_032
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4524fadb24f63147852a8cdad1f52c7
+      internalID: -1303183207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_033
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc337f2a389ef7647a4cf9b9a4f2d047
+      internalID: 1856609525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_034
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee18e709eb0529f46ab6ba820276306c
+      internalID: 1938629494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17def99c1a50fa647837c50498c76291
+      internalID: 2025567846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_036
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 063537fc978b40b4184b689bd71fcb91
+      internalID: 1850289801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_037
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 904b1e33cb463ea41900b3f1899be89f
+      internalID: -493493812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_038
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16da002474e558d48af055feab09ee5c
+      internalID: -935119944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_039
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60130f6de188c0044b2be46562b1bce2
+      internalID: -1944984206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_040
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b5f95311bc695b4cbcdc4f0d85a5ebf
+      internalID: 2128487108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_041
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b6b96e16cbf30447980784a600c4b48
+      internalID: -158698336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc75c5977869319478f2757830ec8560
+      internalID: 296837652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_043
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9fd38782d9f44b42952afc1b532d5c4
+      internalID: -68525953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_044
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506143886daaa4d46b3998f5292ea133
+      internalID: 209682283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_045
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c23a7668279dd7e4eb696303ba825a56
+      internalID: -1787708669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_046
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc8843a20c031814eb1bd65625786c8e
+      internalID: -78108419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_047
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e352d48e4f15e654ea35e3a93d82a961
+      internalID: -472433433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_048
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 818f08ae38abe564c86206fcee3537fc
+      internalID: -1564698695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4138f0e68308e2e45b85233a7a4a18a2
+      internalID: 1891406146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_050
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 240538b3e20e8c24e93ca5e91a3b88e3
+      internalID: 620074131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_051
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdcd9f5af3973c84eb99e1689327651c
+      internalID: -1643839092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_052
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cbf6d52acf87db4aa04c21f90da9a26
+      internalID: 1067757333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_053
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58133733257f32c4fb6e5a85d390a4f2
+      internalID: 554709013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarBurst_054
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc313180027ce54293994a831068c90
+      internalID: -934168779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2a8099ce1955422429305039d2234610
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Epic_StarBurst_0: -3856926982606727467
+      Staff_Epic_StarBurst_000: 1154973000
+      Staff_Epic_StarBurst_001: 780512215
+      Staff_Epic_StarBurst_002: -1104408474
+      Staff_Epic_StarBurst_003: 740640755
+      Staff_Epic_StarBurst_004: 564501337
+      Staff_Epic_StarBurst_005: -258823171
+      Staff_Epic_StarBurst_006: 150680359
+      Staff_Epic_StarBurst_007: -1911744246
+      Staff_Epic_StarBurst_008: 1635231777
+      Staff_Epic_StarBurst_009: 797634474
+      Staff_Epic_StarBurst_010: 1851725053
+      Staff_Epic_StarBurst_011: 1727510307
+      Staff_Epic_StarBurst_012: -912704470
+      Staff_Epic_StarBurst_013: -1226234031
+      Staff_Epic_StarBurst_014: 1038625121
+      Staff_Epic_StarBurst_015: -1387108586
+      Staff_Epic_StarBurst_016: 1591837311
+      Staff_Epic_StarBurst_017: -1581362027
+      Staff_Epic_StarBurst_018: 161908125
+      Staff_Epic_StarBurst_019: -1183097299
+      Staff_Epic_StarBurst_020: 36490434
+      Staff_Epic_StarBurst_021: -1506879148
+      Staff_Epic_StarBurst_022: 2040883086
+      Staff_Epic_StarBurst_023: 834216958
+      Staff_Epic_StarBurst_024: -508622600
+      Staff_Epic_StarBurst_025: -984611951
+      Staff_Epic_StarBurst_026: 1218147801
+      Staff_Epic_StarBurst_027: 327536660
+      Staff_Epic_StarBurst_028: -630445558
+      Staff_Epic_StarBurst_029: -1110365821
+      Staff_Epic_StarBurst_030: -60587735
+      Staff_Epic_StarBurst_031: 1605147739
+      Staff_Epic_StarBurst_032: -1303183207
+      Staff_Epic_StarBurst_033: 1856609525
+      Staff_Epic_StarBurst_034: 1938629494
+      Staff_Epic_StarBurst_035: 2025567846
+      Staff_Epic_StarBurst_036: 1850289801
+      Staff_Epic_StarBurst_037: -493493812
+      Staff_Epic_StarBurst_038: -935119944
+      Staff_Epic_StarBurst_039: -1944984206
+      Staff_Epic_StarBurst_040: 2128487108
+      Staff_Epic_StarBurst_041: -158698336
+      Staff_Epic_StarBurst_042: 296837652
+      Staff_Epic_StarBurst_043: -68525953
+      Staff_Epic_StarBurst_044: 209682283
+      Staff_Epic_StarBurst_045: -1787708669
+      Staff_Epic_StarBurst_046: -78108419
+      Staff_Epic_StarBurst_047: -472433433
+      Staff_Epic_StarBurst_048: -1564698695
+      Staff_Epic_StarBurst_049: 1891406146
+      Staff_Epic_StarBurst_050: 620074131
+      Staff_Epic_StarBurst_051: -1643839092
+      Staff_Epic_StarBurst_052: 1067757333
+      Staff_Epic_StarBurst_053: 554709013
+      Staff_Epic_StarBurst_054: -934168779
+      Staff_Epic_StarBurst_1: -7032652250574837181
+      Staff_Epic_StarBurst_10: -4607146196265402265
+      Staff_Epic_StarBurst_100: -7800279736216249447
+      Staff_Epic_StarBurst_101: 4443545083521968792
+      Staff_Epic_StarBurst_102: 6557286191955853826
+      Staff_Epic_StarBurst_103: 1439266665975156961
+      Staff_Epic_StarBurst_104: -5059806331400049529
+      Staff_Epic_StarBurst_105: -7285829346283478087
+      Staff_Epic_StarBurst_106: -3991164058869738356
+      Staff_Epic_StarBurst_107: -3847164379305396124
+      Staff_Epic_StarBurst_108: 7927467797931191286
+      Staff_Epic_StarBurst_109: 9140864659779795828
+      Staff_Epic_StarBurst_11: -4826007107292883575
+      Staff_Epic_StarBurst_110: 3213965414443048663
+      Staff_Epic_StarBurst_111: 2434991428490280162
+      Staff_Epic_StarBurst_112: -8947642253038651856
+      Staff_Epic_StarBurst_113: 8795626808213874234
+      Staff_Epic_StarBurst_114: -4755297128317955056
+      Staff_Epic_StarBurst_115: -1802292844615297375
+      Staff_Epic_StarBurst_116: 4786418804478034867
+      Staff_Epic_StarBurst_117: -1997968730238520329
+      Staff_Epic_StarBurst_118: 3193691409807565259
+      Staff_Epic_StarBurst_119: 7186979225648532073
+      Staff_Epic_StarBurst_12: 3805638822300771667
+      Staff_Epic_StarBurst_120: -4603709613708130319
+      Staff_Epic_StarBurst_121: -1803628672557231369
+      Staff_Epic_StarBurst_122: -3541397912142765000
+      Staff_Epic_StarBurst_123: -7420921036182685940
+      Staff_Epic_StarBurst_124: -5456673252463090944
+      Staff_Epic_StarBurst_125: 8754517599842712294
+      Staff_Epic_StarBurst_126: 1021823357450697423
+      Staff_Epic_StarBurst_127: 8813781653261379693
+      Staff_Epic_StarBurst_128: -2741396678531285335
+      Staff_Epic_StarBurst_129: 6031845539200203199
+      Staff_Epic_StarBurst_13: 3565769826508150134
+      Staff_Epic_StarBurst_130: 8809699685342775069
+      Staff_Epic_StarBurst_131: 9099617949419385054
+      Staff_Epic_StarBurst_132: 1140214628746372943
+      Staff_Epic_StarBurst_133: 8791770429012099384
+      Staff_Epic_StarBurst_134: 1324867097307491013
+      Staff_Epic_StarBurst_135: -8855317104539790197
+      Staff_Epic_StarBurst_136: -974161841463518407
+      Staff_Epic_StarBurst_137: 6978159100578902459
+      Staff_Epic_StarBurst_138: 51392558347488483
+      Staff_Epic_StarBurst_139: 8479688961574307179
+      Staff_Epic_StarBurst_14: -6900326476620428606
+      Staff_Epic_StarBurst_140: -2642738325215158169
+      Staff_Epic_StarBurst_141: -7658568422426890210
+      Staff_Epic_StarBurst_142: 4373127655766413933
+      Staff_Epic_StarBurst_143: -137702225275489768
+      Staff_Epic_StarBurst_144: -396951069403150026
+      Staff_Epic_StarBurst_145: -3968681804172273448
+      Staff_Epic_StarBurst_146: 7714649519621916014
+      Staff_Epic_StarBurst_147: 2686435717589230001
+      Staff_Epic_StarBurst_148: 789278516139160483
+      Staff_Epic_StarBurst_149: 4738342628092625585
+      Staff_Epic_StarBurst_15: -8558193992005934319
+      Staff_Epic_StarBurst_150: -8994315367318547968
+      Staff_Epic_StarBurst_151: -8363494424993537376
+      Staff_Epic_StarBurst_152: -4206814736184022035
+      Staff_Epic_StarBurst_153: -4543870056691801102
+      Staff_Epic_StarBurst_154: 8324521745582487400
+      Staff_Epic_StarBurst_155: -5933072921315617647
+      Staff_Epic_StarBurst_156: -5607145380316499127
+      Staff_Epic_StarBurst_157: 2161839989948236942
+      Staff_Epic_StarBurst_158: 9158016600926248265
+      Staff_Epic_StarBurst_159: 922892970966871934
+      Staff_Epic_StarBurst_16: 6205903417639530814
+      Staff_Epic_StarBurst_160: 685023109251659015
+      Staff_Epic_StarBurst_161: 3514278933977417977
+      Staff_Epic_StarBurst_162: -2248630593601089566
+      Staff_Epic_StarBurst_163: -7792836714785460743
+      Staff_Epic_StarBurst_164: 6215468068266151375
+      Staff_Epic_StarBurst_165: -3249321966659674530
+      Staff_Epic_StarBurst_166: 2371678617527482969
+      Staff_Epic_StarBurst_167: 4969418600689229866
+      Staff_Epic_StarBurst_168: -1756521106997313687
+      Staff_Epic_StarBurst_169: 3702208345598411889
+      Staff_Epic_StarBurst_17: -3439921222231911229
+      Staff_Epic_StarBurst_170: 3876011535383491437
+      Staff_Epic_StarBurst_171: 866484977465173835
+      Staff_Epic_StarBurst_172: 4458542991193368939
+      Staff_Epic_StarBurst_173: 5356829128047511964
+      Staff_Epic_StarBurst_174: 275780050367289379
+      Staff_Epic_StarBurst_175: 4321593216395435022
+      Staff_Epic_StarBurst_176: -2323019073407368445
+      Staff_Epic_StarBurst_177: -1439850162621317175
+      Staff_Epic_StarBurst_178: -5552066508174445221
+      Staff_Epic_StarBurst_179: -2692286891638149807
+      Staff_Epic_StarBurst_18: -2817738196896050785
+      Staff_Epic_StarBurst_180: -4095472024492750501
+      Staff_Epic_StarBurst_181: 5414717985431015137
+      Staff_Epic_StarBurst_182: 5228904171236665284
+      Staff_Epic_StarBurst_183: 7482404623478988514
+      Staff_Epic_StarBurst_184: -1550537999544624236
+      Staff_Epic_StarBurst_185: -2631173670240369432
+      Staff_Epic_StarBurst_186: -3191915264950115687
+      Staff_Epic_StarBurst_187: 5590878079355064850
+      Staff_Epic_StarBurst_188: -7544176183426978814
+      Staff_Epic_StarBurst_189: 3759654229395149483
+      Staff_Epic_StarBurst_19: 2791940453949161537
+      Staff_Epic_StarBurst_190: 5900709130608026540
+      Staff_Epic_StarBurst_191: 6979311663276332005
+      Staff_Epic_StarBurst_192: -4886228423517186648
+      Staff_Epic_StarBurst_193: -5536779482632541617
+      Staff_Epic_StarBurst_194: 3911847135168001649
+      Staff_Epic_StarBurst_195: -4364236800602468508
+      Staff_Epic_StarBurst_196: 6825275025506311366
+      Staff_Epic_StarBurst_197: -4330583333066741612
+      Staff_Epic_StarBurst_198: 2537738715194948051
+      Staff_Epic_StarBurst_199: -8795125874988606068
+      Staff_Epic_StarBurst_2: -5882557783642414888
+      Staff_Epic_StarBurst_20: -8827872251176777364
+      Staff_Epic_StarBurst_200: -4738583887066454536
+      Staff_Epic_StarBurst_201: 6622820105142834962
+      Staff_Epic_StarBurst_202: 89770278640482660
+      Staff_Epic_StarBurst_203: 1147324465147113895
+      Staff_Epic_StarBurst_204: 5650222367438983505
+      Staff_Epic_StarBurst_205: 6385836832764381874
+      Staff_Epic_StarBurst_206: -3118256694456690851
+      Staff_Epic_StarBurst_207: 5813985875419114710
+      Staff_Epic_StarBurst_208: 6540040778757220603
+      Staff_Epic_StarBurst_209: 900366901724839579
+      Staff_Epic_StarBurst_21: -9084108606038844068
+      Staff_Epic_StarBurst_210: 5132839212011048292
+      Staff_Epic_StarBurst_211: -3082368585143865451
+      Staff_Epic_StarBurst_212: 7488241979993536115
+      Staff_Epic_StarBurst_213: 3134871224230404709
+      Staff_Epic_StarBurst_214: 1000229846356496526
+      Staff_Epic_StarBurst_215: 2743794166631052112
+      Staff_Epic_StarBurst_216: -4235637037912105330
+      Staff_Epic_StarBurst_217: -8863855475221045164
+      Staff_Epic_StarBurst_218: 4401885528572328324
+      Staff_Epic_StarBurst_219: -1754821904619585867
+      Staff_Epic_StarBurst_22: 7518202137562245642
+      Staff_Epic_StarBurst_220: -367781177693356887
+      Staff_Epic_StarBurst_221: -6238457553560687147
+      Staff_Epic_StarBurst_222: -5689227868121218165
+      Staff_Epic_StarBurst_223: -6635286247729934252
+      Staff_Epic_StarBurst_224: -2754110018076673509
+      Staff_Epic_StarBurst_225: 8192939686832956386
+      Staff_Epic_StarBurst_226: -3368712557636377527
+      Staff_Epic_StarBurst_227: -2406907640062142718
+      Staff_Epic_StarBurst_228: 2624631697485981616
+      Staff_Epic_StarBurst_229: -2400936465796902413
+      Staff_Epic_StarBurst_23: 3426249850581333357
+      Staff_Epic_StarBurst_230: -525651387638320407
+      Staff_Epic_StarBurst_231: 7157124412504110845
+      Staff_Epic_StarBurst_232: 2191275513884124071
+      Staff_Epic_StarBurst_233: 7769114897845801156
+      Staff_Epic_StarBurst_234: -3858829855573493291
+      Staff_Epic_StarBurst_235: 7746742697311604556
+      Staff_Epic_StarBurst_236: -7443178468754664281
+      Staff_Epic_StarBurst_237: 2472767285270658852
+      Staff_Epic_StarBurst_238: 7111246525224346795
+      Staff_Epic_StarBurst_239: 7720606037462083
+      Staff_Epic_StarBurst_24: 7991253752365153157
+      Staff_Epic_StarBurst_240: -8027668825519286990
+      Staff_Epic_StarBurst_241: -3023950398544037866
+      Staff_Epic_StarBurst_242: 8772548186075573402
+      Staff_Epic_StarBurst_243: 6580845409168039973
+      Staff_Epic_StarBurst_244: 1576254805422229669
+      Staff_Epic_StarBurst_245: -9001067529214366195
+      Staff_Epic_StarBurst_246: -8784219102554023667
+      Staff_Epic_StarBurst_247: -8771730145220602867
+      Staff_Epic_StarBurst_248: -212145871314780836
+      Staff_Epic_StarBurst_249: 8865611592023606266
+      Staff_Epic_StarBurst_25: -6550166562075073621
+      Staff_Epic_StarBurst_250: -4459334083130723027
+      Staff_Epic_StarBurst_251: 9034094425883246371
+      Staff_Epic_StarBurst_252: 6403982629943864938
+      Staff_Epic_StarBurst_253: 4964931545039282090
+      Staff_Epic_StarBurst_254: -4311101507366297648
+      Staff_Epic_StarBurst_255: 3897415072501823519
+      Staff_Epic_StarBurst_256: -7369740201779106450
+      Staff_Epic_StarBurst_257: -4003529833323584579
+      Staff_Epic_StarBurst_258: -8107189478373831216
+      Staff_Epic_StarBurst_259: 3387119844164197130
+      Staff_Epic_StarBurst_26: 8753587630607642144
+      Staff_Epic_StarBurst_260: -6015352292022129303
+      Staff_Epic_StarBurst_261: 3551371710691432440
+      Staff_Epic_StarBurst_262: 7497417851592724565
+      Staff_Epic_StarBurst_263: -5996389219809025649
+      Staff_Epic_StarBurst_264: -1813931007426858395
+      Staff_Epic_StarBurst_265: 657343402897901038
+      Staff_Epic_StarBurst_266: -8387545480544467865
+      Staff_Epic_StarBurst_267: 566856633861244729
+      Staff_Epic_StarBurst_268: -4671413481320550449
+      Staff_Epic_StarBurst_269: 4957128809341283910
+      Staff_Epic_StarBurst_27: 5229183709077418752
+      Staff_Epic_StarBurst_270: 6343507403683074379
+      Staff_Epic_StarBurst_271: -6334527194441945951
+      Staff_Epic_StarBurst_272: 3693628008782631975
+      Staff_Epic_StarBurst_273: -779695577155058842
+      Staff_Epic_StarBurst_274: -5205558703975971126
+      Staff_Epic_StarBurst_275: -1327632667602186615
+      Staff_Epic_StarBurst_276: -6727177906064075208
+      Staff_Epic_StarBurst_277: 5988385528637710248
+      Staff_Epic_StarBurst_278: 4116591268394001561
+      Staff_Epic_StarBurst_279: -2153129081186832045
+      Staff_Epic_StarBurst_28: -9044868649928981309
+      Staff_Epic_StarBurst_280: -1558937413656430607
+      Staff_Epic_StarBurst_281: -2631781477463294213
+      Staff_Epic_StarBurst_282: 3364617155138649363
+      Staff_Epic_StarBurst_283: 106913274744217613
+      Staff_Epic_StarBurst_284: 3580245595872322256
+      Staff_Epic_StarBurst_285: -6858777757658346470
+      Staff_Epic_StarBurst_286: 5650483147335582194
+      Staff_Epic_StarBurst_287: 8211866127357316238
+      Staff_Epic_StarBurst_288: -2229697469182865857
+      Staff_Epic_StarBurst_289: -817025687759212898
+      Staff_Epic_StarBurst_29: 6850058009074665523
+      Staff_Epic_StarBurst_290: -9205170760129695205
+      Staff_Epic_StarBurst_291: -3911906892967429859
+      Staff_Epic_StarBurst_292: -2351781239316848187
+      Staff_Epic_StarBurst_293: -6956285826046538144
+      Staff_Epic_StarBurst_294: 8538629594519241209
+      Staff_Epic_StarBurst_295: -5635916937437834957
+      Staff_Epic_StarBurst_296: 6771092340275155436
+      Staff_Epic_StarBurst_297: -447610969707556562
+      Staff_Epic_StarBurst_298: 5887635043748551509
+      Staff_Epic_StarBurst_299: 5333844266052161246
+      Staff_Epic_StarBurst_3: 9104732962011025985
+      Staff_Epic_StarBurst_30: 4217579581461950092
+      Staff_Epic_StarBurst_300: 1725701741222132437
+      Staff_Epic_StarBurst_301: 5726965552602013324
+      Staff_Epic_StarBurst_302: 1465976190494719370
+      Staff_Epic_StarBurst_303: 6510412034468673481
+      Staff_Epic_StarBurst_304: -1894670039427502576
+      Staff_Epic_StarBurst_305: -7496505538274848384
+      Staff_Epic_StarBurst_306: -3984268668503351116
+      Staff_Epic_StarBurst_307: 6226538713891741100
+      Staff_Epic_StarBurst_308: 1332515383149778746
+      Staff_Epic_StarBurst_309: -2034885454057578475
+      Staff_Epic_StarBurst_31: 7480869484938349362
+      Staff_Epic_StarBurst_310: -6979638548306520941
+      Staff_Epic_StarBurst_311: 1519486709334764289
+      Staff_Epic_StarBurst_312: 233527780978591272
+      Staff_Epic_StarBurst_32: -4856204161422250970
+      Staff_Epic_StarBurst_33: -8078969243895793455
+      Staff_Epic_StarBurst_34: 3373912348481511578
+      Staff_Epic_StarBurst_35: -4397035936004891933
+      Staff_Epic_StarBurst_36: 7301417468936984746
+      Staff_Epic_StarBurst_37: 764005564983443092
+      Staff_Epic_StarBurst_38: 722355653701506924
+      Staff_Epic_StarBurst_39: 1185591095301466210
+      Staff_Epic_StarBurst_4: -7284510467247689158
+      Staff_Epic_StarBurst_40: 2779169609074252627
+      Staff_Epic_StarBurst_41: -7145197381553596771
+      Staff_Epic_StarBurst_42: -7836324069761569107
+      Staff_Epic_StarBurst_43: -4636311017634162302
+      Staff_Epic_StarBurst_44: -8119631565408552908
+      Staff_Epic_StarBurst_45: -630360794540901812
+      Staff_Epic_StarBurst_46: -2008154949983228617
+      Staff_Epic_StarBurst_47: 3361392067810679414
+      Staff_Epic_StarBurst_48: 4093938395938222061
+      Staff_Epic_StarBurst_49: -4793957731756289820
+      Staff_Epic_StarBurst_5: 3654627054722698137
+      Staff_Epic_StarBurst_50: -6895944586852689389
+      Staff_Epic_StarBurst_51: 2347642945331718719
+      Staff_Epic_StarBurst_52: 7076935882644706927
+      Staff_Epic_StarBurst_53: -4395638832365584065
+      Staff_Epic_StarBurst_54: -4216491851000529837
+      Staff_Epic_StarBurst_55: -192077897186831846
+      Staff_Epic_StarBurst_56: -5533340735399463845
+      Staff_Epic_StarBurst_57: -8938307258568241419
+      Staff_Epic_StarBurst_58: 3439157306120918910
+      Staff_Epic_StarBurst_59: 1261013015737801063
+      Staff_Epic_StarBurst_6: -4666928655994828281
+      Staff_Epic_StarBurst_60: -3033984313283431868
+      Staff_Epic_StarBurst_61: -3066892133969974971
+      Staff_Epic_StarBurst_62: 2803689913885924123
+      Staff_Epic_StarBurst_63: 8128973060870911396
+      Staff_Epic_StarBurst_64: -3425579952313704783
+      Staff_Epic_StarBurst_65: -729090407799904496
+      Staff_Epic_StarBurst_66: -1073172005076110349
+      Staff_Epic_StarBurst_67: 5213281659878506302
+      Staff_Epic_StarBurst_68: 1321709438202022368
+      Staff_Epic_StarBurst_69: -2491122392262816072
+      Staff_Epic_StarBurst_7: 7632501737412493729
+      Staff_Epic_StarBurst_70: 5335610242632901762
+      Staff_Epic_StarBurst_71: -8554498497294050668
+      Staff_Epic_StarBurst_72: -5602960224080353623
+      Staff_Epic_StarBurst_73: -2879992035034458826
+      Staff_Epic_StarBurst_74: 2129244673623379546
+      Staff_Epic_StarBurst_75: 4015661710972397568
+      Staff_Epic_StarBurst_76: 4402744025941863685
+      Staff_Epic_StarBurst_77: -6441316277922840800
+      Staff_Epic_StarBurst_78: -7702865343951893241
+      Staff_Epic_StarBurst_79: -3666854056754549536
+      Staff_Epic_StarBurst_8: 5638045957815797849
+      Staff_Epic_StarBurst_80: -5847851826993835824
+      Staff_Epic_StarBurst_81: 5951745082799969469
+      Staff_Epic_StarBurst_82: -1026827711525052031
+      Staff_Epic_StarBurst_83: -5845392815604437627
+      Staff_Epic_StarBurst_84: -7818236373897353205
+      Staff_Epic_StarBurst_85: -4883855111044341830
+      Staff_Epic_StarBurst_86: 8333389426441406206
+      Staff_Epic_StarBurst_87: -4836152563426322092
+      Staff_Epic_StarBurst_88: 8236845873577577294
+      Staff_Epic_StarBurst_89: 6224877243306550217
+      Staff_Epic_StarBurst_9: -5651306426885126673
+      Staff_Epic_StarBurst_90: 6817166139911997933
+      Staff_Epic_StarBurst_91: -3788048514927629830
+      Staff_Epic_StarBurst_92: 855668119221943006
+      Staff_Epic_StarBurst_93: 6664071259726299276
+      Staff_Epic_StarBurst_94: -5547167238587667028
+      Staff_Epic_StarBurst_95: -6109797292244594788
+      Staff_Epic_StarBurst_96: 2302214242879734920
+      Staff_Epic_StarBurst_97: -2283759674015824644
+      Staff_Epic_StarBurst_98: 8644207275197109095
+      Staff_Epic_StarBurst_99: 6659375052660020094
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1962 @@
+fileFormatVersion: 2
+guid: 05e64c36b9d5c7f4099e5904eb383bf6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2153483552016669682
+    second: Bow_Leg_BloodDrain_0
+  - first:
+      213: -1295794144136221964
+    second: Bow_Leg_BloodDrain_1
+  - first:
+      213: -930369075410719960
+    second: Bow_Leg_BloodDrain_2
+  - first:
+      213: 7975532696550458695
+    second: Bow_Leg_BloodDrain_3
+  - first:
+      213: -7997765821737182791
+    second: Bow_Leg_BloodDrain_4
+  - first:
+      213: -2608287518087421468
+    second: Bow_Leg_BloodDrain_5
+  - first:
+      213: 3746309941364200879
+    second: Bow_Leg_BloodDrain_6
+  - first:
+      213: -6811040367996281077
+    second: Bow_Leg_BloodDrain_7
+  - first:
+      213: -5712842517694203981
+    second: Bow_Leg_BloodDrain_8
+  - first:
+      213: 2202889451300143395
+    second: Bow_Leg_BloodDrain_9
+  - first:
+      213: 7393957243152716364
+    second: Bow_Leg_BloodDrain_10
+  - first:
+      213: -7435693217632477831
+    second: Bow_Leg_BloodDrain_11
+  - first:
+      213: 8587613303840113266
+    second: Bow_Leg_BloodDrain_12
+  - first:
+      213: -3101866763647273949
+    second: Bow_Leg_BloodDrain_13
+  - first:
+      213: -6083396167456307489
+    second: Bow_Leg_BloodDrain_14
+  - first:
+      213: -4149537827516181607
+    second: Bow_Leg_BloodDrain_15
+  - first:
+      213: 3349445015372473698
+    second: Bow_Leg_BloodDrain_16
+  - first:
+      213: 222854307847418962
+    second: Bow_Leg_BloodDrain_17
+  - first:
+      213: 4380133514019729443
+    second: Bow_Leg_BloodDrain_18
+  - first:
+      213: -4868636557805222419
+    second: Bow_Leg_BloodDrain_19
+  - first:
+      213: -8403837794740123116
+    second: Bow_Leg_BloodDrain_20
+  - first:
+      213: 5689351564531178998
+    second: Bow_Leg_BloodDrain_21
+  - first:
+      213: -5587356222296029031
+    second: Bow_Leg_BloodDrain_22
+  - first:
+      213: -1837493719713694363
+    second: Bow_Leg_BloodDrain_23
+  - first:
+      213: -8054717310792665459
+    second: Bow_Leg_BloodDrain_24
+  - first:
+      213: 1934379357594330061
+    second: Bow_Leg_BloodDrain_25
+  - first:
+      213: 6923133819515767370
+    second: Bow_Leg_BloodDrain_26
+  - first:
+      213: -8864686086796988617
+    second: Bow_Leg_BloodDrain_27
+  - first:
+      213: -4641135863102242596
+    second: Bow_Leg_BloodDrain_28
+  - first:
+      213: 622440132822931266
+    second: Bow_Leg_BloodDrain_29
+  - first:
+      213: 4521219843460909842
+    second: Bow_Leg_BloodDrain_30
+  - first:
+      213: 4416339874946747977
+    second: Bow_Leg_BloodDrain_31
+  - first:
+      213: -4454207184250732114
+    second: Bow_Leg_BloodDrain_32
+  - first:
+      213: 7245782572891982729
+    second: Bow_Leg_BloodDrain_33
+  - first:
+      213: 8128419534095767919
+    second: Bow_Leg_BloodDrain_34
+  - first:
+      213: 1759961579762785884
+    second: Bow_Leg_BloodDrain_35
+  - first:
+      213: 2724487940079745512
+    second: Bow_Leg_BloodDrain_36
+  - first:
+      213: 8784849022906111928
+    second: Bow_Leg_BloodDrain_37
+  - first:
+      213: -4671296054902002631
+    second: Bow_Leg_BloodDrain_38
+  - first:
+      213: 446515687140309622
+    second: Bow_Leg_BloodDrain_39
+  - first:
+      213: 1190837192386200583
+    second: Bow_Leg_BloodDrain_40
+  - first:
+      213: 8911541505893767456
+    second: Bow_Leg_BloodDrain_41
+  - first:
+      213: -6504834222925699368
+    second: Bow_Leg_BloodDrain_42
+  - first:
+      213: -8714929683430061990
+    second: Bow_Leg_BloodDrain_43
+  - first:
+      213: -7062546009574083344
+    second: Bow_Leg_BloodDrain_44
+  - first:
+      213: -7325106739493872631
+    second: Bow_Leg_BloodDrain_45
+  - first:
+      213: -1938352278018009159
+    second: Bow_Leg_BloodDrain_46
+  - first:
+      213: -6070478577322390969
+    second: Bow_Leg_BloodDrain_47
+  - first:
+      213: -1589781217634215184
+    second: Bow_Leg_BloodDrain_48
+  - first:
+      213: -6603626531906205907
+    second: Bow_Leg_BloodDrain_49
+  - first:
+      213: -5315650429786916410
+    second: Bow_Leg_BloodDrain_50
+  - first:
+      213: 498918742136041164
+    second: Bow_Leg_BloodDrain_51
+  - first:
+      213: -5071632636875167338
+    second: Bow_Leg_BloodDrain_52
+  - first:
+      213: 4512419091985606155
+    second: Bow_Leg_BloodDrain_53
+  - first:
+      213: -2788054796216950151
+    second: Bow_Leg_BloodDrain_54
+  - first:
+      213: 7380274435741698380
+    second: Bow_Leg_BloodDrain_55
+  - first:
+      213: -5667451364649686100
+    second: Bow_Leg_BloodDrain_56
+  - first:
+      213: -395579427623876016
+    second: Bow_Leg_BloodDrain_57
+  - first:
+      213: 8235896288648698192
+    second: Bow_Leg_BloodDrain_58
+  - first:
+      213: -5658667118032652068
+    second: Bow_Leg_BloodDrain_59
+  - first:
+      213: 246626050594446218
+    second: Bow_Leg_BloodDrain_60
+  - first:
+      213: -243174480718393562
+    second: Bow_Leg_BloodDrain_61
+  - first:
+      213: 5891585667132277653
+    second: Bow_Leg_BloodDrain_62
+  - first:
+      213: 7196578465977936644
+    second: Bow_Leg_BloodDrain_63
+  - first:
+      213: -2893653962009815108
+    second: Bow_Leg_BloodDrain_64
+  - first:
+      213: 4453127514392534951
+    second: Bow_Leg_BloodDrain_65
+  - first:
+      213: -178609600115027977
+    second: Bow_Leg_BloodDrain_66
+  - first:
+      213: 7225509208830715313
+    second: Bow_Leg_BloodDrain_67
+  - first:
+      213: 5716109583684003460
+    second: Bow_Leg_BloodDrain_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd1d40cd3a71cf4489e1026ff638443a
+      internalID: 1229287469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_001
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 900
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec1c853bef7302c43bfdc2f886dd3ef6
+      internalID: -30695817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_002
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 900
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7279147caba1dc49baf773f8811f759
+      internalID: 1677415678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_003
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 900
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35304ae5df9cb834da3323bb9d18ebbf
+      internalID: -32953606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_004
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 900
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a49d6626d497acd4c803f7668441f157
+      internalID: 1082381771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_005
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 900
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcd99850e6f3f3f45b59eb69f0172d89
+      internalID: -870065895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_006
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 900
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 295880b83a853134186aec87013c16c5
+      internalID: -1143692364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e76d19bacda440f4095291ebf7f684d0
+      internalID: -307990779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_008
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 800
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eb5f271e3057e44184ed8b241bac63f
+      internalID: -1913278678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_009
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 800
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e19ddef36b602848b72168ddffbaef5
+      internalID: 563258350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_010
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 800
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d9303fab6c0f18448f2b53aaa05662e
+      internalID: -1603662447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_011
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 800
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82c0cb23d992934418004f737076e1c1
+      internalID: 1102701143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_012
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 800
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d52ca7325ed1c7f4e9ba42d5fda41e59
+      internalID: 430451157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_013
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 800
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adad078fcedb061479153821d8068b74
+      internalID: 2040423088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 700
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d584b139caa1a34e9fe74e495a49fb8
+      internalID: -2118290840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_015
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 700
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0772c02b63d25744e81e9fbdc7244dc9
+      internalID: -123936196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_016
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 700
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa17f3aeaa5f26442879afa3d1438420
+      internalID: 1569378390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_017
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 700
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0112fbe2e3f5dff478036088a9d9e84b
+      internalID: -903796153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_018
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 700
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1b3ca4d02b898b48bff6a6bedb1cd2a
+      internalID: -1563287363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_019
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 700
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89a0ff0b66d580947a4a43f8437b4bf7
+      internalID: -133533735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_020
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 700
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59cf9dd746620f64da5b4b8e7b561a71
+      internalID: 875547035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c514a386d20eaad49877084d730da3ad
+      internalID: -999658365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_022
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 600
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b138b0271d176b4bb3ee5e7bfa889f7
+      internalID: -1230318722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_023
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 600
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 456c456b5702f314dac3e4e729f58172
+      internalID: -1844574078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_024
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 600
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17a018c10f967b44fb28621fe25e6079
+      internalID: -562547344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_025
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 600
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4a7835e3551a5d40b87c2d761300473
+      internalID: 661391647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_026
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 600
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b00961d5edb7804ebdc03e25853b6b3
+      internalID: -1920102047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_027
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 600
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4f934234b13a4a4e908d1aa522e593e
+      internalID: 1354749300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09f616213357a724ea0896d9222f2f68
+      internalID: 1692164535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_029
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 500
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85ceb1f286c9d9043ad62915491a8981
+      internalID: 155380419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_030
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 500
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acea5e3e20468d648a74b9a5bf0d0314
+      internalID: 706881587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_031
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 500
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01d6d1a60b8e47242b44dbe39204b2bb
+      internalID: -899094525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_032
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 500
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d010888defa93444b46c4c0ef5d76b7
+      internalID: 1496777676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_033
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 500
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 800946ff42e84884fa5fc533c6cb7998
+      internalID: 1233332283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_034
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 500
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c19012d92d3e76d468fb705d6685e598
+      internalID: -483925050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2dd1beeeaae904cb6ea97b8b4d53e2
+      internalID: 126845603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_036
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 400
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d48c1a07ad3404541acbdfad611b95c0
+      internalID: 397483432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_037
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 400
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d3ed335473bb79448ef2c586f240468
+      internalID: 978072427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_038
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 400
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e901dbf91ce2e1a4394c388396864d0e
+      internalID: -334123263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_039
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 400
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a28c12ca603f85f41a4744681e64354e
+      internalID: -759707504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_040
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 400
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85d28a0f0bb05e2498f3bb1f9c3d56d0
+      internalID: -1251616924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_041
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 400
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6861e65aff89e2449aafb12db3b14fa
+      internalID: -1444217041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e71ce82db3883c740b54570eeaa5fb7d
+      internalID: -676354085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_043
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 300
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 573537239108e794692b4f118d8f15af
+      internalID: -1039940706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_044
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 300
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75383aa7dcc4bbb4b96aebf79abccf2c
+      internalID: -413660712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_045
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 300
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4126f4010ad9d4a8d7462ebcde601a
+      internalID: 1224632553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_046
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 300
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc8276ce7094d3e46adb9f32b890bded
+      internalID: 715852155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_047
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 300
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd4778f205accd54c8863c5e85f9b336
+      internalID: 1835282551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_048
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 300
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6b6b2b16ce1e5e4f9fc56c632cfd7cb
+      internalID: 41547434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f66d0e780157f74f9216fb734eb9d3c
+      internalID: 1856872280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_050
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 200
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17abba8e9fe5a464eba08fd669848ddd
+      internalID: -968478124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_051
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 200
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96ac7c235c6811742a063eb60abc4628
+      internalID: -1291341462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_052
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 200
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b2318ed14eea30489128ca14bd1f4f9
+      internalID: -384263110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_053
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 200
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a74c227051875b48b6b6283a9fd273a
+      internalID: 2122368924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_054
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 200
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05f9787c2450aac4c8059b551b531ea8
+      internalID: 943369183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_055
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 200
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 590eed9b905a2dc42b0b375e99ea4cfe
+      internalID: 1105598363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 672f4449ccc9e1f4a991e52594279ac2
+      internalID: 260229785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_057
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 100
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f0bd0a4c71e5b840b31fc2861a3376c
+      internalID: 1136439914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_058
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 100
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f89647201ddd62d4ea1205c39c88e240
+      internalID: 51115197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_059
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 100
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fa832fc7be17fa40b2731fce1cdda9f
+      internalID: -957066738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_060
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 100
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6cedb8eb5d985b468c05d1c57242dd0
+      internalID: 504339535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_061
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 100
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f9ad985aa7e36242b29f0d4b668932a
+      internalID: -85488520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_062
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 100
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3de89547d44947f4ca7cb27ec38dfec3
+      internalID: 1534959162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b3bad6bc1103114ba0439dea5cec56f
+      internalID: 1476534507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_064
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 0
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 956a4831142bd3840ab5dea5d4f4c190
+      internalID: 1123071881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_065
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 0
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f232f18912a9ac641a205ef9fd567b51
+      internalID: 650548320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodDrain_066
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 0
+        width: 184
+        height: 100
+      alignment: 9
+      pivot: {x: 0.19565217, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af1ac1e59b5e83d4ba290e9fcf706d68
+      internalID: 1872243112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f77fa9e12a35dc84e97cd241f07660a3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Leg_BloodDrain_0: -2153483552016669682
+      Bow_Leg_BloodDrain_000: 1229287469
+      Bow_Leg_BloodDrain_001: -30695817
+      Bow_Leg_BloodDrain_002: 1677415678
+      Bow_Leg_BloodDrain_003: -32953606
+      Bow_Leg_BloodDrain_004: 1082381771
+      Bow_Leg_BloodDrain_005: -870065895
+      Bow_Leg_BloodDrain_006: -1143692364
+      Bow_Leg_BloodDrain_007: -307990779
+      Bow_Leg_BloodDrain_008: -1913278678
+      Bow_Leg_BloodDrain_009: 563258350
+      Bow_Leg_BloodDrain_010: -1603662447
+      Bow_Leg_BloodDrain_011: 1102701143
+      Bow_Leg_BloodDrain_012: 430451157
+      Bow_Leg_BloodDrain_013: 2040423088
+      Bow_Leg_BloodDrain_014: -2118290840
+      Bow_Leg_BloodDrain_015: -123936196
+      Bow_Leg_BloodDrain_016: 1569378390
+      Bow_Leg_BloodDrain_017: -903796153
+      Bow_Leg_BloodDrain_018: -1563287363
+      Bow_Leg_BloodDrain_019: -133533735
+      Bow_Leg_BloodDrain_020: 875547035
+      Bow_Leg_BloodDrain_021: -999658365
+      Bow_Leg_BloodDrain_022: -1230318722
+      Bow_Leg_BloodDrain_023: -1844574078
+      Bow_Leg_BloodDrain_024: -562547344
+      Bow_Leg_BloodDrain_025: 661391647
+      Bow_Leg_BloodDrain_026: -1920102047
+      Bow_Leg_BloodDrain_027: 1354749300
+      Bow_Leg_BloodDrain_028: 1692164535
+      Bow_Leg_BloodDrain_029: 155380419
+      Bow_Leg_BloodDrain_030: 706881587
+      Bow_Leg_BloodDrain_031: -899094525
+      Bow_Leg_BloodDrain_032: 1496777676
+      Bow_Leg_BloodDrain_033: 1233332283
+      Bow_Leg_BloodDrain_034: -483925050
+      Bow_Leg_BloodDrain_035: 126845603
+      Bow_Leg_BloodDrain_036: 397483432
+      Bow_Leg_BloodDrain_037: 978072427
+      Bow_Leg_BloodDrain_038: -334123263
+      Bow_Leg_BloodDrain_039: -759707504
+      Bow_Leg_BloodDrain_040: -1251616924
+      Bow_Leg_BloodDrain_041: -1444217041
+      Bow_Leg_BloodDrain_042: -676354085
+      Bow_Leg_BloodDrain_043: -1039940706
+      Bow_Leg_BloodDrain_044: -413660712
+      Bow_Leg_BloodDrain_045: 1224632553
+      Bow_Leg_BloodDrain_046: 715852155
+      Bow_Leg_BloodDrain_047: 1835282551
+      Bow_Leg_BloodDrain_048: 41547434
+      Bow_Leg_BloodDrain_049: 1856872280
+      Bow_Leg_BloodDrain_050: -968478124
+      Bow_Leg_BloodDrain_051: -1291341462
+      Bow_Leg_BloodDrain_052: -384263110
+      Bow_Leg_BloodDrain_053: 2122368924
+      Bow_Leg_BloodDrain_054: 943369183
+      Bow_Leg_BloodDrain_055: 1105598363
+      Bow_Leg_BloodDrain_056: 260229785
+      Bow_Leg_BloodDrain_057: 1136439914
+      Bow_Leg_BloodDrain_058: 51115197
+      Bow_Leg_BloodDrain_059: -957066738
+      Bow_Leg_BloodDrain_060: 504339535
+      Bow_Leg_BloodDrain_061: -85488520
+      Bow_Leg_BloodDrain_062: 1534959162
+      Bow_Leg_BloodDrain_063: 1476534507
+      Bow_Leg_BloodDrain_064: 1123071881
+      Bow_Leg_BloodDrain_065: 650548320
+      Bow_Leg_BloodDrain_066: 1872243112
+      Bow_Leg_BloodDrain_1: -1295794144136221964
+      Bow_Leg_BloodDrain_10: 7393957243152716364
+      Bow_Leg_BloodDrain_11: -7435693217632477831
+      Bow_Leg_BloodDrain_12: 8587613303840113266
+      Bow_Leg_BloodDrain_13: -3101866763647273949
+      Bow_Leg_BloodDrain_14: -6083396167456307489
+      Bow_Leg_BloodDrain_15: -4149537827516181607
+      Bow_Leg_BloodDrain_16: 3349445015372473698
+      Bow_Leg_BloodDrain_17: 222854307847418962
+      Bow_Leg_BloodDrain_18: 4380133514019729443
+      Bow_Leg_BloodDrain_19: -4868636557805222419
+      Bow_Leg_BloodDrain_2: -930369075410719960
+      Bow_Leg_BloodDrain_20: -8403837794740123116
+      Bow_Leg_BloodDrain_21: 5689351564531178998
+      Bow_Leg_BloodDrain_22: -5587356222296029031
+      Bow_Leg_BloodDrain_23: -1837493719713694363
+      Bow_Leg_BloodDrain_24: -8054717310792665459
+      Bow_Leg_BloodDrain_25: 1934379357594330061
+      Bow_Leg_BloodDrain_26: 6923133819515767370
+      Bow_Leg_BloodDrain_27: -8864686086796988617
+      Bow_Leg_BloodDrain_28: -4641135863102242596
+      Bow_Leg_BloodDrain_29: 622440132822931266
+      Bow_Leg_BloodDrain_3: 7975532696550458695
+      Bow_Leg_BloodDrain_30: 4521219843460909842
+      Bow_Leg_BloodDrain_31: 4416339874946747977
+      Bow_Leg_BloodDrain_32: -4454207184250732114
+      Bow_Leg_BloodDrain_33: 7245782572891982729
+      Bow_Leg_BloodDrain_34: 8128419534095767919
+      Bow_Leg_BloodDrain_35: 1759961579762785884
+      Bow_Leg_BloodDrain_36: 2724487940079745512
+      Bow_Leg_BloodDrain_37: 8784849022906111928
+      Bow_Leg_BloodDrain_38: -4671296054902002631
+      Bow_Leg_BloodDrain_39: 446515687140309622
+      Bow_Leg_BloodDrain_4: -7997765821737182791
+      Bow_Leg_BloodDrain_40: 1190837192386200583
+      Bow_Leg_BloodDrain_41: 8911541505893767456
+      Bow_Leg_BloodDrain_42: -6504834222925699368
+      Bow_Leg_BloodDrain_43: -8714929683430061990
+      Bow_Leg_BloodDrain_44: -7062546009574083344
+      Bow_Leg_BloodDrain_45: -7325106739493872631
+      Bow_Leg_BloodDrain_46: -1938352278018009159
+      Bow_Leg_BloodDrain_47: -6070478577322390969
+      Bow_Leg_BloodDrain_48: -1589781217634215184
+      Bow_Leg_BloodDrain_49: -6603626531906205907
+      Bow_Leg_BloodDrain_5: -2608287518087421468
+      Bow_Leg_BloodDrain_50: -5315650429786916410
+      Bow_Leg_BloodDrain_51: 498918742136041164
+      Bow_Leg_BloodDrain_52: -5071632636875167338
+      Bow_Leg_BloodDrain_53: 4512419091985606155
+      Bow_Leg_BloodDrain_54: -2788054796216950151
+      Bow_Leg_BloodDrain_55: 7380274435741698380
+      Bow_Leg_BloodDrain_56: -5667451364649686100
+      Bow_Leg_BloodDrain_57: -395579427623876016
+      Bow_Leg_BloodDrain_58: 8235896288648698192
+      Bow_Leg_BloodDrain_59: -5658667118032652068
+      Bow_Leg_BloodDrain_6: 3746309941364200879
+      Bow_Leg_BloodDrain_60: 246626050594446218
+      Bow_Leg_BloodDrain_61: -243174480718393562
+      Bow_Leg_BloodDrain_62: 5891585667132277653
+      Bow_Leg_BloodDrain_63: 7196578465977936644
+      Bow_Leg_BloodDrain_64: -2893653962009815108
+      Bow_Leg_BloodDrain_65: 4453127514392534951
+      Bow_Leg_BloodDrain_66: -178609600115027977
+      Bow_Leg_BloodDrain_67: 7225509208830715313
+      Bow_Leg_BloodDrain_68: 5716109583684003460
+      Bow_Leg_BloodDrain_7: -6811040367996281077
+      Bow_Leg_BloodDrain_8: -5712842517694203981
+      Bow_Leg_BloodDrain_9: 2202889451300143395
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

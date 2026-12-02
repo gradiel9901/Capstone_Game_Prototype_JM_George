@@ -1,0 +1,1008 @@
+fileFormatVersion: 2
+guid: 3e34a0d32e2278147bdbe762423488ac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3830103040895721151
+    second: Sword_Epic_Hit1_DoubleSlash_0
+  - first:
+      213: -4710877679207824079
+    second: Sword_Epic_Hit1_DoubleSlash_1
+  - first:
+      213: -1191541559155794272
+    second: Sword_Epic_Hit1_DoubleSlash_2
+  - first:
+      213: -2304224817536044592
+    second: Sword_Epic_Hit1_DoubleSlash_3
+  - first:
+      213: 1594453848161400810
+    second: Sword_Epic_Hit1_DoubleSlash_4
+  - first:
+      213: -9098172059305710705
+    second: Sword_Epic_Hit1_DoubleSlash_5
+  - first:
+      213: -6282140601695388036
+    second: Sword_Epic_Hit1_DoubleSlash_6
+  - first:
+      213: 1715518951692802525
+    second: Sword_Epic_Hit1_DoubleSlash_7
+  - first:
+      213: 4613366225548968786
+    second: Sword_Epic_Hit1_DoubleSlash_8
+  - first:
+      213: -292180216481613262
+    second: Sword_Epic_Hit1_DoubleSlash_9
+  - first:
+      213: -5250851367326998927
+    second: Sword_Epic_Hit1_DoubleSlash_10
+  - first:
+      213: -5109359282423024030
+    second: Sword_Epic_Hit1_DoubleSlash_11
+  - first:
+      213: -807399942586684
+    second: Sword_Epic_Hit1_DoubleSlash_12
+  - first:
+      213: 6789672832999813901
+    second: Sword_Epic_Hit1_DoubleSlash_13
+  - first:
+      213: 3609118282749444262
+    second: Sword_Epic_Hit1_DoubleSlash_14
+  - first:
+      213: -2365031382080134188
+    second: Sword_Epic_Hit1_DoubleSlash_15
+  - first:
+      213: 6620947725427491411
+    second: Sword_Epic_Hit1_DoubleSlash_16
+  - first:
+      213: -3891070179157714763
+    second: Sword_Epic_Hit1_DoubleSlash_17
+  - first:
+      213: -5481487827969450757
+    second: Sword_Epic_Hit1_DoubleSlash_18
+  - first:
+      213: 8730026284224491239
+    second: Sword_Epic_Hit1_DoubleSlash_19
+  - first:
+      213: -6366807277459921005
+    second: Sword_Epic_Hit1_DoubleSlash_20
+  - first:
+      213: 3677730583051961496
+    second: Sword_Epic_Hit1_DoubleSlash_21
+  - first:
+      213: -5487935655098342054
+    second: Sword_Epic_Hit1_DoubleSlash_22
+  - first:
+      213: -888863400459665229
+    second: Sword_Epic_Hit1_DoubleSlash_23
+  - first:
+      213: -4988325765219159553
+    second: Sword_Epic_Hit1_DoubleSlash_24
+  - first:
+      213: -5093551528671428746
+    second: Sword_Epic_Hit1_DoubleSlash_25
+  - first:
+      213: -6234323951897766931
+    second: Sword_Epic_Hit1_DoubleSlash_26
+  - first:
+      213: -4406803574174887375
+    second: Sword_Epic_Hit1_DoubleSlash_27
+  - first:
+      213: 4351951405962752334
+    second: Sword_Epic_Hit1_DoubleSlash_28
+  - first:
+      213: -1192520264599314920
+    second: Sword_Epic_Hit1_DoubleSlash_29
+  - first:
+      213: 7742222497459152343
+    second: Sword_Epic_Hit1_DoubleSlash_30
+  - first:
+      213: 7124115948988546621
+    second: Sword_Epic_Hit1_DoubleSlash_31
+  - first:
+      213: 3811169224545831712
+    second: Sword_Epic_Hit1_DoubleSlash_32
+  - first:
+      213: -5439571393626704386
+    second: Sword_Epic_Hit1_DoubleSlash_33
+  - first:
+      213: -3999005486795583484
+    second: Sword_Epic_Hit1_DoubleSlash_34
+  - first:
+      213: 5808030713023788218
+    second: Sword_Epic_Hit1_DoubleSlash_35
+  - first:
+      213: -3366490419222842340
+    second: Sword_Epic_Hit1_DoubleSlash_36
+  - first:
+      213: 2874531592749265807
+    second: Sword_Epic_Hit1_DoubleSlash_37
+  - first:
+      213: 7855372010307243417
+    second: Sword_Epic_Hit1_DoubleSlash_38
+  - first:
+      213: 5940272120646625039
+    second: Sword_Epic_Hit1_DoubleSlash_39
+  - first:
+      213: 7692479778208166561
+    second: Sword_Epic_Hit1_DoubleSlash_40
+  - first:
+      213: 4238364019255120026
+    second: Sword_Epic_Hit1_DoubleSlash_41
+  - first:
+      213: -1947936216995234599
+    second: Sword_Epic_Hit1_DoubleSlash_42
+  - first:
+      213: -4440923330358639899
+    second: Sword_Epic_Hit1_DoubleSlash_43
+  - first:
+      213: -2802878744447712578
+    second: Sword_Epic_Hit1_DoubleSlash_44
+  - first:
+      213: 7310084650099479054
+    second: Sword_Epic_Hit1_DoubleSlash_45
+  - first:
+      213: 7438277439273039381
+    second: Sword_Epic_Hit1_DoubleSlash_46
+  - first:
+      213: 1122228185578862904
+    second: Sword_Epic_Hit1_DoubleSlash_47
+  - first:
+      213: 1424442670191419302
+    second: Sword_Epic_Hit1_DoubleSlash_48
+  - first:
+      213: 3955459392002158178
+    second: Sword_Epic_Hit1_DoubleSlash_49
+  - first:
+      213: -6482149399457144239
+    second: Sword_Epic_Hit1_DoubleSlash_50
+  - first:
+      213: -9132882173612584619
+    second: Sword_Epic_Hit1_DoubleSlash_51
+  - first:
+      213: 7086841561691430944
+    second: Sword_Epic_Hit1_DoubleSlash_52
+  - first:
+      213: 5484495984686049061
+    second: Sword_Epic_Hit1_DoubleSlash_53
+  - first:
+      213: 6504558319561361924
+    second: Sword_Epic_Hit1_DoubleSlash_54
+  - first:
+      213: 5629617256806029430
+    second: Sword_Epic_Hit1_DoubleSlash_55
+  - first:
+      213: -9222456710167097883
+    second: Sword_Epic_Hit1_DoubleSlash_56
+  - first:
+      213: -6553718812946567442
+    second: Sword_Epic_Hit1_DoubleSlash_57
+  - first:
+      213: 4010939398854015944
+    second: Sword_Epic_Hit1_DoubleSlash_58
+  - first:
+      213: -2113978558390542513
+    second: Sword_Epic_Hit1_DoubleSlash_59
+  - first:
+      213: -3494826243832561937
+    second: Sword_Epic_Hit1_DoubleSlash_60
+  - first:
+      213: -6605312745039588366
+    second: Sword_Epic_Hit1_DoubleSlash_61
+  - first:
+      213: 2008303249553863065
+    second: Sword_Epic_Hit1_DoubleSlash_62
+  - first:
+      213: -781430758262515908
+    second: Sword_Epic_Hit1_DoubleSlash_63
+  - first:
+      213: 8605953107044181950
+    second: Sword_Epic_Hit1_DoubleSlash_64
+  - first:
+      213: -8920521533904091149
+    second: Sword_Epic_Hit1_DoubleSlash_65
+  - first:
+      213: -4910328243684565090
+    second: Sword_Epic_Hit1_DoubleSlash_66
+  - first:
+      213: -7211640019586027377
+    second: Sword_Epic_Hit1_DoubleSlash_67
+  - first:
+      213: 7046424881458750473
+    second: Sword_Epic_Hit1_DoubleSlash_68
+  - first:
+      213: 1653870146620937311
+    second: Sword_Epic_Hit1_DoubleSlash_69
+  - first:
+      213: -1272948012521433860
+    second: Sword_Epic_Hit1_DoubleSlash_70
+  - first:
+      213: 8221411047991946926
+    second: Sword_Epic_Hit1_DoubleSlash_71
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e20677e35388c14bbaf52ff32f2d16a
+      internalID: 324785269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_001
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 715a1de9039045542815f0f4ab34b7f2
+      internalID: -1677017853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_002
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75a37a83a20767f44a40d8c61e813d60
+      internalID: 698584244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_003
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac10396d2940a2d4aba819d2eb5c6f29
+      internalID: 582621852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_004
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 432
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dc8308e116f13944b020fea7fe7b7da
+      internalID: -1957258794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 316de5e6ab2952544b7ed118e649043c
+      internalID: -1576200873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_006
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d55025ba0819d4e808c1f7fb8867d4
+      internalID: 811123285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_007
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29694e802165f084a97a0303ee41667c
+      internalID: 1077307508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_008
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 826aee084d441d349961070a2911b328
+      internalID: -438946269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_009
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 324
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b16dd68d654b39e4cb315296a85638bd
+      internalID: -590665153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1cf5ce13382bdd40ba785df83fcea74
+      internalID: 919388530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_011
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e516c8993410af94ea72a99a4a6ee3dc
+      internalID: 843793927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_012
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2469608ff0b85bd4faea0df393479299
+      internalID: -1227227297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_013
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 703f44ee32cb27149bbc138eb9cfc7b7
+      internalID: -547225162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_014
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 216
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0fdd5226b11648468cb154fb4304486
+      internalID: -1209447462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6f4213b2ac77ba4f8f259924e6e3d33
+      internalID: 1243090506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_016
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95302d0c19fc42344b49c987837513ae
+      internalID: 199608904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_017
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1673dfe46ce75f542b74b70c57ec7112
+      internalID: -1303749620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_018
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de2347a72d36b6d46952341b998df05b
+      internalID: 830922476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_019
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 108
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f737b765e5f8cb34ead91233f6a5a315
+      internalID: -1546332844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8eb2d61c4a0fc24ba9d7b6b203dbdb7
+      internalID: 2040909662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_021
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ac46f3dd84223a42bed0b285a7e4b17
+      internalID: -1710239724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_022
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3d9b0f9030ad694f91e1d9aca1b4d9f
+      internalID: 1476605870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_023
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af3e5a51d2971a148ba3ccee5d7879ac
+      internalID: -1077097862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_Hit1_DoubleSlash_024
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 0
+        width: 164
+        height: 108
+      alignment: 9
+      pivot: {x: 0.2682927, y: 0.14814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3f1a6c3fa4e8fe4484740d334977df5
+      internalID: -154217589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 63dbeaccd6f48974f9956bcd80f17e34
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Epic_Hit1_DoubleSlash_0: 3830103040895721151
+      Sword_Epic_Hit1_DoubleSlash_000: 324785269
+      Sword_Epic_Hit1_DoubleSlash_001: -1677017853
+      Sword_Epic_Hit1_DoubleSlash_002: 698584244
+      Sword_Epic_Hit1_DoubleSlash_003: 582621852
+      Sword_Epic_Hit1_DoubleSlash_004: -1957258794
+      Sword_Epic_Hit1_DoubleSlash_005: -1576200873
+      Sword_Epic_Hit1_DoubleSlash_006: 811123285
+      Sword_Epic_Hit1_DoubleSlash_007: 1077307508
+      Sword_Epic_Hit1_DoubleSlash_008: -438946269
+      Sword_Epic_Hit1_DoubleSlash_009: -590665153
+      Sword_Epic_Hit1_DoubleSlash_010: 919388530
+      Sword_Epic_Hit1_DoubleSlash_011: 843793927
+      Sword_Epic_Hit1_DoubleSlash_012: -1227227297
+      Sword_Epic_Hit1_DoubleSlash_013: -547225162
+      Sword_Epic_Hit1_DoubleSlash_014: -1209447462
+      Sword_Epic_Hit1_DoubleSlash_015: 1243090506
+      Sword_Epic_Hit1_DoubleSlash_016: 199608904
+      Sword_Epic_Hit1_DoubleSlash_017: -1303749620
+      Sword_Epic_Hit1_DoubleSlash_018: 830922476
+      Sword_Epic_Hit1_DoubleSlash_019: -1546332844
+      Sword_Epic_Hit1_DoubleSlash_020: 2040909662
+      Sword_Epic_Hit1_DoubleSlash_021: -1710239724
+      Sword_Epic_Hit1_DoubleSlash_022: 1476605870
+      Sword_Epic_Hit1_DoubleSlash_023: -1077097862
+      Sword_Epic_Hit1_DoubleSlash_024: -154217589
+      Sword_Epic_Hit1_DoubleSlash_1: -4710877679207824079
+      Sword_Epic_Hit1_DoubleSlash_10: -5250851367326998927
+      Sword_Epic_Hit1_DoubleSlash_11: -5109359282423024030
+      Sword_Epic_Hit1_DoubleSlash_12: -807399942586684
+      Sword_Epic_Hit1_DoubleSlash_13: 6789672832999813901
+      Sword_Epic_Hit1_DoubleSlash_14: 3609118282749444262
+      Sword_Epic_Hit1_DoubleSlash_15: -2365031382080134188
+      Sword_Epic_Hit1_DoubleSlash_16: 6620947725427491411
+      Sword_Epic_Hit1_DoubleSlash_17: -3891070179157714763
+      Sword_Epic_Hit1_DoubleSlash_18: -5481487827969450757
+      Sword_Epic_Hit1_DoubleSlash_19: 8730026284224491239
+      Sword_Epic_Hit1_DoubleSlash_2: -1191541559155794272
+      Sword_Epic_Hit1_DoubleSlash_20: -6366807277459921005
+      Sword_Epic_Hit1_DoubleSlash_21: 3677730583051961496
+      Sword_Epic_Hit1_DoubleSlash_22: -5487935655098342054
+      Sword_Epic_Hit1_DoubleSlash_23: -888863400459665229
+      Sword_Epic_Hit1_DoubleSlash_24: -4988325765219159553
+      Sword_Epic_Hit1_DoubleSlash_25: -5093551528671428746
+      Sword_Epic_Hit1_DoubleSlash_26: -6234323951897766931
+      Sword_Epic_Hit1_DoubleSlash_27: -4406803574174887375
+      Sword_Epic_Hit1_DoubleSlash_28: 4351951405962752334
+      Sword_Epic_Hit1_DoubleSlash_29: -1192520264599314920
+      Sword_Epic_Hit1_DoubleSlash_3: -2304224817536044592
+      Sword_Epic_Hit1_DoubleSlash_30: 7742222497459152343
+      Sword_Epic_Hit1_DoubleSlash_31: 7124115948988546621
+      Sword_Epic_Hit1_DoubleSlash_32: 3811169224545831712
+      Sword_Epic_Hit1_DoubleSlash_33: -5439571393626704386
+      Sword_Epic_Hit1_DoubleSlash_34: -3999005486795583484
+      Sword_Epic_Hit1_DoubleSlash_35: 5808030713023788218
+      Sword_Epic_Hit1_DoubleSlash_36: -3366490419222842340
+      Sword_Epic_Hit1_DoubleSlash_37: 2874531592749265807
+      Sword_Epic_Hit1_DoubleSlash_38: 7855372010307243417
+      Sword_Epic_Hit1_DoubleSlash_39: 5940272120646625039
+      Sword_Epic_Hit1_DoubleSlash_4: 1594453848161400810
+      Sword_Epic_Hit1_DoubleSlash_40: 7692479778208166561
+      Sword_Epic_Hit1_DoubleSlash_41: 4238364019255120026
+      Sword_Epic_Hit1_DoubleSlash_42: -1947936216995234599
+      Sword_Epic_Hit1_DoubleSlash_43: -4440923330358639899
+      Sword_Epic_Hit1_DoubleSlash_44: -2802878744447712578
+      Sword_Epic_Hit1_DoubleSlash_45: 7310084650099479054
+      Sword_Epic_Hit1_DoubleSlash_46: 7438277439273039381
+      Sword_Epic_Hit1_DoubleSlash_47: 1122228185578862904
+      Sword_Epic_Hit1_DoubleSlash_48: 1424442670191419302
+      Sword_Epic_Hit1_DoubleSlash_49: 3955459392002158178
+      Sword_Epic_Hit1_DoubleSlash_5: -9098172059305710705
+      Sword_Epic_Hit1_DoubleSlash_50: -6482149399457144239
+      Sword_Epic_Hit1_DoubleSlash_51: -9132882173612584619
+      Sword_Epic_Hit1_DoubleSlash_52: 7086841561691430944
+      Sword_Epic_Hit1_DoubleSlash_53: 5484495984686049061
+      Sword_Epic_Hit1_DoubleSlash_54: 6504558319561361924
+      Sword_Epic_Hit1_DoubleSlash_55: 5629617256806029430
+      Sword_Epic_Hit1_DoubleSlash_56: -9222456710167097883
+      Sword_Epic_Hit1_DoubleSlash_57: -6553718812946567442
+      Sword_Epic_Hit1_DoubleSlash_58: 4010939398854015944
+      Sword_Epic_Hit1_DoubleSlash_59: -2113978558390542513
+      Sword_Epic_Hit1_DoubleSlash_6: -6282140601695388036
+      Sword_Epic_Hit1_DoubleSlash_60: -3494826243832561937
+      Sword_Epic_Hit1_DoubleSlash_61: -6605312745039588366
+      Sword_Epic_Hit1_DoubleSlash_62: 2008303249553863065
+      Sword_Epic_Hit1_DoubleSlash_63: -781430758262515908
+      Sword_Epic_Hit1_DoubleSlash_64: 8605953107044181950
+      Sword_Epic_Hit1_DoubleSlash_65: -8920521533904091149
+      Sword_Epic_Hit1_DoubleSlash_66: -4910328243684565090
+      Sword_Epic_Hit1_DoubleSlash_67: -7211640019586027377
+      Sword_Epic_Hit1_DoubleSlash_68: 7046424881458750473
+      Sword_Epic_Hit1_DoubleSlash_69: 1653870146620937311
+      Sword_Epic_Hit1_DoubleSlash_7: 1715518951692802525
+      Sword_Epic_Hit1_DoubleSlash_70: -1272948012521433860
+      Sword_Epic_Hit1_DoubleSlash_71: 8221411047991946926
+      Sword_Epic_Hit1_DoubleSlash_8: 4613366225548968786
+      Sword_Epic_Hit1_DoubleSlash_9: -292180216481613262
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

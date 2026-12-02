@@ -1,0 +1,2662 @@
+fileFormatVersion: 2
+guid: e567e278d44f3204ca4374441e7d6943
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3274773586539057298
+    second: Staff_Basic_ArcaneBurst_0
+  - first:
+      213: 3238593757753979482
+    second: Staff_Basic_ArcaneBurst_1
+  - first:
+      213: -1457830736831641710
+    second: Staff_Basic_ArcaneBurst_2
+  - first:
+      213: -8903419588767585289
+    second: Staff_Basic_ArcaneBurst_3
+  - first:
+      213: 7152062517755936065
+    second: Staff_Basic_ArcaneBurst_4
+  - first:
+      213: 1454533018448124199
+    second: Staff_Basic_ArcaneBurst_5
+  - first:
+      213: -6302254163142304312
+    second: Staff_Basic_ArcaneBurst_6
+  - first:
+      213: -34490149780882489
+    second: Staff_Basic_ArcaneBurst_7
+  - first:
+      213: -8469504554480609588
+    second: Staff_Basic_ArcaneBurst_8
+  - first:
+      213: -6533634364493680941
+    second: Staff_Basic_ArcaneBurst_9
+  - first:
+      213: -8924821476249660374
+    second: Staff_Basic_ArcaneBurst_10
+  - first:
+      213: 2219077892405771395
+    second: Staff_Basic_ArcaneBurst_11
+  - first:
+      213: -1817854291705454494
+    second: Staff_Basic_ArcaneBurst_12
+  - first:
+      213: 551108378341062922
+    second: Staff_Basic_ArcaneBurst_13
+  - first:
+      213: -201294790729158020
+    second: Staff_Basic_ArcaneBurst_14
+  - first:
+      213: 3135180531018055072
+    second: Staff_Basic_ArcaneBurst_15
+  - first:
+      213: 3374200600619896572
+    second: Staff_Basic_ArcaneBurst_16
+  - first:
+      213: -3228017231314160951
+    second: Staff_Basic_ArcaneBurst_17
+  - first:
+      213: 2614432479451482090
+    second: Staff_Basic_ArcaneBurst_18
+  - first:
+      213: 1199410618542164812
+    second: Staff_Basic_ArcaneBurst_19
+  - first:
+      213: 1694102020686892429
+    second: Staff_Basic_ArcaneBurst_20
+  - first:
+      213: 8457316363242371477
+    second: Staff_Basic_ArcaneBurst_21
+  - first:
+      213: 1805746983977250241
+    second: Staff_Basic_ArcaneBurst_22
+  - first:
+      213: 6680490342241721946
+    second: Staff_Basic_ArcaneBurst_23
+  - first:
+      213: 5769416963572778050
+    second: Staff_Basic_ArcaneBurst_24
+  - first:
+      213: 1885977663533108461
+    second: Staff_Basic_ArcaneBurst_25
+  - first:
+      213: 7551047371569495702
+    second: Staff_Basic_ArcaneBurst_26
+  - first:
+      213: 4084499615561043824
+    second: Staff_Basic_ArcaneBurst_27
+  - first:
+      213: -1950141626216149875
+    second: Staff_Basic_ArcaneBurst_28
+  - first:
+      213: 2645062288385909476
+    second: Staff_Basic_ArcaneBurst_29
+  - first:
+      213: -5481866822034277276
+    second: Staff_Basic_ArcaneBurst_30
+  - first:
+      213: 8635582976442356897
+    second: Staff_Basic_ArcaneBurst_31
+  - first:
+      213: 6918212660426392668
+    second: Staff_Basic_ArcaneBurst_32
+  - first:
+      213: -4758645327097974753
+    second: Staff_Basic_ArcaneBurst_33
+  - first:
+      213: -3685926275726939073
+    second: Staff_Basic_ArcaneBurst_34
+  - first:
+      213: -7671102246664841397
+    second: Staff_Basic_ArcaneBurst_35
+  - first:
+      213: 3438828456257160098
+    second: Staff_Basic_ArcaneBurst_36
+  - first:
+      213: 3686116400355236906
+    second: Staff_Basic_ArcaneBurst_37
+  - first:
+      213: -2993750837229971569
+    second: Staff_Basic_ArcaneBurst_38
+  - first:
+      213: -6994645550606909152
+    second: Staff_Basic_ArcaneBurst_39
+  - first:
+      213: 4917937500139897667
+    second: Staff_Basic_ArcaneBurst_40
+  - first:
+      213: -3453500778303891233
+    second: Staff_Basic_ArcaneBurst_41
+  - first:
+      213: -2400097107056243554
+    second: Staff_Basic_ArcaneBurst_42
+  - first:
+      213: -6862390535188073659
+    second: Staff_Basic_ArcaneBurst_43
+  - first:
+      213: -6939959674904196564
+    second: Staff_Basic_ArcaneBurst_44
+  - first:
+      213: 2336571022052324272
+    second: Staff_Basic_ArcaneBurst_45
+  - first:
+      213: -7731459907543433120
+    second: Staff_Basic_ArcaneBurst_46
+  - first:
+      213: -1531988379237991100
+    second: Staff_Basic_ArcaneBurst_47
+  - first:
+      213: -2959218852806670938
+    second: Staff_Basic_ArcaneBurst_48
+  - first:
+      213: 889743556387351660
+    second: Staff_Basic_ArcaneBurst_49
+  - first:
+      213: 1015953055050061461
+    second: Staff_Basic_ArcaneBurst_50
+  - first:
+      213: -259700067636305850
+    second: Staff_Basic_ArcaneBurst_51
+  - first:
+      213: 8920860501748304569
+    second: Staff_Basic_ArcaneBurst_52
+  - first:
+      213: -2965734487198075888
+    second: Staff_Basic_ArcaneBurst_53
+  - first:
+      213: -410424405288072907
+    second: Staff_Basic_ArcaneBurst_54
+  - first:
+      213: 5462543027936996414
+    second: Staff_Basic_ArcaneBurst_55
+  - first:
+      213: -5569713994693358005
+    second: Staff_Basic_ArcaneBurst_56
+  - first:
+      213: -5880561325459301791
+    second: Staff_Basic_ArcaneBurst_57
+  - first:
+      213: 4289034188874453423
+    second: Staff_Basic_ArcaneBurst_58
+  - first:
+      213: -4349118748502323241
+    second: Staff_Basic_ArcaneBurst_59
+  - first:
+      213: -1828187777836927002
+    second: Staff_Basic_ArcaneBurst_60
+  - first:
+      213: 5429762153091993991
+    second: Staff_Basic_ArcaneBurst_61
+  - first:
+      213: -1659962980510260355
+    second: Staff_Basic_ArcaneBurst_62
+  - first:
+      213: 3645584894163247198
+    second: Staff_Basic_ArcaneBurst_63
+  - first:
+      213: 3895522056873565125
+    second: Staff_Basic_ArcaneBurst_64
+  - first:
+      213: -7357759965225912067
+    second: Staff_Basic_ArcaneBurst_65
+  - first:
+      213: 4429985907472647950
+    second: Staff_Basic_ArcaneBurst_66
+  - first:
+      213: 4837320085640833092
+    second: Staff_Basic_ArcaneBurst_67
+  - first:
+      213: -7055746882638890121
+    second: Staff_Basic_ArcaneBurst_68
+  - first:
+      213: -3805236933135119472
+    second: Staff_Basic_ArcaneBurst_69
+  - first:
+      213: -2261928932880481498
+    second: Staff_Basic_ArcaneBurst_70
+  - first:
+      213: 7202470462885814594
+    second: Staff_Basic_ArcaneBurst_71
+  - first:
+      213: 5205191202611649234
+    second: Staff_Basic_ArcaneBurst_72
+  - first:
+      213: -2596050098589669807
+    second: Staff_Basic_ArcaneBurst_73
+  - first:
+      213: -5279972047995771642
+    second: Staff_Basic_ArcaneBurst_74
+  - first:
+      213: -399251341210243505
+    second: Staff_Basic_ArcaneBurst_75
+  - first:
+      213: 8223785355774324106
+    second: Staff_Basic_ArcaneBurst_76
+  - first:
+      213: -2493827185892683951
+    second: Staff_Basic_ArcaneBurst_77
+  - first:
+      213: 4577661080688386571
+    second: Staff_Basic_ArcaneBurst_78
+  - first:
+      213: 8864484717824519186
+    second: Staff_Basic_ArcaneBurst_79
+  - first:
+      213: 5373391566875139309
+    second: Staff_Basic_ArcaneBurst_80
+  - first:
+      213: -6387680262996792067
+    second: Staff_Basic_ArcaneBurst_81
+  - first:
+      213: -3126569969800942845
+    second: Staff_Basic_ArcaneBurst_82
+  - first:
+      213: 4256582228523272729
+    second: Staff_Basic_ArcaneBurst_83
+  - first:
+      213: 5626160600811644396
+    second: Staff_Basic_ArcaneBurst_84
+  - first:
+      213: -3922584605604342429
+    second: Staff_Basic_ArcaneBurst_85
+  - first:
+      213: -8185857004084210605
+    second: Staff_Basic_ArcaneBurst_86
+  - first:
+      213: 2826833561783953592
+    second: Staff_Basic_ArcaneBurst_87
+  - first:
+      213: -4895789606183124935
+    second: Staff_Basic_ArcaneBurst_88
+  - first:
+      213: -7819736344179720401
+    second: Staff_Basic_ArcaneBurst_89
+  - first:
+      213: -5201149814935717359
+    second: Staff_Basic_ArcaneBurst_90
+  - first:
+      213: -145416012533166712
+    second: Staff_Basic_ArcaneBurst_91
+  - first:
+      213: -5411763968207087962
+    second: Staff_Basic_ArcaneBurst_92
+  - first:
+      213: -8974643629717303335
+    second: Staff_Basic_ArcaneBurst_93
+  - first:
+      213: -9151820777065552919
+    second: Staff_Basic_ArcaneBurst_94
+  - first:
+      213: -767751053953294089
+    second: Staff_Basic_ArcaneBurst_95
+  - first:
+      213: 8520574511315897059
+    second: Staff_Basic_ArcaneBurst_96
+  - first:
+      213: -2138057208752972451
+    second: Staff_Basic_ArcaneBurst_97
+  - first:
+      213: 2508957232478335345
+    second: Staff_Basic_ArcaneBurst_98
+  - first:
+      213: -5768160324834048949
+    second: Staff_Basic_ArcaneBurst_99
+  - first:
+      213: -6638762522189497720
+    second: Staff_Basic_ArcaneBurst_100
+  - first:
+      213: -3294174877704000633
+    second: Staff_Basic_ArcaneBurst_101
+  - first:
+      213: 2499003135680296384
+    second: Staff_Basic_ArcaneBurst_102
+  - first:
+      213: -2789603996538428684
+    second: Staff_Basic_ArcaneBurst_103
+  - first:
+      213: -7365860408304890362
+    second: Staff_Basic_ArcaneBurst_104
+  - first:
+      213: 392830238725066423
+    second: Staff_Basic_ArcaneBurst_105
+  - first:
+      213: -6553463241059010420
+    second: Staff_Basic_ArcaneBurst_106
+  - first:
+      213: 5983855215009798262
+    second: Staff_Basic_ArcaneBurst_107
+  - first:
+      213: 2788119192815596618
+    second: Staff_Basic_ArcaneBurst_108
+  - first:
+      213: -5680503208460507043
+    second: Staff_Basic_ArcaneBurst_109
+  - first:
+      213: -5993931666828219610
+    second: Staff_Basic_ArcaneBurst_110
+  - first:
+      213: -4875394460557335917
+    second: Staff_Basic_ArcaneBurst_111
+  - first:
+      213: 3026989395516941976
+    second: Staff_Basic_ArcaneBurst_112
+  - first:
+      213: -1361168884852507318
+    second: Staff_Basic_ArcaneBurst_113
+  - first:
+      213: -958476915622650349
+    second: Staff_Basic_ArcaneBurst_114
+  - first:
+      213: -455547848090295508
+    second: Staff_Basic_ArcaneBurst_115
+  - first:
+      213: -6358654527448413491
+    second: Staff_Basic_ArcaneBurst_116
+  - first:
+      213: 8548390793746683311
+    second: Staff_Basic_ArcaneBurst_117
+  - first:
+      213: 1191805061307185462
+    second: Staff_Basic_ArcaneBurst_118
+  - first:
+      213: -4924150826151382431
+    second: Staff_Basic_ArcaneBurst_119
+  - first:
+      213: 8284214691792102939
+    second: Staff_Basic_ArcaneBurst_120
+  - first:
+      213: 1500814551751895205
+    second: Staff_Basic_ArcaneBurst_121
+  - first:
+      213: 7343063006404573890
+    second: Staff_Basic_ArcaneBurst_122
+  - first:
+      213: 3662443908391752182
+    second: Staff_Basic_ArcaneBurst_123
+  - first:
+      213: -6887101465791374211
+    second: Staff_Basic_ArcaneBurst_124
+  - first:
+      213: -6898929789605402723
+    second: Staff_Basic_ArcaneBurst_125
+  - first:
+      213: 4793094171560001458
+    second: Staff_Basic_ArcaneBurst_126
+  - first:
+      213: 1538823164606039789
+    second: Staff_Basic_ArcaneBurst_127
+  - first:
+      213: -8004881562239073814
+    second: Staff_Basic_ArcaneBurst_128
+  - first:
+      213: -2707364340728691199
+    second: Staff_Basic_ArcaneBurst_129
+  - first:
+      213: -4942016020146465646
+    second: Staff_Basic_ArcaneBurst_130
+  - first:
+      213: -5498693446230262848
+    second: Staff_Basic_ArcaneBurst_131
+  - first:
+      213: 7665055058649931064
+    second: Staff_Basic_ArcaneBurst_132
+  - first:
+      213: -7094922624057702681
+    second: Staff_Basic_ArcaneBurst_133
+  - first:
+      213: 700382098912908540
+    second: Staff_Basic_ArcaneBurst_134
+  - first:
+      213: 5019748644878557685
+    second: Staff_Basic_ArcaneBurst_135
+  - first:
+      213: 7395328888333189519
+    second: Staff_Basic_ArcaneBurst_136
+  - first:
+      213: 110417224727252257
+    second: Staff_Basic_ArcaneBurst_137
+  - first:
+      213: -3270407435686436380
+    second: Staff_Basic_ArcaneBurst_138
+  - first:
+      213: -9054133114103065755
+    second: Staff_Basic_ArcaneBurst_139
+  - first:
+      213: 3987804508353936133
+    second: Staff_Basic_ArcaneBurst_140
+  - first:
+      213: -8615160107887451421
+    second: Staff_Basic_ArcaneBurst_141
+  - first:
+      213: 4843146255821643266
+    second: Staff_Basic_ArcaneBurst_142
+  - first:
+      213: -8138328097254739496
+    second: Staff_Basic_ArcaneBurst_143
+  - first:
+      213: -8985938297765308782
+    second: Staff_Basic_ArcaneBurst_144
+  - first:
+      213: -989551152625782045
+    second: Staff_Basic_ArcaneBurst_145
+  - first:
+      213: 7193825274328421298
+    second: Staff_Basic_ArcaneBurst_146
+  - first:
+      213: -4400427763963469951
+    second: Staff_Basic_ArcaneBurst_147
+  - first:
+      213: -546980498079542616
+    second: Staff_Basic_ArcaneBurst_148
+  - first:
+      213: -7979126050250907335
+    second: Staff_Basic_ArcaneBurst_149
+  - first:
+      213: -8212066089488457098
+    second: Staff_Basic_ArcaneBurst_150
+  - first:
+      213: -6997977043308445361
+    second: Staff_Basic_ArcaneBurst_151
+  - first:
+      213: 2532809448516946070
+    second: Staff_Basic_ArcaneBurst_152
+  - first:
+      213: 4466489917431157061
+    second: Staff_Basic_ArcaneBurst_153
+  - first:
+      213: -8094285780516459566
+    second: Staff_Basic_ArcaneBurst_154
+  - first:
+      213: 5349049225287320553
+    second: Staff_Basic_ArcaneBurst_155
+  - first:
+      213: -7598031095284591192
+    second: Staff_Basic_ArcaneBurst_156
+  - first:
+      213: -6854426154193717448
+    second: Staff_Basic_ArcaneBurst_157
+  - first:
+      213: 5152986161009080916
+    second: Staff_Basic_ArcaneBurst_158
+  - first:
+      213: -3607462333492142351
+    second: Staff_Basic_ArcaneBurst_159
+  - first:
+      213: 1616621134732797843
+    second: Staff_Basic_ArcaneBurst_160
+  - first:
+      213: -4693200381415172113
+    second: Staff_Basic_ArcaneBurst_161
+  - first:
+      213: 8042040717106419488
+    second: Staff_Basic_ArcaneBurst_162
+  - first:
+      213: 3130576599422908769
+    second: Staff_Basic_ArcaneBurst_163
+  - first:
+      213: -3985402483106425684
+    second: Staff_Basic_ArcaneBurst_164
+  - first:
+      213: -7433103550376125815
+    second: Staff_Basic_ArcaneBurst_165
+  - first:
+      213: -5318924627035678375
+    second: Staff_Basic_ArcaneBurst_166
+  - first:
+      213: 3439680271032793034
+    second: Staff_Basic_ArcaneBurst_167
+  - first:
+      213: 8316029799975283478
+    second: Staff_Basic_ArcaneBurst_168
+  - first:
+      213: 1269493079939721807
+    second: Staff_Basic_ArcaneBurst_169
+  - first:
+      213: -8562577078273831610
+    second: Staff_Basic_ArcaneBurst_170
+  - first:
+      213: 8840667258321694294
+    second: Staff_Basic_ArcaneBurst_171
+  - first:
+      213: 6658831981454751358
+    second: Staff_Basic_ArcaneBurst_172
+  - first:
+      213: -965754076298088228
+    second: Staff_Basic_ArcaneBurst_173
+  - first:
+      213: -1222513747069942065
+    second: Staff_Basic_ArcaneBurst_174
+  - first:
+      213: 5164760978888635492
+    second: Staff_Basic_ArcaneBurst_175
+  - first:
+      213: 3082499809842621326
+    second: Staff_Basic_ArcaneBurst_176
+  - first:
+      213: -20709649303908532
+    second: Staff_Basic_ArcaneBurst_177
+  - first:
+      213: 5914963746602213734
+    second: Staff_Basic_ArcaneBurst_178
+  - first:
+      213: -4838005823127564612
+    second: Staff_Basic_ArcaneBurst_179
+  - first:
+      213: 1658022235531497241
+    second: Staff_Basic_ArcaneBurst_180
+  - first:
+      213: 347980138979992468
+    second: Staff_Basic_ArcaneBurst_181
+  - first:
+      213: 2850256135673332095
+    second: Staff_Basic_ArcaneBurst_182
+  - first:
+      213: 1456462147575460507
+    second: Staff_Basic_ArcaneBurst_183
+  - first:
+      213: 5536334243690949091
+    second: Staff_Basic_ArcaneBurst_184
+  - first:
+      213: 3628807409828839640
+    second: Staff_Basic_ArcaneBurst_185
+  - first:
+      213: -4944747100551376214
+    second: Staff_Basic_ArcaneBurst_186
+  - first:
+      213: 8012217555402343649
+    second: Staff_Basic_ArcaneBurst_187
+  - first:
+      213: 6816692535860866991
+    second: Staff_Basic_ArcaneBurst_188
+  - first:
+      213: -5065597567120890701
+    second: Staff_Basic_ArcaneBurst_189
+  - first:
+      213: -613936890865009782
+    second: Staff_Basic_ArcaneBurst_190
+  - first:
+      213: 3587074126573368909
+    second: Staff_Basic_ArcaneBurst_191
+  - first:
+      213: 5819172576066061207
+    second: Staff_Basic_ArcaneBurst_192
+  - first:
+      213: 9071052585843711257
+    second: Staff_Basic_ArcaneBurst_193
+  - first:
+      213: -3062935848882304802
+    second: Staff_Basic_ArcaneBurst_194
+  - first:
+      213: -6990224087290874978
+    second: Staff_Basic_ArcaneBurst_195
+  - first:
+      213: 4943437953856134653
+    second: Staff_Basic_ArcaneBurst_196
+  - first:
+      213: 6474158856920403231
+    second: Staff_Basic_ArcaneBurst_197
+  - first:
+      213: 4953648824935754778
+    second: Staff_Basic_ArcaneBurst_198
+  - first:
+      213: 7479881762600819958
+    second: Staff_Basic_ArcaneBurst_199
+  - first:
+      213: 9071836044322192346
+    second: Staff_Basic_ArcaneBurst_200
+  - first:
+      213: -3590594120485436846
+    second: Staff_Basic_ArcaneBurst_201
+  - first:
+      213: 3091978925358898798
+    second: Staff_Basic_ArcaneBurst_202
+  - first:
+      213: -799095336664456723
+    second: Staff_Basic_ArcaneBurst_203
+  - first:
+      213: 4113412546811402704
+    second: Staff_Basic_ArcaneBurst_204
+  - first:
+      213: -6737217116122397608
+    second: Staff_Basic_ArcaneBurst_205
+  - first:
+      213: -8483965372341838941
+    second: Staff_Basic_ArcaneBurst_206
+  - first:
+      213: -6527969110933217187
+    second: Staff_Basic_ArcaneBurst_207
+  - first:
+      213: -9030001810846711218
+    second: Staff_Basic_ArcaneBurst_208
+  - first:
+      213: 15845021485280650
+    second: Staff_Basic_ArcaneBurst_209
+  - first:
+      213: 9007606573735567826
+    second: Staff_Basic_ArcaneBurst_210
+  - first:
+      213: 3416447114208617493
+    second: Staff_Basic_ArcaneBurst_211
+  - first:
+      213: -5621667094756791041
+    second: Staff_Basic_ArcaneBurst_212
+  - first:
+      213: 8982983078120350945
+    second: Staff_Basic_ArcaneBurst_213
+  - first:
+      213: 5729209924175202512
+    second: Staff_Basic_ArcaneBurst_214
+  - first:
+      213: 519928278598953086
+    second: Staff_Basic_ArcaneBurst_215
+  - first:
+      213: -1607530632019403279
+    second: Staff_Basic_ArcaneBurst_216
+  - first:
+      213: 4648108427896258548
+    second: Staff_Basic_ArcaneBurst_217
+  - first:
+      213: -5785756459420764919
+    second: Staff_Basic_ArcaneBurst_218
+  - first:
+      213: 4675762013074614108
+    second: Staff_Basic_ArcaneBurst_219
+  - first:
+      213: -938711786991302903
+    second: Staff_Basic_ArcaneBurst_220
+  - first:
+      213: 1149335864769004563
+    second: Staff_Basic_ArcaneBurst_221
+  - first:
+      213: 3952402116143401852
+    second: Staff_Basic_ArcaneBurst_222
+  - first:
+      213: -5547817382240616340
+    second: Staff_Basic_ArcaneBurst_223
+  - first:
+      213: -3114792289796782232
+    second: Staff_Basic_ArcaneBurst_224
+  - first:
+      213: 631907322876738165
+    second: Staff_Basic_ArcaneBurst_225
+  - first:
+      213: 913997213646976223
+    second: Staff_Basic_ArcaneBurst_226
+  - first:
+      213: -5754996240291651607
+    second: Staff_Basic_ArcaneBurst_227
+  - first:
+      213: -9161104612583980295
+    second: Staff_Basic_ArcaneBurst_228
+  - first:
+      213: -1293406571702050014
+    second: Staff_Basic_ArcaneBurst_229
+  - first:
+      213: -73997952847206401
+    second: Staff_Basic_ArcaneBurst_230
+  - first:
+      213: -8672624142584819765
+    second: Staff_Basic_ArcaneBurst_231
+  - first:
+      213: -8982179794544384599
+    second: Staff_Basic_ArcaneBurst_232
+  - first:
+      213: -6665865320883420100
+    second: Staff_Basic_ArcaneBurst_233
+  - first:
+      213: 3902373861198418403
+    second: Staff_Basic_ArcaneBurst_234
+  - first:
+      213: 6849582065370225297
+    second: Staff_Basic_ArcaneBurst_235
+  - first:
+      213: -4345315974660289597
+    second: Staff_Basic_ArcaneBurst_236
+  - first:
+      213: 7883245770227122658
+    second: Staff_Basic_ArcaneBurst_237
+  - first:
+      213: 3989381021449249979
+    second: Staff_Basic_ArcaneBurst_238
+  - first:
+      213: -3787274868191073703
+    second: Staff_Basic_ArcaneBurst_239
+  - first:
+      213: -5490527642655449629
+    second: Staff_Basic_ArcaneBurst_240
+  - first:
+      213: 6989862439038972399
+    second: Staff_Basic_ArcaneBurst_241
+  - first:
+      213: -5583568001115497497
+    second: Staff_Basic_ArcaneBurst_242
+  - first:
+      213: 8544639329878275222
+    second: Staff_Basic_ArcaneBurst_243
+  - first:
+      213: -6449640152674228149
+    second: Staff_Basic_ArcaneBurst_244
+  - first:
+      213: 1800197575166581625
+    second: Staff_Basic_ArcaneBurst_245
+  - first:
+      213: -2858542777180864921
+    second: Staff_Basic_ArcaneBurst_246
+  - first:
+      213: 2817615130725672231
+    second: Staff_Basic_ArcaneBurst_247
+  - first:
+      213: 4040871268435504836
+    second: Staff_Basic_ArcaneBurst_248
+  - first:
+      213: -69921635934174551
+    second: Staff_Basic_ArcaneBurst_249
+  - first:
+      213: -687472612965156676
+    second: Staff_Basic_ArcaneBurst_250
+  - first:
+      213: 8290997783515728293
+    second: Staff_Basic_ArcaneBurst_251
+  - first:
+      213: 8075048892956096557
+    second: Staff_Basic_ArcaneBurst_252
+  - first:
+      213: 3798806796770379170
+    second: Staff_Basic_ArcaneBurst_253
+  - first:
+      213: 9060938027766942066
+    second: Staff_Basic_ArcaneBurst_254
+  - first:
+      213: 6463349138706059995
+    second: Staff_Basic_ArcaneBurst_255
+  - first:
+      213: -4588821451475860940
+    second: Staff_Basic_ArcaneBurst_256
+  - first:
+      213: -195646254691808336
+    second: Staff_Basic_ArcaneBurst_257
+  - first:
+      213: 5750851592377300985
+    second: Staff_Basic_ArcaneBurst_258
+  - first:
+      213: -7299397520906402671
+    second: Staff_Basic_ArcaneBurst_259
+  - first:
+      213: 8990631519880431158
+    second: Staff_Basic_ArcaneBurst_260
+  - first:
+      213: -6016148556285550061
+    second: Staff_Basic_ArcaneBurst_261
+  - first:
+      213: 283311364771518384
+    second: Staff_Basic_ArcaneBurst_262
+  - first:
+      213: -707610366019872916
+    second: Staff_Basic_ArcaneBurst_263
+  - first:
+      213: -1517077142983710834
+    second: Staff_Basic_ArcaneBurst_264
+  - first:
+      213: 9062188240879962593
+    second: Staff_Basic_ArcaneBurst_265
+  - first:
+      213: -4126218346816096221
+    second: Staff_Basic_ArcaneBurst_266
+  - first:
+      213: 3440321496749092337
+    second: Staff_Basic_ArcaneBurst_267
+  - first:
+      213: -3833026973509800697
+    second: Staff_Basic_ArcaneBurst_268
+  - first:
+      213: -3854044245656531465
+    second: Staff_Basic_ArcaneBurst_269
+  - first:
+      213: 5293405379342067413
+    second: Staff_Basic_ArcaneBurst_270
+  - first:
+      213: -602448144238970892
+    second: Staff_Basic_ArcaneBurst_271
+  - first:
+      213: 2726984867766381072
+    second: Staff_Basic_ArcaneBurst_272
+  - first:
+      213: 3467989399996456545
+    second: Staff_Basic_ArcaneBurst_273
+  - first:
+      213: -7954639252491099286
+    second: Staff_Basic_ArcaneBurst_274
+  - first:
+      213: 5712135162970419480
+    second: Staff_Basic_ArcaneBurst_275
+  - first:
+      213: 7535025150752988799
+    second: Staff_Basic_ArcaneBurst_276
+  - first:
+      213: 1783676920770682130
+    second: Staff_Basic_ArcaneBurst_277
+  - first:
+      213: -1393942625494297856
+    second: Staff_Basic_ArcaneBurst_278
+  - first:
+      213: -2270858882870159655
+    second: Staff_Basic_ArcaneBurst_279
+  - first:
+      213: -4299310338181935180
+    second: Staff_Basic_ArcaneBurst_280
+  - first:
+      213: -2739197409384869277
+    second: Staff_Basic_ArcaneBurst_281
+  - first:
+      213: 5877901792518644791
+    second: Staff_Basic_ArcaneBurst_282
+  - first:
+      213: 4889837434286921379
+    second: Staff_Basic_ArcaneBurst_283
+  - first:
+      213: -5496886376100044525
+    second: Staff_Basic_ArcaneBurst_284
+  - first:
+      213: 3325962090599426265
+    second: Staff_Basic_ArcaneBurst_285
+  - first:
+      213: -1049553136159635615
+    second: Staff_Basic_ArcaneBurst_286
+  - first:
+      213: -7353120205923107113
+    second: Staff_Basic_ArcaneBurst_287
+  - first:
+      213: -5010042108206742183
+    second: Staff_Basic_ArcaneBurst_288
+  - first:
+      213: 4260153952589293847
+    second: Staff_Basic_ArcaneBurst_289
+  - first:
+      213: 7361241012282657114
+    second: Staff_Basic_ArcaneBurst_290
+  - first:
+      213: 6339637582855081195
+    second: Staff_Basic_ArcaneBurst_291
+  - first:
+      213: -2331164711896118950
+    second: Staff_Basic_ArcaneBurst_292
+  - first:
+      213: 5509405242876675305
+    second: Staff_Basic_ArcaneBurst_293
+  - first:
+      213: 1515163699515062809
+    second: Staff_Basic_ArcaneBurst_294
+  - first:
+      213: -4462122316087480282
+    second: Staff_Basic_ArcaneBurst_295
+  - first:
+      213: -6410598126594841392
+    second: Staff_Basic_ArcaneBurst_296
+  - first:
+      213: -7474911732314465190
+    second: Staff_Basic_ArcaneBurst_297
+  - first:
+      213: -2264767703679765678
+    second: Staff_Basic_ArcaneBurst_298
+  - first:
+      213: -631358413977251607
+    second: Staff_Basic_ArcaneBurst_299
+  - first:
+      213: 5977574416865453822
+    second: Staff_Basic_ArcaneBurst_300
+  - first:
+      213: 4007123668581945710
+    second: Staff_Basic_ArcaneBurst_301
+  - first:
+      213: 8406756782745078589
+    second: Staff_Basic_ArcaneBurst_302
+  - first:
+      213: -224807290074645988
+    second: Staff_Basic_ArcaneBurst_303
+  - first:
+      213: 7544694630907028559
+    second: Staff_Basic_ArcaneBurst_304
+  - first:
+      213: -4538592070985814409
+    second: Staff_Basic_ArcaneBurst_305
+  - first:
+      213: -234667842040283738
+    second: Staff_Basic_ArcaneBurst_306
+  - first:
+      213: 3505782894797162243
+    second: Staff_Basic_ArcaneBurst_307
+  - first:
+      213: 2664359833122729160
+    second: Staff_Basic_ArcaneBurst_308
+  - first:
+      213: -7815236012859207921
+    second: Staff_Basic_ArcaneBurst_309
+  - first:
+      213: 8069498253862312806
+    second: Staff_Basic_ArcaneBurst_310
+  - first:
+      213: -5846861067810423811
+    second: Staff_Basic_ArcaneBurst_311
+  - first:
+      213: -3482892807431488134
+    second: Staff_Basic_ArcaneBurst_312
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5611dc02d3de3d246ac354da2cee6e73
+      internalID: -1526937344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 597928624cc538b4393a9b2822bf5d01
+      internalID: -1169438472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 744b1898ac6a4d3409aca96944a8e9ce
+      internalID: 629808877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a93c422e780d86e4dabbfc6da0dc9110
+      internalID: 1201045062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7432d171d7421b4b8bdb8e6240a235d
+      internalID: 202066526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87498d19bf9f7d849b8e8b83491ca0ae
+      internalID: 729963570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_006
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c6b32fb3457706459ba4423b25b1f79
+      internalID: -207278303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e7c16c561aae854a9b6d59097c2ab52
+      internalID: 438402200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_008
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17011409a62e9b644a5d4d1391e376c1
+      internalID: -1714642278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_009
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 117bce0c5ceacc244a8120624cda1551
+      internalID: -201111384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_010
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ef5cd5ba31738e42b2a0ed2e5405e98
+      internalID: 432731360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_011
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96ccbefbb992fa34493afcd8851935b3
+      internalID: -1693825374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_012
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a91a14fde4453314d9613ed6cdb18d6e
+      internalID: 808792801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_013
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c31bd845e260fc428dfd17a3fae53c1
+      internalID: -1286188004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087d4e437d8a87d41a27579496f70aac
+      internalID: 264317099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_015
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed19148b934b43c4aa42dfabf0de10d8
+      internalID: -628124150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_016
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59373cde5b69401488374796a0c96a31
+      internalID: 911661606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_017
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b8f778fbdfeda24ba2ec041e9c96734
+      internalID: -634613630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_018
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0d2dc201a2b4f24c93929f083625318
+      internalID: -314179079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_019
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fe7255b585824142beb6e814da71360
+      internalID: 597354395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_020
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c6386db99a1874409f7235dd25e832c
+      internalID: -5757039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e66d66f0d7ba2f4db6d3d8c02660334
+      internalID: -765199425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_022
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76783169422d38a47aaa875fbb93974e
+      internalID: 1972022559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_023
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f91992b658a3afa4181fae078f85b0ea
+      internalID: 368614507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_024
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec8ac49ab2a0ba40b38304cc7ad9d9d
+      internalID: -321030131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_025
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b020f2b973186304fbb39cf434513f75
+      internalID: -670690312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_026
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f75899cb900b8284589c251f74b4b3d4
+      internalID: 928507148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_027
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9f8a28a345900547ac10f20d8723d6b
+      internalID: -777113885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a8e73deb2c6b76479cda14d0714809c
+      internalID: 454770549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_029
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61d4e13c847b96f498fc62e970d6aaf0
+      internalID: 92569196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_030
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c887fbdd36e95248a25a798160e78ef
+      internalID: 1575075951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_031
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4541ab5945c3dbc49980fd757654cbd1
+      internalID: 491605586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_032
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb6a4bf9fbd2c9a4698004d6549133e9
+      internalID: 1401046427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_033
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33962b2d78faee546b9c790bd45f140c
+      internalID: 709733091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_034
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24e6112b554297a458e771d01b8c78d6
+      internalID: -1334986561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 486be4d00eea198439f3e5f90e1b9814
+      internalID: 159585163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_036
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b829c712a8406e438efe5d673e124fb
+      internalID: 828199224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_037
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ef6527a1c80cfb458c32acd3bc4d6fd
+      internalID: 908320914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_038
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0a212b1c50df7045854af8ce7a80308
+      internalID: -2029640992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_039
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c572aff92fbdb44887fea0ddfb8b344
+      internalID: 229860420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_040
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a59b89ace21fb494289d49688fd33967
+      internalID: -1794812082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_041
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 415c464cce0826141b45f14faa9b509e
+      internalID: -1292121329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98c167c686fbf2449a0541716dce1162
+      internalID: -1767337018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_043
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59cde2a7ae0703d40858d18a0d64106d
+      internalID: -693707805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_044
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4417752772fdab45a2b59973f229f21
+      internalID: 620081588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_045
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e557cb38bafc9c74f9eab5c83d2a7a2b
+      internalID: 844912205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_046
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a798ac84fd2f740a7b6b795cb14e6f
+      internalID: 1770534496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_047
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a45be4561b1a8f45826d50da0c84c8d
+      internalID: 207214742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_048
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9637df255e1806447ae31bc85ccc7850
+      internalID: -1153419858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee67f34cbd44fd74fb9e59fe2ff9402c
+      internalID: 341236140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_050
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e6c6b8a2075def49bc5f41333dfeeaf
+      internalID: -1521260642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_051
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17769d21a7c358049b54d3d837343d47
+      internalID: -1436667063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_052
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ca1cfd08d3a7db48b7b2fb192b1e4d8
+      internalID: -1273193094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_053
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47b4f83e41256c54c8f30006b48edbea
+      internalID: 1914161863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_ArcaneBurst_054
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a900253aa703fa84084f6a2c54a24cd5
+      internalID: 620140589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 77377c600d4528a4dafedf7f9e3bd3d4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Basic_ArcaneBurst_0: -3274773586539057298
+      Staff_Basic_ArcaneBurst_000: -1526937344
+      Staff_Basic_ArcaneBurst_001: -1169438472
+      Staff_Basic_ArcaneBurst_002: 629808877
+      Staff_Basic_ArcaneBurst_003: 1201045062
+      Staff_Basic_ArcaneBurst_004: 202066526
+      Staff_Basic_ArcaneBurst_005: 729963570
+      Staff_Basic_ArcaneBurst_006: -207278303
+      Staff_Basic_ArcaneBurst_007: 438402200
+      Staff_Basic_ArcaneBurst_008: -1714642278
+      Staff_Basic_ArcaneBurst_009: -201111384
+      Staff_Basic_ArcaneBurst_010: 432731360
+      Staff_Basic_ArcaneBurst_011: -1693825374
+      Staff_Basic_ArcaneBurst_012: 808792801
+      Staff_Basic_ArcaneBurst_013: -1286188004
+      Staff_Basic_ArcaneBurst_014: 264317099
+      Staff_Basic_ArcaneBurst_015: -628124150
+      Staff_Basic_ArcaneBurst_016: 911661606
+      Staff_Basic_ArcaneBurst_017: -634613630
+      Staff_Basic_ArcaneBurst_018: -314179079
+      Staff_Basic_ArcaneBurst_019: 597354395
+      Staff_Basic_ArcaneBurst_020: -5757039
+      Staff_Basic_ArcaneBurst_021: -765199425
+      Staff_Basic_ArcaneBurst_022: 1972022559
+      Staff_Basic_ArcaneBurst_023: 368614507
+      Staff_Basic_ArcaneBurst_024: -321030131
+      Staff_Basic_ArcaneBurst_025: -670690312
+      Staff_Basic_ArcaneBurst_026: 928507148
+      Staff_Basic_ArcaneBurst_027: -777113885
+      Staff_Basic_ArcaneBurst_028: 454770549
+      Staff_Basic_ArcaneBurst_029: 92569196
+      Staff_Basic_ArcaneBurst_030: 1575075951
+      Staff_Basic_ArcaneBurst_031: 491605586
+      Staff_Basic_ArcaneBurst_032: 1401046427
+      Staff_Basic_ArcaneBurst_033: 709733091
+      Staff_Basic_ArcaneBurst_034: -1334986561
+      Staff_Basic_ArcaneBurst_035: 159585163
+      Staff_Basic_ArcaneBurst_036: 828199224
+      Staff_Basic_ArcaneBurst_037: 908320914
+      Staff_Basic_ArcaneBurst_038: -2029640992
+      Staff_Basic_ArcaneBurst_039: 229860420
+      Staff_Basic_ArcaneBurst_040: -1794812082
+      Staff_Basic_ArcaneBurst_041: -1292121329
+      Staff_Basic_ArcaneBurst_042: -1767337018
+      Staff_Basic_ArcaneBurst_043: -693707805
+      Staff_Basic_ArcaneBurst_044: 620081588
+      Staff_Basic_ArcaneBurst_045: 844912205
+      Staff_Basic_ArcaneBurst_046: 1770534496
+      Staff_Basic_ArcaneBurst_047: 207214742
+      Staff_Basic_ArcaneBurst_048: -1153419858
+      Staff_Basic_ArcaneBurst_049: 341236140
+      Staff_Basic_ArcaneBurst_050: -1521260642
+      Staff_Basic_ArcaneBurst_051: -1436667063
+      Staff_Basic_ArcaneBurst_052: -1273193094
+      Staff_Basic_ArcaneBurst_053: 1914161863
+      Staff_Basic_ArcaneBurst_054: 620140589
+      Staff_Basic_ArcaneBurst_1: 3238593757753979482
+      Staff_Basic_ArcaneBurst_10: -8924821476249660374
+      Staff_Basic_ArcaneBurst_100: -6638762522189497720
+      Staff_Basic_ArcaneBurst_101: -3294174877704000633
+      Staff_Basic_ArcaneBurst_102: 2499003135680296384
+      Staff_Basic_ArcaneBurst_103: -2789603996538428684
+      Staff_Basic_ArcaneBurst_104: -7365860408304890362
+      Staff_Basic_ArcaneBurst_105: 392830238725066423
+      Staff_Basic_ArcaneBurst_106: -6553463241059010420
+      Staff_Basic_ArcaneBurst_107: 5983855215009798262
+      Staff_Basic_ArcaneBurst_108: 2788119192815596618
+      Staff_Basic_ArcaneBurst_109: -5680503208460507043
+      Staff_Basic_ArcaneBurst_11: 2219077892405771395
+      Staff_Basic_ArcaneBurst_110: -5993931666828219610
+      Staff_Basic_ArcaneBurst_111: -4875394460557335917
+      Staff_Basic_ArcaneBurst_112: 3026989395516941976
+      Staff_Basic_ArcaneBurst_113: -1361168884852507318
+      Staff_Basic_ArcaneBurst_114: -958476915622650349
+      Staff_Basic_ArcaneBurst_115: -455547848090295508
+      Staff_Basic_ArcaneBurst_116: -6358654527448413491
+      Staff_Basic_ArcaneBurst_117: 8548390793746683311
+      Staff_Basic_ArcaneBurst_118: 1191805061307185462
+      Staff_Basic_ArcaneBurst_119: -4924150826151382431
+      Staff_Basic_ArcaneBurst_12: -1817854291705454494
+      Staff_Basic_ArcaneBurst_120: 8284214691792102939
+      Staff_Basic_ArcaneBurst_121: 1500814551751895205
+      Staff_Basic_ArcaneBurst_122: 7343063006404573890
+      Staff_Basic_ArcaneBurst_123: 3662443908391752182
+      Staff_Basic_ArcaneBurst_124: -6887101465791374211
+      Staff_Basic_ArcaneBurst_125: -6898929789605402723
+      Staff_Basic_ArcaneBurst_126: 4793094171560001458
+      Staff_Basic_ArcaneBurst_127: 1538823164606039789
+      Staff_Basic_ArcaneBurst_128: -8004881562239073814
+      Staff_Basic_ArcaneBurst_129: -2707364340728691199
+      Staff_Basic_ArcaneBurst_13: 551108378341062922
+      Staff_Basic_ArcaneBurst_130: -4942016020146465646
+      Staff_Basic_ArcaneBurst_131: -5498693446230262848
+      Staff_Basic_ArcaneBurst_132: 7665055058649931064
+      Staff_Basic_ArcaneBurst_133: -7094922624057702681
+      Staff_Basic_ArcaneBurst_134: 700382098912908540
+      Staff_Basic_ArcaneBurst_135: 5019748644878557685
+      Staff_Basic_ArcaneBurst_136: 7395328888333189519
+      Staff_Basic_ArcaneBurst_137: 110417224727252257
+      Staff_Basic_ArcaneBurst_138: -3270407435686436380
+      Staff_Basic_ArcaneBurst_139: -9054133114103065755
+      Staff_Basic_ArcaneBurst_14: -201294790729158020
+      Staff_Basic_ArcaneBurst_140: 3987804508353936133
+      Staff_Basic_ArcaneBurst_141: -8615160107887451421
+      Staff_Basic_ArcaneBurst_142: 4843146255821643266
+      Staff_Basic_ArcaneBurst_143: -8138328097254739496
+      Staff_Basic_ArcaneBurst_144: -8985938297765308782
+      Staff_Basic_ArcaneBurst_145: -989551152625782045
+      Staff_Basic_ArcaneBurst_146: 7193825274328421298
+      Staff_Basic_ArcaneBurst_147: -4400427763963469951
+      Staff_Basic_ArcaneBurst_148: -546980498079542616
+      Staff_Basic_ArcaneBurst_149: -7979126050250907335
+      Staff_Basic_ArcaneBurst_15: 3135180531018055072
+      Staff_Basic_ArcaneBurst_150: -8212066089488457098
+      Staff_Basic_ArcaneBurst_151: -6997977043308445361
+      Staff_Basic_ArcaneBurst_152: 2532809448516946070
+      Staff_Basic_ArcaneBurst_153: 4466489917431157061
+      Staff_Basic_ArcaneBurst_154: -8094285780516459566
+      Staff_Basic_ArcaneBurst_155: 5349049225287320553
+      Staff_Basic_ArcaneBurst_156: -7598031095284591192
+      Staff_Basic_ArcaneBurst_157: -6854426154193717448
+      Staff_Basic_ArcaneBurst_158: 5152986161009080916
+      Staff_Basic_ArcaneBurst_159: -3607462333492142351
+      Staff_Basic_ArcaneBurst_16: 3374200600619896572
+      Staff_Basic_ArcaneBurst_160: 1616621134732797843
+      Staff_Basic_ArcaneBurst_161: -4693200381415172113
+      Staff_Basic_ArcaneBurst_162: 8042040717106419488
+      Staff_Basic_ArcaneBurst_163: 3130576599422908769
+      Staff_Basic_ArcaneBurst_164: -3985402483106425684
+      Staff_Basic_ArcaneBurst_165: -7433103550376125815
+      Staff_Basic_ArcaneBurst_166: -5318924627035678375
+      Staff_Basic_ArcaneBurst_167: 3439680271032793034
+      Staff_Basic_ArcaneBurst_168: 8316029799975283478
+      Staff_Basic_ArcaneBurst_169: 1269493079939721807
+      Staff_Basic_ArcaneBurst_17: -3228017231314160951
+      Staff_Basic_ArcaneBurst_170: -8562577078273831610
+      Staff_Basic_ArcaneBurst_171: 8840667258321694294
+      Staff_Basic_ArcaneBurst_172: 6658831981454751358
+      Staff_Basic_ArcaneBurst_173: -965754076298088228
+      Staff_Basic_ArcaneBurst_174: -1222513747069942065
+      Staff_Basic_ArcaneBurst_175: 5164760978888635492
+      Staff_Basic_ArcaneBurst_176: 3082499809842621326
+      Staff_Basic_ArcaneBurst_177: -20709649303908532
+      Staff_Basic_ArcaneBurst_178: 5914963746602213734
+      Staff_Basic_ArcaneBurst_179: -4838005823127564612
+      Staff_Basic_ArcaneBurst_18: 2614432479451482090
+      Staff_Basic_ArcaneBurst_180: 1658022235531497241
+      Staff_Basic_ArcaneBurst_181: 347980138979992468
+      Staff_Basic_ArcaneBurst_182: 2850256135673332095
+      Staff_Basic_ArcaneBurst_183: 1456462147575460507
+      Staff_Basic_ArcaneBurst_184: 5536334243690949091
+      Staff_Basic_ArcaneBurst_185: 3628807409828839640
+      Staff_Basic_ArcaneBurst_186: -4944747100551376214
+      Staff_Basic_ArcaneBurst_187: 8012217555402343649
+      Staff_Basic_ArcaneBurst_188: 6816692535860866991
+      Staff_Basic_ArcaneBurst_189: -5065597567120890701
+      Staff_Basic_ArcaneBurst_19: 1199410618542164812
+      Staff_Basic_ArcaneBurst_190: -613936890865009782
+      Staff_Basic_ArcaneBurst_191: 3587074126573368909
+      Staff_Basic_ArcaneBurst_192: 5819172576066061207
+      Staff_Basic_ArcaneBurst_193: 9071052585843711257
+      Staff_Basic_ArcaneBurst_194: -3062935848882304802
+      Staff_Basic_ArcaneBurst_195: -6990224087290874978
+      Staff_Basic_ArcaneBurst_196: 4943437953856134653
+      Staff_Basic_ArcaneBurst_197: 6474158856920403231
+      Staff_Basic_ArcaneBurst_198: 4953648824935754778
+      Staff_Basic_ArcaneBurst_199: 7479881762600819958
+      Staff_Basic_ArcaneBurst_2: -1457830736831641710
+      Staff_Basic_ArcaneBurst_20: 1694102020686892429
+      Staff_Basic_ArcaneBurst_200: 9071836044322192346
+      Staff_Basic_ArcaneBurst_201: -3590594120485436846
+      Staff_Basic_ArcaneBurst_202: 3091978925358898798
+      Staff_Basic_ArcaneBurst_203: -799095336664456723
+      Staff_Basic_ArcaneBurst_204: 4113412546811402704
+      Staff_Basic_ArcaneBurst_205: -6737217116122397608
+      Staff_Basic_ArcaneBurst_206: -8483965372341838941
+      Staff_Basic_ArcaneBurst_207: -6527969110933217187
+      Staff_Basic_ArcaneBurst_208: -9030001810846711218
+      Staff_Basic_ArcaneBurst_209: 15845021485280650
+      Staff_Basic_ArcaneBurst_21: 8457316363242371477
+      Staff_Basic_ArcaneBurst_210: 9007606573735567826
+      Staff_Basic_ArcaneBurst_211: 3416447114208617493
+      Staff_Basic_ArcaneBurst_212: -5621667094756791041
+      Staff_Basic_ArcaneBurst_213: 8982983078120350945
+      Staff_Basic_ArcaneBurst_214: 5729209924175202512
+      Staff_Basic_ArcaneBurst_215: 519928278598953086
+      Staff_Basic_ArcaneBurst_216: -1607530632019403279
+      Staff_Basic_ArcaneBurst_217: 4648108427896258548
+      Staff_Basic_ArcaneBurst_218: -5785756459420764919
+      Staff_Basic_ArcaneBurst_219: 4675762013074614108
+      Staff_Basic_ArcaneBurst_22: 1805746983977250241
+      Staff_Basic_ArcaneBurst_220: -938711786991302903
+      Staff_Basic_ArcaneBurst_221: 1149335864769004563
+      Staff_Basic_ArcaneBurst_222: 3952402116143401852
+      Staff_Basic_ArcaneBurst_223: -5547817382240616340
+      Staff_Basic_ArcaneBurst_224: -3114792289796782232
+      Staff_Basic_ArcaneBurst_225: 631907322876738165
+      Staff_Basic_ArcaneBurst_226: 913997213646976223
+      Staff_Basic_ArcaneBurst_227: -5754996240291651607
+      Staff_Basic_ArcaneBurst_228: -9161104612583980295
+      Staff_Basic_ArcaneBurst_229: -1293406571702050014
+      Staff_Basic_ArcaneBurst_23: 6680490342241721946
+      Staff_Basic_ArcaneBurst_230: -73997952847206401
+      Staff_Basic_ArcaneBurst_231: -8672624142584819765
+      Staff_Basic_ArcaneBurst_232: -8982179794544384599
+      Staff_Basic_ArcaneBurst_233: -6665865320883420100
+      Staff_Basic_ArcaneBurst_234: 3902373861198418403
+      Staff_Basic_ArcaneBurst_235: 6849582065370225297
+      Staff_Basic_ArcaneBurst_236: -4345315974660289597
+      Staff_Basic_ArcaneBurst_237: 7883245770227122658
+      Staff_Basic_ArcaneBurst_238: 3989381021449249979
+      Staff_Basic_ArcaneBurst_239: -3787274868191073703
+      Staff_Basic_ArcaneBurst_24: 5769416963572778050
+      Staff_Basic_ArcaneBurst_240: -5490527642655449629
+      Staff_Basic_ArcaneBurst_241: 6989862439038972399
+      Staff_Basic_ArcaneBurst_242: -5583568001115497497
+      Staff_Basic_ArcaneBurst_243: 8544639329878275222
+      Staff_Basic_ArcaneBurst_244: -6449640152674228149
+      Staff_Basic_ArcaneBurst_245: 1800197575166581625
+      Staff_Basic_ArcaneBurst_246: -2858542777180864921
+      Staff_Basic_ArcaneBurst_247: 2817615130725672231
+      Staff_Basic_ArcaneBurst_248: 4040871268435504836
+      Staff_Basic_ArcaneBurst_249: -69921635934174551
+      Staff_Basic_ArcaneBurst_25: 1885977663533108461
+      Staff_Basic_ArcaneBurst_250: -687472612965156676
+      Staff_Basic_ArcaneBurst_251: 8290997783515728293
+      Staff_Basic_ArcaneBurst_252: 8075048892956096557
+      Staff_Basic_ArcaneBurst_253: 3798806796770379170
+      Staff_Basic_ArcaneBurst_254: 9060938027766942066
+      Staff_Basic_ArcaneBurst_255: 6463349138706059995
+      Staff_Basic_ArcaneBurst_256: -4588821451475860940
+      Staff_Basic_ArcaneBurst_257: -195646254691808336
+      Staff_Basic_ArcaneBurst_258: 5750851592377300985
+      Staff_Basic_ArcaneBurst_259: -7299397520906402671
+      Staff_Basic_ArcaneBurst_26: 7551047371569495702
+      Staff_Basic_ArcaneBurst_260: 8990631519880431158
+      Staff_Basic_ArcaneBurst_261: -6016148556285550061
+      Staff_Basic_ArcaneBurst_262: 283311364771518384
+      Staff_Basic_ArcaneBurst_263: -707610366019872916
+      Staff_Basic_ArcaneBurst_264: -1517077142983710834
+      Staff_Basic_ArcaneBurst_265: 9062188240879962593
+      Staff_Basic_ArcaneBurst_266: -4126218346816096221
+      Staff_Basic_ArcaneBurst_267: 3440321496749092337
+      Staff_Basic_ArcaneBurst_268: -3833026973509800697
+      Staff_Basic_ArcaneBurst_269: -3854044245656531465
+      Staff_Basic_ArcaneBurst_27: 4084499615561043824
+      Staff_Basic_ArcaneBurst_270: 5293405379342067413
+      Staff_Basic_ArcaneBurst_271: -602448144238970892
+      Staff_Basic_ArcaneBurst_272: 2726984867766381072
+      Staff_Basic_ArcaneBurst_273: 3467989399996456545
+      Staff_Basic_ArcaneBurst_274: -7954639252491099286
+      Staff_Basic_ArcaneBurst_275: 5712135162970419480
+      Staff_Basic_ArcaneBurst_276: 7535025150752988799
+      Staff_Basic_ArcaneBurst_277: 1783676920770682130
+      Staff_Basic_ArcaneBurst_278: -1393942625494297856
+      Staff_Basic_ArcaneBurst_279: -2270858882870159655
+      Staff_Basic_ArcaneBurst_28: -1950141626216149875
+      Staff_Basic_ArcaneBurst_280: -4299310338181935180
+      Staff_Basic_ArcaneBurst_281: -2739197409384869277
+      Staff_Basic_ArcaneBurst_282: 5877901792518644791
+      Staff_Basic_ArcaneBurst_283: 4889837434286921379
+      Staff_Basic_ArcaneBurst_284: -5496886376100044525
+      Staff_Basic_ArcaneBurst_285: 3325962090599426265
+      Staff_Basic_ArcaneBurst_286: -1049553136159635615
+      Staff_Basic_ArcaneBurst_287: -7353120205923107113
+      Staff_Basic_ArcaneBurst_288: -5010042108206742183
+      Staff_Basic_ArcaneBurst_289: 4260153952589293847
+      Staff_Basic_ArcaneBurst_29: 2645062288385909476
+      Staff_Basic_ArcaneBurst_290: 7361241012282657114
+      Staff_Basic_ArcaneBurst_291: 6339637582855081195
+      Staff_Basic_ArcaneBurst_292: -2331164711896118950
+      Staff_Basic_ArcaneBurst_293: 5509405242876675305
+      Staff_Basic_ArcaneBurst_294: 1515163699515062809
+      Staff_Basic_ArcaneBurst_295: -4462122316087480282
+      Staff_Basic_ArcaneBurst_296: -6410598126594841392
+      Staff_Basic_ArcaneBurst_297: -7474911732314465190
+      Staff_Basic_ArcaneBurst_298: -2264767703679765678
+      Staff_Basic_ArcaneBurst_299: -631358413977251607
+      Staff_Basic_ArcaneBurst_3: -8903419588767585289
+      Staff_Basic_ArcaneBurst_30: -5481866822034277276
+      Staff_Basic_ArcaneBurst_300: 5977574416865453822
+      Staff_Basic_ArcaneBurst_301: 4007123668581945710
+      Staff_Basic_ArcaneBurst_302: 8406756782745078589
+      Staff_Basic_ArcaneBurst_303: -224807290074645988
+      Staff_Basic_ArcaneBurst_304: 7544694630907028559
+      Staff_Basic_ArcaneBurst_305: -4538592070985814409
+      Staff_Basic_ArcaneBurst_306: -234667842040283738
+      Staff_Basic_ArcaneBurst_307: 3505782894797162243
+      Staff_Basic_ArcaneBurst_308: 2664359833122729160
+      Staff_Basic_ArcaneBurst_309: -7815236012859207921
+      Staff_Basic_ArcaneBurst_31: 8635582976442356897
+      Staff_Basic_ArcaneBurst_310: 8069498253862312806
+      Staff_Basic_ArcaneBurst_311: -5846861067810423811
+      Staff_Basic_ArcaneBurst_312: -3482892807431488134
+      Staff_Basic_ArcaneBurst_32: 6918212660426392668
+      Staff_Basic_ArcaneBurst_33: -4758645327097974753
+      Staff_Basic_ArcaneBurst_34: -3685926275726939073
+      Staff_Basic_ArcaneBurst_35: -7671102246664841397
+      Staff_Basic_ArcaneBurst_36: 3438828456257160098
+      Staff_Basic_ArcaneBurst_37: 3686116400355236906
+      Staff_Basic_ArcaneBurst_38: -2993750837229971569
+      Staff_Basic_ArcaneBurst_39: -6994645550606909152
+      Staff_Basic_ArcaneBurst_4: 7152062517755936065
+      Staff_Basic_ArcaneBurst_40: 4917937500139897667
+      Staff_Basic_ArcaneBurst_41: -3453500778303891233
+      Staff_Basic_ArcaneBurst_42: -2400097107056243554
+      Staff_Basic_ArcaneBurst_43: -6862390535188073659
+      Staff_Basic_ArcaneBurst_44: -6939959674904196564
+      Staff_Basic_ArcaneBurst_45: 2336571022052324272
+      Staff_Basic_ArcaneBurst_46: -7731459907543433120
+      Staff_Basic_ArcaneBurst_47: -1531988379237991100
+      Staff_Basic_ArcaneBurst_48: -2959218852806670938
+      Staff_Basic_ArcaneBurst_49: 889743556387351660
+      Staff_Basic_ArcaneBurst_5: 1454533018448124199
+      Staff_Basic_ArcaneBurst_50: 1015953055050061461
+      Staff_Basic_ArcaneBurst_51: -259700067636305850
+      Staff_Basic_ArcaneBurst_52: 8920860501748304569
+      Staff_Basic_ArcaneBurst_53: -2965734487198075888
+      Staff_Basic_ArcaneBurst_54: -410424405288072907
+      Staff_Basic_ArcaneBurst_55: 5462543027936996414
+      Staff_Basic_ArcaneBurst_56: -5569713994693358005
+      Staff_Basic_ArcaneBurst_57: -5880561325459301791
+      Staff_Basic_ArcaneBurst_58: 4289034188874453423
+      Staff_Basic_ArcaneBurst_59: -4349118748502323241
+      Staff_Basic_ArcaneBurst_6: -6302254163142304312
+      Staff_Basic_ArcaneBurst_60: -1828187777836927002
+      Staff_Basic_ArcaneBurst_61: 5429762153091993991
+      Staff_Basic_ArcaneBurst_62: -1659962980510260355
+      Staff_Basic_ArcaneBurst_63: 3645584894163247198
+      Staff_Basic_ArcaneBurst_64: 3895522056873565125
+      Staff_Basic_ArcaneBurst_65: -7357759965225912067
+      Staff_Basic_ArcaneBurst_66: 4429985907472647950
+      Staff_Basic_ArcaneBurst_67: 4837320085640833092
+      Staff_Basic_ArcaneBurst_68: -7055746882638890121
+      Staff_Basic_ArcaneBurst_69: -3805236933135119472
+      Staff_Basic_ArcaneBurst_7: -34490149780882489
+      Staff_Basic_ArcaneBurst_70: -2261928932880481498
+      Staff_Basic_ArcaneBurst_71: 7202470462885814594
+      Staff_Basic_ArcaneBurst_72: 5205191202611649234
+      Staff_Basic_ArcaneBurst_73: -2596050098589669807
+      Staff_Basic_ArcaneBurst_74: -5279972047995771642
+      Staff_Basic_ArcaneBurst_75: -399251341210243505
+      Staff_Basic_ArcaneBurst_76: 8223785355774324106
+      Staff_Basic_ArcaneBurst_77: -2493827185892683951
+      Staff_Basic_ArcaneBurst_78: 4577661080688386571
+      Staff_Basic_ArcaneBurst_79: 8864484717824519186
+      Staff_Basic_ArcaneBurst_8: -8469504554480609588
+      Staff_Basic_ArcaneBurst_80: 5373391566875139309
+      Staff_Basic_ArcaneBurst_81: -6387680262996792067
+      Staff_Basic_ArcaneBurst_82: -3126569969800942845
+      Staff_Basic_ArcaneBurst_83: 4256582228523272729
+      Staff_Basic_ArcaneBurst_84: 5626160600811644396
+      Staff_Basic_ArcaneBurst_85: -3922584605604342429
+      Staff_Basic_ArcaneBurst_86: -8185857004084210605
+      Staff_Basic_ArcaneBurst_87: 2826833561783953592
+      Staff_Basic_ArcaneBurst_88: -4895789606183124935
+      Staff_Basic_ArcaneBurst_89: -7819736344179720401
+      Staff_Basic_ArcaneBurst_9: -6533634364493680941
+      Staff_Basic_ArcaneBurst_90: -5201149814935717359
+      Staff_Basic_ArcaneBurst_91: -145416012533166712
+      Staff_Basic_ArcaneBurst_92: -5411763968207087962
+      Staff_Basic_ArcaneBurst_93: -8974643629717303335
+      Staff_Basic_ArcaneBurst_94: -9151820777065552919
+      Staff_Basic_ArcaneBurst_95: -767751053953294089
+      Staff_Basic_ArcaneBurst_96: 8520574511315897059
+      Staff_Basic_ArcaneBurst_97: -2138057208752972451
+      Staff_Basic_ArcaneBurst_98: 2508957232478335345
+      Staff_Basic_ArcaneBurst_99: -5768160324834048949
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

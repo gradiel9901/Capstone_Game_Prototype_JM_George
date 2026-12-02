@@ -1,0 +1,3157 @@
+fileFormatVersion: 2
+guid: 6803d1dfa9a630e4390b8192f35a7f66
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5041969653946054342
+    second: Bow_Leg_MirethBloom_0
+  - first:
+      213: 808966620580462401
+    second: Bow_Leg_MirethBloom_1
+  - first:
+      213: 3565955900104476427
+    second: Bow_Leg_MirethBloom_2
+  - first:
+      213: -8878565540908702566
+    second: Bow_Leg_MirethBloom_3
+  - first:
+      213: -8714871667717340313
+    second: Bow_Leg_MirethBloom_4
+  - first:
+      213: -3322642942563138408
+    second: Bow_Leg_MirethBloom_5
+  - first:
+      213: -2232225768071804103
+    second: Bow_Leg_MirethBloom_6
+  - first:
+      213: -3527134492552028042
+    second: Bow_Leg_MirethBloom_7
+  - first:
+      213: 5937597192248769329
+    second: Bow_Leg_MirethBloom_8
+  - first:
+      213: 8734071511039651311
+    second: Bow_Leg_MirethBloom_9
+  - first:
+      213: 1049176533798152498
+    second: Bow_Leg_MirethBloom_10
+  - first:
+      213: -3039729668549919032
+    second: Bow_Leg_MirethBloom_11
+  - first:
+      213: 7902022959862834773
+    second: Bow_Leg_MirethBloom_12
+  - first:
+      213: -1334719461650646979
+    second: Bow_Leg_MirethBloom_13
+  - first:
+      213: -637786357980363179
+    second: Bow_Leg_MirethBloom_14
+  - first:
+      213: 3202272871794887633
+    second: Bow_Leg_MirethBloom_15
+  - first:
+      213: 2099140090065740536
+    second: Bow_Leg_MirethBloom_16
+  - first:
+      213: 4332057896912362677
+    second: Bow_Leg_MirethBloom_17
+  - first:
+      213: 5036555923669589968
+    second: Bow_Leg_MirethBloom_18
+  - first:
+      213: 4590726565530957001
+    second: Bow_Leg_MirethBloom_19
+  - first:
+      213: 7827613915294526000
+    second: Bow_Leg_MirethBloom_20
+  - first:
+      213: 5691734143704398796
+    second: Bow_Leg_MirethBloom_21
+  - first:
+      213: -7029506961664274221
+    second: Bow_Leg_MirethBloom_22
+  - first:
+      213: 6101254157299452217
+    second: Bow_Leg_MirethBloom_23
+  - first:
+      213: 1408108706039200124
+    second: Bow_Leg_MirethBloom_24
+  - first:
+      213: -7859653898737695555
+    second: Bow_Leg_MirethBloom_25
+  - first:
+      213: -6620837156502514764
+    second: Bow_Leg_MirethBloom_26
+  - first:
+      213: 5705747799606382410
+    second: Bow_Leg_MirethBloom_27
+  - first:
+      213: 3486079064271785587
+    second: Bow_Leg_MirethBloom_28
+  - first:
+      213: -4429710378898136147
+    second: Bow_Leg_MirethBloom_29
+  - first:
+      213: 4628138298709626584
+    second: Bow_Leg_MirethBloom_30
+  - first:
+      213: -1304824275156059077
+    second: Bow_Leg_MirethBloom_31
+  - first:
+      213: -298836333425802176
+    second: Bow_Leg_MirethBloom_32
+  - first:
+      213: 1688012556028050300
+    second: Bow_Leg_MirethBloom_33
+  - first:
+      213: 5111263522483469668
+    second: Bow_Leg_MirethBloom_34
+  - first:
+      213: -3667708702701984982
+    second: Bow_Leg_MirethBloom_35
+  - first:
+      213: 630816873066592068
+    second: Bow_Leg_MirethBloom_36
+  - first:
+      213: 1145189036855111500
+    second: Bow_Leg_MirethBloom_37
+  - first:
+      213: -150852502586105704
+    second: Bow_Leg_MirethBloom_38
+  - first:
+      213: -319848252445535296
+    second: Bow_Leg_MirethBloom_39
+  - first:
+      213: 2050070883945196645
+    second: Bow_Leg_MirethBloom_40
+  - first:
+      213: 7346800401084275694
+    second: Bow_Leg_MirethBloom_41
+  - first:
+      213: 5519372991721817845
+    second: Bow_Leg_MirethBloom_42
+  - first:
+      213: 6897674799669877166
+    second: Bow_Leg_MirethBloom_43
+  - first:
+      213: 3108485434070095952
+    second: Bow_Leg_MirethBloom_44
+  - first:
+      213: 8053191746523861385
+    second: Bow_Leg_MirethBloom_45
+  - first:
+      213: -2830950627645338772
+    second: Bow_Leg_MirethBloom_46
+  - first:
+      213: 4191645457780117155
+    second: Bow_Leg_MirethBloom_47
+  - first:
+      213: -1087159436433516129
+    second: Bow_Leg_MirethBloom_48
+  - first:
+      213: -4141870340361392627
+    second: Bow_Leg_MirethBloom_49
+  - first:
+      213: 6484555780324726431
+    second: Bow_Leg_MirethBloom_50
+  - first:
+      213: 6534048060640460324
+    second: Bow_Leg_MirethBloom_51
+  - first:
+      213: -5687926263940416940
+    second: Bow_Leg_MirethBloom_52
+  - first:
+      213: 4789489354379475231
+    second: Bow_Leg_MirethBloom_53
+  - first:
+      213: -6207255178268592600
+    second: Bow_Leg_MirethBloom_54
+  - first:
+      213: 2196268518929373035
+    second: Bow_Leg_MirethBloom_55
+  - first:
+      213: 3621476062143369832
+    second: Bow_Leg_MirethBloom_56
+  - first:
+      213: 6696644080100721252
+    second: Bow_Leg_MirethBloom_57
+  - first:
+      213: -6152556797531029940
+    second: Bow_Leg_MirethBloom_58
+  - first:
+      213: -1427575913193915505
+    second: Bow_Leg_MirethBloom_59
+  - first:
+      213: 5744058744500600720
+    second: Bow_Leg_MirethBloom_60
+  - first:
+      213: -4168073653938795717
+    second: Bow_Leg_MirethBloom_61
+  - first:
+      213: 8195270213458975704
+    second: Bow_Leg_MirethBloom_62
+  - first:
+      213: -6659954650741217375
+    second: Bow_Leg_MirethBloom_63
+  - first:
+      213: -1962336921296447317
+    second: Bow_Leg_MirethBloom_64
+  - first:
+      213: -7970244680453127758
+    second: Bow_Leg_MirethBloom_65
+  - first:
+      213: -3457205512320120339
+    second: Bow_Leg_MirethBloom_66
+  - first:
+      213: -6057068177493266024
+    second: Bow_Leg_MirethBloom_67
+  - first:
+      213: 8172676840179952124
+    second: Bow_Leg_MirethBloom_68
+  - first:
+      213: -5596101088773248480
+    second: Bow_Leg_MirethBloom_69
+  - first:
+      213: 2071400565230945748
+    second: Bow_Leg_MirethBloom_70
+  - first:
+      213: -3013959814220136146
+    second: Bow_Leg_MirethBloom_71
+  - first:
+      213: 6224933411663332023
+    second: Bow_Leg_MirethBloom_72
+  - first:
+      213: 4570514740666389067
+    second: Bow_Leg_MirethBloom_73
+  - first:
+      213: 5985855976553568137
+    second: Bow_Leg_MirethBloom_74
+  - first:
+      213: -1074511509709093468
+    second: Bow_Leg_MirethBloom_75
+  - first:
+      213: 3762828103528578861
+    second: Bow_Leg_MirethBloom_76
+  - first:
+      213: 4558147214561577491
+    second: Bow_Leg_MirethBloom_77
+  - first:
+      213: -4621225157339317125
+    second: Bow_Leg_MirethBloom_78
+  - first:
+      213: 7474266021129320972
+    second: Bow_Leg_MirethBloom_79
+  - first:
+      213: 2869932907081757320
+    second: Bow_Leg_MirethBloom_80
+  - first:
+      213: -8896115369014375327
+    second: Bow_Leg_MirethBloom_81
+  - first:
+      213: 8426617868756055674
+    second: Bow_Leg_MirethBloom_82
+  - first:
+      213: -5591539605824090582
+    second: Bow_Leg_MirethBloom_83
+  - first:
+      213: 3104655471292588564
+    second: Bow_Leg_MirethBloom_84
+  - first:
+      213: 4906709011328713782
+    second: Bow_Leg_MirethBloom_85
+  - first:
+      213: -2494604211417399646
+    second: Bow_Leg_MirethBloom_86
+  - first:
+      213: -3024800404750033771
+    second: Bow_Leg_MirethBloom_87
+  - first:
+      213: 2620193171969816454
+    second: Bow_Leg_MirethBloom_88
+  - first:
+      213: -8424425188306276517
+    second: Bow_Leg_MirethBloom_89
+  - first:
+      213: 3794263686289890509
+    second: Bow_Leg_MirethBloom_90
+  - first:
+      213: 4604640730303923991
+    second: Bow_Leg_MirethBloom_91
+  - first:
+      213: -8980358450949939224
+    second: Bow_Leg_MirethBloom_92
+  - first:
+      213: -1974907365125220676
+    second: Bow_Leg_MirethBloom_93
+  - first:
+      213: 4185840325247944675
+    second: Bow_Leg_MirethBloom_94
+  - first:
+      213: 3506097330977604039
+    second: Bow_Leg_MirethBloom_95
+  - first:
+      213: -4679959239038232245
+    second: Bow_Leg_MirethBloom_96
+  - first:
+      213: 1366537238398688865
+    second: Bow_Leg_MirethBloom_97
+  - first:
+      213: 384388909915176598
+    second: Bow_Leg_MirethBloom_98
+  - first:
+      213: -2561008475320541599
+    second: Bow_Leg_MirethBloom_99
+  - first:
+      213: -7941863288483743096
+    second: Bow_Leg_MirethBloom_100
+  - first:
+      213: -4789153515994431102
+    second: Bow_Leg_MirethBloom_101
+  - first:
+      213: -3193669205348446754
+    second: Bow_Leg_MirethBloom_102
+  - first:
+      213: 2460031298768802880
+    second: Bow_Leg_MirethBloom_103
+  - first:
+      213: -7539540482480714884
+    second: Bow_Leg_MirethBloom_104
+  - first:
+      213: -4179388474863465391
+    second: Bow_Leg_MirethBloom_105
+  - first:
+      213: 7648899120555802762
+    second: Bow_Leg_MirethBloom_106
+  - first:
+      213: -7280706934671280062
+    second: Bow_Leg_MirethBloom_107
+  - first:
+      213: 1581007330243509897
+    second: Bow_Leg_MirethBloom_108
+  - first:
+      213: 1094038336377150586
+    second: Bow_Leg_MirethBloom_109
+  - first:
+      213: -4664766382078716904
+    second: Bow_Leg_MirethBloom_110
+  - first:
+      213: 3097729060342448526
+    second: Bow_Leg_MirethBloom_111
+  - first:
+      213: 5620195622730820989
+    second: Bow_Leg_MirethBloom_112
+  - first:
+      213: 5237826620593564443
+    second: Bow_Leg_MirethBloom_113
+  - first:
+      213: -7300823568654545812
+    second: Bow_Leg_MirethBloom_114
+  - first:
+      213: 4554781228969295306
+    second: Bow_Leg_MirethBloom_115
+  - first:
+      213: 8565401687809372322
+    second: Bow_Leg_MirethBloom_116
+  - first:
+      213: 549059564082813506
+    second: Bow_Leg_MirethBloom_117
+  - first:
+      213: -419051179015704837
+    second: Bow_Leg_MirethBloom_118
+  - first:
+      213: -533350182147578471
+    second: Bow_Leg_MirethBloom_119
+  - first:
+      213: 7911997569758750845
+    second: Bow_Leg_MirethBloom_120
+  - first:
+      213: -5831823333216743463
+    second: Bow_Leg_MirethBloom_121
+  - first:
+      213: -6478756269397849594
+    second: Bow_Leg_MirethBloom_122
+  - first:
+      213: -7605031552043757671
+    second: Bow_Leg_MirethBloom_123
+  - first:
+      213: -1715407360818416221
+    second: Bow_Leg_MirethBloom_124
+  - first:
+      213: 7980129268102144762
+    second: Bow_Leg_MirethBloom_125
+  - first:
+      213: 1979137457970370285
+    second: Bow_Leg_MirethBloom_126
+  - first:
+      213: 5915876767687779147
+    second: Bow_Leg_MirethBloom_127
+  - first:
+      213: 7053716657515406853
+    second: Bow_Leg_MirethBloom_128
+  - first:
+      213: -4143322773674448935
+    second: Bow_Leg_MirethBloom_129
+  - first:
+      213: 8778129397123137482
+    second: Bow_Leg_MirethBloom_130
+  - first:
+      213: -5321942302124851911
+    second: Bow_Leg_MirethBloom_131
+  - first:
+      213: 2131010776796797789
+    second: Bow_Leg_MirethBloom_132
+  - first:
+      213: 4924872230509036463
+    second: Bow_Leg_MirethBloom_133
+  - first:
+      213: -1395238239449885606
+    second: Bow_Leg_MirethBloom_134
+  - first:
+      213: 6242089794263736094
+    second: Bow_Leg_MirethBloom_135
+  - first:
+      213: -246910766923384616
+    second: Bow_Leg_MirethBloom_136
+  - first:
+      213: -5919815835508385498
+    second: Bow_Leg_MirethBloom_137
+  - first:
+      213: -7629771743673877867
+    second: Bow_Leg_MirethBloom_138
+  - first:
+      213: 7165040481329239378
+    second: Bow_Leg_MirethBloom_139
+  - first:
+      213: 7346713842786011231
+    second: Bow_Leg_MirethBloom_140
+  - first:
+      213: 6918987440588881700
+    second: Bow_Leg_MirethBloom_141
+  - first:
+      213: -8233103877758612192
+    second: Bow_Leg_MirethBloom_142
+  - first:
+      213: -7282517284922471354
+    second: Bow_Leg_MirethBloom_143
+  - first:
+      213: 4921529549285344251
+    second: Bow_Leg_MirethBloom_144
+  - first:
+      213: -1585953819216129600
+    second: Bow_Leg_MirethBloom_145
+  - first:
+      213: -578769095655584629
+    second: Bow_Leg_MirethBloom_146
+  - first:
+      213: 5576383075893198463
+    second: Bow_Leg_MirethBloom_147
+  - first:
+      213: 6077112850730172580
+    second: Bow_Leg_MirethBloom_148
+  - first:
+      213: 4795554622760498778
+    second: Bow_Leg_MirethBloom_149
+  - first:
+      213: -1577746478613709575
+    second: Bow_Leg_MirethBloom_150
+  - first:
+      213: -3680637346721237098
+    second: Bow_Leg_MirethBloom_151
+  - first:
+      213: 1685056066169098041
+    second: Bow_Leg_MirethBloom_152
+  - first:
+      213: -6637749150111578948
+    second: Bow_Leg_MirethBloom_153
+  - first:
+      213: -2859761511672588575
+    second: Bow_Leg_MirethBloom_154
+  - first:
+      213: -5723270693979083145
+    second: Bow_Leg_MirethBloom_155
+  - first:
+      213: 6885655701219451031
+    second: Bow_Leg_MirethBloom_156
+  - first:
+      213: 1701389996847946808
+    second: Bow_Leg_MirethBloom_157
+  - first:
+      213: 2375472249950813467
+    second: Bow_Leg_MirethBloom_158
+  - first:
+      213: 8695986771807064425
+    second: Bow_Leg_MirethBloom_159
+  - first:
+      213: -2784966185834818835
+    second: Bow_Leg_MirethBloom_160
+  - first:
+      213: -8441128826493327021
+    second: Bow_Leg_MirethBloom_161
+  - first:
+      213: 4329547182674947004
+    second: Bow_Leg_MirethBloom_162
+  - first:
+      213: 6114692223780556462
+    second: Bow_Leg_MirethBloom_163
+  - first:
+      213: -4667375230370170004
+    second: Bow_Leg_MirethBloom_164
+  - first:
+      213: 3508844484164599325
+    second: Bow_Leg_MirethBloom_165
+  - first:
+      213: -8074273470928121384
+    second: Bow_Leg_MirethBloom_166
+  - first:
+      213: 3879608505606566854
+    second: Bow_Leg_MirethBloom_167
+  - first:
+      213: -6870480504983971679
+    second: Bow_Leg_MirethBloom_168
+  - first:
+      213: -6038562350917968485
+    second: Bow_Leg_MirethBloom_169
+  - first:
+      213: -9068156826075295398
+    second: Bow_Leg_MirethBloom_170
+  - first:
+      213: 3697926885552076665
+    second: Bow_Leg_MirethBloom_171
+  - first:
+      213: 7717491111555289890
+    second: Bow_Leg_MirethBloom_172
+  - first:
+      213: -8992580190440899434
+    second: Bow_Leg_MirethBloom_173
+  - first:
+      213: -8816313708551678707
+    second: Bow_Leg_MirethBloom_174
+  - first:
+      213: -890594908743603730
+    second: Bow_Leg_MirethBloom_175
+  - first:
+      213: -1741942019361406552
+    second: Bow_Leg_MirethBloom_176
+  - first:
+      213: 7390510543494029686
+    second: Bow_Leg_MirethBloom_177
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e97f2ec0b45be544bd69fe0c8597ef9
+      internalID: -633398695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_001
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b25b3e03c282fe4f8dc28413ea5ee56
+      internalID: -1014026179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_002
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6d79a6bfc46d4a4a9da432e8ece7f54
+      internalID: 1044661702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_003
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56b25c970fe1fb74195d2902b109f24d
+      internalID: 86172039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_004
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cdbbb2b4882d7246bfff893288085a6
+      internalID: 1811897699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_005
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f335415a26b4bd499f2b22f22310647
+      internalID: 793571334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_006
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82730f132eef05c45a6d20a79cc0826a
+      internalID: -1263093294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_007
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 993ed989ac5cffd409d0d2f51592f818
+      internalID: 779600614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_008
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97f0b2ea071d84342b79b0bcca8fb0f6
+      internalID: 666577579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_009
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1080
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e12cd98fb97a0a34ea188eec71794356
+      internalID: 452176892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 520d629a454727c4495bd508cda85be3
+      internalID: -1465462979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_011
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceb0d519a1f5d5344a2ef288511945bd
+      internalID: 922211735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_012
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3955171cd52af3241be3a482983db23f
+      internalID: 1396387838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_013
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1e9e84185feaea4bbfda2e0d795455d
+      internalID: 2022404707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_014
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b8090311f58fe4ca2176d6c2e4b62c
+      internalID: 1841899642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_015
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42d4860cbb36c3b44aaa8fc94d1d88c2
+      internalID: -193108081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_016
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57c6aad3a237b1448a3bfdd7ab5af8e3
+      internalID: -249496975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_017
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cf8296b43c3733478414def06602281
+      internalID: -1471508002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_018
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0bddfdda146b334886b1763b533e9ae
+      internalID: -346408491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_019
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 960
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60bd5a035cf11be4b84bf833201857f7
+      internalID: -1111907018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbacfd5e077dd2745b7af5f2e1fe31f7
+      internalID: 305056736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_021
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f001f6a51038644e82e0a4b57ce90d8
+      internalID: -834557893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_022
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f640e261d445b264489176f042f67559
+      internalID: -526784050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_023
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d4d673a89d1784d8ecfa11cf88ec57
+      internalID: -1038744239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_024
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d42785b59094af74d9f248b6e02b1f4d
+      internalID: -1777120553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_025
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0985e97e66db21419161b1f138569e1
+      internalID: -254366157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_026
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b55824ff8c413d7468fbddc10b2089ae
+      internalID: 1749536057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_027
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 347065401ddedc546895aca95bc5094c
+      internalID: 1612162413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_028
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6329689df11aad848860b6afea796e32
+      internalID: 1029461967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_029
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 840
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 959f22431bd28504db4353c65009d8d5
+      internalID: -1481392576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3a203c2acfaf949aee1dd6d7b35eaf
+      internalID: 448646689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_031
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b212c5e51144b084eb7c871a36b1d283
+      internalID: -249424805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_032
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f76031b3374cd64ea268aa585089bab
+      internalID: 323179690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_033
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd0d917d65273843975e545319fab4a
+      internalID: 1166980896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_034
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9f7d1726ab59f84c99ab07c699a60a6
+      internalID: -1240420331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_035
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40a452788952dc64ea805f01aefb9685
+      internalID: -486619904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_036
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d6de3b2fe0995e45aa2feb0a0109cb3
+      internalID: -957838764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_037
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53146a0b0b756484bbc417d85c4f5f4e
+      internalID: -1518611717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_038
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9384e60272a7a144180e5bfba1c3ad84
+      internalID: -897755259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_039
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 720
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5db7151092d15504e8fc1c5cc387298a
+      internalID: -609460830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2370d5b3198c606429b3231d5b5e4150
+      internalID: 1048274140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_041
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99e29df7345f06340855a3a1ac510616
+      internalID: 1413627068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_042
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df419d67a3c8e264eab286a50be73433
+      internalID: 990656293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_043
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63f095c4c844ac542b3a3a08afecc6e5
+      internalID: -1787931614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_044
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b302a5ad691d20e42a7bbd5a185e514c
+      internalID: -642290038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_045
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d1d4ba065ba5cd4fa238568d6112165
+      internalID: 330984566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_046
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84102f0283db6c74d82642a9fa77c296
+      internalID: 374258454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_047
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8392c9c7a55ed7a4b95acc08d50402c7
+      internalID: 260723664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_048
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 065dc074aec2ff741b8614321cb8c047
+      internalID: -1926725418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_049
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 600
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fed074311dc20d4e97f6e2d5d0b0503
+      internalID: 163973253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 869fa3d16a76c5145a1abd782be5f73f
+      internalID: -933358043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_051
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8b40b20643f3704c82c3d95fe8cf04c
+      internalID: -1410674038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_052
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9c408981e05b77479ecb3fcfb5f1c77
+      internalID: 1301992963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_053
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ee35ff8a07636d4aae45e81668a8da2
+      internalID: 976502203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_054
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a20709917592ec4787a0d3c313f2ab3
+      internalID: -1833551534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_055
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c5a0ba33a04f99408d824cc4b1199bb
+      internalID: -1901362874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_056
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afc84ed297cd0e04fafc283f081ac41d
+      internalID: -685372576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_057
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f3c4ef9da6a04b439bf66f9d88001c2
+      internalID: -1430588716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_058
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4701b0e9b880bca4f9138daa7124ce18
+      internalID: -1610094693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_059
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 480
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfee9a9506a6edb44a2848b36f6efbd7
+      internalID: -2095073349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca4bf7a0971442b4e85d1cc48efda21e
+      internalID: -347079765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_061
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0a47f5156698594ead226cf0078b379
+      internalID: 2140250972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_062
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea2f290bd1c11254586d8dffdd052aac
+      internalID: -681208545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_063
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 490a2e379ae012641ba99b10cae051be
+      internalID: 1271873204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_064
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f512075e0f6cb3f459c815fd4b9410bd
+      internalID: 1944831134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_065
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99921114dc93e00479567cdcfe01ba84
+      internalID: 1794570268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_066
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 600bfafd46da56949aafe1d0fb6b5517
+      internalID: -1388413904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_067
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c195efe5cd5647489bbb14d9f4bb182
+      internalID: -1591487324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_068
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f66eace41ed9a144fa146279caaf1753
+      internalID: 778664413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_069
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 360
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 493f30fe924c60f41ba2947090f8e9c9
+      internalID: -303449711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3457054d6fbea95408ed713ebf78c5d5
+      internalID: -1200062910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_071
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f73a92659c72088429c40eff7cf07a6e
+      internalID: 79468071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_072
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d25610ea876479d42b18371f3c6c257b
+      internalID: -1824514368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_073
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e710e22999d3c6b40bd58c18382029da
+      internalID: -963321372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_074
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec10f3ba5ee540045805fb1adb69de1f
+      internalID: -2048049289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_075
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c8ef024742ca54680f68ea3810ea09
+      internalID: 779979736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_076
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390d2c5d92553264db84d7603fdc0e17
+      internalID: -422906164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_077
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb482d29f703db647aafa9cad3feb20b
+      internalID: -437144697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_078
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 671d49e23e66c5640a1cf3cda348c916
+      internalID: -1855032769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_079
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 240
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb693758f5e2151489524fc25ba449e4
+      internalID: -488281823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d40e01737e8fa8043963e550fe6df59e
+      internalID: -1325227506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_081
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a278151f13d1048468d33d783b5e0eb5
+      internalID: 770622734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_082
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55fd4d5f36859a1438493a3309c78455
+      internalID: -1717246235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_083
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e32612fe7f880f5418903c2edce4b71e
+      internalID: 1106272801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_084
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aef2cf66c32a86348a1fed46805fb707
+      internalID: -2003827170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_085
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95db717252dc05942b0df1f856e148b9
+      internalID: -271525745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_086
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79608031aeca31f478d1e5fe6113b756
+      internalID: -465210796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_087
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e856047ddd9c3147807427732bdab22
+      internalID: -133235159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_088
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b892ea48b14dcf4daf10986c1be353c
+      internalID: 854835630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_089
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 120
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a1e38219e8c5424f9c86c6f4ebb3bf0
+      internalID: 61948143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18fabb4786cae6341a25e44ebeb30000
+      internalID: 1370479339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_091
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 442166b199a8c4f49b3431c4693ee1fb
+      internalID: 1831270118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_092
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f151d7ac6ec6a5a43a0111faf5c3937f
+      internalID: 1559461749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_093
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1b920e6dd864f1449e651102f0ff008
+      internalID: -1505596391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_094
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff3b453d1ac35be4b835ad77229637de
+      internalID: -603094513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_095
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20926461a7516e8428efaaf5128c25ea
+      internalID: 580663003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_096
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21fe2d16be83a664198b5df64f7deaf1
+      internalID: -1537318504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_097
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ede998f991b082e4cadfaec50058cece
+      internalID: -1508420237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_098
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ece9c802ffa3ee408468a3c30c46ebc
+      internalID: 1540721202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_MirethBloom_099
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 0
+        width: 124
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c87f7bcb6692067458555dfb2cf75879
+      internalID: -1028682487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f8a5488d9ecc1ac479a2a6fda0cce21f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Leg_MirethBloom_0: 5041969653946054342
+      Bow_Leg_MirethBloom_000: -633398695
+      Bow_Leg_MirethBloom_001: -1014026179
+      Bow_Leg_MirethBloom_002: 1044661702
+      Bow_Leg_MirethBloom_003: 86172039
+      Bow_Leg_MirethBloom_004: 1811897699
+      Bow_Leg_MirethBloom_005: 793571334
+      Bow_Leg_MirethBloom_006: -1263093294
+      Bow_Leg_MirethBloom_007: 779600614
+      Bow_Leg_MirethBloom_008: 666577579
+      Bow_Leg_MirethBloom_009: 452176892
+      Bow_Leg_MirethBloom_010: -1465462979
+      Bow_Leg_MirethBloom_011: 922211735
+      Bow_Leg_MirethBloom_012: 1396387838
+      Bow_Leg_MirethBloom_013: 2022404707
+      Bow_Leg_MirethBloom_014: 1841899642
+      Bow_Leg_MirethBloom_015: -193108081
+      Bow_Leg_MirethBloom_016: -249496975
+      Bow_Leg_MirethBloom_017: -1471508002
+      Bow_Leg_MirethBloom_018: -346408491
+      Bow_Leg_MirethBloom_019: -1111907018
+      Bow_Leg_MirethBloom_020: 305056736
+      Bow_Leg_MirethBloom_021: -834557893
+      Bow_Leg_MirethBloom_022: -526784050
+      Bow_Leg_MirethBloom_023: -1038744239
+      Bow_Leg_MirethBloom_024: -1777120553
+      Bow_Leg_MirethBloom_025: -254366157
+      Bow_Leg_MirethBloom_026: 1749536057
+      Bow_Leg_MirethBloom_027: 1612162413
+      Bow_Leg_MirethBloom_028: 1029461967
+      Bow_Leg_MirethBloom_029: -1481392576
+      Bow_Leg_MirethBloom_030: 448646689
+      Bow_Leg_MirethBloom_031: -249424805
+      Bow_Leg_MirethBloom_032: 323179690
+      Bow_Leg_MirethBloom_033: 1166980896
+      Bow_Leg_MirethBloom_034: -1240420331
+      Bow_Leg_MirethBloom_035: -486619904
+      Bow_Leg_MirethBloom_036: -957838764
+      Bow_Leg_MirethBloom_037: -1518611717
+      Bow_Leg_MirethBloom_038: -897755259
+      Bow_Leg_MirethBloom_039: -609460830
+      Bow_Leg_MirethBloom_040: 1048274140
+      Bow_Leg_MirethBloom_041: 1413627068
+      Bow_Leg_MirethBloom_042: 990656293
+      Bow_Leg_MirethBloom_043: -1787931614
+      Bow_Leg_MirethBloom_044: -642290038
+      Bow_Leg_MirethBloom_045: 330984566
+      Bow_Leg_MirethBloom_046: 374258454
+      Bow_Leg_MirethBloom_047: 260723664
+      Bow_Leg_MirethBloom_048: -1926725418
+      Bow_Leg_MirethBloom_049: 163973253
+      Bow_Leg_MirethBloom_050: -933358043
+      Bow_Leg_MirethBloom_051: -1410674038
+      Bow_Leg_MirethBloom_052: 1301992963
+      Bow_Leg_MirethBloom_053: 976502203
+      Bow_Leg_MirethBloom_054: -1833551534
+      Bow_Leg_MirethBloom_055: -1901362874
+      Bow_Leg_MirethBloom_056: -685372576
+      Bow_Leg_MirethBloom_057: -1430588716
+      Bow_Leg_MirethBloom_058: -1610094693
+      Bow_Leg_MirethBloom_059: -2095073349
+      Bow_Leg_MirethBloom_060: -347079765
+      Bow_Leg_MirethBloom_061: 2140250972
+      Bow_Leg_MirethBloom_062: -681208545
+      Bow_Leg_MirethBloom_063: 1271873204
+      Bow_Leg_MirethBloom_064: 1944831134
+      Bow_Leg_MirethBloom_065: 1794570268
+      Bow_Leg_MirethBloom_066: -1388413904
+      Bow_Leg_MirethBloom_067: -1591487324
+      Bow_Leg_MirethBloom_068: 778664413
+      Bow_Leg_MirethBloom_069: -303449711
+      Bow_Leg_MirethBloom_070: -1200062910
+      Bow_Leg_MirethBloom_071: 79468071
+      Bow_Leg_MirethBloom_072: -1824514368
+      Bow_Leg_MirethBloom_073: -963321372
+      Bow_Leg_MirethBloom_074: -2048049289
+      Bow_Leg_MirethBloom_075: 779979736
+      Bow_Leg_MirethBloom_076: -422906164
+      Bow_Leg_MirethBloom_077: -437144697
+      Bow_Leg_MirethBloom_078: -1855032769
+      Bow_Leg_MirethBloom_079: -488281823
+      Bow_Leg_MirethBloom_080: -1325227506
+      Bow_Leg_MirethBloom_081: 770622734
+      Bow_Leg_MirethBloom_082: -1717246235
+      Bow_Leg_MirethBloom_083: 1106272801
+      Bow_Leg_MirethBloom_084: -2003827170
+      Bow_Leg_MirethBloom_085: -271525745
+      Bow_Leg_MirethBloom_086: -465210796
+      Bow_Leg_MirethBloom_087: -133235159
+      Bow_Leg_MirethBloom_088: 854835630
+      Bow_Leg_MirethBloom_089: 61948143
+      Bow_Leg_MirethBloom_090: 1370479339
+      Bow_Leg_MirethBloom_091: 1831270118
+      Bow_Leg_MirethBloom_092: 1559461749
+      Bow_Leg_MirethBloom_093: -1505596391
+      Bow_Leg_MirethBloom_094: -603094513
+      Bow_Leg_MirethBloom_095: 580663003
+      Bow_Leg_MirethBloom_096: -1537318504
+      Bow_Leg_MirethBloom_097: -1508420237
+      Bow_Leg_MirethBloom_098: 1540721202
+      Bow_Leg_MirethBloom_099: -1028682487
+      Bow_Leg_MirethBloom_1: 808966620580462401
+      Bow_Leg_MirethBloom_10: 1049176533798152498
+      Bow_Leg_MirethBloom_100: -7941863288483743096
+      Bow_Leg_MirethBloom_101: -4789153515994431102
+      Bow_Leg_MirethBloom_102: -3193669205348446754
+      Bow_Leg_MirethBloom_103: 2460031298768802880
+      Bow_Leg_MirethBloom_104: -7539540482480714884
+      Bow_Leg_MirethBloom_105: -4179388474863465391
+      Bow_Leg_MirethBloom_106: 7648899120555802762
+      Bow_Leg_MirethBloom_107: -7280706934671280062
+      Bow_Leg_MirethBloom_108: 1581007330243509897
+      Bow_Leg_MirethBloom_109: 1094038336377150586
+      Bow_Leg_MirethBloom_11: -3039729668549919032
+      Bow_Leg_MirethBloom_110: -4664766382078716904
+      Bow_Leg_MirethBloom_111: 3097729060342448526
+      Bow_Leg_MirethBloom_112: 5620195622730820989
+      Bow_Leg_MirethBloom_113: 5237826620593564443
+      Bow_Leg_MirethBloom_114: -7300823568654545812
+      Bow_Leg_MirethBloom_115: 4554781228969295306
+      Bow_Leg_MirethBloom_116: 8565401687809372322
+      Bow_Leg_MirethBloom_117: 549059564082813506
+      Bow_Leg_MirethBloom_118: -419051179015704837
+      Bow_Leg_MirethBloom_119: -533350182147578471
+      Bow_Leg_MirethBloom_12: 7902022959862834773
+      Bow_Leg_MirethBloom_120: 7911997569758750845
+      Bow_Leg_MirethBloom_121: -5831823333216743463
+      Bow_Leg_MirethBloom_122: -6478756269397849594
+      Bow_Leg_MirethBloom_123: -7605031552043757671
+      Bow_Leg_MirethBloom_124: -1715407360818416221
+      Bow_Leg_MirethBloom_125: 7980129268102144762
+      Bow_Leg_MirethBloom_126: 1979137457970370285
+      Bow_Leg_MirethBloom_127: 5915876767687779147
+      Bow_Leg_MirethBloom_128: 7053716657515406853
+      Bow_Leg_MirethBloom_129: -4143322773674448935
+      Bow_Leg_MirethBloom_13: -1334719461650646979
+      Bow_Leg_MirethBloom_130: 8778129397123137482
+      Bow_Leg_MirethBloom_131: -5321942302124851911
+      Bow_Leg_MirethBloom_132: 2131010776796797789
+      Bow_Leg_MirethBloom_133: 4924872230509036463
+      Bow_Leg_MirethBloom_134: -1395238239449885606
+      Bow_Leg_MirethBloom_135: 6242089794263736094
+      Bow_Leg_MirethBloom_136: -246910766923384616
+      Bow_Leg_MirethBloom_137: -5919815835508385498
+      Bow_Leg_MirethBloom_138: -7629771743673877867
+      Bow_Leg_MirethBloom_139: 7165040481329239378
+      Bow_Leg_MirethBloom_14: -637786357980363179
+      Bow_Leg_MirethBloom_140: 7346713842786011231
+      Bow_Leg_MirethBloom_141: 6918987440588881700
+      Bow_Leg_MirethBloom_142: -8233103877758612192
+      Bow_Leg_MirethBloom_143: -7282517284922471354
+      Bow_Leg_MirethBloom_144: 4921529549285344251
+      Bow_Leg_MirethBloom_145: -1585953819216129600
+      Bow_Leg_MirethBloom_146: -578769095655584629
+      Bow_Leg_MirethBloom_147: 5576383075893198463
+      Bow_Leg_MirethBloom_148: 6077112850730172580
+      Bow_Leg_MirethBloom_149: 4795554622760498778
+      Bow_Leg_MirethBloom_15: 3202272871794887633
+      Bow_Leg_MirethBloom_150: -1577746478613709575
+      Bow_Leg_MirethBloom_151: -3680637346721237098
+      Bow_Leg_MirethBloom_152: 1685056066169098041
+      Bow_Leg_MirethBloom_153: -6637749150111578948
+      Bow_Leg_MirethBloom_154: -2859761511672588575
+      Bow_Leg_MirethBloom_155: -5723270693979083145
+      Bow_Leg_MirethBloom_156: 6885655701219451031
+      Bow_Leg_MirethBloom_157: 1701389996847946808
+      Bow_Leg_MirethBloom_158: 2375472249950813467
+      Bow_Leg_MirethBloom_159: 8695986771807064425
+      Bow_Leg_MirethBloom_16: 2099140090065740536
+      Bow_Leg_MirethBloom_160: -2784966185834818835
+      Bow_Leg_MirethBloom_161: -8441128826493327021
+      Bow_Leg_MirethBloom_162: 4329547182674947004
+      Bow_Leg_MirethBloom_163: 6114692223780556462
+      Bow_Leg_MirethBloom_164: -4667375230370170004
+      Bow_Leg_MirethBloom_165: 3508844484164599325
+      Bow_Leg_MirethBloom_166: -8074273470928121384
+      Bow_Leg_MirethBloom_167: 3879608505606566854
+      Bow_Leg_MirethBloom_168: -6870480504983971679
+      Bow_Leg_MirethBloom_169: -6038562350917968485
+      Bow_Leg_MirethBloom_17: 4332057896912362677
+      Bow_Leg_MirethBloom_170: -9068156826075295398
+      Bow_Leg_MirethBloom_171: 3697926885552076665
+      Bow_Leg_MirethBloom_172: 7717491111555289890
+      Bow_Leg_MirethBloom_173: -8992580190440899434
+      Bow_Leg_MirethBloom_174: -8816313708551678707
+      Bow_Leg_MirethBloom_175: -890594908743603730
+      Bow_Leg_MirethBloom_176: -1741942019361406552
+      Bow_Leg_MirethBloom_177: 7390510543494029686
+      Bow_Leg_MirethBloom_18: 5036555923669589968
+      Bow_Leg_MirethBloom_19: 4590726565530957001
+      Bow_Leg_MirethBloom_2: 3565955900104476427
+      Bow_Leg_MirethBloom_20: 7827613915294526000
+      Bow_Leg_MirethBloom_21: 5691734143704398796
+      Bow_Leg_MirethBloom_22: -7029506961664274221
+      Bow_Leg_MirethBloom_23: 6101254157299452217
+      Bow_Leg_MirethBloom_24: 1408108706039200124
+      Bow_Leg_MirethBloom_25: -7859653898737695555
+      Bow_Leg_MirethBloom_26: -6620837156502514764
+      Bow_Leg_MirethBloom_27: 5705747799606382410
+      Bow_Leg_MirethBloom_28: 3486079064271785587
+      Bow_Leg_MirethBloom_29: -4429710378898136147
+      Bow_Leg_MirethBloom_3: -8878565540908702566
+      Bow_Leg_MirethBloom_30: 4628138298709626584
+      Bow_Leg_MirethBloom_31: -1304824275156059077
+      Bow_Leg_MirethBloom_32: -298836333425802176
+      Bow_Leg_MirethBloom_33: 1688012556028050300
+      Bow_Leg_MirethBloom_34: 5111263522483469668
+      Bow_Leg_MirethBloom_35: -3667708702701984982
+      Bow_Leg_MirethBloom_36: 630816873066592068
+      Bow_Leg_MirethBloom_37: 1145189036855111500
+      Bow_Leg_MirethBloom_38: -150852502586105704
+      Bow_Leg_MirethBloom_39: -319848252445535296
+      Bow_Leg_MirethBloom_4: -8714871667717340313
+      Bow_Leg_MirethBloom_40: 2050070883945196645
+      Bow_Leg_MirethBloom_41: 7346800401084275694
+      Bow_Leg_MirethBloom_42: 5519372991721817845
+      Bow_Leg_MirethBloom_43: 6897674799669877166
+      Bow_Leg_MirethBloom_44: 3108485434070095952
+      Bow_Leg_MirethBloom_45: 8053191746523861385
+      Bow_Leg_MirethBloom_46: -2830950627645338772
+      Bow_Leg_MirethBloom_47: 4191645457780117155
+      Bow_Leg_MirethBloom_48: -1087159436433516129
+      Bow_Leg_MirethBloom_49: -4141870340361392627
+      Bow_Leg_MirethBloom_5: -3322642942563138408
+      Bow_Leg_MirethBloom_50: 6484555780324726431
+      Bow_Leg_MirethBloom_51: 6534048060640460324
+      Bow_Leg_MirethBloom_52: -5687926263940416940
+      Bow_Leg_MirethBloom_53: 4789489354379475231
+      Bow_Leg_MirethBloom_54: -6207255178268592600
+      Bow_Leg_MirethBloom_55: 2196268518929373035
+      Bow_Leg_MirethBloom_56: 3621476062143369832
+      Bow_Leg_MirethBloom_57: 6696644080100721252
+      Bow_Leg_MirethBloom_58: -6152556797531029940
+      Bow_Leg_MirethBloom_59: -1427575913193915505
+      Bow_Leg_MirethBloom_6: -2232225768071804103
+      Bow_Leg_MirethBloom_60: 5744058744500600720
+      Bow_Leg_MirethBloom_61: -4168073653938795717
+      Bow_Leg_MirethBloom_62: 8195270213458975704
+      Bow_Leg_MirethBloom_63: -6659954650741217375
+      Bow_Leg_MirethBloom_64: -1962336921296447317
+      Bow_Leg_MirethBloom_65: -7970244680453127758
+      Bow_Leg_MirethBloom_66: -3457205512320120339
+      Bow_Leg_MirethBloom_67: -6057068177493266024
+      Bow_Leg_MirethBloom_68: 8172676840179952124
+      Bow_Leg_MirethBloom_69: -5596101088773248480
+      Bow_Leg_MirethBloom_7: -3527134492552028042
+      Bow_Leg_MirethBloom_70: 2071400565230945748
+      Bow_Leg_MirethBloom_71: -3013959814220136146
+      Bow_Leg_MirethBloom_72: 6224933411663332023
+      Bow_Leg_MirethBloom_73: 4570514740666389067
+      Bow_Leg_MirethBloom_74: 5985855976553568137
+      Bow_Leg_MirethBloom_75: -1074511509709093468
+      Bow_Leg_MirethBloom_76: 3762828103528578861
+      Bow_Leg_MirethBloom_77: 4558147214561577491
+      Bow_Leg_MirethBloom_78: -4621225157339317125
+      Bow_Leg_MirethBloom_79: 7474266021129320972
+      Bow_Leg_MirethBloom_8: 5937597192248769329
+      Bow_Leg_MirethBloom_80: 2869932907081757320
+      Bow_Leg_MirethBloom_81: -8896115369014375327
+      Bow_Leg_MirethBloom_82: 8426617868756055674
+      Bow_Leg_MirethBloom_83: -5591539605824090582
+      Bow_Leg_MirethBloom_84: 3104655471292588564
+      Bow_Leg_MirethBloom_85: 4906709011328713782
+      Bow_Leg_MirethBloom_86: -2494604211417399646
+      Bow_Leg_MirethBloom_87: -3024800404750033771
+      Bow_Leg_MirethBloom_88: 2620193171969816454
+      Bow_Leg_MirethBloom_89: -8424425188306276517
+      Bow_Leg_MirethBloom_9: 8734071511039651311
+      Bow_Leg_MirethBloom_90: 3794263686289890509
+      Bow_Leg_MirethBloom_91: 4604640730303923991
+      Bow_Leg_MirethBloom_92: -8980358450949939224
+      Bow_Leg_MirethBloom_93: -1974907365125220676
+      Bow_Leg_MirethBloom_94: 4185840325247944675
+      Bow_Leg_MirethBloom_95: 3506097330977604039
+      Bow_Leg_MirethBloom_96: -4679959239038232245
+      Bow_Leg_MirethBloom_97: 1366537238398688865
+      Bow_Leg_MirethBloom_98: 384388909915176598
+      Bow_Leg_MirethBloom_99: -2561008475320541599
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

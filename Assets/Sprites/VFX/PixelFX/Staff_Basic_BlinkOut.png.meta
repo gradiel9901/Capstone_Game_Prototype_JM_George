@@ -1,0 +1,2064 @@
+fileFormatVersion: 2
+guid: cc502e94f7167004bb0910ee50e8e2d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8298413056604035514
+    second: Staff_Basic_BlinkOut_0
+  - first:
+      213: -8655139685410155501
+    second: Staff_Basic_BlinkOut_1
+  - first:
+      213: -8024036313874364346
+    second: Staff_Basic_BlinkOut_2
+  - first:
+      213: -1361978094511975855
+    second: Staff_Basic_BlinkOut_3
+  - first:
+      213: 9089416487044498649
+    second: Staff_Basic_BlinkOut_4
+  - first:
+      213: -2885598461638313910
+    second: Staff_Basic_BlinkOut_5
+  - first:
+      213: -110011050601374508
+    second: Staff_Basic_BlinkOut_6
+  - first:
+      213: -2393468196303757346
+    second: Staff_Basic_BlinkOut_7
+  - first:
+      213: 3755507429870051708
+    second: Staff_Basic_BlinkOut_8
+  - first:
+      213: 2491807124057284758
+    second: Staff_Basic_BlinkOut_9
+  - first:
+      213: -4845181915796285649
+    second: Staff_Basic_BlinkOut_10
+  - first:
+      213: 3507849234023921659
+    second: Staff_Basic_BlinkOut_11
+  - first:
+      213: -2674298559990871154
+    second: Staff_Basic_BlinkOut_12
+  - first:
+      213: -6856733553554003918
+    second: Staff_Basic_BlinkOut_13
+  - first:
+      213: -7920301096116164920
+    second: Staff_Basic_BlinkOut_14
+  - first:
+      213: -8935065132169397953
+    second: Staff_Basic_BlinkOut_15
+  - first:
+      213: -5208272259005907839
+    second: Staff_Basic_BlinkOut_16
+  - first:
+      213: -5648774859071294434
+    second: Staff_Basic_BlinkOut_17
+  - first:
+      213: 3355376275195737736
+    second: Staff_Basic_BlinkOut_18
+  - first:
+      213: 8447689184502061841
+    second: Staff_Basic_BlinkOut_19
+  - first:
+      213: -6936745000987951603
+    second: Staff_Basic_BlinkOut_20
+  - first:
+      213: 1336080390686743567
+    second: Staff_Basic_BlinkOut_21
+  - first:
+      213: -7595737826922558825
+    second: Staff_Basic_BlinkOut_22
+  - first:
+      213: 719051462008825498
+    second: Staff_Basic_BlinkOut_23
+  - first:
+      213: -3565638276685624603
+    second: Staff_Basic_BlinkOut_24
+  - first:
+      213: -6405947257561814500
+    second: Staff_Basic_BlinkOut_25
+  - first:
+      213: 6381735149799753409
+    second: Staff_Basic_BlinkOut_26
+  - first:
+      213: -6117095013840900402
+    second: Staff_Basic_BlinkOut_27
+  - first:
+      213: -7094719104988330751
+    second: Staff_Basic_BlinkOut_28
+  - first:
+      213: 1564250483613290454
+    second: Staff_Basic_BlinkOut_29
+  - first:
+      213: -3317939041738582653
+    second: Staff_Basic_BlinkOut_30
+  - first:
+      213: -2322119593163174576
+    second: Staff_Basic_BlinkOut_31
+  - first:
+      213: -266953816520829726
+    second: Staff_Basic_BlinkOut_32
+  - first:
+      213: -9070662147374917637
+    second: Staff_Basic_BlinkOut_33
+  - first:
+      213: -697036814173956032
+    second: Staff_Basic_BlinkOut_34
+  - first:
+      213: -6857795842092207434
+    second: Staff_Basic_BlinkOut_35
+  - first:
+      213: -4029443940124045264
+    second: Staff_Basic_BlinkOut_36
+  - first:
+      213: -1013892759739074184
+    second: Staff_Basic_BlinkOut_37
+  - first:
+      213: -1033366676281480485
+    second: Staff_Basic_BlinkOut_38
+  - first:
+      213: -3481038991288144716
+    second: Staff_Basic_BlinkOut_39
+  - first:
+      213: 6463880740765383462
+    second: Staff_Basic_BlinkOut_40
+  - first:
+      213: 3935574428349298796
+    second: Staff_Basic_BlinkOut_41
+  - first:
+      213: 8485983188290351880
+    second: Staff_Basic_BlinkOut_42
+  - first:
+      213: -1185261671192009670
+    second: Staff_Basic_BlinkOut_43
+  - first:
+      213: 632790217539379242
+    second: Staff_Basic_BlinkOut_44
+  - first:
+      213: -1162378110660540065
+    second: Staff_Basic_BlinkOut_45
+  - first:
+      213: 8995202719953135058
+    second: Staff_Basic_BlinkOut_46
+  - first:
+      213: -2846345010671364339
+    second: Staff_Basic_BlinkOut_47
+  - first:
+      213: 1313908518756945701
+    second: Staff_Basic_BlinkOut_48
+  - first:
+      213: 3493167019958198589
+    second: Staff_Basic_BlinkOut_49
+  - first:
+      213: -6788721706945065829
+    second: Staff_Basic_BlinkOut_50
+  - first:
+      213: 1138106981396283992
+    second: Staff_Basic_BlinkOut_51
+  - first:
+      213: 4666706512066243360
+    second: Staff_Basic_BlinkOut_52
+  - first:
+      213: 3600031147523588008
+    second: Staff_Basic_BlinkOut_53
+  - first:
+      213: -4957528182182013012
+    second: Staff_Basic_BlinkOut_54
+  - first:
+      213: 5533198524755165395
+    second: Staff_Basic_BlinkOut_55
+  - first:
+      213: -8974131256140534876
+    second: Staff_Basic_BlinkOut_56
+  - first:
+      213: -8283421593569908842
+    second: Staff_Basic_BlinkOut_57
+  - first:
+      213: 8107938563205134016
+    second: Staff_Basic_BlinkOut_58
+  - first:
+      213: -2839781031917615249
+    second: Staff_Basic_BlinkOut_59
+  - first:
+      213: -3793201275311478217
+    second: Staff_Basic_BlinkOut_60
+  - first:
+      213: -8986145408380086242
+    second: Staff_Basic_BlinkOut_61
+  - first:
+      213: 2454201024252685195
+    second: Staff_Basic_BlinkOut_62
+  - first:
+      213: -8904036677770872790
+    second: Staff_Basic_BlinkOut_63
+  - first:
+      213: 5385273057798636322
+    second: Staff_Basic_BlinkOut_64
+  - first:
+      213: 2823507039776446105
+    second: Staff_Basic_BlinkOut_65
+  - first:
+      213: 1677475921284707535
+    second: Staff_Basic_BlinkOut_66
+  - first:
+      213: -5824182384387940608
+    second: Staff_Basic_BlinkOut_67
+  - first:
+      213: 2735512817122909980
+    second: Staff_Basic_BlinkOut_68
+  - first:
+      213: -6073222202202231943
+    second: Staff_Basic_BlinkOut_69
+  - first:
+      213: 8210613377938127236
+    second: Staff_Basic_BlinkOut_70
+  - first:
+      213: 796513496517696959
+    second: Staff_Basic_BlinkOut_71
+  - first:
+      213: 5336199697825928507
+    second: Staff_Basic_BlinkOut_72
+  - first:
+      213: -674796509255955291
+    second: Staff_Basic_BlinkOut_73
+  - first:
+      213: 5171721499440171806
+    second: Staff_Basic_BlinkOut_74
+  - first:
+      213: -6584572038026534303
+    second: Staff_Basic_BlinkOut_75
+  - first:
+      213: -8860174581114674361
+    second: Staff_Basic_BlinkOut_76
+  - first:
+      213: 5168621766849749282
+    second: Staff_Basic_BlinkOut_77
+  - first:
+      213: 3053376700681423764
+    second: Staff_Basic_BlinkOut_78
+  - first:
+      213: -6513704013362125235
+    second: Staff_Basic_BlinkOut_79
+  - first:
+      213: -1760702750124094283
+    second: Staff_Basic_BlinkOut_80
+  - first:
+      213: 4928011749309422919
+    second: Staff_Basic_BlinkOut_81
+  - first:
+      213: -7392425331076916994
+    second: Staff_Basic_BlinkOut_82
+  - first:
+      213: -925922967109591843
+    second: Staff_Basic_BlinkOut_83
+  - first:
+      213: -7235794231091348904
+    second: Staff_Basic_BlinkOut_84
+  - first:
+      213: 4713564450060978408
+    second: Staff_Basic_BlinkOut_85
+  - first:
+      213: -5403944161286603340
+    second: Staff_Basic_BlinkOut_86
+  - first:
+      213: -1940887739225779092
+    second: Staff_Basic_BlinkOut_87
+  - first:
+      213: -7937691405319000672
+    second: Staff_Basic_BlinkOut_88
+  - first:
+      213: 5336261733021521690
+    second: Staff_Basic_BlinkOut_89
+  - first:
+      213: -3614619071484808734
+    second: Staff_Basic_BlinkOut_90
+  - first:
+      213: -3406395504995282927
+    second: Staff_Basic_BlinkOut_91
+  - first:
+      213: -9039968310831780740
+    second: Staff_Basic_BlinkOut_92
+  - first:
+      213: 209632036658602912
+    second: Staff_Basic_BlinkOut_93
+  - first:
+      213: 5407881685461341554
+    second: Staff_Basic_BlinkOut_94
+  - first:
+      213: -7528111254875311132
+    second: Staff_Basic_BlinkOut_95
+  - first:
+      213: 4688037396451825236
+    second: Staff_Basic_BlinkOut_96
+  - first:
+      213: -4306824163530785216
+    second: Staff_Basic_BlinkOut_97
+  - first:
+      213: 8670631704943740519
+    second: Staff_Basic_BlinkOut_98
+  - first:
+      213: -7326503835338039154
+    second: Staff_Basic_BlinkOut_99
+  - first:
+      213: -7703374592061449102
+    second: Staff_Basic_BlinkOut_100
+  - first:
+      213: 8956659107509056920
+    second: Staff_Basic_BlinkOut_101
+  - first:
+      213: 7431752078013880384
+    second: Staff_Basic_BlinkOut_102
+  - first:
+      213: 1289650063205840145
+    second: Staff_Basic_BlinkOut_103
+  - first:
+      213: 5006995123396046564
+    second: Staff_Basic_BlinkOut_104
+  - first:
+      213: -2992517961399248351
+    second: Staff_Basic_BlinkOut_105
+  - first:
+      213: -7966213222239733512
+    second: Staff_Basic_BlinkOut_106
+  - first:
+      213: -8906527659741676271
+    second: Staff_Basic_BlinkOut_107
+  - first:
+      213: 7567245194422939326
+    second: Staff_Basic_BlinkOut_108
+  - first:
+      213: 529175985167974824
+    second: Staff_Basic_BlinkOut_109
+  - first:
+      213: -4595959181802279495
+    second: Staff_Basic_BlinkOut_110
+  - first:
+      213: 5249407563148063739
+    second: Staff_Basic_BlinkOut_111
+  - first:
+      213: 8122777659299578744
+    second: Staff_Basic_BlinkOut_112
+  - first:
+      213: 5121259005285473065
+    second: Staff_Basic_BlinkOut_113
+  - first:
+      213: -2888707909491747138
+    second: Staff_Basic_BlinkOut_114
+  - first:
+      213: -1083022229757059687
+    second: Staff_Basic_BlinkOut_115
+  - first:
+      213: -8260980937037679970
+    second: Staff_Basic_BlinkOut_116
+  - first:
+      213: -32160414343580317
+    second: Staff_Basic_BlinkOut_117
+  - first:
+      213: 4574824130173956117
+    second: Staff_Basic_BlinkOut_118
+  - first:
+      213: -525732202874968953
+    second: Staff_Basic_BlinkOut_119
+  - first:
+      213: -4662053065630940141
+    second: Staff_Basic_BlinkOut_120
+  - first:
+      213: -7794476710156225124
+    second: Staff_Basic_BlinkOut_121
+  - first:
+      213: -6920525759959842618
+    second: Staff_Basic_BlinkOut_122
+  - first:
+      213: -6938635937736875689
+    second: Staff_Basic_BlinkOut_123
+  - first:
+      213: 8639907479310568637
+    second: Staff_Basic_BlinkOut_124
+  - first:
+      213: 6573887803319457978
+    second: Staff_Basic_BlinkOut_125
+  - first:
+      213: 9197924855922538123
+    second: Staff_Basic_BlinkOut_126
+  - first:
+      213: 8134663332870782132
+    second: Staff_Basic_BlinkOut_127
+  - first:
+      213: -3294687408521229611
+    second: Staff_Basic_BlinkOut_128
+  - first:
+      213: -5381933465827585822
+    second: Staff_Basic_BlinkOut_129
+  - first:
+      213: -3880600285374892523
+    second: Staff_Basic_BlinkOut_130
+  - first:
+      213: 2238361186925706478
+    second: Staff_Basic_BlinkOut_131
+  - first:
+      213: 1330391523984312751
+    second: Staff_Basic_BlinkOut_132
+  - first:
+      213: -3171693097561159154
+    second: Staff_Basic_BlinkOut_133
+  - first:
+      213: 552506083156551432
+    second: Staff_Basic_BlinkOut_134
+  - first:
+      213: 3672153515455327539
+    second: Staff_Basic_BlinkOut_135
+  - first:
+      213: 2962062953311125573
+    second: Staff_Basic_BlinkOut_136
+  - first:
+      213: -5279327305942248207
+    second: Staff_Basic_BlinkOut_137
+  - first:
+      213: 8956086466823365096
+    second: Staff_Basic_BlinkOut_138
+  - first:
+      213: 4154577796024922480
+    second: Staff_Basic_BlinkOut_139
+  - first:
+      213: 6506804565690980741
+    second: Staff_Basic_BlinkOut_140
+  - first:
+      213: 3119107044304056953
+    second: Staff_Basic_BlinkOut_141
+  - first:
+      213: 2134003209545899282
+    second: Staff_Basic_BlinkOut_142
+  - first:
+      213: 542571310550979119
+    second: Staff_Basic_BlinkOut_143
+  - first:
+      213: -4293651851552346528
+    second: Staff_Basic_BlinkOut_144
+  - first:
+      213: -4920380365856452094
+    second: Staff_Basic_BlinkOut_145
+  - first:
+      213: -5280989122367699680
+    second: Staff_Basic_BlinkOut_146
+  - first:
+      213: -2741188661654120876
+    second: Staff_Basic_BlinkOut_147
+  - first:
+      213: 8562720424723826527
+    second: Staff_Basic_BlinkOut_148
+  - first:
+      213: -8825257154270573926
+    second: Staff_Basic_BlinkOut_149
+  - first:
+      213: -3245655438520780376
+    second: Staff_Basic_BlinkOut_150
+  - first:
+      213: 2757199532020849269
+    second: Staff_Basic_BlinkOut_151
+  - first:
+      213: -470789763690274182
+    second: Staff_Basic_BlinkOut_152
+  - first:
+      213: 5771246487102986368
+    second: Staff_Basic_BlinkOut_153
+  - first:
+      213: 1019510703459483577
+    second: Staff_Basic_BlinkOut_154
+  - first:
+      213: -3553023419876654982
+    second: Staff_Basic_BlinkOut_155
+  - first:
+      213: -748165579993058805
+    second: Staff_Basic_BlinkOut_156
+  - first:
+      213: 1871759137641404844
+    second: Staff_Basic_BlinkOut_157
+  - first:
+      213: -2179941077364806295
+    second: Staff_Basic_BlinkOut_158
+  - first:
+      213: -2615712838320060412
+    second: Staff_Basic_BlinkOut_159
+  - first:
+      213: 1308927887002056425
+    second: Staff_Basic_BlinkOut_160
+  - first:
+      213: -219640780997338078
+    second: Staff_Basic_BlinkOut_161
+  - first:
+      213: 6314047375289545479
+    second: Staff_Basic_BlinkOut_162
+  - first:
+      213: 4090963258371219701
+    second: Staff_Basic_BlinkOut_163
+  - first:
+      213: 8302414353031390929
+    second: Staff_Basic_BlinkOut_164
+  - first:
+      213: 5119280224107266276
+    second: Staff_Basic_BlinkOut_165
+  - first:
+      213: -3096507431011517845
+    second: Staff_Basic_BlinkOut_166
+  - first:
+      213: -1054302807929431328
+    second: Staff_Basic_BlinkOut_167
+  - first:
+      213: 6142457724036744864
+    second: Staff_Basic_BlinkOut_168
+  - first:
+      213: -2267137515100816778
+    second: Staff_Basic_BlinkOut_169
+  - first:
+      213: 8229511411742556039
+    second: Staff_Basic_BlinkOut_170
+  - first:
+      213: 4854745760817205350
+    second: Staff_Basic_BlinkOut_171
+  - first:
+      213: 2964033754962109935
+    second: Staff_Basic_BlinkOut_172
+  - first:
+      213: 6596274639451353260
+    second: Staff_Basic_BlinkOut_173
+  - first:
+      213: -8489984863375098280
+    second: Staff_Basic_BlinkOut_174
+  - first:
+      213: 6199862328576865709
+    second: Staff_Basic_BlinkOut_175
+  - first:
+      213: -3555795919713247504
+    second: Staff_Basic_BlinkOut_176
+  - first:
+      213: 887880449082011308
+    second: Staff_Basic_BlinkOut_177
+  - first:
+      213: -7202594930557665215
+    second: Staff_Basic_BlinkOut_178
+  - first:
+      213: -8274302494545569647
+    second: Staff_Basic_BlinkOut_179
+  - first:
+      213: -1398561587024033942
+    second: Staff_Basic_BlinkOut_180
+  - first:
+      213: -6919980974911579649
+    second: Staff_Basic_BlinkOut_181
+  - first:
+      213: -5057968034061019756
+    second: Staff_Basic_BlinkOut_182
+  - first:
+      213: 873830598683532646
+    second: Staff_Basic_BlinkOut_183
+  - first:
+      213: 912727816919946008
+    second: Staff_Basic_BlinkOut_184
+  - first:
+      213: -8867389926023096352
+    second: Staff_Basic_BlinkOut_185
+  - first:
+      213: 4007468445926438481
+    second: Staff_Basic_BlinkOut_186
+  - first:
+      213: 7991762246709487663
+    second: Staff_Basic_BlinkOut_187
+  - first:
+      213: 4962985373440681964
+    second: Staff_Basic_BlinkOut_188
+  - first:
+      213: -2060219704941482857
+    second: Staff_Basic_BlinkOut_189
+  - first:
+      213: 6518519787607671396
+    second: Staff_Basic_BlinkOut_190
+  - first:
+      213: 3205635349236327076
+    second: Staff_Basic_BlinkOut_191
+  - first:
+      213: 7927344855160035462
+    second: Staff_Basic_BlinkOut_192
+  - first:
+      213: -6268013762786806074
+    second: Staff_Basic_BlinkOut_193
+  - first:
+      213: 1836100774716989393
+    second: Staff_Basic_BlinkOut_194
+  - first:
+      213: -2251628535127174351
+    second: Staff_Basic_BlinkOut_195
+  - first:
+      213: 5485159855720817582
+    second: Staff_Basic_BlinkOut_196
+  - first:
+      213: -4506757497284783415
+    second: Staff_Basic_BlinkOut_197
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 768
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dbbf335fdf802445a13d558397bec6f
+      internalID: -191798629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 768
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43c4b1fb31396b84f8928a553b88bfcf
+      internalID: 463711431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 768
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fee34deae3dd9f479e6126d41b1214b
+      internalID: -1340026736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_003
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 768
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94835423f264e4f488c4f5d09089f1e2
+      internalID: -947890917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_004
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 768
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e66a3f2a5ca9684bb84a29d87fc4f4e
+      internalID: 1992275400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_005
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 768
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d91e9f07b4ec93c44b8ef853e08d83ff
+      internalID: 655456040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f230b10071bdb28469013649fa5ac6b2
+      internalID: 1521518821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_007
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 672
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c278e5244c41fb047ad993b23e83f8e7
+      internalID: 307622736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_008
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 672
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9828c8789cfcdbb49a6ec160e60872fa
+      internalID: -869042417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_009
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 672
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a61bccfb830aa54d9e4a67577b9d74c
+      internalID: -599610373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_010
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 672
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f98939ffc519ea444af4539054ebd267
+      internalID: -1339768898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_011
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 672
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beac403991777ba448143f47758ea951
+      internalID: -763099291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51c58172510ae0c4cafa711b67ace068
+      internalID: -619730354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_013
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 576
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a5e6c12d431e184f8a72d0c88795468
+      internalID: -1225011423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_014
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 576
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ab4dec5d5478f4c863c2b43c59dfc6
+      internalID: 771045968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_015
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 576
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 102270949b24b834b895c9750c3c689a
+      internalID: 1751140131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_016
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 576
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7f7a026c152bd7429722c2325d9722a
+      internalID: 1529741256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_017
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 576
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17d18aceb5da3fb44a59cfd869517059
+      internalID: -157610604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22c46982346e82e47aaf4e0e7178878a
+      internalID: 1121975437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_019
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 480
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b67e207285ac6dc428dcd4d4f1bf3960
+      internalID: -1955702230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_020
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 480
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51998db63bc7aca46be79c9b26772e6b
+      internalID: 410196734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_021
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 480
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0db69b4d803d130458a1db9a258b4520
+      internalID: -1542264373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_022
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 480
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12daa6c6b02aec24cb8f4ddce5716700
+      internalID: 1946189940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_023
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 480
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4b2380f68694eb4283786fa0fde076c
+      internalID: -160552160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1be898d45a3194c48932e2c8daeadb03
+      internalID: -1327684531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_025
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 384
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78241ef998f94c44f9d496faf9add8b6
+      internalID: 1531509934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_026
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 384
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34996ddf6c1196f4b96fa74e778d7bce
+      internalID: -1070246839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_027
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 384
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 254c160fad4ce01488cd6b043fed44e7
+      internalID: -1377830229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_028
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 384
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8d76778502a4e24aa9c4e4c1a24030b
+      internalID: -185106760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_029
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 384
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82cfee5db52588d4193d6dbf1f24c69b
+      internalID: 1143581471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 570c3c5cf1d8f1340a2e2b0289f3a085
+      internalID: -726447066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_031
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 288
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df3f0d8c96ccfc2458659245d2700a8f
+      internalID: 1520509404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_032
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 288
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba06d92f680eb904a9fe72740291e7f5
+      internalID: -2021000989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_033
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 288
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3cecc2c97363e4e945b413f3d64a61
+      internalID: 451687301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_034
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 288
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 044b679af8fb27a44b7aec83715daec9
+      internalID: 571086044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_035
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 288
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7879221ed2c0b21448b295aa4b1165bc
+      internalID: -863848570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b23483a12cbb6e94fa609a6f167c99e3
+      internalID: 975197455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_037
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 192
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa509935a4ea02a4c905d7ab4efd171f
+      internalID: -34415456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_038
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 192
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e4cd99986b15d64a862e1a2bd8ef3d2
+      internalID: -99900094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_039
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 192
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd4f9def757532847be3bce40560ae6c
+      internalID: 237758520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_040
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 192
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8cfa9fea9c1ec34c904c22fb5191b4c
+      internalID: -444836101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_041
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 192
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdf1967f995eb8948af90494bc5d721f
+      internalID: 1435701861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f36424964164424abd6234c82b93796
+      internalID: 600469220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_043
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 96
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad4f1b553c656174d91fe6f1342dfb56
+      internalID: 2085569987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_044
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 96
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 760616b35ff7fe646865084e7b75bdac
+      internalID: -1478077433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_045
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 96
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd94db90c4b038439922a625da38a6a
+      internalID: 1219227481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_046
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 96
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b433944d9b26fe4c815aeee5c481291
+      internalID: -746412918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_047
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 96
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69271a79cd8b18a46b8643e2e372ff7f
+      internalID: -2124756286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_BlinkOut_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5, y: 0.16666667}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d2e09a432c58714bac578548548f41e
+      internalID: -1478412514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 69a80e566e9749f4f9443e0a7156f042
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Basic_BlinkOut_0: 8298413056604035514
+      Staff_Basic_BlinkOut_000: -191798629
+      Staff_Basic_BlinkOut_001: 463711431
+      Staff_Basic_BlinkOut_002: -1340026736
+      Staff_Basic_BlinkOut_003: -947890917
+      Staff_Basic_BlinkOut_004: 1992275400
+      Staff_Basic_BlinkOut_005: 655456040
+      Staff_Basic_BlinkOut_006: 1521518821
+      Staff_Basic_BlinkOut_007: 307622736
+      Staff_Basic_BlinkOut_008: -869042417
+      Staff_Basic_BlinkOut_009: -599610373
+      Staff_Basic_BlinkOut_010: -1339768898
+      Staff_Basic_BlinkOut_011: -763099291
+      Staff_Basic_BlinkOut_012: -619730354
+      Staff_Basic_BlinkOut_013: -1225011423
+      Staff_Basic_BlinkOut_014: 771045968
+      Staff_Basic_BlinkOut_015: 1751140131
+      Staff_Basic_BlinkOut_016: 1529741256
+      Staff_Basic_BlinkOut_017: -157610604
+      Staff_Basic_BlinkOut_018: 1121975437
+      Staff_Basic_BlinkOut_019: -1955702230
+      Staff_Basic_BlinkOut_020: 410196734
+      Staff_Basic_BlinkOut_021: -1542264373
+      Staff_Basic_BlinkOut_022: 1946189940
+      Staff_Basic_BlinkOut_023: -160552160
+      Staff_Basic_BlinkOut_024: -1327684531
+      Staff_Basic_BlinkOut_025: 1531509934
+      Staff_Basic_BlinkOut_026: -1070246839
+      Staff_Basic_BlinkOut_027: -1377830229
+      Staff_Basic_BlinkOut_028: -185106760
+      Staff_Basic_BlinkOut_029: 1143581471
+      Staff_Basic_BlinkOut_030: -726447066
+      Staff_Basic_BlinkOut_031: 1520509404
+      Staff_Basic_BlinkOut_032: -2021000989
+      Staff_Basic_BlinkOut_033: 451687301
+      Staff_Basic_BlinkOut_034: 571086044
+      Staff_Basic_BlinkOut_035: -863848570
+      Staff_Basic_BlinkOut_036: 975197455
+      Staff_Basic_BlinkOut_037: -34415456
+      Staff_Basic_BlinkOut_038: -99900094
+      Staff_Basic_BlinkOut_039: 237758520
+      Staff_Basic_BlinkOut_040: -444836101
+      Staff_Basic_BlinkOut_041: 1435701861
+      Staff_Basic_BlinkOut_042: 600469220
+      Staff_Basic_BlinkOut_043: 2085569987
+      Staff_Basic_BlinkOut_044: -1478077433
+      Staff_Basic_BlinkOut_045: 1219227481
+      Staff_Basic_BlinkOut_046: -746412918
+      Staff_Basic_BlinkOut_047: -2124756286
+      Staff_Basic_BlinkOut_048: -1478412514
+      Staff_Basic_BlinkOut_1: -8655139685410155501
+      Staff_Basic_BlinkOut_10: -4845181915796285649
+      Staff_Basic_BlinkOut_100: -7703374592061449102
+      Staff_Basic_BlinkOut_101: 8956659107509056920
+      Staff_Basic_BlinkOut_102: 7431752078013880384
+      Staff_Basic_BlinkOut_103: 1289650063205840145
+      Staff_Basic_BlinkOut_104: 5006995123396046564
+      Staff_Basic_BlinkOut_105: -2992517961399248351
+      Staff_Basic_BlinkOut_106: -7966213222239733512
+      Staff_Basic_BlinkOut_107: -8906527659741676271
+      Staff_Basic_BlinkOut_108: 7567245194422939326
+      Staff_Basic_BlinkOut_109: 529175985167974824
+      Staff_Basic_BlinkOut_11: 3507849234023921659
+      Staff_Basic_BlinkOut_110: -4595959181802279495
+      Staff_Basic_BlinkOut_111: 5249407563148063739
+      Staff_Basic_BlinkOut_112: 8122777659299578744
+      Staff_Basic_BlinkOut_113: 5121259005285473065
+      Staff_Basic_BlinkOut_114: -2888707909491747138
+      Staff_Basic_BlinkOut_115: -1083022229757059687
+      Staff_Basic_BlinkOut_116: -8260980937037679970
+      Staff_Basic_BlinkOut_117: -32160414343580317
+      Staff_Basic_BlinkOut_118: 4574824130173956117
+      Staff_Basic_BlinkOut_119: -525732202874968953
+      Staff_Basic_BlinkOut_12: -2674298559990871154
+      Staff_Basic_BlinkOut_120: -4662053065630940141
+      Staff_Basic_BlinkOut_121: -7794476710156225124
+      Staff_Basic_BlinkOut_122: -6920525759959842618
+      Staff_Basic_BlinkOut_123: -6938635937736875689
+      Staff_Basic_BlinkOut_124: 8639907479310568637
+      Staff_Basic_BlinkOut_125: 6573887803319457978
+      Staff_Basic_BlinkOut_126: 9197924855922538123
+      Staff_Basic_BlinkOut_127: 8134663332870782132
+      Staff_Basic_BlinkOut_128: -3294687408521229611
+      Staff_Basic_BlinkOut_129: -5381933465827585822
+      Staff_Basic_BlinkOut_13: -6856733553554003918
+      Staff_Basic_BlinkOut_130: -3880600285374892523
+      Staff_Basic_BlinkOut_131: 2238361186925706478
+      Staff_Basic_BlinkOut_132: 1330391523984312751
+      Staff_Basic_BlinkOut_133: -3171693097561159154
+      Staff_Basic_BlinkOut_134: 552506083156551432
+      Staff_Basic_BlinkOut_135: 3672153515455327539
+      Staff_Basic_BlinkOut_136: 2962062953311125573
+      Staff_Basic_BlinkOut_137: -5279327305942248207
+      Staff_Basic_BlinkOut_138: 8956086466823365096
+      Staff_Basic_BlinkOut_139: 4154577796024922480
+      Staff_Basic_BlinkOut_14: -7920301096116164920
+      Staff_Basic_BlinkOut_140: 6506804565690980741
+      Staff_Basic_BlinkOut_141: 3119107044304056953
+      Staff_Basic_BlinkOut_142: 2134003209545899282
+      Staff_Basic_BlinkOut_143: 542571310550979119
+      Staff_Basic_BlinkOut_144: -4293651851552346528
+      Staff_Basic_BlinkOut_145: -4920380365856452094
+      Staff_Basic_BlinkOut_146: -5280989122367699680
+      Staff_Basic_BlinkOut_147: -2741188661654120876
+      Staff_Basic_BlinkOut_148: 8562720424723826527
+      Staff_Basic_BlinkOut_149: -8825257154270573926
+      Staff_Basic_BlinkOut_15: -8935065132169397953
+      Staff_Basic_BlinkOut_150: -3245655438520780376
+      Staff_Basic_BlinkOut_151: 2757199532020849269
+      Staff_Basic_BlinkOut_152: -470789763690274182
+      Staff_Basic_BlinkOut_153: 5771246487102986368
+      Staff_Basic_BlinkOut_154: 1019510703459483577
+      Staff_Basic_BlinkOut_155: -3553023419876654982
+      Staff_Basic_BlinkOut_156: -748165579993058805
+      Staff_Basic_BlinkOut_157: 1871759137641404844
+      Staff_Basic_BlinkOut_158: -2179941077364806295
+      Staff_Basic_BlinkOut_159: -2615712838320060412
+      Staff_Basic_BlinkOut_16: -5208272259005907839
+      Staff_Basic_BlinkOut_160: 1308927887002056425
+      Staff_Basic_BlinkOut_161: -219640780997338078
+      Staff_Basic_BlinkOut_162: 6314047375289545479
+      Staff_Basic_BlinkOut_163: 4090963258371219701
+      Staff_Basic_BlinkOut_164: 8302414353031390929
+      Staff_Basic_BlinkOut_165: 5119280224107266276
+      Staff_Basic_BlinkOut_166: -3096507431011517845
+      Staff_Basic_BlinkOut_167: -1054302807929431328
+      Staff_Basic_BlinkOut_168: 6142457724036744864
+      Staff_Basic_BlinkOut_169: -2267137515100816778
+      Staff_Basic_BlinkOut_17: -5648774859071294434
+      Staff_Basic_BlinkOut_170: 8229511411742556039
+      Staff_Basic_BlinkOut_171: 4854745760817205350
+      Staff_Basic_BlinkOut_172: 2964033754962109935
+      Staff_Basic_BlinkOut_173: 6596274639451353260
+      Staff_Basic_BlinkOut_174: -8489984863375098280
+      Staff_Basic_BlinkOut_175: 6199862328576865709
+      Staff_Basic_BlinkOut_176: -3555795919713247504
+      Staff_Basic_BlinkOut_177: 887880449082011308
+      Staff_Basic_BlinkOut_178: -7202594930557665215
+      Staff_Basic_BlinkOut_179: -8274302494545569647
+      Staff_Basic_BlinkOut_18: 3355376275195737736
+      Staff_Basic_BlinkOut_180: -1398561587024033942
+      Staff_Basic_BlinkOut_181: -6919980974911579649
+      Staff_Basic_BlinkOut_182: -5057968034061019756
+      Staff_Basic_BlinkOut_183: 873830598683532646
+      Staff_Basic_BlinkOut_184: 912727816919946008
+      Staff_Basic_BlinkOut_185: -8867389926023096352
+      Staff_Basic_BlinkOut_186: 4007468445926438481
+      Staff_Basic_BlinkOut_187: 7991762246709487663
+      Staff_Basic_BlinkOut_188: 4962985373440681964
+      Staff_Basic_BlinkOut_189: -2060219704941482857
+      Staff_Basic_BlinkOut_19: 8447689184502061841
+      Staff_Basic_BlinkOut_190: 6518519787607671396
+      Staff_Basic_BlinkOut_191: 3205635349236327076
+      Staff_Basic_BlinkOut_192: 7927344855160035462
+      Staff_Basic_BlinkOut_193: -6268013762786806074
+      Staff_Basic_BlinkOut_194: 1836100774716989393
+      Staff_Basic_BlinkOut_195: -2251628535127174351
+      Staff_Basic_BlinkOut_196: 5485159855720817582
+      Staff_Basic_BlinkOut_197: -4506757497284783415
+      Staff_Basic_BlinkOut_2: -8024036313874364346
+      Staff_Basic_BlinkOut_20: -6936745000987951603
+      Staff_Basic_BlinkOut_21: 1336080390686743567
+      Staff_Basic_BlinkOut_22: -7595737826922558825
+      Staff_Basic_BlinkOut_23: 719051462008825498
+      Staff_Basic_BlinkOut_24: -3565638276685624603
+      Staff_Basic_BlinkOut_25: -6405947257561814500
+      Staff_Basic_BlinkOut_26: 6381735149799753409
+      Staff_Basic_BlinkOut_27: -6117095013840900402
+      Staff_Basic_BlinkOut_28: -7094719104988330751
+      Staff_Basic_BlinkOut_29: 1564250483613290454
+      Staff_Basic_BlinkOut_3: -1361978094511975855
+      Staff_Basic_BlinkOut_30: -3317939041738582653
+      Staff_Basic_BlinkOut_31: -2322119593163174576
+      Staff_Basic_BlinkOut_32: -266953816520829726
+      Staff_Basic_BlinkOut_33: -9070662147374917637
+      Staff_Basic_BlinkOut_34: -697036814173956032
+      Staff_Basic_BlinkOut_35: -6857795842092207434
+      Staff_Basic_BlinkOut_36: -4029443940124045264
+      Staff_Basic_BlinkOut_37: -1013892759739074184
+      Staff_Basic_BlinkOut_38: -1033366676281480485
+      Staff_Basic_BlinkOut_39: -3481038991288144716
+      Staff_Basic_BlinkOut_4: 9089416487044498649
+      Staff_Basic_BlinkOut_40: 6463880740765383462
+      Staff_Basic_BlinkOut_41: 3935574428349298796
+      Staff_Basic_BlinkOut_42: 8485983188290351880
+      Staff_Basic_BlinkOut_43: -1185261671192009670
+      Staff_Basic_BlinkOut_44: 632790217539379242
+      Staff_Basic_BlinkOut_45: -1162378110660540065
+      Staff_Basic_BlinkOut_46: 8995202719953135058
+      Staff_Basic_BlinkOut_47: -2846345010671364339
+      Staff_Basic_BlinkOut_48: 1313908518756945701
+      Staff_Basic_BlinkOut_49: 3493167019958198589
+      Staff_Basic_BlinkOut_5: -2885598461638313910
+      Staff_Basic_BlinkOut_50: -6788721706945065829
+      Staff_Basic_BlinkOut_51: 1138106981396283992
+      Staff_Basic_BlinkOut_52: 4666706512066243360
+      Staff_Basic_BlinkOut_53: 3600031147523588008
+      Staff_Basic_BlinkOut_54: -4957528182182013012
+      Staff_Basic_BlinkOut_55: 5533198524755165395
+      Staff_Basic_BlinkOut_56: -8974131256140534876
+      Staff_Basic_BlinkOut_57: -8283421593569908842
+      Staff_Basic_BlinkOut_58: 8107938563205134016
+      Staff_Basic_BlinkOut_59: -2839781031917615249
+      Staff_Basic_BlinkOut_6: -110011050601374508
+      Staff_Basic_BlinkOut_60: -3793201275311478217
+      Staff_Basic_BlinkOut_61: -8986145408380086242
+      Staff_Basic_BlinkOut_62: 2454201024252685195
+      Staff_Basic_BlinkOut_63: -8904036677770872790
+      Staff_Basic_BlinkOut_64: 5385273057798636322
+      Staff_Basic_BlinkOut_65: 2823507039776446105
+      Staff_Basic_BlinkOut_66: 1677475921284707535
+      Staff_Basic_BlinkOut_67: -5824182384387940608
+      Staff_Basic_BlinkOut_68: 2735512817122909980
+      Staff_Basic_BlinkOut_69: -6073222202202231943
+      Staff_Basic_BlinkOut_7: -2393468196303757346
+      Staff_Basic_BlinkOut_70: 8210613377938127236
+      Staff_Basic_BlinkOut_71: 796513496517696959
+      Staff_Basic_BlinkOut_72: 5336199697825928507
+      Staff_Basic_BlinkOut_73: -674796509255955291
+      Staff_Basic_BlinkOut_74: 5171721499440171806
+      Staff_Basic_BlinkOut_75: -6584572038026534303
+      Staff_Basic_BlinkOut_76: -8860174581114674361
+      Staff_Basic_BlinkOut_77: 5168621766849749282
+      Staff_Basic_BlinkOut_78: 3053376700681423764
+      Staff_Basic_BlinkOut_79: -6513704013362125235
+      Staff_Basic_BlinkOut_8: 3755507429870051708
+      Staff_Basic_BlinkOut_80: -1760702750124094283
+      Staff_Basic_BlinkOut_81: 4928011749309422919
+      Staff_Basic_BlinkOut_82: -7392425331076916994
+      Staff_Basic_BlinkOut_83: -925922967109591843
+      Staff_Basic_BlinkOut_84: -7235794231091348904
+      Staff_Basic_BlinkOut_85: 4713564450060978408
+      Staff_Basic_BlinkOut_86: -5403944161286603340
+      Staff_Basic_BlinkOut_87: -1940887739225779092
+      Staff_Basic_BlinkOut_88: -7937691405319000672
+      Staff_Basic_BlinkOut_89: 5336261733021521690
+      Staff_Basic_BlinkOut_9: 2491807124057284758
+      Staff_Basic_BlinkOut_90: -3614619071484808734
+      Staff_Basic_BlinkOut_91: -3406395504995282927
+      Staff_Basic_BlinkOut_92: -9039968310831780740
+      Staff_Basic_BlinkOut_93: 209632036658602912
+      Staff_Basic_BlinkOut_94: 5407881685461341554
+      Staff_Basic_BlinkOut_95: -7528111254875311132
+      Staff_Basic_BlinkOut_96: 4688037396451825236
+      Staff_Basic_BlinkOut_97: -4306824163530785216
+      Staff_Basic_BlinkOut_98: 8670631704943740519
+      Staff_Basic_BlinkOut_99: -7326503835338039154
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

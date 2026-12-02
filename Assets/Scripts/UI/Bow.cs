@@ -414,7 +414,20 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
                 }
                 else if (inBloodSoaked)
                 {
-                    ds.SetHitCallback(target => HandleBloodHitTarget(target, dmg));
+                    bool heavyBloodHit = stepIdx >= 3;
+                    ds.SetHitCallback(target =>
+                    {
+                        HandleBloodHitTarget(target, dmg);
+                        if (target != null) BowCombatVfx.PlayLegendaryBloodTargetHitVfx(target.transform.position, heavyBloodHit);
+                    });
+                }
+                else if (skillTheme == BowSkillTheme.LegendaryBloodSoaked)
+                {
+                    bool isMirethFinisher = stepIdx == 4;
+                    ds.SetHitCallback(target =>
+                    {
+                        if (target != null) BowCombatVfx.PlayLegendaryMirethTargetHitVfx(target.transform.position, isMirethFinisher);
+                    });
                 }
             }
 
@@ -471,18 +484,36 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
             }
         }
 
-        if (inDemonHour)
+        if (skillTheme == BowSkillTheme.LegendaryBloodSoaked)
         {
-            SpawnHeavyShotBlastVfx(dir, stepIdx);
-            EmitDemonHourParticles(arrowSpawnPoint.position, 14 + stepIdx * 4, true);
-        }
-        else if (inBloodSoaked)
-        {
-            if (stepIdx == 2 || stepIdx == 4)
+            BowCombatVfx.PlayLegendaryShotVfx(stepIdx, arrowSpawnPoint.position, dir, inBloodSoaked);
+            if (inBloodSoaked)
             {
-                SpawnBloodSlashArcVfx(dir, stepIdx == 4 ? 1.45f : 1.05f);
+                if (stepIdx == 2 || stepIdx == 4)
+                    SpawnBloodSlashArcVfx(dir, stepIdx == 4 ? 1.45f : 1.05f);
+                EmitBloodParticles(arrowSpawnPoint.position, 14 + stepIdx * 5, true);
             }
-            EmitBloodParticles(arrowSpawnPoint.position, 12 + stepIdx * 4, true);
+            else
+            {
+                EmitMirethParticles(arrowSpawnPoint.position, 8 + stepIdx * 4);
+            }
+        }
+        else if (skillTheme == BowSkillTheme.EpicDemonHour)
+        {
+            BowCombatVfx.PlayEpicShotVfx(stepIdx, arrowSpawnPoint.position, dir, inDemonHour);
+            if (inDemonHour)
+            {
+                SpawnHeavyShotBlastVfx(dir, stepIdx);
+                EmitDemonHourParticles(arrowSpawnPoint.position, 14 + stepIdx * 4, true);
+            }
+            else
+            {
+                EmitDemonHourParticles(arrowSpawnPoint.position, 6 + stepIdx * 2, true);
+            }
+        }
+        else
+        {
+            BowCombatVfx.PlayBasicShotVfx(stepIdx, arrowSpawnPoint.position, dir);
         }
 
         EmitStepBurstParticles(stepIdx, dir);
@@ -780,6 +811,7 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
         bloodBathCooldownRemaining = 0.45f;
         Vector3 startPos = PlayerController.Instance.transform.position;
         SpawnBloodBathPool(startPos);
+        BowCombatVfx.PlayLegendaryBloodBathSubmergeVfx(startPos);
         EmitBloodParticles(startPos + new Vector3(0f, 0.25f, 0f), 26, true);
         if (ScreenShakeManager.Instance != null) ScreenShakeManager.Instance.ShakeScreen(0.35f);
 
@@ -861,6 +893,10 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
     private IEnumerator RollTrailRoutine(Vector2 rollDir)
     {
         Vector2 backwardDir = -rollDir;
+        if (PlayerController.Instance != null)
+        {
+            BowCombatVfx.PlayBasicRollVfx(PlayerController.Instance.transform.position, rollDir);
+        }
         if (rollWakeSprite != null && PlayerController.Instance != null)
         {
             var wake = new GameObject("BowRollWakeVFX");
@@ -925,6 +961,7 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
             : (PlayerController.Instance != null ? PlayerController.Instance.transform.position + (Vector3)(dir * 0.45f) + new Vector3(0f, 0.45f, 0f) : transform.position);
 
         float baseAngle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
+        BowCombatVfx.PlayBasicFireFanVfx(origin, dir);
         if (fireFanArcSprite != null)
         {
             var arc = new GameObject("BurningFanArcVFX");
@@ -1091,6 +1128,7 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
         attackSpeedBoostRemaining = Mathf.Max(1f, attackSpeedBoostDuration);
         if (PlayerController.Instance != null)
         {
+            BowCombatVfx.PlayEpicSilverSurgeVfx(PlayerController.Instance.transform.position);
             EmitDemonHourParticles(PlayerController.Instance.transform.position + new Vector3(0f, 0.5f, 0f), 18, true);
             if (silverSurgeAuraObj == null)
             {
@@ -1128,6 +1166,7 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
         }
         if (PlayerController.Instance != null)
         {
+            BowCombatVfx.PlayEpicDemonHourUltVfx(PlayerController.Instance.transform.position);
             EmitDemonHourParticles(PlayerController.Instance.transform.position + new Vector3(0f, 0.55f, 0f), 34, true);
         }
         if (ScreenShakeManager.Instance != null)
@@ -1159,6 +1198,7 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
         if (receiver == null) return;
 
         receiver.RegisterSilverBoltHit(IsDemonHourActive, exorciseTrueDmg, exorciseCrossSprite, out bool triggered);
+        BowCombatVfx.PlayEpicTargetHitVfx(target.transform.position, triggered, IsDemonHourActive);
         if (triggered)
         {
             EmitDemonHourParticles(target.transform.position + new Vector3(0f, 0.25f, 0f), 18, true);
@@ -1270,6 +1310,7 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
 
         if (PlayerController.Instance == null) return;
         Vector3 origin = PlayerController.Instance.transform.position;
+        BowCombatVfx.PlayLegendaryMirethSkillQVfx(origin);
 
         if (mirethAuraSprite != null)
         {
@@ -1301,6 +1342,7 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
             {
                 receiver.ApplyRoot(mirethRootDuration, mirethRootSprite);
             }
+            BowCombatVfx.PlayLegendaryMirethRootTargetVfx(col.transform.position);
             EmitMirethParticles(col.transform.position + new Vector3(0f, 0.2f, 0f), 16);
         }
 
@@ -1318,6 +1360,7 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
         if (PlayerController.Instance != null)
         {
             Vector3 pPos = PlayerController.Instance.transform.position;
+            BowCombatVfx.PlayLegendaryBloodSoakedUltVfx(pPos, PlayerController.Instance.GetAimDirection());
             EmitBloodParticles(pPos + new Vector3(0f, 0.55f, 0f), 36, true);
             EmitDarkOminousAura(pPos, 18);
             SpawnBloodSlashArcVfx(PlayerController.Instance.GetAimDirection(), 1.55f);
@@ -1466,6 +1509,7 @@ public class Bow : MonoBehaviour, IWeapon, ISkillWeapon
 
     private void OnBloodBathEmerge(Vector3 emergePos)
     {
+        BowCombatVfx.PlayLegendaryBloodBathEmergeVfx(emergePos);
         EmitBloodParticles(emergePos + new Vector3(0f, 0.35f, 0f), 34, true);
         if (bloodSlashArcSprite != null)
         {

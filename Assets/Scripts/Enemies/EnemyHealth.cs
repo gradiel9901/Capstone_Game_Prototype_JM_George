@@ -9,10 +9,19 @@ public class EnemyHealth : MonoBehaviour
     [SerializeField] private float knockBackThrust = 15f;
 
     public int currentHealth;
+    public int currentShield;
     public int MaxHealth => Mathf.Max(1, startingHealth);
     private Knockback knockback;
     private Flash flash;
     private bool isDead = false;
+
+    public bool TryBreakShield()
+    {
+        if (currentShield <= 0) return false;
+        currentShield = 0;
+        if (flash != null) StartCoroutine(flash.FlashRoutine());
+        return true;
+    }
 
     private void Awake()
     {

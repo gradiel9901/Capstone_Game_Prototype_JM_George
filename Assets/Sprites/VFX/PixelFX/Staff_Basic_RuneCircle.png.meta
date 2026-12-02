@@ -1,0 +1,3365 @@
+fileFormatVersion: 2
+guid: 1398a0eef48bd554aa4d6b6bec8b3c32
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2763274797587358735
+    second: Staff_Basic_RuneCircle_0
+  - first:
+      213: -5229399951785633995
+    second: Staff_Basic_RuneCircle_1
+  - first:
+      213: -4470068115697455141
+    second: Staff_Basic_RuneCircle_2
+  - first:
+      213: -460126174972710183
+    second: Staff_Basic_RuneCircle_3
+  - first:
+      213: 7818938838299577917
+    second: Staff_Basic_RuneCircle_4
+  - first:
+      213: 6198113862275756240
+    second: Staff_Basic_RuneCircle_5
+  - first:
+      213: 4827823601281614592
+    second: Staff_Basic_RuneCircle_6
+  - first:
+      213: 193206529940665723
+    second: Staff_Basic_RuneCircle_7
+  - first:
+      213: -7605827334555941566
+    second: Staff_Basic_RuneCircle_8
+  - first:
+      213: 3621139730346016214
+    second: Staff_Basic_RuneCircle_9
+  - first:
+      213: 2008342054967070630
+    second: Staff_Basic_RuneCircle_10
+  - first:
+      213: 5275390108368549895
+    second: Staff_Basic_RuneCircle_11
+  - first:
+      213: 2270281063438428934
+    second: Staff_Basic_RuneCircle_12
+  - first:
+      213: -8877574629553979656
+    second: Staff_Basic_RuneCircle_13
+  - first:
+      213: -8814998498638494845
+    second: Staff_Basic_RuneCircle_14
+  - first:
+      213: 1048648534592862066
+    second: Staff_Basic_RuneCircle_15
+  - first:
+      213: -2815218316809164806
+    second: Staff_Basic_RuneCircle_16
+  - first:
+      213: 9129099428274925395
+    second: Staff_Basic_RuneCircle_17
+  - first:
+      213: -5744489954286664299
+    second: Staff_Basic_RuneCircle_18
+  - first:
+      213: -3635020477441118641
+    second: Staff_Basic_RuneCircle_19
+  - first:
+      213: 5602425538596778957
+    second: Staff_Basic_RuneCircle_20
+  - first:
+      213: 4504223835058829707
+    second: Staff_Basic_RuneCircle_21
+  - first:
+      213: -3341238058654617033
+    second: Staff_Basic_RuneCircle_22
+  - first:
+      213: -7148867985212078415
+    second: Staff_Basic_RuneCircle_23
+  - first:
+      213: 5393435847948156797
+    second: Staff_Basic_RuneCircle_24
+  - first:
+      213: -2221642816614374451
+    second: Staff_Basic_RuneCircle_25
+  - first:
+      213: 8313931768895705715
+    second: Staff_Basic_RuneCircle_26
+  - first:
+      213: -146227666710967458
+    second: Staff_Basic_RuneCircle_27
+  - first:
+      213: -5909761529758119842
+    second: Staff_Basic_RuneCircle_28
+  - first:
+      213: 1138300074589057591
+    second: Staff_Basic_RuneCircle_29
+  - first:
+      213: -4004247088988604445
+    second: Staff_Basic_RuneCircle_30
+  - first:
+      213: 1621670107492555713
+    second: Staff_Basic_RuneCircle_31
+  - first:
+      213: 8189139119700473798
+    second: Staff_Basic_RuneCircle_32
+  - first:
+      213: 7802733832398502524
+    second: Staff_Basic_RuneCircle_33
+  - first:
+      213: -8897530403071460925
+    second: Staff_Basic_RuneCircle_34
+  - first:
+      213: -4275618524923992878
+    second: Staff_Basic_RuneCircle_35
+  - first:
+      213: -7405472598215965927
+    second: Staff_Basic_RuneCircle_36
+  - first:
+      213: -4323726792210716920
+    second: Staff_Basic_RuneCircle_37
+  - first:
+      213: 8644382357698815790
+    second: Staff_Basic_RuneCircle_38
+  - first:
+      213: 1715724695240017569
+    second: Staff_Basic_RuneCircle_39
+  - first:
+      213: -3891949137299192291
+    second: Staff_Basic_RuneCircle_40
+  - first:
+      213: 3162288676825843010
+    second: Staff_Basic_RuneCircle_41
+  - first:
+      213: -4441756363100414042
+    second: Staff_Basic_RuneCircle_42
+  - first:
+      213: 5626272724936509638
+    second: Staff_Basic_RuneCircle_43
+  - first:
+      213: 8585339693709857099
+    second: Staff_Basic_RuneCircle_44
+  - first:
+      213: 2767599747012713104
+    second: Staff_Basic_RuneCircle_45
+  - first:
+      213: 1963717900625412951
+    second: Staff_Basic_RuneCircle_46
+  - first:
+      213: 2890407132267548531
+    second: Staff_Basic_RuneCircle_47
+  - first:
+      213: 2603690161322738835
+    second: Staff_Basic_RuneCircle_48
+  - first:
+      213: 2621388559141924125
+    second: Staff_Basic_RuneCircle_49
+  - first:
+      213: 40106082866828708
+    second: Staff_Basic_RuneCircle_50
+  - first:
+      213: 5365548203196172339
+    second: Staff_Basic_RuneCircle_51
+  - first:
+      213: -3207783065623372258
+    second: Staff_Basic_RuneCircle_52
+  - first:
+      213: 6526918505409561630
+    second: Staff_Basic_RuneCircle_53
+  - first:
+      213: -1148571248104809058
+    second: Staff_Basic_RuneCircle_54
+  - first:
+      213: -1689798893501707983
+    second: Staff_Basic_RuneCircle_55
+  - first:
+      213: 3668378565688883721
+    second: Staff_Basic_RuneCircle_56
+  - first:
+      213: -8767017872388646512
+    second: Staff_Basic_RuneCircle_57
+  - first:
+      213: -8971164081894442253
+    second: Staff_Basic_RuneCircle_58
+  - first:
+      213: 8658701301449117740
+    second: Staff_Basic_RuneCircle_59
+  - first:
+      213: -5142641033424693574
+    second: Staff_Basic_RuneCircle_60
+  - first:
+      213: -2407664486174270383
+    second: Staff_Basic_RuneCircle_61
+  - first:
+      213: 6042458911631094166
+    second: Staff_Basic_RuneCircle_62
+  - first:
+      213: 64702315520843846
+    second: Staff_Basic_RuneCircle_63
+  - first:
+      213: 7297282508381162648
+    second: Staff_Basic_RuneCircle_64
+  - first:
+      213: -6838776940703220114
+    second: Staff_Basic_RuneCircle_65
+  - first:
+      213: -8790342605439840831
+    second: Staff_Basic_RuneCircle_66
+  - first:
+      213: 4971580757141395871
+    second: Staff_Basic_RuneCircle_67
+  - first:
+      213: 4619229963531003952
+    second: Staff_Basic_RuneCircle_68
+  - first:
+      213: 5251510142285289320
+    second: Staff_Basic_RuneCircle_69
+  - first:
+      213: 445598685683747140
+    second: Staff_Basic_RuneCircle_70
+  - first:
+      213: -2531463480813407221
+    second: Staff_Basic_RuneCircle_71
+  - first:
+      213: -4346357187234834440
+    second: Staff_Basic_RuneCircle_72
+  - first:
+      213: 1595780660618514612
+    second: Staff_Basic_RuneCircle_73
+  - first:
+      213: 1988943592635836701
+    second: Staff_Basic_RuneCircle_74
+  - first:
+      213: -7661859876808675538
+    second: Staff_Basic_RuneCircle_75
+  - first:
+      213: -5969292515676390746
+    second: Staff_Basic_RuneCircle_76
+  - first:
+      213: 2171501664486562128
+    second: Staff_Basic_RuneCircle_77
+  - first:
+      213: 7102745304834734057
+    second: Staff_Basic_RuneCircle_78
+  - first:
+      213: 2259478467025375977
+    second: Staff_Basic_RuneCircle_79
+  - first:
+      213: 7265839792114482791
+    second: Staff_Basic_RuneCircle_80
+  - first:
+      213: -8087479127041783342
+    second: Staff_Basic_RuneCircle_81
+  - first:
+      213: -8316518113144342721
+    second: Staff_Basic_RuneCircle_82
+  - first:
+      213: 8586756043640270931
+    second: Staff_Basic_RuneCircle_83
+  - first:
+      213: -342228444325172319
+    second: Staff_Basic_RuneCircle_84
+  - first:
+      213: 6856596805554083863
+    second: Staff_Basic_RuneCircle_85
+  - first:
+      213: 6535430575721419995
+    second: Staff_Basic_RuneCircle_86
+  - first:
+      213: -5986588905409705983
+    second: Staff_Basic_RuneCircle_87
+  - first:
+      213: -8433985658888108228
+    second: Staff_Basic_RuneCircle_88
+  - first:
+      213: -2018604868621173867
+    second: Staff_Basic_RuneCircle_89
+  - first:
+      213: 838331079156177667
+    second: Staff_Basic_RuneCircle_90
+  - first:
+      213: -4465309580970913669
+    second: Staff_Basic_RuneCircle_91
+  - first:
+      213: 990501980495768569
+    second: Staff_Basic_RuneCircle_92
+  - first:
+      213: -1638557386925462648
+    second: Staff_Basic_RuneCircle_93
+  - first:
+      213: 4692511712251902627
+    second: Staff_Basic_RuneCircle_94
+  - first:
+      213: 5039503097448792595
+    second: Staff_Basic_RuneCircle_95
+  - first:
+      213: 5476696243110269796
+    second: Staff_Basic_RuneCircle_96
+  - first:
+      213: -1896907539613137332
+    second: Staff_Basic_RuneCircle_97
+  - first:
+      213: 6735102492632709644
+    second: Staff_Basic_RuneCircle_98
+  - first:
+      213: 3562835218423114551
+    second: Staff_Basic_RuneCircle_99
+  - first:
+      213: 7543822105467218898
+    second: Staff_Basic_RuneCircle_100
+  - first:
+      213: -2572560192877406913
+    second: Staff_Basic_RuneCircle_101
+  - first:
+      213: -8241593572018515142
+    second: Staff_Basic_RuneCircle_102
+  - first:
+      213: -4463558246517141219
+    second: Staff_Basic_RuneCircle_103
+  - first:
+      213: -3441356429219510476
+    second: Staff_Basic_RuneCircle_104
+  - first:
+      213: 356638431750691671
+    second: Staff_Basic_RuneCircle_105
+  - first:
+      213: -3663870595655408203
+    second: Staff_Basic_RuneCircle_106
+  - first:
+      213: -9139595266255953135
+    second: Staff_Basic_RuneCircle_107
+  - first:
+      213: -238233622709536857
+    second: Staff_Basic_RuneCircle_108
+  - first:
+      213: 393846356408252235
+    second: Staff_Basic_RuneCircle_109
+  - first:
+      213: 412591552269331978
+    second: Staff_Basic_RuneCircle_110
+  - first:
+      213: -6093387221658616967
+    second: Staff_Basic_RuneCircle_111
+  - first:
+      213: -5662555031977497837
+    second: Staff_Basic_RuneCircle_112
+  - first:
+      213: 8283156097414736472
+    second: Staff_Basic_RuneCircle_113
+  - first:
+      213: -8552912916396662226
+    second: Staff_Basic_RuneCircle_114
+  - first:
+      213: -4120941576951091391
+    second: Staff_Basic_RuneCircle_115
+  - first:
+      213: 3141152918270479688
+    second: Staff_Basic_RuneCircle_116
+  - first:
+      213: -8230482720335255412
+    second: Staff_Basic_RuneCircle_117
+  - first:
+      213: 659624136759987303
+    second: Staff_Basic_RuneCircle_118
+  - first:
+      213: 917245366985894820
+    second: Staff_Basic_RuneCircle_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76b1621bc7e2f64e804b82799fb0e24
+      internalID: -1510494835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee54c8a49c1f9434d94155b41af8ab8a
+      internalID: 830174039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d8d8880b5cffdb4cbfc9f326372e2b8
+      internalID: -1781819691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_003
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6fc5bfef7c4bb04a9c3d9ad1424ef1e
+      internalID: 1269162306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_004
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6df1f42e497f084e8bbc49b8387c28c
+      internalID: 57539881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_005
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c55144e75a8a6d47ac1b52b8557d485
+      internalID: 2081411054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_006
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 553192412c0550c45b5baca8cccdd1b4
+      internalID: 1029009942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_007
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3af486fa9a265c46b4072054913f1f4
+      internalID: 1800403570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_008
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e619d53b3d2db4f9ac9674b6b81923
+      internalID: 2082236626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_009
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af2eee72c1bc4d4c88b44c531388a7b
+      internalID: -528368784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e26e005a02cc1f4a9e24fc8f8f35870
+      internalID: 1897014223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_011
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5009291f1d7aac44a908a7c6d0086ee
+      internalID: -581716972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_012
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7220f91d8f897b6429416d4a3be78006
+      internalID: -1349806334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_013
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ecd4a1d630354940a6cd9314b303c27
+      internalID: 1382491218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_014
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38c10bb02c698c24992d57a75fd67896
+      internalID: -152528211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_015
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dba347b5a3834c4458cb97b9e0a8910f
+      internalID: -710441004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_016
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54ff589e49021ae4a9203b340e1533b4
+      internalID: -19756177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_017
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b00f47289cc1d4d45badd62c14e9fe75
+      internalID: -143539778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_018
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d568dddc4f4f93498e727e0b5b2ad5b
+      internalID: 128835676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_019
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 1000
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 956b932215f29d443a72be3eb1ef00b5
+      internalID: 1134806560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2c8459040fcd884480e4d882ef20441
+      internalID: 1230518144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_021
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 759377e8df4e2f546960de962447630c
+      internalID: 1307127210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_022
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45acd9f84b5d0f247a3f8c621ec97231
+      internalID: 1902721226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_023
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b00ef6b540e7fe442a70d087412dfc26
+      internalID: 275321181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_024
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dd35a00fad8455439e9803851f83582
+      internalID: -298877863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_025
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf887cb657f204440a23cc517bc4a6a2
+      internalID: -241094323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_026
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 569577bd772cd164f9e11ba72b631ecc
+      internalID: -1489832321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_027
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1186464bf84e1ca46a62ec6e4735a64f
+      internalID: 1383796968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_028
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51316cf625065a74098c14eb4616574d
+      internalID: -520659601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_029
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 900
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b69c8e23c2cd1af468b30c673cec59e9
+      internalID: -925157074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc5619128ebff53498bf3626064d6755
+      internalID: 375693140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_031
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd3f4d9b6ed89e54ea6fe4f80f570ab6
+      internalID: -1835664215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_032
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08e0f1fe948f9b84da9c947b6904c8bb
+      internalID: -772497490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_033
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6425720c1b702ff41b1ddb048c38b69f
+      internalID: -155376174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_034
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d85d193c0dcbfa489d67c6bc7147e6e
+      internalID: -1762370640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_035
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e6d7f3e3417e24e8e3c6df24bcebe6
+      internalID: 1804213394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_036
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3a55df8509afad4ead803c94c9a994c
+      internalID: -931605464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_037
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f29b4c338d321243883c93a1caff3cf
+      internalID: 1663071955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_038
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd7575944ea4f4941b642f6623c95851
+      internalID: 1586327680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_039
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 800
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faf2f32d47846f1428703f6534a460e7
+      internalID: 1283056598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24f49bc7b6d884b45b5919d1e4b73111
+      internalID: -1028142362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_041
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a654fa49d912b5e46b04f8f7c5f10551
+      internalID: 1518746589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_042
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61400dbf0cfaf08438f2dd3bf2b3d668
+      internalID: 2004639918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_043
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 028ed3822cceae74abbd4e434df3c05a
+      internalID: 1018693012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_044
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 692f28fca1ec93b45ae4f8f795cac23d
+      internalID: 18633732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_045
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 410e37b87fcf86e4f987f952618e8e9a
+      internalID: -1663352130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_046
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 365b1bcc681c7aa4ea797f4ab8d945a7
+      internalID: 1359383756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_047
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8d1a187333642f4d8ddb41e4d39def5
+      internalID: 1481780324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_048
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c44ee705b1a7a804cae4363bab4aeaaa
+      internalID: -1989577999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_049
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 700
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69b7b0291f0867c4084ef0385b58268e
+      internalID: -1218189710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_050
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec15f970df35d8f4f8bca7eb5c8bf198
+      internalID: -344840763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_051
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5893fddcf0b65940bc98daa6972db4a
+      internalID: 974178252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_052
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5eb017a582d35c4ea1d65d147cc74d6
+      internalID: -768558527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_053
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2b36c86a84ae9c4189b63d7739d4783
+      internalID: -1923326695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_054
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 519ef52efa09d8744b8551b7dc49ebdc
+      internalID: 377287591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_055
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79a5108bc6e864e44ac6e2e87b219fe3
+      internalID: -1104871804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_056
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a646b78ddcb2e74491870bb45ff301e
+      internalID: -341462285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_057
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec211c4e0d731a4c96798ecb299b26f
+      internalID: -666556505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_058
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a6a541800c2f1449bd08bed3695fb3a
+      internalID: 2134149971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_059
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 600
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b812d3596ea09de4da4d1c28415e422c
+      internalID: 140260108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c91c2a69a3afaac4eb9e536408c44d96
+      internalID: 1047543392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_061
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b01e364388be9bb4cba09cb05c4e2715
+      internalID: -1717155074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_062
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2588aff8fd92c8445936b28fed239ba7
+      internalID: -1473660982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_063
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 480a91dc79877a54b9e74acc54596240
+      internalID: -1492198295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_064
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f733fdcb3ab26d844974b287a775b889
+      internalID: -1748013874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_065
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e03c4f60a9f016c46a6baaa5bfc1231c
+      internalID: 1472178985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_066
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a576e38835a057478842feed49a342f
+      internalID: 1759808467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_067
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6c0466fafbb8e2419b8a9f94a60c893
+      internalID: 1069726506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_068
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14d09135365b69f439cfa02e0d407209
+      internalID: 9450705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_069
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 500
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd5b2c453cf82624dafab9d42a973921
+      internalID: -1050607311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea196153237927f4081655b44acd941a
+      internalID: 1438376608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_071
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7011ca8162929fa47a6f102145469e88
+      internalID: -563538510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_072
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3304ce9d9cb82ed47acc61338458d05c
+      internalID: 690952613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_073
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c49cd413e556e44585be3c31c076326
+      internalID: 2119485345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_074
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64fa251bf0b58ef44909219877f10cdb
+      internalID: -1804401102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_075
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4d23e23880c9fe448a3128de859f750
+      internalID: -222269952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_076
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c6e271eb53894b40b8ff3bd10eabe33
+      internalID: 1749997882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_077
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e375906f65197a45b7be7499c5ab6ac
+      internalID: -2041724206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_078
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ded67f57baa308d4395ea451b5e19077
+      internalID: -900321074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_079
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 400
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c8f705d0498ddb4f8866c26b386dee5
+      internalID: -1964912811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eab6d8ed4a2b559428f3e9397f91c7d4
+      internalID: -960320161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_081
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bef8a5414d0dc5f448e45eefbea3c54d
+      internalID: 1914628692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_082
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f5ed1474508e144c8e34aee9c104d75
+      internalID: 1996632069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_083
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6540c17febdad148ac6173e923c9027
+      internalID: -246076416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_084
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad52a93c9fdd01c4cb7af762c9f3b551
+      internalID: 233248683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_085
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b28b4d2a282279347be975d6235b2742
+      internalID: 580116308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_086
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac1b72e6c09555c419f3b3d3bf2228af
+      internalID: 1783583040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_087
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7165641800c74464887ddd29f64ff87e
+      internalID: -1298053228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_088
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df58ab90b00271345b0dbd4fa003388f
+      internalID: 183507609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_089
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 300
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e1d8294a878d65418c40d85e2f13404
+      internalID: -2083593946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_090
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 550ad77b2548b344581083cdb7109752
+      internalID: 764614465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_091
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d13d75e9282e62846b8ab4b0e644da99
+      internalID: 643420315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_092
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f585b909df5b874ab3013e5cc6947b0
+      internalID: 670516304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_093
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 303a2b870811b014d86f3653ab1aa55c
+      internalID: -1089702716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_094
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0df0b762d154da949aeaf727e67f4812
+      internalID: 1578324846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_095
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b08172a9749eac945a878277ec9eab25
+      internalID: 804517607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_096
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1abf1de04b544a3468341b640908e6d5
+      internalID: -92114057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_097
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28e1979f5d6dad8489d8c088c15e3af0
+      internalID: 571692739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_098
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e79cb81fbb3eaaf4b8228732a84728d7
+      internalID: -16380928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_099
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 200
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40604787fca501f438caf274b552bede
+      internalID: -1093309481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d9ba18780b56394abae1e48e552509b
+      internalID: 7543822105467218898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_101
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08ac4ba92b7edc448820d1eb7d9363e8
+      internalID: -2572560192877406913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_102
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a486922eb4be05b49a92d97ca41d30b4
+      internalID: -8241593572018515142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_103
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd53dfae00424c41bea60e0b01c9032
+      internalID: -4463558246517141219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_104
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de7601952b0fe9349aee3d11f585d24f
+      internalID: -3441356429219510476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_105
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6a82c3fc25846545baa3c7fa10d6da7
+      internalID: 356638431750691671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_106
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 910a09712847532449a2fd527fdf5789
+      internalID: -3663870595655408203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_107
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b4a2ac5f6f29c4488a95368686c96af
+      internalID: -9139595266255953135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_108
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04f1ae497b24ed04982ab4076209b562
+      internalID: -238233622709536857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_109
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 100
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee8dde44951ac77438a3b8231698a9cd
+      internalID: 393846356408252235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57e6c38bc8d842343829c894d79d8cd5
+      internalID: 412591552269331978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_111
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62b7963d422763c43801d7fd35f013d6
+      internalID: -6093387221658616967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_112
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d47a16359f50fe84fa060d9e6cc584b6
+      internalID: -5662555031977497837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_113
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07d04e7afddc0d745b353746f8df5751
+      internalID: 8283156097414736472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_114
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1e07fecf71789644961be2f1f06d7b7
+      internalID: -8552912916396662226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_115
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5894e0590d27c4445988e0b747f3e959
+      internalID: -4120941576951091391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_116
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 408dbfa2a5b75a849bbcdbd766c5c391
+      internalID: 3141152918270479688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_117
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1fb8a06b0b83dc4ab20acc438e0575c
+      internalID: -8230482720335255412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_118
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1219c4ffc4c555c4c8fb7b8413a77d64
+      internalID: 659624136759987303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Basic_RuneCircle_119
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 0
+        width: 136
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.2}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf82c349dcf0f3428725db583e56cd3
+      internalID: 917245366985894820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5379743d680cb4d4b9bcd410dbc74fcf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Basic_RuneCircle_0: -2763274797587358735
+      Staff_Basic_RuneCircle_000: -1510494835
+      Staff_Basic_RuneCircle_001: 830174039
+      Staff_Basic_RuneCircle_002: -1781819691
+      Staff_Basic_RuneCircle_003: 1269162306
+      Staff_Basic_RuneCircle_004: 57539881
+      Staff_Basic_RuneCircle_005: 2081411054
+      Staff_Basic_RuneCircle_006: 1029009942
+      Staff_Basic_RuneCircle_007: 1800403570
+      Staff_Basic_RuneCircle_008: 2082236626
+      Staff_Basic_RuneCircle_009: -528368784
+      Staff_Basic_RuneCircle_010: 1897014223
+      Staff_Basic_RuneCircle_011: -581716972
+      Staff_Basic_RuneCircle_012: -1349806334
+      Staff_Basic_RuneCircle_013: 1382491218
+      Staff_Basic_RuneCircle_014: -152528211
+      Staff_Basic_RuneCircle_015: -710441004
+      Staff_Basic_RuneCircle_016: -19756177
+      Staff_Basic_RuneCircle_017: -143539778
+      Staff_Basic_RuneCircle_018: 128835676
+      Staff_Basic_RuneCircle_019: 1134806560
+      Staff_Basic_RuneCircle_020: 1230518144
+      Staff_Basic_RuneCircle_021: 1307127210
+      Staff_Basic_RuneCircle_022: 1902721226
+      Staff_Basic_RuneCircle_023: 275321181
+      Staff_Basic_RuneCircle_024: -298877863
+      Staff_Basic_RuneCircle_025: -241094323
+      Staff_Basic_RuneCircle_026: -1489832321
+      Staff_Basic_RuneCircle_027: 1383796968
+      Staff_Basic_RuneCircle_028: -520659601
+      Staff_Basic_RuneCircle_029: -925157074
+      Staff_Basic_RuneCircle_030: 375693140
+      Staff_Basic_RuneCircle_031: -1835664215
+      Staff_Basic_RuneCircle_032: -772497490
+      Staff_Basic_RuneCircle_033: -155376174
+      Staff_Basic_RuneCircle_034: -1762370640
+      Staff_Basic_RuneCircle_035: 1804213394
+      Staff_Basic_RuneCircle_036: -931605464
+      Staff_Basic_RuneCircle_037: 1663071955
+      Staff_Basic_RuneCircle_038: 1586327680
+      Staff_Basic_RuneCircle_039: 1283056598
+      Staff_Basic_RuneCircle_040: -1028142362
+      Staff_Basic_RuneCircle_041: 1518746589
+      Staff_Basic_RuneCircle_042: 2004639918
+      Staff_Basic_RuneCircle_043: 1018693012
+      Staff_Basic_RuneCircle_044: 18633732
+      Staff_Basic_RuneCircle_045: -1663352130
+      Staff_Basic_RuneCircle_046: 1359383756
+      Staff_Basic_RuneCircle_047: 1481780324
+      Staff_Basic_RuneCircle_048: -1989577999
+      Staff_Basic_RuneCircle_049: -1218189710
+      Staff_Basic_RuneCircle_050: -344840763
+      Staff_Basic_RuneCircle_051: 974178252
+      Staff_Basic_RuneCircle_052: -768558527
+      Staff_Basic_RuneCircle_053: -1923326695
+      Staff_Basic_RuneCircle_054: 377287591
+      Staff_Basic_RuneCircle_055: -1104871804
+      Staff_Basic_RuneCircle_056: -341462285
+      Staff_Basic_RuneCircle_057: -666556505
+      Staff_Basic_RuneCircle_058: 2134149971
+      Staff_Basic_RuneCircle_059: 140260108
+      Staff_Basic_RuneCircle_060: 1047543392
+      Staff_Basic_RuneCircle_061: -1717155074
+      Staff_Basic_RuneCircle_062: -1473660982
+      Staff_Basic_RuneCircle_063: -1492198295
+      Staff_Basic_RuneCircle_064: -1748013874
+      Staff_Basic_RuneCircle_065: 1472178985
+      Staff_Basic_RuneCircle_066: 1759808467
+      Staff_Basic_RuneCircle_067: 1069726506
+      Staff_Basic_RuneCircle_068: 9450705
+      Staff_Basic_RuneCircle_069: -1050607311
+      Staff_Basic_RuneCircle_070: 1438376608
+      Staff_Basic_RuneCircle_071: -563538510
+      Staff_Basic_RuneCircle_072: 690952613
+      Staff_Basic_RuneCircle_073: 2119485345
+      Staff_Basic_RuneCircle_074: -1804401102
+      Staff_Basic_RuneCircle_075: -222269952
+      Staff_Basic_RuneCircle_076: 1749997882
+      Staff_Basic_RuneCircle_077: -2041724206
+      Staff_Basic_RuneCircle_078: -900321074
+      Staff_Basic_RuneCircle_079: -1964912811
+      Staff_Basic_RuneCircle_080: -960320161
+      Staff_Basic_RuneCircle_081: 1914628692
+      Staff_Basic_RuneCircle_082: 1996632069
+      Staff_Basic_RuneCircle_083: -246076416
+      Staff_Basic_RuneCircle_084: 233248683
+      Staff_Basic_RuneCircle_085: 580116308
+      Staff_Basic_RuneCircle_086: 1783583040
+      Staff_Basic_RuneCircle_087: -1298053228
+      Staff_Basic_RuneCircle_088: 183507609
+      Staff_Basic_RuneCircle_089: -2083593946
+      Staff_Basic_RuneCircle_090: 764614465
+      Staff_Basic_RuneCircle_091: 643420315
+      Staff_Basic_RuneCircle_092: 670516304
+      Staff_Basic_RuneCircle_093: -1089702716
+      Staff_Basic_RuneCircle_094: 1578324846
+      Staff_Basic_RuneCircle_095: 804517607
+      Staff_Basic_RuneCircle_096: -92114057
+      Staff_Basic_RuneCircle_097: 571692739
+      Staff_Basic_RuneCircle_098: -16380928
+      Staff_Basic_RuneCircle_099: -1093309481
+      Staff_Basic_RuneCircle_1: -5229399951785633995
+      Staff_Basic_RuneCircle_10: 2008342054967070630
+      Staff_Basic_RuneCircle_100: 7543822105467218898
+      Staff_Basic_RuneCircle_101: -2572560192877406913
+      Staff_Basic_RuneCircle_102: -8241593572018515142
+      Staff_Basic_RuneCircle_103: -4463558246517141219
+      Staff_Basic_RuneCircle_104: -3441356429219510476
+      Staff_Basic_RuneCircle_105: 356638431750691671
+      Staff_Basic_RuneCircle_106: -3663870595655408203
+      Staff_Basic_RuneCircle_107: -9139595266255953135
+      Staff_Basic_RuneCircle_108: -238233622709536857
+      Staff_Basic_RuneCircle_109: 393846356408252235
+      Staff_Basic_RuneCircle_11: 5275390108368549895
+      Staff_Basic_RuneCircle_110: 412591552269331978
+      Staff_Basic_RuneCircle_111: -6093387221658616967
+      Staff_Basic_RuneCircle_112: -5662555031977497837
+      Staff_Basic_RuneCircle_113: 8283156097414736472
+      Staff_Basic_RuneCircle_114: -8552912916396662226
+      Staff_Basic_RuneCircle_115: -4120941576951091391
+      Staff_Basic_RuneCircle_116: 3141152918270479688
+      Staff_Basic_RuneCircle_117: -8230482720335255412
+      Staff_Basic_RuneCircle_118: 659624136759987303
+      Staff_Basic_RuneCircle_119: 917245366985894820
+      Staff_Basic_RuneCircle_12: 2270281063438428934
+      Staff_Basic_RuneCircle_13: -8877574629553979656
+      Staff_Basic_RuneCircle_14: -8814998498638494845
+      Staff_Basic_RuneCircle_15: 1048648534592862066
+      Staff_Basic_RuneCircle_16: -2815218316809164806
+      Staff_Basic_RuneCircle_17: 9129099428274925395
+      Staff_Basic_RuneCircle_18: -5744489954286664299
+      Staff_Basic_RuneCircle_19: -3635020477441118641
+      Staff_Basic_RuneCircle_2: -4470068115697455141
+      Staff_Basic_RuneCircle_20: 5602425538596778957
+      Staff_Basic_RuneCircle_21: 4504223835058829707
+      Staff_Basic_RuneCircle_22: -3341238058654617033
+      Staff_Basic_RuneCircle_23: -7148867985212078415
+      Staff_Basic_RuneCircle_24: 5393435847948156797
+      Staff_Basic_RuneCircle_25: -2221642816614374451
+      Staff_Basic_RuneCircle_26: 8313931768895705715
+      Staff_Basic_RuneCircle_27: -146227666710967458
+      Staff_Basic_RuneCircle_28: -5909761529758119842
+      Staff_Basic_RuneCircle_29: 1138300074589057591
+      Staff_Basic_RuneCircle_3: -460126174972710183
+      Staff_Basic_RuneCircle_30: -4004247088988604445
+      Staff_Basic_RuneCircle_31: 1621670107492555713
+      Staff_Basic_RuneCircle_32: 8189139119700473798
+      Staff_Basic_RuneCircle_33: 7802733832398502524
+      Staff_Basic_RuneCircle_34: -8897530403071460925
+      Staff_Basic_RuneCircle_35: -4275618524923992878
+      Staff_Basic_RuneCircle_36: -7405472598215965927
+      Staff_Basic_RuneCircle_37: -4323726792210716920
+      Staff_Basic_RuneCircle_38: 8644382357698815790
+      Staff_Basic_RuneCircle_39: 1715724695240017569
+      Staff_Basic_RuneCircle_4: 7818938838299577917
+      Staff_Basic_RuneCircle_40: -3891949137299192291
+      Staff_Basic_RuneCircle_41: 3162288676825843010
+      Staff_Basic_RuneCircle_42: -4441756363100414042
+      Staff_Basic_RuneCircle_43: 5626272724936509638
+      Staff_Basic_RuneCircle_44: 8585339693709857099
+      Staff_Basic_RuneCircle_45: 2767599747012713104
+      Staff_Basic_RuneCircle_46: 1963717900625412951
+      Staff_Basic_RuneCircle_47: 2890407132267548531
+      Staff_Basic_RuneCircle_48: 2603690161322738835
+      Staff_Basic_RuneCircle_49: 2621388559141924125
+      Staff_Basic_RuneCircle_5: 6198113862275756240
+      Staff_Basic_RuneCircle_50: 40106082866828708
+      Staff_Basic_RuneCircle_51: 5365548203196172339
+      Staff_Basic_RuneCircle_52: -3207783065623372258
+      Staff_Basic_RuneCircle_53: 6526918505409561630
+      Staff_Basic_RuneCircle_54: -1148571248104809058
+      Staff_Basic_RuneCircle_55: -1689798893501707983
+      Staff_Basic_RuneCircle_56: 3668378565688883721
+      Staff_Basic_RuneCircle_57: -8767017872388646512
+      Staff_Basic_RuneCircle_58: -8971164081894442253
+      Staff_Basic_RuneCircle_59: 8658701301449117740
+      Staff_Basic_RuneCircle_6: 4827823601281614592
+      Staff_Basic_RuneCircle_60: -5142641033424693574
+      Staff_Basic_RuneCircle_61: -2407664486174270383
+      Staff_Basic_RuneCircle_62: 6042458911631094166
+      Staff_Basic_RuneCircle_63: 64702315520843846
+      Staff_Basic_RuneCircle_64: 7297282508381162648
+      Staff_Basic_RuneCircle_65: -6838776940703220114
+      Staff_Basic_RuneCircle_66: -8790342605439840831
+      Staff_Basic_RuneCircle_67: 4971580757141395871
+      Staff_Basic_RuneCircle_68: 4619229963531003952
+      Staff_Basic_RuneCircle_69: 5251510142285289320
+      Staff_Basic_RuneCircle_7: 193206529940665723
+      Staff_Basic_RuneCircle_70: 445598685683747140
+      Staff_Basic_RuneCircle_71: -2531463480813407221
+      Staff_Basic_RuneCircle_72: -4346357187234834440
+      Staff_Basic_RuneCircle_73: 1595780660618514612
+      Staff_Basic_RuneCircle_74: 1988943592635836701
+      Staff_Basic_RuneCircle_75: -7661859876808675538
+      Staff_Basic_RuneCircle_76: -5969292515676390746
+      Staff_Basic_RuneCircle_77: 2171501664486562128
+      Staff_Basic_RuneCircle_78: 7102745304834734057
+      Staff_Basic_RuneCircle_79: 2259478467025375977
+      Staff_Basic_RuneCircle_8: -7605827334555941566
+      Staff_Basic_RuneCircle_80: 7265839792114482791
+      Staff_Basic_RuneCircle_81: -8087479127041783342
+      Staff_Basic_RuneCircle_82: -8316518113144342721
+      Staff_Basic_RuneCircle_83: 8586756043640270931
+      Staff_Basic_RuneCircle_84: -342228444325172319
+      Staff_Basic_RuneCircle_85: 6856596805554083863
+      Staff_Basic_RuneCircle_86: 6535430575721419995
+      Staff_Basic_RuneCircle_87: -5986588905409705983
+      Staff_Basic_RuneCircle_88: -8433985658888108228
+      Staff_Basic_RuneCircle_89: -2018604868621173867
+      Staff_Basic_RuneCircle_9: 3621139730346016214
+      Staff_Basic_RuneCircle_90: 838331079156177667
+      Staff_Basic_RuneCircle_91: -4465309580970913669
+      Staff_Basic_RuneCircle_92: 990501980495768569
+      Staff_Basic_RuneCircle_93: -1638557386925462648
+      Staff_Basic_RuneCircle_94: 4692511712251902627
+      Staff_Basic_RuneCircle_95: 5039503097448792595
+      Staff_Basic_RuneCircle_96: 5476696243110269796
+      Staff_Basic_RuneCircle_97: -1896907539613137332
+      Staff_Basic_RuneCircle_98: 6735102492632709644
+      Staff_Basic_RuneCircle_99: 3562835218423114551
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

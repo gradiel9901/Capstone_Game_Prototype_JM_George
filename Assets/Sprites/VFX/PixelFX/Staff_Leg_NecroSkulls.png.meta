@@ -1,0 +1,2575 @@
+fileFormatVersion: 2
+guid: 8ed98852ad204e04e81f876afd11fdb3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3892882390405054911
+    second: Staff_Leg_NecroSkulls_0
+  - first:
+      213: -3711023590824721987
+    second: Staff_Leg_NecroSkulls_1
+  - first:
+      213: 7223003201214507184
+    second: Staff_Leg_NecroSkulls_2
+  - first:
+      213: -4486215444418561453
+    second: Staff_Leg_NecroSkulls_3
+  - first:
+      213: -8590384703222145457
+    second: Staff_Leg_NecroSkulls_4
+  - first:
+      213: -7417834383816246494
+    second: Staff_Leg_NecroSkulls_5
+  - first:
+      213: -1918634275598732315
+    second: Staff_Leg_NecroSkulls_6
+  - first:
+      213: 1038321051488100298
+    second: Staff_Leg_NecroSkulls_7
+  - first:
+      213: 6709570016996130862
+    second: Staff_Leg_NecroSkulls_8
+  - first:
+      213: -4299835085272611564
+    second: Staff_Leg_NecroSkulls_9
+  - first:
+      213: -4727079838878372493
+    second: Staff_Leg_NecroSkulls_10
+  - first:
+      213: 4971821079567207003
+    second: Staff_Leg_NecroSkulls_11
+  - first:
+      213: 4518084603026321726
+    second: Staff_Leg_NecroSkulls_12
+  - first:
+      213: -4910876982043597495
+    second: Staff_Leg_NecroSkulls_13
+  - first:
+      213: -1974375800859655329
+    second: Staff_Leg_NecroSkulls_14
+  - first:
+      213: -7363673730197835199
+    second: Staff_Leg_NecroSkulls_15
+  - first:
+      213: -4607656731038928711
+    second: Staff_Leg_NecroSkulls_16
+  - first:
+      213: -9029791143574820486
+    second: Staff_Leg_NecroSkulls_17
+  - first:
+      213: 5371234791401141780
+    second: Staff_Leg_NecroSkulls_18
+  - first:
+      213: -2935241685044764251
+    second: Staff_Leg_NecroSkulls_19
+  - first:
+      213: 1939562830880165734
+    second: Staff_Leg_NecroSkulls_20
+  - first:
+      213: 8866998090483484206
+    second: Staff_Leg_NecroSkulls_21
+  - first:
+      213: -2626908546927374931
+    second: Staff_Leg_NecroSkulls_22
+  - first:
+      213: 7869368512859469733
+    second: Staff_Leg_NecroSkulls_23
+  - first:
+      213: -3147130550797933631
+    second: Staff_Leg_NecroSkulls_24
+  - first:
+      213: 2882574313552656410
+    second: Staff_Leg_NecroSkulls_25
+  - first:
+      213: -7579917965514589885
+    second: Staff_Leg_NecroSkulls_26
+  - first:
+      213: 2480300767543173160
+    second: Staff_Leg_NecroSkulls_27
+  - first:
+      213: 1641840058682131360
+    second: Staff_Leg_NecroSkulls_28
+  - first:
+      213: -5055403936366534268
+    second: Staff_Leg_NecroSkulls_29
+  - first:
+      213: 2461688840929909090
+    second: Staff_Leg_NecroSkulls_30
+  - first:
+      213: 3140597767167778175
+    second: Staff_Leg_NecroSkulls_31
+  - first:
+      213: -8001499985981774361
+    second: Staff_Leg_NecroSkulls_32
+  - first:
+      213: -992765219969952202
+    second: Staff_Leg_NecroSkulls_33
+  - first:
+      213: -3574100407218238466
+    second: Staff_Leg_NecroSkulls_34
+  - first:
+      213: -7058382175361030766
+    second: Staff_Leg_NecroSkulls_35
+  - first:
+      213: -696800068254511962
+    second: Staff_Leg_NecroSkulls_36
+  - first:
+      213: -5717843562196063978
+    second: Staff_Leg_NecroSkulls_37
+  - first:
+      213: 2897947601673254854
+    second: Staff_Leg_NecroSkulls_38
+  - first:
+      213: 3783795483039949311
+    second: Staff_Leg_NecroSkulls_39
+  - first:
+      213: 1734759244522842883
+    second: Staff_Leg_NecroSkulls_40
+  - first:
+      213: -2585599441632180917
+    second: Staff_Leg_NecroSkulls_41
+  - first:
+      213: -2120473849405730555
+    second: Staff_Leg_NecroSkulls_42
+  - first:
+      213: -1043432346471828082
+    second: Staff_Leg_NecroSkulls_43
+  - first:
+      213: -6986019486467338791
+    second: Staff_Leg_NecroSkulls_44
+  - first:
+      213: 6847532131710617802
+    second: Staff_Leg_NecroSkulls_45
+  - first:
+      213: -1654738978235970998
+    second: Staff_Leg_NecroSkulls_46
+  - first:
+      213: -7451518756614056870
+    second: Staff_Leg_NecroSkulls_47
+  - first:
+      213: -1476892148704123852
+    second: Staff_Leg_NecroSkulls_48
+  - first:
+      213: 6636015324407187958
+    second: Staff_Leg_NecroSkulls_49
+  - first:
+      213: 1471113031450462179
+    second: Staff_Leg_NecroSkulls_50
+  - first:
+      213: -2421397633444008404
+    second: Staff_Leg_NecroSkulls_51
+  - first:
+      213: 9123632165258486329
+    second: Staff_Leg_NecroSkulls_52
+  - first:
+      213: 5980815147718912580
+    second: Staff_Leg_NecroSkulls_53
+  - first:
+      213: 2701590787321767832
+    second: Staff_Leg_NecroSkulls_54
+  - first:
+      213: -8031638100083815096
+    second: Staff_Leg_NecroSkulls_55
+  - first:
+      213: 5873839559978164838
+    second: Staff_Leg_NecroSkulls_56
+  - first:
+      213: -4846760407600235401
+    second: Staff_Leg_NecroSkulls_57
+  - first:
+      213: -2577376698678650848
+    second: Staff_Leg_NecroSkulls_58
+  - first:
+      213: 4995049412579090744
+    second: Staff_Leg_NecroSkulls_59
+  - first:
+      213: -8322990031587110016
+    second: Staff_Leg_NecroSkulls_60
+  - first:
+      213: 5059614474926586181
+    second: Staff_Leg_NecroSkulls_61
+  - first:
+      213: 648186706309902400
+    second: Staff_Leg_NecroSkulls_62
+  - first:
+      213: 3898236424919929247
+    second: Staff_Leg_NecroSkulls_63
+  - first:
+      213: 8999473740787577287
+    second: Staff_Leg_NecroSkulls_64
+  - first:
+      213: 335880623594841241
+    second: Staff_Leg_NecroSkulls_65
+  - first:
+      213: -9133770034270052845
+    second: Staff_Leg_NecroSkulls_66
+  - first:
+      213: -2935191649360235310
+    second: Staff_Leg_NecroSkulls_67
+  - first:
+      213: 8619183415356167818
+    second: Staff_Leg_NecroSkulls_68
+  - first:
+      213: 821563297556721046
+    second: Staff_Leg_NecroSkulls_69
+  - first:
+      213: -8426674483310715381
+    second: Staff_Leg_NecroSkulls_70
+  - first:
+      213: -5245102367810852795
+    second: Staff_Leg_NecroSkulls_71
+  - first:
+      213: 8387931934048572261
+    second: Staff_Leg_NecroSkulls_72
+  - first:
+      213: -3262465253274210977
+    second: Staff_Leg_NecroSkulls_73
+  - first:
+      213: -4529500479155486784
+    second: Staff_Leg_NecroSkulls_74
+  - first:
+      213: 3850875034057621067
+    second: Staff_Leg_NecroSkulls_75
+  - first:
+      213: -1722835763015387826
+    second: Staff_Leg_NecroSkulls_76
+  - first:
+      213: 5681830822250961534
+    second: Staff_Leg_NecroSkulls_77
+  - first:
+      213: 6970060184575974105
+    second: Staff_Leg_NecroSkulls_78
+  - first:
+      213: 4300618251533290030
+    second: Staff_Leg_NecroSkulls_79
+  - first:
+      213: -6104267876902246976
+    second: Staff_Leg_NecroSkulls_80
+  - first:
+      213: -8895133410568430306
+    second: Staff_Leg_NecroSkulls_81
+  - first:
+      213: 791191726671468101
+    second: Staff_Leg_NecroSkulls_82
+  - first:
+      213: -2333192746674639374
+    second: Staff_Leg_NecroSkulls_83
+  - first:
+      213: 6341384785373948506
+    second: Staff_Leg_NecroSkulls_84
+  - first:
+      213: 3512798630335036237
+    second: Staff_Leg_NecroSkulls_85
+  - first:
+      213: -4970447130479334731
+    second: Staff_Leg_NecroSkulls_86
+  - first:
+      213: -219483094050725358
+    second: Staff_Leg_NecroSkulls_87
+  - first:
+      213: 2121894043840363913
+    second: Staff_Leg_NecroSkulls_88
+  - first:
+      213: -5174957970561421042
+    second: Staff_Leg_NecroSkulls_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1044
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1a283f52ae33a74092861593beaea0e
+      internalID: -493238755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_001
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1044
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 349f1f085e775ad4bb3de0405854b099
+      internalID: 569217832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_002
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1044
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c43a06f9cfde92d4283b0e874dbce236
+      internalID: -434223506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_003
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1044
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d26bc064c1a5f044e93df5eee6c85758
+      internalID: -2089541267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_004
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 1044
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0d4a34f704715f46a6e335d5a19e6e2
+      internalID: 2027840783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_005
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 1044
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43e54184e4528794d8e3c83f86daa9f5
+      internalID: -275746229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_006
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1044
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65375bbe94627b4ab5eac4cc80f6ee3
+      internalID: -137913268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_007
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1044
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 250de31bd045c714e9bf1df929b24478
+      internalID: 2008590515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_008
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1044
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 459e33093da399741b7eada861464713
+      internalID: -100854076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea97d8978acafb14da292163201be1b8
+      internalID: 471165133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_010
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 928
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4129e698494742144bd90b0a6a4ec513
+      internalID: 958309938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_011
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 928
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df3b9f64cacde0c40b6c73daa761f12e
+      internalID: 477179575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_012
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 928
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9b5f16ff2cb930409c1cf1b2ff83c5f
+      internalID: 240134451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_013
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 928
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b80aa15747ea3bc4396c76ae03c44a2d
+      internalID: -1656378740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_014
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 928
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d04192ab8ce9774ea3054756410ccb8
+      internalID: 805034849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_015
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 928
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 861aa16617b95264fb369c2aff4d3f90
+      internalID: 501956845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_016
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 928
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36c93ececae8b024db371ab66f141884
+      internalID: 1768395804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_017
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 928
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed18bcce7845bec46bd5053be7956b5b
+      internalID: -525553855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d576c975888de114fbf4740972449a59
+      internalID: -897777923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_019
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 812
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1338ca4c722ca84db1c32a71ad71c02
+      internalID: 1982622887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_020
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 812
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc3ad91c09f01ca46ac60c5920b57501
+      internalID: 2056464805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_021
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 812
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8edec72e4cc06e14a9b13453680b244e
+      internalID: 1947351752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_022
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 812
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3b7acb8a6f972141b672eb5f9533a45
+      internalID: -225003508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_023
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 812
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2aa05eb9ea6359144a50e77fb12afd28
+      internalID: 1153993915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_024
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 812
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96fd98b6298aabf4d956a46ca01b139a
+      internalID: 1479579844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_025
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 812
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 259c82f8bfffa524baf3b1a9451de892
+      internalID: -1747417238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_026
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 812
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6521371591bdcd44e8031eb213d330b2
+      internalID: -1101521888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c263fe613edd1b14da2206df4ca9004c
+      internalID: -1685331038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_028
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 696
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a04bc3ab6a6984f8969fafd0fa157b
+      internalID: -1549854166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_029
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 696
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d09dc08afee90c45b09bb34a1ba7f15
+      internalID: -776211530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_030
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 696
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd8220d8188d0c4fb91f09f8e631d1b
+      internalID: -1237902768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_031
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 696
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad91aec85641ac1438bd0bbbf066d476
+      internalID: -1250908569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_032
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 696
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f17ae08375944b047b085ada29aae47a
+      internalID: 272343029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_033
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 696
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b75db784135194848a31273bc5987f3e
+      internalID: 1957562202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_034
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 696
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a06dfc0d4f5bca41bb9ccfbe94eb74c
+      internalID: 1579241771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_035
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 696
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abaea1d7aa21531479a136cf18daf6d3
+      internalID: -1373155934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef942e35d3f1d2345a75c8251789def9
+      internalID: -1214849917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_037
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 580
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e88f29f98a6368b49af1a69a6480be89
+      internalID: 254023461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_038
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 580
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c96652806873bad45a32a3cb273fdac9
+      internalID: -882637591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_039
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 580
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7db73bf4fab37074a998b57a628755d6
+      internalID: 1816656304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_040
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 580
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1940f6e07603f54408bf51e3b9a4abd0
+      internalID: -1860243247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_041
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 580
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c80891512c075743a57a2a789169237
+      internalID: -115802426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_042
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 580
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5f281e76b898f64ba6db7c8910c2f47
+      internalID: -1098974949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_043
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 580
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d230d0e427280d4f918b2ce13b570db
+      internalID: 1815613862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_044
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 580
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27d08a276d028a449be3113b07a84e5c
+      internalID: 1427270177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82134b6a28137db4b9808c2809899b1e
+      internalID: -1940232747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_046
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 464
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 284d92ec29404e94db33b13e46bcaf4d
+      internalID: 2033491765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_047
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 464
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8ae4ed97d101e74889ae0c333fa7187
+      internalID: 58740005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_048
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 464
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5cdafc4098f38842b0c15ea5ec866eb
+      internalID: 1774385182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_049
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 464
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2fb7ec6fe3d1f4488bc4e943431034c
+      internalID: -857957525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_050
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 464
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8359e9df59c6af4ebb575a337af24b9
+      internalID: 1207136037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_051
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 464
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe5e2c8c3bfa7fe4cb0fefa07c0202f9
+      internalID: 1046825915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_052
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 464
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3adca91788bcb3842a88af1f8444861f
+      internalID: 206368613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_053
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 464
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a404dbe460326f48b757a2b25df57aa
+      internalID: 830891828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cb2e8acc45741948b7e1655b1a4482b
+      internalID: -1724075166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_055
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 348
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf2c53edad5f0cf42b7ab1eb150c7213
+      internalID: -261038682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_056
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 348
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 372fa56381f177c4a91d0582f3a7b276
+      internalID: -751743750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_057
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 348
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd4e5f0d6408b7e4ea6e529f73ceedac
+      internalID: -1007475861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_058
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 348
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97935ec7d7f79d540bac29c70af7d4ec
+      internalID: 823533832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_059
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 348
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b42ec1f478b2744580cbae8c1899ba6
+      internalID: -226157980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_060
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 348
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6039772d05035194ab2117e4168b1f50
+      internalID: -135020179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_061
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 348
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2149ecdb995157a42b2702fb2baf2cbf
+      internalID: -401437805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_062
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 348
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37459e36dea036840b6a47569ac5311f
+      internalID: 441823859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e883fa1c1ab2e8428f65066e86d3290
+      internalID: -1731322574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_064
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 232
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9673cbee40d83504ebbc454de33366f9
+      internalID: 464628985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_065
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 232
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abdb6e4f525869c4881ed34283231d9e
+      internalID: 1823556287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_066
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 232
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d3687e9deae2d448aae9036843e6e89
+      internalID: -270071768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_067
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 232
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 968a323361f447044b2c826dad08cabc
+      internalID: -454889235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_068
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 232
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28bb857c91316d64290ed8cbd068df61
+      internalID: 403545276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_069
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 232
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0e22baa88062d847907a22960f964b6
+      internalID: 41771134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_070
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 232
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1477803239788249b6a10ba5b3fbde0
+      internalID: -1340693840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_071
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 232
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eafc089577ed164fb7b6da99a07de0c
+      internalID: -676237924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 260c6b283b12b0c4ebb05c466fa9e046
+      internalID: 1087664505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_073
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 116
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7233990f572bfe34facc567bcf3250c6
+      internalID: -706625735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_074
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 116
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0075bbeef75d9ec4cbc4db117e61c11b
+      internalID: -663552412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_075
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 116
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3fb90a3fdfa29f468cfbbeacbf3bccd
+      internalID: -1029071404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_076
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 116
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d79bd81a948ea494982bad4e6cb34002
+      internalID: 793915459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_077
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 116
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af9970813bac6c241be5723aea48c172
+      internalID: 1455741602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_078
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 116
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 619ef06be06a87c43bf3bf8cfd98e1a0
+      internalID: -1225158056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_079
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 116
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c10934d14cc5f7447a063f818709a19a
+      internalID: 1431817115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_080
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 116
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f0cf8ba3c667b8468e3b1f3b875a56c
+      internalID: 2010167758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_081
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8217c2cf1cbf12f49bac5fdd18da927e
+      internalID: 1889814045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_082
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a96e743fb0d2f7347a3ea47dcd491942
+      internalID: 707927654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_083
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 0
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23253cd09303f3041ab40cf491b06f9f
+      internalID: -1936385625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_084
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 0
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dbbeb79244263243bd1b524f3fef24b
+      internalID: -1252138031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_085
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 0
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca1612d4d021612468b31d8cfa6024c1
+      internalID: 1093692304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_086
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 0
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 104a87acd000d644abbdb1dbadd2bb22
+      internalID: 1867847720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_087
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 0
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2400d36c5258aec488b7dec2c74b7b46
+      internalID: 454302403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_088
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 0
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd2e5d041ef8ac8418c20984c01dbace
+      internalID: -302359511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_NecroSkulls_089
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 136
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06896552}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b834fc478d95e4742b027c9c65cdb1c6
+      internalID: 910601043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 324c0fc0fa9b35447a4bb1da6590778d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Leg_NecroSkulls_0: -3892882390405054911
+      Staff_Leg_NecroSkulls_000: -493238755
+      Staff_Leg_NecroSkulls_001: 569217832
+      Staff_Leg_NecroSkulls_002: -434223506
+      Staff_Leg_NecroSkulls_003: -2089541267
+      Staff_Leg_NecroSkulls_004: 2027840783
+      Staff_Leg_NecroSkulls_005: -275746229
+      Staff_Leg_NecroSkulls_006: -137913268
+      Staff_Leg_NecroSkulls_007: 2008590515
+      Staff_Leg_NecroSkulls_008: -100854076
+      Staff_Leg_NecroSkulls_009: 471165133
+      Staff_Leg_NecroSkulls_010: 958309938
+      Staff_Leg_NecroSkulls_011: 477179575
+      Staff_Leg_NecroSkulls_012: 240134451
+      Staff_Leg_NecroSkulls_013: -1656378740
+      Staff_Leg_NecroSkulls_014: 805034849
+      Staff_Leg_NecroSkulls_015: 501956845
+      Staff_Leg_NecroSkulls_016: 1768395804
+      Staff_Leg_NecroSkulls_017: -525553855
+      Staff_Leg_NecroSkulls_018: -897777923
+      Staff_Leg_NecroSkulls_019: 1982622887
+      Staff_Leg_NecroSkulls_020: 2056464805
+      Staff_Leg_NecroSkulls_021: 1947351752
+      Staff_Leg_NecroSkulls_022: -225003508
+      Staff_Leg_NecroSkulls_023: 1153993915
+      Staff_Leg_NecroSkulls_024: 1479579844
+      Staff_Leg_NecroSkulls_025: -1747417238
+      Staff_Leg_NecroSkulls_026: -1101521888
+      Staff_Leg_NecroSkulls_027: -1685331038
+      Staff_Leg_NecroSkulls_028: -1549854166
+      Staff_Leg_NecroSkulls_029: -776211530
+      Staff_Leg_NecroSkulls_030: -1237902768
+      Staff_Leg_NecroSkulls_031: -1250908569
+      Staff_Leg_NecroSkulls_032: 272343029
+      Staff_Leg_NecroSkulls_033: 1957562202
+      Staff_Leg_NecroSkulls_034: 1579241771
+      Staff_Leg_NecroSkulls_035: -1373155934
+      Staff_Leg_NecroSkulls_036: -1214849917
+      Staff_Leg_NecroSkulls_037: 254023461
+      Staff_Leg_NecroSkulls_038: -882637591
+      Staff_Leg_NecroSkulls_039: 1816656304
+      Staff_Leg_NecroSkulls_040: -1860243247
+      Staff_Leg_NecroSkulls_041: -115802426
+      Staff_Leg_NecroSkulls_042: -1098974949
+      Staff_Leg_NecroSkulls_043: 1815613862
+      Staff_Leg_NecroSkulls_044: 1427270177
+      Staff_Leg_NecroSkulls_045: -1940232747
+      Staff_Leg_NecroSkulls_046: 2033491765
+      Staff_Leg_NecroSkulls_047: 58740005
+      Staff_Leg_NecroSkulls_048: 1774385182
+      Staff_Leg_NecroSkulls_049: -857957525
+      Staff_Leg_NecroSkulls_050: 1207136037
+      Staff_Leg_NecroSkulls_051: 1046825915
+      Staff_Leg_NecroSkulls_052: 206368613
+      Staff_Leg_NecroSkulls_053: 830891828
+      Staff_Leg_NecroSkulls_054: -1724075166
+      Staff_Leg_NecroSkulls_055: -261038682
+      Staff_Leg_NecroSkulls_056: -751743750
+      Staff_Leg_NecroSkulls_057: -1007475861
+      Staff_Leg_NecroSkulls_058: 823533832
+      Staff_Leg_NecroSkulls_059: -226157980
+      Staff_Leg_NecroSkulls_060: -135020179
+      Staff_Leg_NecroSkulls_061: -401437805
+      Staff_Leg_NecroSkulls_062: 441823859
+      Staff_Leg_NecroSkulls_063: -1731322574
+      Staff_Leg_NecroSkulls_064: 464628985
+      Staff_Leg_NecroSkulls_065: 1823556287
+      Staff_Leg_NecroSkulls_066: -270071768
+      Staff_Leg_NecroSkulls_067: -454889235
+      Staff_Leg_NecroSkulls_068: 403545276
+      Staff_Leg_NecroSkulls_069: 41771134
+      Staff_Leg_NecroSkulls_070: -1340693840
+      Staff_Leg_NecroSkulls_071: -676237924
+      Staff_Leg_NecroSkulls_072: 1087664505
+      Staff_Leg_NecroSkulls_073: -706625735
+      Staff_Leg_NecroSkulls_074: -663552412
+      Staff_Leg_NecroSkulls_075: -1029071404
+      Staff_Leg_NecroSkulls_076: 793915459
+      Staff_Leg_NecroSkulls_077: 1455741602
+      Staff_Leg_NecroSkulls_078: -1225158056
+      Staff_Leg_NecroSkulls_079: 1431817115
+      Staff_Leg_NecroSkulls_080: 2010167758
+      Staff_Leg_NecroSkulls_081: 1889814045
+      Staff_Leg_NecroSkulls_082: 707927654
+      Staff_Leg_NecroSkulls_083: -1936385625
+      Staff_Leg_NecroSkulls_084: -1252138031
+      Staff_Leg_NecroSkulls_085: 1093692304
+      Staff_Leg_NecroSkulls_086: 1867847720
+      Staff_Leg_NecroSkulls_087: 454302403
+      Staff_Leg_NecroSkulls_088: -302359511
+      Staff_Leg_NecroSkulls_089: 910601043
+      Staff_Leg_NecroSkulls_1: -3711023590824721987
+      Staff_Leg_NecroSkulls_10: -4727079838878372493
+      Staff_Leg_NecroSkulls_11: 4971821079567207003
+      Staff_Leg_NecroSkulls_12: 4518084603026321726
+      Staff_Leg_NecroSkulls_13: -4910876982043597495
+      Staff_Leg_NecroSkulls_14: -1974375800859655329
+      Staff_Leg_NecroSkulls_15: -7363673730197835199
+      Staff_Leg_NecroSkulls_16: -4607656731038928711
+      Staff_Leg_NecroSkulls_17: -9029791143574820486
+      Staff_Leg_NecroSkulls_18: 5371234791401141780
+      Staff_Leg_NecroSkulls_19: -2935241685044764251
+      Staff_Leg_NecroSkulls_2: 7223003201214507184
+      Staff_Leg_NecroSkulls_20: 1939562830880165734
+      Staff_Leg_NecroSkulls_21: 8866998090483484206
+      Staff_Leg_NecroSkulls_22: -2626908546927374931
+      Staff_Leg_NecroSkulls_23: 7869368512859469733
+      Staff_Leg_NecroSkulls_24: -3147130550797933631
+      Staff_Leg_NecroSkulls_25: 2882574313552656410
+      Staff_Leg_NecroSkulls_26: -7579917965514589885
+      Staff_Leg_NecroSkulls_27: 2480300767543173160
+      Staff_Leg_NecroSkulls_28: 1641840058682131360
+      Staff_Leg_NecroSkulls_29: -5055403936366534268
+      Staff_Leg_NecroSkulls_3: -4486215444418561453
+      Staff_Leg_NecroSkulls_30: 2461688840929909090
+      Staff_Leg_NecroSkulls_31: 3140597767167778175
+      Staff_Leg_NecroSkulls_32: -8001499985981774361
+      Staff_Leg_NecroSkulls_33: -992765219969952202
+      Staff_Leg_NecroSkulls_34: -3574100407218238466
+      Staff_Leg_NecroSkulls_35: -7058382175361030766
+      Staff_Leg_NecroSkulls_36: -696800068254511962
+      Staff_Leg_NecroSkulls_37: -5717843562196063978
+      Staff_Leg_NecroSkulls_38: 2897947601673254854
+      Staff_Leg_NecroSkulls_39: 3783795483039949311
+      Staff_Leg_NecroSkulls_4: -8590384703222145457
+      Staff_Leg_NecroSkulls_40: 1734759244522842883
+      Staff_Leg_NecroSkulls_41: -2585599441632180917
+      Staff_Leg_NecroSkulls_42: -2120473849405730555
+      Staff_Leg_NecroSkulls_43: -1043432346471828082
+      Staff_Leg_NecroSkulls_44: -6986019486467338791
+      Staff_Leg_NecroSkulls_45: 6847532131710617802
+      Staff_Leg_NecroSkulls_46: -1654738978235970998
+      Staff_Leg_NecroSkulls_47: -7451518756614056870
+      Staff_Leg_NecroSkulls_48: -1476892148704123852
+      Staff_Leg_NecroSkulls_49: 6636015324407187958
+      Staff_Leg_NecroSkulls_5: -7417834383816246494
+      Staff_Leg_NecroSkulls_50: 1471113031450462179
+      Staff_Leg_NecroSkulls_51: -2421397633444008404
+      Staff_Leg_NecroSkulls_52: 9123632165258486329
+      Staff_Leg_NecroSkulls_53: 5980815147718912580
+      Staff_Leg_NecroSkulls_54: 2701590787321767832
+      Staff_Leg_NecroSkulls_55: -8031638100083815096
+      Staff_Leg_NecroSkulls_56: 5873839559978164838
+      Staff_Leg_NecroSkulls_57: -4846760407600235401
+      Staff_Leg_NecroSkulls_58: -2577376698678650848
+      Staff_Leg_NecroSkulls_59: 4995049412579090744
+      Staff_Leg_NecroSkulls_6: -1918634275598732315
+      Staff_Leg_NecroSkulls_60: -8322990031587110016
+      Staff_Leg_NecroSkulls_61: 5059614474926586181
+      Staff_Leg_NecroSkulls_62: 648186706309902400
+      Staff_Leg_NecroSkulls_63: 3898236424919929247
+      Staff_Leg_NecroSkulls_64: 8999473740787577287
+      Staff_Leg_NecroSkulls_65: 335880623594841241
+      Staff_Leg_NecroSkulls_66: -9133770034270052845
+      Staff_Leg_NecroSkulls_67: -2935191649360235310
+      Staff_Leg_NecroSkulls_68: 8619183415356167818
+      Staff_Leg_NecroSkulls_69: 821563297556721046
+      Staff_Leg_NecroSkulls_7: 1038321051488100298
+      Staff_Leg_NecroSkulls_70: -8426674483310715381
+      Staff_Leg_NecroSkulls_71: -5245102367810852795
+      Staff_Leg_NecroSkulls_72: 8387931934048572261
+      Staff_Leg_NecroSkulls_73: -3262465253274210977
+      Staff_Leg_NecroSkulls_74: -4529500479155486784
+      Staff_Leg_NecroSkulls_75: 3850875034057621067
+      Staff_Leg_NecroSkulls_76: -1722835763015387826
+      Staff_Leg_NecroSkulls_77: 5681830822250961534
+      Staff_Leg_NecroSkulls_78: 6970060184575974105
+      Staff_Leg_NecroSkulls_79: 4300618251533290030
+      Staff_Leg_NecroSkulls_8: 6709570016996130862
+      Staff_Leg_NecroSkulls_80: -6104267876902246976
+      Staff_Leg_NecroSkulls_81: -8895133410568430306
+      Staff_Leg_NecroSkulls_82: 791191726671468101
+      Staff_Leg_NecroSkulls_83: -2333192746674639374
+      Staff_Leg_NecroSkulls_84: 6341384785373948506
+      Staff_Leg_NecroSkulls_85: 3512798630335036237
+      Staff_Leg_NecroSkulls_86: -4970447130479334731
+      Staff_Leg_NecroSkulls_87: -219483094050725358
+      Staff_Leg_NecroSkulls_88: 2121894043840363913
+      Staff_Leg_NecroSkulls_89: -5174957970561421042
+      Staff_Leg_NecroSkulls_9: -4299835085272611564
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

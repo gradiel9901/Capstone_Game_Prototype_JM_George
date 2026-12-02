@@ -1,0 +1,913 @@
+fileFormatVersion: 2
+guid: 30099b5b0e8710f4f96529d9222e781a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4702855612823447884
+    second: Spirit_Tiger_Claw_0
+  - first:
+      213: 5179277327340277255
+    second: Spirit_Tiger_Claw_1
+  - first:
+      213: -6093241775713600309
+    second: Spirit_Tiger_Claw_2
+  - first:
+      213: -7339683469784764269
+    second: Spirit_Tiger_Claw_3
+  - first:
+      213: -1196388974075282108
+    second: Spirit_Tiger_Claw_4
+  - first:
+      213: 620268075076147272
+    second: Spirit_Tiger_Claw_5
+  - first:
+      213: 1778154332607587461
+    second: Spirit_Tiger_Claw_6
+  - first:
+      213: -6805236136230006072
+    second: Spirit_Tiger_Claw_7
+  - first:
+      213: 5573589935270676798
+    second: Spirit_Tiger_Claw_8
+  - first:
+      213: -8000285266731487814
+    second: Spirit_Tiger_Claw_9
+  - first:
+      213: 921037753678176344
+    second: Spirit_Tiger_Claw_10
+  - first:
+      213: 7249784098702407842
+    second: Spirit_Tiger_Claw_11
+  - first:
+      213: -1897655216476500777
+    second: Spirit_Tiger_Claw_12
+  - first:
+      213: -2943094719660458257
+    second: Spirit_Tiger_Claw_13
+  - first:
+      213: -9164122674074549803
+    second: Spirit_Tiger_Claw_14
+  - first:
+      213: -8027193599901971229
+    second: Spirit_Tiger_Claw_15
+  - first:
+      213: 5945362729862428132
+    second: Spirit_Tiger_Claw_16
+  - first:
+      213: 8862484387810526924
+    second: Spirit_Tiger_Claw_17
+  - first:
+      213: 6445032066045752834
+    second: Spirit_Tiger_Claw_18
+  - first:
+      213: -4767738492647652297
+    second: Spirit_Tiger_Claw_19
+  - first:
+      213: 1227841719903912913
+    second: Spirit_Tiger_Claw_20
+  - first:
+      213: 5482141529193553008
+    second: Spirit_Tiger_Claw_21
+  - first:
+      213: -7129213510517967569
+    second: Spirit_Tiger_Claw_22
+  - first:
+      213: 200466701821768510
+    second: Spirit_Tiger_Claw_23
+  - first:
+      213: 4437096106021288670
+    second: Spirit_Tiger_Claw_24
+  - first:
+      213: -7785779774957575059
+    second: Spirit_Tiger_Claw_25
+  - first:
+      213: -922145289122774415
+    second: Spirit_Tiger_Claw_26
+  - first:
+      213: 1409899100801853352
+    second: Spirit_Tiger_Claw_27
+  - first:
+      213: 4579935436508953417
+    second: Spirit_Tiger_Claw_28
+  - first:
+      213: -7165373657482290276
+    second: Spirit_Tiger_Claw_29
+  - first:
+      213: -4948902735403025957
+    second: Spirit_Tiger_Claw_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b0338c8fb17a104e8a26b618d6ff50f
+      internalID: -1638212046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_001
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f189f650cdc71e84c8d773a67afe0111
+      internalID: -1914187025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_002
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2128bb16493dc15479773a16acfd129f
+      internalID: -1917178875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_003
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8940c3469dafc3440819dc1ef0ecfe07
+      internalID: -697571849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_004
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 480
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8895bf378c0fecd47ab449db615d21ca
+      internalID: -1999197445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56eb185b8853c3547b6198e836fc730b
+      internalID: -22376441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_006
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17eee551fdd49fc40a34f6a48eea9e92
+      internalID: 1084191496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_007
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae01dd3efd07c340b62ea1d64d00001
+      internalID: 1866895194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_008
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c48a56fdb2a2d43b154d54ccc49d31
+      internalID: 679469847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_009
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63bfa849da1bc5443866b8a1ce4053c3
+      internalID: 1255400266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bcc62283ffbee741b81de2ea2105a3f
+      internalID: 1072649453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_011
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbdf3b60ef6afeb4badb8ed45ddfa4ec
+      internalID: -916809011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_012
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7aaa7fd70f723a241ac6eeb141055122
+      internalID: 2121954345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_013
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fa2ccaa2f898464d9c56660b05acf2a
+      internalID: 1777669996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_014
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 288
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c728382f7fb4a644e8bf30a144918386
+      internalID: 119292769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b25d1f207018ab74491643f828aa50af
+      internalID: -1619860608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_016
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e57dbc82f98da47b81c64eeca80225
+      internalID: 779580791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_017
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b99b53e95858364d9a73052a2542402
+      internalID: 838073291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_018
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f56377f206f7d45488381b74822b463c
+      internalID: -317567646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_019
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8785a4dd3c713cb4abaaa670e9428c1a
+      internalID: -485274686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8b7a8f419bb7e043b916de38bd80149
+      internalID: 712496770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_021
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 637a009d4fd37e743b3b05da351241ce
+      internalID: -1566827348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_022
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a027233e311855428dace0cd6489353
+      internalID: 1325053741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_023
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 173599d915e43b84ea43673fc1bbbea6
+      internalID: -1781443322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_024
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 96
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43e334a26426e474d8e1bd7757c9d73f
+      internalID: 1589072934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed89b2742f2e196498f7e0d577341e2e
+      internalID: 462085385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_026
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64d1ddbc6bd5314791eac311a56d01f
+      internalID: 1592625752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Tiger_Claw_027
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 128
+        height: 96
+      alignment: 9
+      pivot: {x: 0.28125, y: 0.125}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac8ff952a91a8c74cbb147d5e9b36555
+      internalID: -602946016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 674a1eb71705cc44195e9af53ec1d4f3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spirit_Tiger_Claw_0: 4702855612823447884
+      Spirit_Tiger_Claw_000: -1638212046
+      Spirit_Tiger_Claw_001: -1914187025
+      Spirit_Tiger_Claw_002: -1917178875
+      Spirit_Tiger_Claw_003: -697571849
+      Spirit_Tiger_Claw_004: -1999197445
+      Spirit_Tiger_Claw_005: -22376441
+      Spirit_Tiger_Claw_006: 1084191496
+      Spirit_Tiger_Claw_007: 1866895194
+      Spirit_Tiger_Claw_008: 679469847
+      Spirit_Tiger_Claw_009: 1255400266
+      Spirit_Tiger_Claw_010: 1072649453
+      Spirit_Tiger_Claw_011: -916809011
+      Spirit_Tiger_Claw_012: 2121954345
+      Spirit_Tiger_Claw_013: 1777669996
+      Spirit_Tiger_Claw_014: 119292769
+      Spirit_Tiger_Claw_015: -1619860608
+      Spirit_Tiger_Claw_016: 779580791
+      Spirit_Tiger_Claw_017: 838073291
+      Spirit_Tiger_Claw_018: -317567646
+      Spirit_Tiger_Claw_019: -485274686
+      Spirit_Tiger_Claw_020: 712496770
+      Spirit_Tiger_Claw_021: -1566827348
+      Spirit_Tiger_Claw_022: 1325053741
+      Spirit_Tiger_Claw_023: -1781443322
+      Spirit_Tiger_Claw_024: 1589072934
+      Spirit_Tiger_Claw_025: 462085385
+      Spirit_Tiger_Claw_026: 1592625752
+      Spirit_Tiger_Claw_027: -602946016
+      Spirit_Tiger_Claw_1: 5179277327340277255
+      Spirit_Tiger_Claw_10: 921037753678176344
+      Spirit_Tiger_Claw_11: 7249784098702407842
+      Spirit_Tiger_Claw_12: -1897655216476500777
+      Spirit_Tiger_Claw_13: -2943094719660458257
+      Spirit_Tiger_Claw_14: -9164122674074549803
+      Spirit_Tiger_Claw_15: -8027193599901971229
+      Spirit_Tiger_Claw_16: 5945362729862428132
+      Spirit_Tiger_Claw_17: 8862484387810526924
+      Spirit_Tiger_Claw_18: 6445032066045752834
+      Spirit_Tiger_Claw_19: -4767738492647652297
+      Spirit_Tiger_Claw_2: -6093241775713600309
+      Spirit_Tiger_Claw_20: 1227841719903912913
+      Spirit_Tiger_Claw_21: 5482141529193553008
+      Spirit_Tiger_Claw_22: -7129213510517967569
+      Spirit_Tiger_Claw_23: 200466701821768510
+      Spirit_Tiger_Claw_24: 4437096106021288670
+      Spirit_Tiger_Claw_25: -7785779774957575059
+      Spirit_Tiger_Claw_26: -922145289122774415
+      Spirit_Tiger_Claw_27: 1409899100801853352
+      Spirit_Tiger_Claw_28: 4579935436508953417
+      Spirit_Tiger_Claw_29: -7165373657482290276
+      Spirit_Tiger_Claw_3: -7339683469784764269
+      Spirit_Tiger_Claw_30: -4948902735403025957
+      Spirit_Tiger_Claw_4: -1196388974075282108
+      Spirit_Tiger_Claw_5: 620268075076147272
+      Spirit_Tiger_Claw_6: 1778154332607587461
+      Spirit_Tiger_Claw_7: -6805236136230006072
+      Spirit_Tiger_Claw_8: 5573589935270676798
+      Spirit_Tiger_Claw_9: -8000285266731487814
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

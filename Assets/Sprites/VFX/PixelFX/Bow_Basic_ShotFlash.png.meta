@@ -1,0 +1,1013 @@
+fileFormatVersion: 2
+guid: 8f7bc80fbcef0b241869230810ef9f8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7562022009888116060
+    second: Bow_Basic_ShotFlash_0
+  - first:
+      213: -1679590661782738978
+    second: Bow_Basic_ShotFlash_1
+  - first:
+      213: 6949572365001501779
+    second: Bow_Basic_ShotFlash_2
+  - first:
+      213: -3421392837386520970
+    second: Bow_Basic_ShotFlash_3
+  - first:
+      213: -1918024905760698110
+    second: Bow_Basic_ShotFlash_4
+  - first:
+      213: 6079942313209485447
+    second: Bow_Basic_ShotFlash_5
+  - first:
+      213: 2678822832584629023
+    second: Bow_Basic_ShotFlash_6
+  - first:
+      213: -7616638483246041792
+    second: Bow_Basic_ShotFlash_7
+  - first:
+      213: 1704483034502979172
+    second: Bow_Basic_ShotFlash_8
+  - first:
+      213: 4056181416672956247
+    second: Bow_Basic_ShotFlash_9
+  - first:
+      213: 4970067172049358376
+    second: Bow_Basic_ShotFlash_10
+  - first:
+      213: 6059229608336768815
+    second: Bow_Basic_ShotFlash_11
+  - first:
+      213: 6096981369757608997
+    second: Bow_Basic_ShotFlash_12
+  - first:
+      213: 1846307431920720995
+    second: Bow_Basic_ShotFlash_13
+  - first:
+      213: -4848159029104172191
+    second: Bow_Basic_ShotFlash_14
+  - first:
+      213: -1269265561351885112
+    second: Bow_Basic_ShotFlash_15
+  - first:
+      213: -8762065550770608253
+    second: Bow_Basic_ShotFlash_16
+  - first:
+      213: 4592071189251508817
+    second: Bow_Basic_ShotFlash_17
+  - first:
+      213: 6078168038964428896
+    second: Bow_Basic_ShotFlash_18
+  - first:
+      213: 2203317198318826641
+    second: Bow_Basic_ShotFlash_19
+  - first:
+      213: 7334494852147531824
+    second: Bow_Basic_ShotFlash_20
+  - first:
+      213: -2391348735321020207
+    second: Bow_Basic_ShotFlash_21
+  - first:
+      213: 6506025295713596751
+    second: Bow_Basic_ShotFlash_22
+  - first:
+      213: 7928335139423198738
+    second: Bow_Basic_ShotFlash_23
+  - first:
+      213: 6664446264752934550
+    second: Bow_Basic_ShotFlash_24
+  - first:
+      213: -4002471564066617745
+    second: Bow_Basic_ShotFlash_25
+  - first:
+      213: -571111096145893844
+    second: Bow_Basic_ShotFlash_26
+  - first:
+      213: 9073811235017780803
+    second: Bow_Basic_ShotFlash_27
+  - first:
+      213: -8672521910273586176
+    second: Bow_Basic_ShotFlash_28
+  - first:
+      213: 4671736172185681462
+    second: Bow_Basic_ShotFlash_29
+  - first:
+      213: 2994628322950846271
+    second: Bow_Basic_ShotFlash_30
+  - first:
+      213: 3379454889265735636
+    second: Bow_Basic_ShotFlash_31
+  - first:
+      213: 446628571796432023
+    second: Bow_Basic_ShotFlash_32
+  - first:
+      213: 3345793042771862528
+    second: Bow_Basic_ShotFlash_33
+  - first:
+      213: -1012657893021621366
+    second: Bow_Basic_ShotFlash_34
+  - first:
+      213: 2975459596271210691
+    second: Bow_Basic_ShotFlash_35
+  - first:
+      213: -1332140151905477775
+    second: Bow_Basic_ShotFlash_36
+  - first:
+      213: 426024388238183876
+    second: Bow_Basic_ShotFlash_37
+  - first:
+      213: -2758485785495267875
+    second: Bow_Basic_ShotFlash_38
+  - first:
+      213: 1991546834009854452
+    second: Bow_Basic_ShotFlash_39
+  - first:
+      213: -2226631486426819844
+    second: Bow_Basic_ShotFlash_40
+  - first:
+      213: -1714511351572670919
+    second: Bow_Basic_ShotFlash_41
+  - first:
+      213: -3813343106407786161
+    second: Bow_Basic_ShotFlash_42
+  - first:
+      213: -8654724555848825015
+    second: Bow_Basic_ShotFlash_43
+  - first:
+      213: 3590938688038556592
+    second: Bow_Basic_ShotFlash_44
+  - first:
+      213: 6561069901013992090
+    second: Bow_Basic_ShotFlash_45
+  - first:
+      213: 7140596471029625902
+    second: Bow_Basic_ShotFlash_46
+  - first:
+      213: -4787426636948834099
+    second: Bow_Basic_ShotFlash_47
+  - first:
+      213: 1677608273665095489
+    second: Bow_Basic_ShotFlash_48
+  - first:
+      213: 5600319467874084156
+    second: Bow_Basic_ShotFlash_49
+  - first:
+      213: 2079130600063520363
+    second: Bow_Basic_ShotFlash_50
+  - first:
+      213: -2676258333341525178
+    second: Bow_Basic_ShotFlash_51
+  - first:
+      213: -4299526582437268069
+    second: Bow_Basic_ShotFlash_52
+  - first:
+      213: 8604826831940330399
+    second: Bow_Basic_ShotFlash_53
+  - first:
+      213: -3475717074771489635
+    second: Bow_Basic_ShotFlash_54
+  - first:
+      213: 2018301934108204195
+    second: Bow_Basic_ShotFlash_55
+  - first:
+      213: -4243723978187910726
+    second: Bow_Basic_ShotFlash_56
+  - first:
+      213: -6488865541855082728
+    second: Bow_Basic_ShotFlash_57
+  - first:
+      213: -8010765374120805446
+    second: Bow_Basic_ShotFlash_58
+  - first:
+      213: -7537449285539562889
+    second: Bow_Basic_ShotFlash_59
+  - first:
+      213: -3445271192769872389
+    second: Bow_Basic_ShotFlash_60
+  - first:
+      213: 6873716521101987145
+    second: Bow_Basic_ShotFlash_61
+  - first:
+      213: 6947540780476191146
+    second: Bow_Basic_ShotFlash_62
+  - first:
+      213: -8755694385744291970
+    second: Bow_Basic_ShotFlash_63
+  - first:
+      213: -1416161075881907101
+    second: Bow_Basic_ShotFlash_64
+  - first:
+      213: 3383940084059985807
+    second: Bow_Basic_ShotFlash_65
+  - first:
+      213: 6671380065918501848
+    second: Bow_Basic_ShotFlash_66
+  - first:
+      213: -9201991899578192955
+    second: Bow_Basic_ShotFlash_67
+  - first:
+      213: 1953849115156024993
+    second: Bow_Basic_ShotFlash_68
+  - first:
+      213: -3527251712916716537
+    second: Bow_Basic_ShotFlash_69
+  - first:
+      213: -2418686628730288243
+    second: Bow_Basic_ShotFlash_70
+  - first:
+      213: -2905760094955165821
+    second: Bow_Basic_ShotFlash_71
+  - first:
+      213: 7955395680859780005
+    second: Bow_Basic_ShotFlash_72
+  - first:
+      213: -8867329698306337210
+    second: Bow_Basic_ShotFlash_73
+  - first:
+      213: 6732447886354178916
+    second: Bow_Basic_ShotFlash_74
+  - first:
+      213: -6348503010434597242
+    second: Bow_Basic_ShotFlash_75
+  - first:
+      213: -7470806895930232897
+    second: Bow_Basic_ShotFlash_76
+  - first:
+      213: 1214803869596686747
+    second: Bow_Basic_ShotFlash_77
+  - first:
+      213: 973420552792865231
+    second: Bow_Basic_ShotFlash_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 54
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4272b5743607a964b910abb17ebaaff2
+      internalID: 532696055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_001
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39bc49d09b7d0864aad3c31acd5927cb
+      internalID: -641271952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_002
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bcffba7ff20ae044a0ad7b7f5472d33
+      internalID: -1362572444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_003
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 380
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d1f2b797fe00364c852e42dd824a14c
+      internalID: -120334345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a532e53519871574596e26dfb7f31c1d
+      internalID: 1194111729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_005
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97926457cb8131e4499b399b0eb190e5
+      internalID: 1940984701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_006
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dff467284588280439f55ff0580456a8
+      internalID: -1939901193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_007
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 304
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 273066945ab8d5446b9b0fa33bfb3c03
+      internalID: 381021090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bc19cd9bed1b2a4fba2afd79b1bc5fd
+      internalID: -1038354578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_009
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0867546b59756f941ae2587a3d646bdb
+      internalID: 1142811043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_010
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ef24617d57d9884bab964624f83f1cc
+      internalID: -1598730312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_011
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 228
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0a12391231d6894581ba0c9f5764af0
+      internalID: 448326605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b43f961f5354f445b07d669f64f9c97
+      internalID: 1847904689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_013
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 829db7f171ba07a4c95ea1c6987eb95d
+      internalID: -558780086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_014
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f82154bd0ad69d4b8ff7a94e44a0583
+      internalID: -1111980303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_015
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 152
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac2391e6226d4b945837e2738ca5f3e9
+      internalID: -1070555031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a53b4deb13563e843a0142c7b6db83ec
+      internalID: -1727804545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_017
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc1bc11a5320e964c8a075b00e3c384b
+      internalID: -1895662875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_018
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6b175f455430cc479f522877b4d1406
+      internalID: 1354135687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_019
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 76
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 381a8ee9dcc157a478315b635d5944b1
+      internalID: 1326919796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6732cc2dd4fd0d8449f50e604f98a1fe
+      internalID: 1880677715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_021
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8db75499d2038cb4f9ef02ef681431ff
+      internalID: -1274971664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_022
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e202aad5a5b418418d542a0e250985d
+      internalID: -51564461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_ShotFlash_023
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 0
+        width: 196
+        height: 76
+      alignment: 9
+      pivot: {x: 0.1734694, y: 0.18421052}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fec405c50cb44174cbc990fca119c557
+      internalID: 1190000741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 66e0477d3e240804f9dcfc6b0490b31a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Basic_ShotFlash_0: 7562022009888116060
+      Bow_Basic_ShotFlash_000: 532696055
+      Bow_Basic_ShotFlash_001: -641271952
+      Bow_Basic_ShotFlash_002: -1362572444
+      Bow_Basic_ShotFlash_003: -120334345
+      Bow_Basic_ShotFlash_004: 1194111729
+      Bow_Basic_ShotFlash_005: 1940984701
+      Bow_Basic_ShotFlash_006: -1939901193
+      Bow_Basic_ShotFlash_007: 381021090
+      Bow_Basic_ShotFlash_008: -1038354578
+      Bow_Basic_ShotFlash_009: 1142811043
+      Bow_Basic_ShotFlash_010: -1598730312
+      Bow_Basic_ShotFlash_011: 448326605
+      Bow_Basic_ShotFlash_012: 1847904689
+      Bow_Basic_ShotFlash_013: -558780086
+      Bow_Basic_ShotFlash_014: -1111980303
+      Bow_Basic_ShotFlash_015: -1070555031
+      Bow_Basic_ShotFlash_016: -1727804545
+      Bow_Basic_ShotFlash_017: -1895662875
+      Bow_Basic_ShotFlash_018: 1354135687
+      Bow_Basic_ShotFlash_019: 1326919796
+      Bow_Basic_ShotFlash_020: 1880677715
+      Bow_Basic_ShotFlash_021: -1274971664
+      Bow_Basic_ShotFlash_022: -51564461
+      Bow_Basic_ShotFlash_023: 1190000741
+      Bow_Basic_ShotFlash_1: -1679590661782738978
+      Bow_Basic_ShotFlash_10: 4970067172049358376
+      Bow_Basic_ShotFlash_11: 6059229608336768815
+      Bow_Basic_ShotFlash_12: 6096981369757608997
+      Bow_Basic_ShotFlash_13: 1846307431920720995
+      Bow_Basic_ShotFlash_14: -4848159029104172191
+      Bow_Basic_ShotFlash_15: -1269265561351885112
+      Bow_Basic_ShotFlash_16: -8762065550770608253
+      Bow_Basic_ShotFlash_17: 4592071189251508817
+      Bow_Basic_ShotFlash_18: 6078168038964428896
+      Bow_Basic_ShotFlash_19: 2203317198318826641
+      Bow_Basic_ShotFlash_2: 6949572365001501779
+      Bow_Basic_ShotFlash_20: 7334494852147531824
+      Bow_Basic_ShotFlash_21: -2391348735321020207
+      Bow_Basic_ShotFlash_22: 6506025295713596751
+      Bow_Basic_ShotFlash_23: 7928335139423198738
+      Bow_Basic_ShotFlash_24: 6664446264752934550
+      Bow_Basic_ShotFlash_25: -4002471564066617745
+      Bow_Basic_ShotFlash_26: -571111096145893844
+      Bow_Basic_ShotFlash_27: 9073811235017780803
+      Bow_Basic_ShotFlash_28: -8672521910273586176
+      Bow_Basic_ShotFlash_29: 4671736172185681462
+      Bow_Basic_ShotFlash_3: -3421392837386520970
+      Bow_Basic_ShotFlash_30: 2994628322950846271
+      Bow_Basic_ShotFlash_31: 3379454889265735636
+      Bow_Basic_ShotFlash_32: 446628571796432023
+      Bow_Basic_ShotFlash_33: 3345793042771862528
+      Bow_Basic_ShotFlash_34: -1012657893021621366
+      Bow_Basic_ShotFlash_35: 2975459596271210691
+      Bow_Basic_ShotFlash_36: -1332140151905477775
+      Bow_Basic_ShotFlash_37: 426024388238183876
+      Bow_Basic_ShotFlash_38: -2758485785495267875
+      Bow_Basic_ShotFlash_39: 1991546834009854452
+      Bow_Basic_ShotFlash_4: -1918024905760698110
+      Bow_Basic_ShotFlash_40: -2226631486426819844
+      Bow_Basic_ShotFlash_41: -1714511351572670919
+      Bow_Basic_ShotFlash_42: -3813343106407786161
+      Bow_Basic_ShotFlash_43: -8654724555848825015
+      Bow_Basic_ShotFlash_44: 3590938688038556592
+      Bow_Basic_ShotFlash_45: 6561069901013992090
+      Bow_Basic_ShotFlash_46: 7140596471029625902
+      Bow_Basic_ShotFlash_47: -4787426636948834099
+      Bow_Basic_ShotFlash_48: 1677608273665095489
+      Bow_Basic_ShotFlash_49: 5600319467874084156
+      Bow_Basic_ShotFlash_5: 6079942313209485447
+      Bow_Basic_ShotFlash_50: 2079130600063520363
+      Bow_Basic_ShotFlash_51: -2676258333341525178
+      Bow_Basic_ShotFlash_52: -4299526582437268069
+      Bow_Basic_ShotFlash_53: 8604826831940330399
+      Bow_Basic_ShotFlash_54: -3475717074771489635
+      Bow_Basic_ShotFlash_55: 2018301934108204195
+      Bow_Basic_ShotFlash_56: -4243723978187910726
+      Bow_Basic_ShotFlash_57: -6488865541855082728
+      Bow_Basic_ShotFlash_58: -8010765374120805446
+      Bow_Basic_ShotFlash_59: -7537449285539562889
+      Bow_Basic_ShotFlash_6: 2678822832584629023
+      Bow_Basic_ShotFlash_60: -3445271192769872389
+      Bow_Basic_ShotFlash_61: 6873716521101987145
+      Bow_Basic_ShotFlash_62: 6947540780476191146
+      Bow_Basic_ShotFlash_63: -8755694385744291970
+      Bow_Basic_ShotFlash_64: -1416161075881907101
+      Bow_Basic_ShotFlash_65: 3383940084059985807
+      Bow_Basic_ShotFlash_66: 6671380065918501848
+      Bow_Basic_ShotFlash_67: -9201991899578192955
+      Bow_Basic_ShotFlash_68: 1953849115156024993
+      Bow_Basic_ShotFlash_69: -3527251712916716537
+      Bow_Basic_ShotFlash_7: -7616638483246041792
+      Bow_Basic_ShotFlash_70: -2418686628730288243
+      Bow_Basic_ShotFlash_71: -2905760094955165821
+      Bow_Basic_ShotFlash_72: 7955395680859780005
+      Bow_Basic_ShotFlash_73: -8867329698306337210
+      Bow_Basic_ShotFlash_74: 6732447886354178916
+      Bow_Basic_ShotFlash_75: -6348503010434597242
+      Bow_Basic_ShotFlash_76: -7470806895930232897
+      Bow_Basic_ShotFlash_77: 1214803869596686747
+      Bow_Basic_ShotFlash_78: 973420552792865231
+      Bow_Basic_ShotFlash_8: 1704483034502979172
+      Bow_Basic_ShotFlash_9: 4056181416672956247
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

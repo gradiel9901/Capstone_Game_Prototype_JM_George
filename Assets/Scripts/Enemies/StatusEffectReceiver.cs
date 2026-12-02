@@ -30,6 +30,14 @@ public class StatusEffectReceiver : MonoBehaviour
     private GameObject rootSnareObj;
     public bool IsRooted => rootTimer > 0f;
 
+    private float stunTimer = 0f;
+    public bool IsStunned => stunTimer > 0f;
+
+    private float slowTimer = 0f;
+    private float slowFactor = 1f;
+    public bool IsSlowed => slowTimer > 0f;
+    public float MoveSpeedMultiplier => (rootTimer > 0f || stunTimer > 0f) ? 0f : (slowTimer > 0f ? slowFactor : 1f);
+
     private float bloodCorruptionTimer = 0f;
     private float bloodCorruptionTickTimer = 0f;
     private int bloodCorruptionTickDamage = 0;
@@ -126,6 +134,23 @@ public class StatusEffectReceiver : MonoBehaviour
         bloodCorruptionTickDamage = Mathf.Max(bloodCorruptionTickDamage, Mathf.Max(1, tickDamage));
         if (bloodCorruptionTickTimer <= 0f) bloodCorruptionTickTimer = 0.45f;
         EmitStatusWisps(10, 5);
+    }
+
+    public void ApplyStun(float duration)
+    {
+        stunTimer = Mathf.Max(stunTimer, Mathf.Max(0.25f, duration));
+        cachedPathfinding?.StopMoving();
+        if (cachedRb != null && cachedRb.bodyType == RigidbodyType2D.Dynamic)
+        {
+            cachedRb.linearVelocity = Vector2.zero;
+        }
+        SwordCombatVfx.SpawnPixelFx("Spirit_Bear_Stun", transform.position + new Vector3(0f, 0.72f, 0f), Vector2.right, 0.78f, false, 1.1f);
+    }
+
+    public void ApplySlow(float duration, float slowMultiplier = 0.50f)
+    {
+        slowTimer = Mathf.Max(slowTimer, Mathf.Max(0.25f, duration));
+        slowFactor = Mathf.Min(slowFactor, Mathf.Clamp(slowMultiplier, 0.25f, 0.9f));
     }
 
     private void UpdateRootSnareVisual(Sprite rootSprite)
@@ -314,6 +339,28 @@ public class StatusEffectReceiver : MonoBehaviour
             {
                 rootSnareObj.SetActive(false);
             }
+        }
+
+        if (stunTimer > 0f)
+        {
+            anyActive = true;
+            stunTimer -= Time.deltaTime;
+            cachedPathfinding?.StopMoving();
+            if (cachedRb != null && cachedRb.bodyType == RigidbodyType2D.Dynamic)
+            {
+                cachedRb.linearVelocity = Vector2.zero;
+            }
+        }
+
+        if (slowTimer > 0f)
+        {
+            anyActive = true;
+            slowTimer -= Time.deltaTime;
+            if (cachedRb != null && cachedRb.bodyType == RigidbodyType2D.Dynamic)
+            {
+                cachedRb.linearVelocity *= Mathf.Lerp(1f, slowFactor, Time.deltaTime * 8f);
+            }
+            if (slowTimer <= 0f) slowFactor = 1f;
         }
 
         if (bloodCorruptionTimer > 0f)

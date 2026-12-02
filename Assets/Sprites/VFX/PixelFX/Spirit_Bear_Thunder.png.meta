@@ -1,0 +1,3182 @@
+fileFormatVersion: 2
+guid: eb1b4951de1d72042b800007ab9d98f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4178881553715811905
+    second: Spirit_Bear_Thunder_0
+  - first:
+      213: -4992526482608960619
+    second: Spirit_Bear_Thunder_1
+  - first:
+      213: 7392164975194570140
+    second: Spirit_Bear_Thunder_2
+  - first:
+      213: 1605534463557310502
+    second: Spirit_Bear_Thunder_3
+  - first:
+      213: -6191995525096603013
+    second: Spirit_Bear_Thunder_4
+  - first:
+      213: 1019918507607412643
+    second: Spirit_Bear_Thunder_5
+  - first:
+      213: -2389261810697231737
+    second: Spirit_Bear_Thunder_6
+  - first:
+      213: 7185986681962110382
+    second: Spirit_Bear_Thunder_7
+  - first:
+      213: 5021747388629506225
+    second: Spirit_Bear_Thunder_8
+  - first:
+      213: 4980380240421528958
+    second: Spirit_Bear_Thunder_9
+  - first:
+      213: -2835654956154135729
+    second: Spirit_Bear_Thunder_10
+  - first:
+      213: -8544036723680869593
+    second: Spirit_Bear_Thunder_11
+  - first:
+      213: 5516065351298876678
+    second: Spirit_Bear_Thunder_12
+  - first:
+      213: -5962493831127343477
+    second: Spirit_Bear_Thunder_13
+  - first:
+      213: 4592714004522727724
+    second: Spirit_Bear_Thunder_14
+  - first:
+      213: -7606234045081016278
+    second: Spirit_Bear_Thunder_15
+  - first:
+      213: 7660515596902010327
+    second: Spirit_Bear_Thunder_16
+  - first:
+      213: 9000675804747851821
+    second: Spirit_Bear_Thunder_17
+  - first:
+      213: 3163048278472737164
+    second: Spirit_Bear_Thunder_18
+  - first:
+      213: -394759777224101841
+    second: Spirit_Bear_Thunder_19
+  - first:
+      213: 9138825609737581188
+    second: Spirit_Bear_Thunder_20
+  - first:
+      213: -7345619036335940461
+    second: Spirit_Bear_Thunder_21
+  - first:
+      213: 402129212651738709
+    second: Spirit_Bear_Thunder_22
+  - first:
+      213: -8605815235947002347
+    second: Spirit_Bear_Thunder_23
+  - first:
+      213: -5393911745207691074
+    second: Spirit_Bear_Thunder_24
+  - first:
+      213: -6211866634933064676
+    second: Spirit_Bear_Thunder_25
+  - first:
+      213: 5047827820865942768
+    second: Spirit_Bear_Thunder_26
+  - first:
+      213: -5813417294531596828
+    second: Spirit_Bear_Thunder_27
+  - first:
+      213: 5632847017151303883
+    second: Spirit_Bear_Thunder_28
+  - first:
+      213: -4603983120338787282
+    second: Spirit_Bear_Thunder_29
+  - first:
+      213: 4888075781763198600
+    second: Spirit_Bear_Thunder_30
+  - first:
+      213: 7386121659759301926
+    second: Spirit_Bear_Thunder_31
+  - first:
+      213: 6816408905829214781
+    second: Spirit_Bear_Thunder_32
+  - first:
+      213: -5938701099270216615
+    second: Spirit_Bear_Thunder_33
+  - first:
+      213: -6266244126194706656
+    second: Spirit_Bear_Thunder_34
+  - first:
+      213: 1932087267942516175
+    second: Spirit_Bear_Thunder_35
+  - first:
+      213: -6618855855511107140
+    second: Spirit_Bear_Thunder_36
+  - first:
+      213: 2793826289920453472
+    second: Spirit_Bear_Thunder_37
+  - first:
+      213: 3232471366177070086
+    second: Spirit_Bear_Thunder_38
+  - first:
+      213: -7444642760747027333
+    second: Spirit_Bear_Thunder_39
+  - first:
+      213: -4468996252947466176
+    second: Spirit_Bear_Thunder_40
+  - first:
+      213: 8430970649225443253
+    second: Spirit_Bear_Thunder_41
+  - first:
+      213: -5094458332902286576
+    second: Spirit_Bear_Thunder_42
+  - first:
+      213: -4217912452217833601
+    second: Spirit_Bear_Thunder_43
+  - first:
+      213: 1431979719541397497
+    second: Spirit_Bear_Thunder_44
+  - first:
+      213: -5254112339836855499
+    second: Spirit_Bear_Thunder_45
+  - first:
+      213: -3866700183854029451
+    second: Spirit_Bear_Thunder_46
+  - first:
+      213: -4804141981802594616
+    second: Spirit_Bear_Thunder_47
+  - first:
+      213: -9120555569634390914
+    second: Spirit_Bear_Thunder_48
+  - first:
+      213: 5436517705427607640
+    second: Spirit_Bear_Thunder_49
+  - first:
+      213: -5243584857478736315
+    second: Spirit_Bear_Thunder_50
+  - first:
+      213: -8584155921306230777
+    second: Spirit_Bear_Thunder_51
+  - first:
+      213: 8833397112697753599
+    second: Spirit_Bear_Thunder_52
+  - first:
+      213: 967884103826636904
+    second: Spirit_Bear_Thunder_53
+  - first:
+      213: -866913817402381343
+    second: Spirit_Bear_Thunder_54
+  - first:
+      213: -3245502570389402038
+    second: Spirit_Bear_Thunder_55
+  - first:
+      213: -4328889823250500141
+    second: Spirit_Bear_Thunder_56
+  - first:
+      213: 1488232526369395344
+    second: Spirit_Bear_Thunder_57
+  - first:
+      213: 3401501540395809052
+    second: Spirit_Bear_Thunder_58
+  - first:
+      213: 448689489862212315
+    second: Spirit_Bear_Thunder_59
+  - first:
+      213: 4137358903523866043
+    second: Spirit_Bear_Thunder_60
+  - first:
+      213: -8147807463233330045
+    second: Spirit_Bear_Thunder_61
+  - first:
+      213: 3274085920475901436
+    second: Spirit_Bear_Thunder_62
+  - first:
+      213: -335686617073311186
+    second: Spirit_Bear_Thunder_63
+  - first:
+      213: 6239676604468657534
+    second: Spirit_Bear_Thunder_64
+  - first:
+      213: -1086295144958797063
+    second: Spirit_Bear_Thunder_65
+  - first:
+      213: -4536289610336039136
+    second: Spirit_Bear_Thunder_66
+  - first:
+      213: -2420244226219493323
+    second: Spirit_Bear_Thunder_67
+  - first:
+      213: 779162797354658697
+    second: Spirit_Bear_Thunder_68
+  - first:
+      213: -517689672490094663
+    second: Spirit_Bear_Thunder_69
+  - first:
+      213: 9165478422391458446
+    second: Spirit_Bear_Thunder_70
+  - first:
+      213: 116986459863188706
+    second: Spirit_Bear_Thunder_71
+  - first:
+      213: 1868159811777222042
+    second: Spirit_Bear_Thunder_72
+  - first:
+      213: -5093454905335189282
+    second: Spirit_Bear_Thunder_73
+  - first:
+      213: -8327779548755591829
+    second: Spirit_Bear_Thunder_74
+  - first:
+      213: 2335667356879047387
+    second: Spirit_Bear_Thunder_75
+  - first:
+      213: -3709556617888566565
+    second: Spirit_Bear_Thunder_76
+  - first:
+      213: -2759928210703466315
+    second: Spirit_Bear_Thunder_77
+  - first:
+      213: 8666936684740690102
+    second: Spirit_Bear_Thunder_78
+  - first:
+      213: -1776593917429485587
+    second: Spirit_Bear_Thunder_79
+  - first:
+      213: 1287797109366586351
+    second: Spirit_Bear_Thunder_80
+  - first:
+      213: -3819240335411153071
+    second: Spirit_Bear_Thunder_81
+  - first:
+      213: 961904696323312302
+    second: Spirit_Bear_Thunder_82
+  - first:
+      213: 372660741220575681
+    second: Spirit_Bear_Thunder_83
+  - first:
+      213: 4762194329145939844
+    second: Spirit_Bear_Thunder_84
+  - first:
+      213: -4441134444435329947
+    second: Spirit_Bear_Thunder_85
+  - first:
+      213: -2630109422643422318
+    second: Spirit_Bear_Thunder_86
+  - first:
+      213: -6135716698325193640
+    second: Spirit_Bear_Thunder_87
+  - first:
+      213: 2384709722714209960
+    second: Spirit_Bear_Thunder_88
+  - first:
+      213: -8192336255949644146
+    second: Spirit_Bear_Thunder_89
+  - first:
+      213: -910508537636500610
+    second: Spirit_Bear_Thunder_90
+  - first:
+      213: -4246338113913771605
+    second: Spirit_Bear_Thunder_91
+  - first:
+      213: 1162440488988872696
+    second: Spirit_Bear_Thunder_92
+  - first:
+      213: -6127909467059027668
+    second: Spirit_Bear_Thunder_93
+  - first:
+      213: 33562867508231278
+    second: Spirit_Bear_Thunder_94
+  - first:
+      213: 4155667914073536758
+    second: Spirit_Bear_Thunder_95
+  - first:
+      213: 1875659514219461235
+    second: Spirit_Bear_Thunder_96
+  - first:
+      213: 8221841600595827690
+    second: Spirit_Bear_Thunder_97
+  - first:
+      213: -6535012470118808039
+    second: Spirit_Bear_Thunder_98
+  - first:
+      213: -5319985373207128634
+    second: Spirit_Bear_Thunder_99
+  - first:
+      213: -2859511630171715893
+    second: Spirit_Bear_Thunder_100
+  - first:
+      213: -205903357829127480
+    second: Spirit_Bear_Thunder_101
+  - first:
+      213: 3778169983679735196
+    second: Spirit_Bear_Thunder_102
+  - first:
+      213: 3581175011812305977
+    second: Spirit_Bear_Thunder_103
+  - first:
+      213: -1096529154566284734
+    second: Spirit_Bear_Thunder_104
+  - first:
+      213: 9119775809497869957
+    second: Spirit_Bear_Thunder_105
+  - first:
+      213: 3383806757292160796
+    second: Spirit_Bear_Thunder_106
+  - first:
+      213: -7132364836536215675
+    second: Spirit_Bear_Thunder_107
+  - first:
+      213: 7469998161844349591
+    second: Spirit_Bear_Thunder_108
+  - first:
+      213: 976914489476398672
+    second: Spirit_Bear_Thunder_109
+  - first:
+      213: -314207064761368707
+    second: Spirit_Bear_Thunder_110
+  - first:
+      213: 5187759620142672466
+    second: Spirit_Bear_Thunder_111
+  - first:
+      213: 637316871104697328
+    second: Spirit_Bear_Thunder_112
+  - first:
+      213: 4405398551330016734
+    second: Spirit_Bear_Thunder_113
+  - first:
+      213: -6940889752953705864
+    second: Spirit_Bear_Thunder_114
+  - first:
+      213: 7151487703352193190
+    second: Spirit_Bear_Thunder_115
+  - first:
+      213: 4093942361524365433
+    second: Spirit_Bear_Thunder_116
+  - first:
+      213: 7963728709320105405
+    second: Spirit_Bear_Thunder_117
+  - first:
+      213: 4615639800169751861
+    second: Spirit_Bear_Thunder_118
+  - first:
+      213: -6454222891480380656
+    second: Spirit_Bear_Thunder_119
+  - first:
+      213: -4226787518892682630
+    second: Spirit_Bear_Thunder_120
+  - first:
+      213: -8478716023119495274
+    second: Spirit_Bear_Thunder_121
+  - first:
+      213: 9149963259126777064
+    second: Spirit_Bear_Thunder_122
+  - first:
+      213: 591198012681517115
+    second: Spirit_Bear_Thunder_123
+  - first:
+      213: -5051569162741289602
+    second: Spirit_Bear_Thunder_124
+  - first:
+      213: 1183514435891372562
+    second: Spirit_Bear_Thunder_125
+  - first:
+      213: 2120045504131516077
+    second: Spirit_Bear_Thunder_126
+  - first:
+      213: -3602879348014318581
+    second: Spirit_Bear_Thunder_127
+  - first:
+      213: 8317042202067860113
+    second: Spirit_Bear_Thunder_128
+  - first:
+      213: -758354157627046951
+    second: Spirit_Bear_Thunder_129
+  - first:
+      213: -4418885216159056411
+    second: Spirit_Bear_Thunder_130
+  - first:
+      213: 7940808919959855266
+    second: Spirit_Bear_Thunder_131
+  - first:
+      213: -3895980880042796680
+    second: Spirit_Bear_Thunder_132
+  - first:
+      213: -8882478665793215588
+    second: Spirit_Bear_Thunder_133
+  - first:
+      213: -3622100883983472304
+    second: Spirit_Bear_Thunder_134
+  - first:
+      213: -6328204118104843129
+    second: Spirit_Bear_Thunder_135
+  - first:
+      213: 7510314076556905959
+    second: Spirit_Bear_Thunder_136
+  - first:
+      213: -8495825969752996437
+    second: Spirit_Bear_Thunder_137
+  - first:
+      213: 4340324910786654198
+    second: Spirit_Bear_Thunder_138
+  - first:
+      213: 1537740834422062315
+    second: Spirit_Bear_Thunder_139
+  - first:
+      213: 542789778938340988
+    second: Spirit_Bear_Thunder_140
+  - first:
+      213: -6300437104187220122
+    second: Spirit_Bear_Thunder_141
+  - first:
+      213: 8850738911190948321
+    second: Spirit_Bear_Thunder_142
+  - first:
+      213: 2032093797016114319
+    second: Spirit_Bear_Thunder_143
+  - first:
+      213: -7107522382526493772
+    second: Spirit_Bear_Thunder_144
+  - first:
+      213: -499293444068229135
+    second: Spirit_Bear_Thunder_145
+  - first:
+      213: 3582041475922877160
+    second: Spirit_Bear_Thunder_146
+  - first:
+      213: -1931994697180704125
+    second: Spirit_Bear_Thunder_147
+  - first:
+      213: 1615323894163882629
+    second: Spirit_Bear_Thunder_148
+  - first:
+      213: 7457459116975775834
+    second: Spirit_Bear_Thunder_149
+  - first:
+      213: 2662198498707534898
+    second: Spirit_Bear_Thunder_150
+  - first:
+      213: 3679226623466562565
+    second: Spirit_Bear_Thunder_151
+  - first:
+      213: -8129091068770131644
+    second: Spirit_Bear_Thunder_152
+  - first:
+      213: 845568581560787851
+    second: Spirit_Bear_Thunder_153
+  - first:
+      213: -7668759863075576972
+    second: Spirit_Bear_Thunder_154
+  - first:
+      213: -925274866352425527
+    second: Spirit_Bear_Thunder_155
+  - first:
+      213: 7435802650561766390
+    second: Spirit_Bear_Thunder_156
+  - first:
+      213: -5308361273437678499
+    second: Spirit_Bear_Thunder_157
+  - first:
+      213: -8570417231512089452
+    second: Spirit_Bear_Thunder_158
+  - first:
+      213: 2359800681192514823
+    second: Spirit_Bear_Thunder_159
+  - first:
+      213: 8491507542206680025
+    second: Spirit_Bear_Thunder_160
+  - first:
+      213: -3396209430704221756
+    second: Spirit_Bear_Thunder_161
+  - first:
+      213: -2335383990176283979
+    second: Spirit_Bear_Thunder_162
+  - first:
+      213: -6538923829826957106
+    second: Spirit_Bear_Thunder_163
+  - first:
+      213: -686815516172915993
+    second: Spirit_Bear_Thunder_164
+  - first:
+      213: 8273601036063313646
+    second: Spirit_Bear_Thunder_165
+  - first:
+      213: -4583359591671680186
+    second: Spirit_Bear_Thunder_166
+  - first:
+      213: -754381757485826226
+    second: Spirit_Bear_Thunder_167
+  - first:
+      213: -1610067557551265794
+    second: Spirit_Bear_Thunder_168
+  - first:
+      213: 8956571679707651208
+    second: Spirit_Bear_Thunder_169
+  - first:
+      213: -1197818668633982584
+    second: Spirit_Bear_Thunder_170
+  - first:
+      213: -4435685602966105079
+    second: Spirit_Bear_Thunder_171
+  - first:
+      213: 8930528539156199861
+    second: Spirit_Bear_Thunder_172
+  - first:
+      213: 6123200905546387777
+    second: Spirit_Bear_Thunder_173
+  - first:
+      213: 153836534724930121
+    second: Spirit_Bear_Thunder_174
+  - first:
+      213: -6320002628802591206
+    second: Spirit_Bear_Thunder_175
+  - first:
+      213: 4892988883293934824
+    second: Spirit_Bear_Thunder_176
+  - first:
+      213: 2576173999221918386
+    second: Spirit_Bear_Thunder_177
+  - first:
+      213: 98905789567181487
+    second: Spirit_Bear_Thunder_178
+  - first:
+      213: 5500381800006978591
+    second: Spirit_Bear_Thunder_179
+  - first:
+      213: -2180321426518525672
+    second: Spirit_Bear_Thunder_180
+  - first:
+      213: -7436320176683307391
+    second: Spirit_Bear_Thunder_181
+  - first:
+      213: -6412896773422704943
+    second: Spirit_Bear_Thunder_182
+  - first:
+      213: 3787873304354623954
+    second: Spirit_Bear_Thunder_183
+  - first:
+      213: 114562885025375335
+    second: Spirit_Bear_Thunder_184
+  - first:
+      213: 449691929055711120
+    second: Spirit_Bear_Thunder_185
+  - first:
+      213: -8072683612893433113
+    second: Spirit_Bear_Thunder_186
+  - first:
+      213: 6684110216378824326
+    second: Spirit_Bear_Thunder_187
+  - first:
+      213: -8973061361768564092
+    second: Spirit_Bear_Thunder_188
+  - first:
+      213: -4468491733136320053
+    second: Spirit_Bear_Thunder_189
+  - first:
+      213: -6888815471224242324
+    second: Spirit_Bear_Thunder_190
+  - first:
+      213: 239048555844386915
+    second: Spirit_Bear_Thunder_191
+  - first:
+      213: 2605598193760758365
+    second: Spirit_Bear_Thunder_192
+  - first:
+      213: -2290224128477132388
+    second: Spirit_Bear_Thunder_193
+  - first:
+      213: 619792422482465924
+    second: Spirit_Bear_Thunder_194
+  - first:
+      213: 7328985914672586112
+    second: Spirit_Bear_Thunder_195
+  - first:
+      213: -2177261097062656749
+    second: Spirit_Bear_Thunder_196
+  - first:
+      213: -1817106766014379924
+    second: Spirit_Bear_Thunder_197
+  - first:
+      213: -6680669268007291987
+    second: Spirit_Bear_Thunder_198
+  - first:
+      213: 2427964697195394906
+    second: Spirit_Bear_Thunder_199
+  - first:
+      213: 5395058038888303197
+    second: Spirit_Bear_Thunder_200
+  - first:
+      213: -3649743946002527403
+    second: Spirit_Bear_Thunder_201
+  - first:
+      213: -2432049247075916709
+    second: Spirit_Bear_Thunder_202
+  - first:
+      213: 2958066248378687559
+    second: Spirit_Bear_Thunder_203
+  - first:
+      213: 2044880880914280807
+    second: Spirit_Bear_Thunder_204
+  - first:
+      213: -1462797697111336333
+    second: Spirit_Bear_Thunder_205
+  - first:
+      213: 9211663284167861513
+    second: Spirit_Bear_Thunder_206
+  - first:
+      213: -5855022552172129959
+    second: Spirit_Bear_Thunder_207
+  - first:
+      213: -338530773198141490
+    second: Spirit_Bear_Thunder_208
+  - first:
+      213: 3997786753256589186
+    second: Spirit_Bear_Thunder_209
+  - first:
+      213: 4759224847891968414
+    second: Spirit_Bear_Thunder_210
+  - first:
+      213: 1901282099361525244
+    second: Spirit_Bear_Thunder_211
+  - first:
+      213: -8865019835654016273
+    second: Spirit_Bear_Thunder_212
+  - first:
+      213: 5331486434943266047
+    second: Spirit_Bear_Thunder_213
+  - first:
+      213: 1943058626559885897
+    second: Spirit_Bear_Thunder_214
+  - first:
+      213: 8317292765448435346
+    second: Spirit_Bear_Thunder_215
+  - first:
+      213: 812011827584878286
+    second: Spirit_Bear_Thunder_216
+  - first:
+      213: 4531682164419147288
+    second: Spirit_Bear_Thunder_217
+  - first:
+      213: 3354970807714087479
+    second: Spirit_Bear_Thunder_218
+  - first:
+      213: 5971040522759430494
+    second: Spirit_Bear_Thunder_219
+  - first:
+      213: 3251806217621324322
+    second: Spirit_Bear_Thunder_220
+  - first:
+      213: -3842162630688921274
+    second: Spirit_Bear_Thunder_221
+  - first:
+      213: 5469434973468434685
+    second: Spirit_Bear_Thunder_222
+  - first:
+      213: -1239936750609764121
+    second: Spirit_Bear_Thunder_223
+  - first:
+      213: -4492143802670848445
+    second: Spirit_Bear_Thunder_224
+  - first:
+      213: 6456382318033796145
+    second: Spirit_Bear_Thunder_225
+  - first:
+      213: 6586698198154519777
+    second: Spirit_Bear_Thunder_226
+  - first:
+      213: -2697426381571927612
+    second: Spirit_Bear_Thunder_227
+  - first:
+      213: -5057667952996286556
+    second: Spirit_Bear_Thunder_228
+  - first:
+      213: 749744406012059891
+    second: Spirit_Bear_Thunder_229
+  - first:
+      213: -387479998857875196
+    second: Spirit_Bear_Thunder_230
+  - first:
+      213: 8428962047179180095
+    second: Spirit_Bear_Thunder_231
+  - first:
+      213: 1372063149389153407
+    second: Spirit_Bear_Thunder_232
+  - first:
+      213: 3244102486402494545
+    second: Spirit_Bear_Thunder_233
+  - first:
+      213: -1612716168197862537
+    second: Spirit_Bear_Thunder_234
+  - first:
+      213: -1965203767484086552
+    second: Spirit_Bear_Thunder_235
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f7ab7b80afb3df4cbcaee5cb8832ef0
+      internalID: 258254095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_001
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131b8fe79fa4a0b409b6bb9c65f2d9aa
+      internalID: -66858607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_002
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ee0e68ec8803e408bdcdf775105eed
+      internalID: -86338940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_003
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e13776d8f7040ff4d8d3181bca48df04
+      internalID: -1816564994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_004
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ac209481db73b4caa4053adebabb3a
+      internalID: -1684051215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_005
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b61e03e3d8ff6b34eb13c145861ec651
+      internalID: -114751302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_006
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aa5f1fd4e4052947b4db1b1ea522af5
+      internalID: 1090596148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_007
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a9dabbc21b781d41b05e6a4391ea899
+      internalID: 282588793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_008
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f6e42633b95e3d42928090a483b21eb
+      internalID: -700704928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_009
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 029cd76acc174d24e828ed129d027f30
+      internalID: -608152362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_010
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 357e6a5aeb4575547bc8a654b1e6200d
+      internalID: 386586828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478eee9f30270824f87da064321126f1
+      internalID: -686722583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_012
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7ce9f9b18cb368458b8f6a9f479881f
+      internalID: -1029079969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_013
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a300fc0b8d8eff4cb6bceb098c2622d
+      internalID: 1905816051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_014
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1284952c9316f054eadbfff1de3aee54
+      internalID: -1660241374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_015
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e80d8c76bb83ae4ca3befe02a247afd
+      internalID: -66453858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_016
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9370925d7be9eb14c8ce40032cd59307
+      internalID: 1897044549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_017
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3884052aade471642aadc6e9ba28c040
+      internalID: -1275943168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_018
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b46e747798fb0745b7a85f5c9a44e55
+      internalID: -1050758621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_019
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8b63e2d4dec0b94d868069d5807c446
+      internalID: 1766514736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_020
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afe9034819ea46d45beb1c7b9921ef23
+      internalID: 75253432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_021
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06e7ae027281ac042a8c4306013e20d6
+      internalID: -811919250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d9d952fab5f83547ae68f6dda0387d4
+      internalID: -987396688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_023
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82576539d9a8dbc489700f3a7777ca61
+      internalID: 824331808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_024
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68c8788044508b84f95ef923b9cffe57
+      internalID: 747308526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_025
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c05a7f586dc0a3488c3bdf9dc2c3c7d
+      internalID: -2034494352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_026
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 899ca3a3ad1bc9c4aa30d5544b19b7ae
+      internalID: -349697525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_027
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e51d5d7fceb652d48acecbbae2524e8f
+      internalID: 1284649241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_028
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 093a19b376d06b84bac5c8afdbf08521
+      internalID: -1846507400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_029
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3a98d50fbd083247aeb7c0dcd8533b2
+      internalID: -876648918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_030
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7619ff80b3c148b4eb752233e7045c9f
+      internalID: -1653366111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_031
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc81b12be4f6b6b4aaf5140b98e18447
+      internalID: 949689472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_032
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e2b5a36548b12f4f84a9370eac89ccc
+      internalID: -763145016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_033
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4569203e7a75d00409ac0412d4c5c697
+      internalID: -1413968213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_034
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7dcba7afc64f584b96c4c8dd2a7b960
+      internalID: -1791016922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_035
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b0275266194904da7d82e5e558316d
+      internalID: -991904452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_036
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8d277cf8bf178548947b33c5f2289fc
+      internalID: -227019116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_037
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b52b2ae5a94eb445adfc5b26b06df26
+      internalID: 697819080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_038
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68e2c6bdecb969a479cce4ca1283b4bb
+      internalID: 206542688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_039
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3bf740ac11c4f24b8f74b0513cf3e39
+      internalID: -27917294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_040
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23c6c7b4583b8d545b93ff8809ff55cd
+      internalID: -967066223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_041
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 050297272dd6d95479beeb304788ff7b
+      internalID: 710042553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_042
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f39195fd517a12141a1feba91d1ad22c
+      internalID: 20358420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_043
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa4424b875664f94bb11cf1d1f19196d
+      internalID: 1988416662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f6b7db6dab9b144bb732f7688c56319
+      internalID: -1806146775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_045
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e0a9e65198dc3147908e987c2414435
+      internalID: 1356440574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_046
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e3e960811498094ebdc5db28b4af874
+      internalID: -2038234184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_047
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e0fc7ede2966d24cb316e2dc930ed96
+      internalID: -99079287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_048
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17ba47f7330e77445b04c7db8955e6e6
+      internalID: -445101158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_049
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea1246886dc649d4d818d38383f91729
+      internalID: -1516633941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_050
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f48f5f06a386f46942b0e5ff9a296f
+      internalID: 1729077647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_051
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d085c564272c3874e9f1dd866117db0b
+      internalID: 390709563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_052
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e9ca2506f4a41240a3ce489bb88120a
+      internalID: 1591543104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_053
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a7b5054081d5e44da3e72c4478a3928
+      internalID: -691257217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_054
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59af332420145254682f7040fc0448e0
+      internalID: -1639427168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b485cc589420ed41a38794ca4e42cfe
+      internalID: -1323744198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_056
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26d2649c8121f9a47b579316a4adca1e
+      internalID: 198055804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_057
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 065191be574de4945a7a9b2bb968e4d1
+      internalID: -493704464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_058
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2940a47785d26fb48b9b2bbdd413e1d4
+      internalID: -1369468985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_059
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65f2d8014c73be4387d51c9db4507e6
+      internalID: -1165697553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_060
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3287108eb4d160448afab429d46d42c6
+      internalID: -1832343319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_061
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb226ffee63f5b2429dae5895e70e0ea
+      internalID: 489443018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_062
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef689650b95800741b86f262ec144af9
+      internalID: -1933571706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_063
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23d5a60356058db44b4c57d92b3bfe5c
+      internalID: 1423447065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_064
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 171dbbd379f9acc44b7acf0fb2b30e58
+      internalID: -162997195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_065
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a5c0a4dcda906846a73d5138c483750
+      internalID: -584758121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cefbb4e1a58d174478eff8577f6c2daf
+      internalID: -37199198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_067
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 000e19682df65cb4d8f0f48b92bd0aa7
+      internalID: 693587026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_068
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6009aa660dea5e248ae6f8b598c8746e
+      internalID: 801976159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_069
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a74cd4165496e4797c3f2c31605af2
+      internalID: 19146826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_070
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 498b2680562595f488536d7a01f5d84b
+      internalID: 1671561649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_071
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad8751f158e0a064fa294677ecd885d4
+      internalID: -179714694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_072
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 635fbd343132c994586b72b9c5fe6ca4
+      internalID: -1877305856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_073
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6251924dad0cbc4884565635ec62811
+      internalID: 1763366900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_074
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f631453daeccedf46a5c047541add544
+      internalID: 1564404323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_075
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9afab78a7e157194585dd6be6413786b
+      internalID: -1022483899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_076
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2db2404d529c6764da452c454b148cf5
+      internalID: 591602978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8642c035e4cac124bb7c51248284e73e
+      internalID: -1106904871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_078
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1506f0632b3c3d40891c49c5bf5ee92
+      internalID: -677185576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_079
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e02f3eeb1b452248b9f94287cba5ce7
+      internalID: -487341053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_080
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6385afa9b3e75104898a6516ceb58d6e
+      internalID: -1339498391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_081
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de13f569f2a762047a5c5cc433d9ecd2
+      internalID: -1137060730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_082
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1a08200e7f956d4f9fa42d3cffb8251
+      internalID: -1747771806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_083
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59c24d9ef3fb3444c9ffe95cac81915c
+      internalID: 1195806088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_084
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c7351ed5960ada449648e4ab89130e4
+      internalID: -1777329871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_085
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c462d6567ad4f46418ff53cb836d10d4
+      internalID: -1150871266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_086
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd646740450fd14429e4a9cffd03b9fb
+      internalID: -974969370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_087
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3097224634d03a41b67c6347b9bb5ac
+      internalID: -1490022653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c64d5209be622247bf4ac671cf7df2a
+      internalID: 499249827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_089
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd9e2cfe202ca74a9ad5fb856a39258
+      internalID: 162098356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Thunder_090
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4997c21e5caa70e4baeb7492a750204c
+      internalID: -1902570156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: aa056923d59660d4b91ebaa2258f4e68
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spirit_Bear_Thunder_0: -4178881553715811905
+      Spirit_Bear_Thunder_000: 258254095
+      Spirit_Bear_Thunder_001: -66858607
+      Spirit_Bear_Thunder_002: -86338940
+      Spirit_Bear_Thunder_003: -1816564994
+      Spirit_Bear_Thunder_004: -1684051215
+      Spirit_Bear_Thunder_005: -114751302
+      Spirit_Bear_Thunder_006: 1090596148
+      Spirit_Bear_Thunder_007: 282588793
+      Spirit_Bear_Thunder_008: -700704928
+      Spirit_Bear_Thunder_009: -608152362
+      Spirit_Bear_Thunder_010: 386586828
+      Spirit_Bear_Thunder_011: -686722583
+      Spirit_Bear_Thunder_012: -1029079969
+      Spirit_Bear_Thunder_013: 1905816051
+      Spirit_Bear_Thunder_014: -1660241374
+      Spirit_Bear_Thunder_015: -66453858
+      Spirit_Bear_Thunder_016: 1897044549
+      Spirit_Bear_Thunder_017: -1275943168
+      Spirit_Bear_Thunder_018: -1050758621
+      Spirit_Bear_Thunder_019: 1766514736
+      Spirit_Bear_Thunder_020: 75253432
+      Spirit_Bear_Thunder_021: -811919250
+      Spirit_Bear_Thunder_022: -987396688
+      Spirit_Bear_Thunder_023: 824331808
+      Spirit_Bear_Thunder_024: 747308526
+      Spirit_Bear_Thunder_025: -2034494352
+      Spirit_Bear_Thunder_026: -349697525
+      Spirit_Bear_Thunder_027: 1284649241
+      Spirit_Bear_Thunder_028: -1846507400
+      Spirit_Bear_Thunder_029: -876648918
+      Spirit_Bear_Thunder_030: -1653366111
+      Spirit_Bear_Thunder_031: 949689472
+      Spirit_Bear_Thunder_032: -763145016
+      Spirit_Bear_Thunder_033: -1413968213
+      Spirit_Bear_Thunder_034: -1791016922
+      Spirit_Bear_Thunder_035: -991904452
+      Spirit_Bear_Thunder_036: -227019116
+      Spirit_Bear_Thunder_037: 697819080
+      Spirit_Bear_Thunder_038: 206542688
+      Spirit_Bear_Thunder_039: -27917294
+      Spirit_Bear_Thunder_040: -967066223
+      Spirit_Bear_Thunder_041: 710042553
+      Spirit_Bear_Thunder_042: 20358420
+      Spirit_Bear_Thunder_043: 1988416662
+      Spirit_Bear_Thunder_044: -1806146775
+      Spirit_Bear_Thunder_045: 1356440574
+      Spirit_Bear_Thunder_046: -2038234184
+      Spirit_Bear_Thunder_047: -99079287
+      Spirit_Bear_Thunder_048: -445101158
+      Spirit_Bear_Thunder_049: -1516633941
+      Spirit_Bear_Thunder_050: 1729077647
+      Spirit_Bear_Thunder_051: 390709563
+      Spirit_Bear_Thunder_052: 1591543104
+      Spirit_Bear_Thunder_053: -691257217
+      Spirit_Bear_Thunder_054: -1639427168
+      Spirit_Bear_Thunder_055: -1323744198
+      Spirit_Bear_Thunder_056: 198055804
+      Spirit_Bear_Thunder_057: -493704464
+      Spirit_Bear_Thunder_058: -1369468985
+      Spirit_Bear_Thunder_059: -1165697553
+      Spirit_Bear_Thunder_060: -1832343319
+      Spirit_Bear_Thunder_061: 489443018
+      Spirit_Bear_Thunder_062: -1933571706
+      Spirit_Bear_Thunder_063: 1423447065
+      Spirit_Bear_Thunder_064: -162997195
+      Spirit_Bear_Thunder_065: -584758121
+      Spirit_Bear_Thunder_066: -37199198
+      Spirit_Bear_Thunder_067: 693587026
+      Spirit_Bear_Thunder_068: 801976159
+      Spirit_Bear_Thunder_069: 19146826
+      Spirit_Bear_Thunder_070: 1671561649
+      Spirit_Bear_Thunder_071: -179714694
+      Spirit_Bear_Thunder_072: -1877305856
+      Spirit_Bear_Thunder_073: 1763366900
+      Spirit_Bear_Thunder_074: 1564404323
+      Spirit_Bear_Thunder_075: -1022483899
+      Spirit_Bear_Thunder_076: 591602978
+      Spirit_Bear_Thunder_077: -1106904871
+      Spirit_Bear_Thunder_078: -677185576
+      Spirit_Bear_Thunder_079: -487341053
+      Spirit_Bear_Thunder_080: -1339498391
+      Spirit_Bear_Thunder_081: -1137060730
+      Spirit_Bear_Thunder_082: -1747771806
+      Spirit_Bear_Thunder_083: 1195806088
+      Spirit_Bear_Thunder_084: -1777329871
+      Spirit_Bear_Thunder_085: -1150871266
+      Spirit_Bear_Thunder_086: -974969370
+      Spirit_Bear_Thunder_087: -1490022653
+      Spirit_Bear_Thunder_088: 499249827
+      Spirit_Bear_Thunder_089: 162098356
+      Spirit_Bear_Thunder_090: -1902570156
+      Spirit_Bear_Thunder_1: -4992526482608960619
+      Spirit_Bear_Thunder_10: -2835654956154135729
+      Spirit_Bear_Thunder_100: -2859511630171715893
+      Spirit_Bear_Thunder_101: -205903357829127480
+      Spirit_Bear_Thunder_102: 3778169983679735196
+      Spirit_Bear_Thunder_103: 3581175011812305977
+      Spirit_Bear_Thunder_104: -1096529154566284734
+      Spirit_Bear_Thunder_105: 9119775809497869957
+      Spirit_Bear_Thunder_106: 3383806757292160796
+      Spirit_Bear_Thunder_107: -7132364836536215675
+      Spirit_Bear_Thunder_108: 7469998161844349591
+      Spirit_Bear_Thunder_109: 976914489476398672
+      Spirit_Bear_Thunder_11: -8544036723680869593
+      Spirit_Bear_Thunder_110: -314207064761368707
+      Spirit_Bear_Thunder_111: 5187759620142672466
+      Spirit_Bear_Thunder_112: 637316871104697328
+      Spirit_Bear_Thunder_113: 4405398551330016734
+      Spirit_Bear_Thunder_114: -6940889752953705864
+      Spirit_Bear_Thunder_115: 7151487703352193190
+      Spirit_Bear_Thunder_116: 4093942361524365433
+      Spirit_Bear_Thunder_117: 7963728709320105405
+      Spirit_Bear_Thunder_118: 4615639800169751861
+      Spirit_Bear_Thunder_119: -6454222891480380656
+      Spirit_Bear_Thunder_12: 5516065351298876678
+      Spirit_Bear_Thunder_120: -4226787518892682630
+      Spirit_Bear_Thunder_121: -8478716023119495274
+      Spirit_Bear_Thunder_122: 9149963259126777064
+      Spirit_Bear_Thunder_123: 591198012681517115
+      Spirit_Bear_Thunder_124: -5051569162741289602
+      Spirit_Bear_Thunder_125: 1183514435891372562
+      Spirit_Bear_Thunder_126: 2120045504131516077
+      Spirit_Bear_Thunder_127: -3602879348014318581
+      Spirit_Bear_Thunder_128: 8317042202067860113
+      Spirit_Bear_Thunder_129: -758354157627046951
+      Spirit_Bear_Thunder_13: -5962493831127343477
+      Spirit_Bear_Thunder_130: -4418885216159056411
+      Spirit_Bear_Thunder_131: 7940808919959855266
+      Spirit_Bear_Thunder_132: -3895980880042796680
+      Spirit_Bear_Thunder_133: -8882478665793215588
+      Spirit_Bear_Thunder_134: -3622100883983472304
+      Spirit_Bear_Thunder_135: -6328204118104843129
+      Spirit_Bear_Thunder_136: 7510314076556905959
+      Spirit_Bear_Thunder_137: -8495825969752996437
+      Spirit_Bear_Thunder_138: 4340324910786654198
+      Spirit_Bear_Thunder_139: 1537740834422062315
+      Spirit_Bear_Thunder_14: 4592714004522727724
+      Spirit_Bear_Thunder_140: 542789778938340988
+      Spirit_Bear_Thunder_141: -6300437104187220122
+      Spirit_Bear_Thunder_142: 8850738911190948321
+      Spirit_Bear_Thunder_143: 2032093797016114319
+      Spirit_Bear_Thunder_144: -7107522382526493772
+      Spirit_Bear_Thunder_145: -499293444068229135
+      Spirit_Bear_Thunder_146: 3582041475922877160
+      Spirit_Bear_Thunder_147: -1931994697180704125
+      Spirit_Bear_Thunder_148: 1615323894163882629
+      Spirit_Bear_Thunder_149: 7457459116975775834
+      Spirit_Bear_Thunder_15: -7606234045081016278
+      Spirit_Bear_Thunder_150: 2662198498707534898
+      Spirit_Bear_Thunder_151: 3679226623466562565
+      Spirit_Bear_Thunder_152: -8129091068770131644
+      Spirit_Bear_Thunder_153: 845568581560787851
+      Spirit_Bear_Thunder_154: -7668759863075576972
+      Spirit_Bear_Thunder_155: -925274866352425527
+      Spirit_Bear_Thunder_156: 7435802650561766390
+      Spirit_Bear_Thunder_157: -5308361273437678499
+      Spirit_Bear_Thunder_158: -8570417231512089452
+      Spirit_Bear_Thunder_159: 2359800681192514823
+      Spirit_Bear_Thunder_16: 7660515596902010327
+      Spirit_Bear_Thunder_160: 8491507542206680025
+      Spirit_Bear_Thunder_161: -3396209430704221756
+      Spirit_Bear_Thunder_162: -2335383990176283979
+      Spirit_Bear_Thunder_163: -6538923829826957106
+      Spirit_Bear_Thunder_164: -686815516172915993
+      Spirit_Bear_Thunder_165: 8273601036063313646
+      Spirit_Bear_Thunder_166: -4583359591671680186
+      Spirit_Bear_Thunder_167: -754381757485826226
+      Spirit_Bear_Thunder_168: -1610067557551265794
+      Spirit_Bear_Thunder_169: 8956571679707651208
+      Spirit_Bear_Thunder_17: 9000675804747851821
+      Spirit_Bear_Thunder_170: -1197818668633982584
+      Spirit_Bear_Thunder_171: -4435685602966105079
+      Spirit_Bear_Thunder_172: 8930528539156199861
+      Spirit_Bear_Thunder_173: 6123200905546387777
+      Spirit_Bear_Thunder_174: 153836534724930121
+      Spirit_Bear_Thunder_175: -6320002628802591206
+      Spirit_Bear_Thunder_176: 4892988883293934824
+      Spirit_Bear_Thunder_177: 2576173999221918386
+      Spirit_Bear_Thunder_178: 98905789567181487
+      Spirit_Bear_Thunder_179: 5500381800006978591
+      Spirit_Bear_Thunder_18: 3163048278472737164
+      Spirit_Bear_Thunder_180: -2180321426518525672
+      Spirit_Bear_Thunder_181: -7436320176683307391
+      Spirit_Bear_Thunder_182: -6412896773422704943
+      Spirit_Bear_Thunder_183: 3787873304354623954
+      Spirit_Bear_Thunder_184: 114562885025375335
+      Spirit_Bear_Thunder_185: 449691929055711120
+      Spirit_Bear_Thunder_186: -8072683612893433113
+      Spirit_Bear_Thunder_187: 6684110216378824326
+      Spirit_Bear_Thunder_188: -8973061361768564092
+      Spirit_Bear_Thunder_189: -4468491733136320053
+      Spirit_Bear_Thunder_19: -394759777224101841
+      Spirit_Bear_Thunder_190: -6888815471224242324
+      Spirit_Bear_Thunder_191: 239048555844386915
+      Spirit_Bear_Thunder_192: 2605598193760758365
+      Spirit_Bear_Thunder_193: -2290224128477132388
+      Spirit_Bear_Thunder_194: 619792422482465924
+      Spirit_Bear_Thunder_195: 7328985914672586112
+      Spirit_Bear_Thunder_196: -2177261097062656749
+      Spirit_Bear_Thunder_197: -1817106766014379924
+      Spirit_Bear_Thunder_198: -6680669268007291987
+      Spirit_Bear_Thunder_199: 2427964697195394906
+      Spirit_Bear_Thunder_2: 7392164975194570140
+      Spirit_Bear_Thunder_20: 9138825609737581188
+      Spirit_Bear_Thunder_200: 5395058038888303197
+      Spirit_Bear_Thunder_201: -3649743946002527403
+      Spirit_Bear_Thunder_202: -2432049247075916709
+      Spirit_Bear_Thunder_203: 2958066248378687559
+      Spirit_Bear_Thunder_204: 2044880880914280807
+      Spirit_Bear_Thunder_205: -1462797697111336333
+      Spirit_Bear_Thunder_206: 9211663284167861513
+      Spirit_Bear_Thunder_207: -5855022552172129959
+      Spirit_Bear_Thunder_208: -338530773198141490
+      Spirit_Bear_Thunder_209: 3997786753256589186
+      Spirit_Bear_Thunder_21: -7345619036335940461
+      Spirit_Bear_Thunder_210: 4759224847891968414
+      Spirit_Bear_Thunder_211: 1901282099361525244
+      Spirit_Bear_Thunder_212: -8865019835654016273
+      Spirit_Bear_Thunder_213: 5331486434943266047
+      Spirit_Bear_Thunder_214: 1943058626559885897
+      Spirit_Bear_Thunder_215: 8317292765448435346
+      Spirit_Bear_Thunder_216: 812011827584878286
+      Spirit_Bear_Thunder_217: 4531682164419147288
+      Spirit_Bear_Thunder_218: 3354970807714087479
+      Spirit_Bear_Thunder_219: 5971040522759430494
+      Spirit_Bear_Thunder_22: 402129212651738709
+      Spirit_Bear_Thunder_220: 3251806217621324322
+      Spirit_Bear_Thunder_221: -3842162630688921274
+      Spirit_Bear_Thunder_222: 5469434973468434685
+      Spirit_Bear_Thunder_223: -1239936750609764121
+      Spirit_Bear_Thunder_224: -4492143802670848445
+      Spirit_Bear_Thunder_225: 6456382318033796145
+      Spirit_Bear_Thunder_226: 6586698198154519777
+      Spirit_Bear_Thunder_227: -2697426381571927612
+      Spirit_Bear_Thunder_228: -5057667952996286556
+      Spirit_Bear_Thunder_229: 749744406012059891
+      Spirit_Bear_Thunder_23: -8605815235947002347
+      Spirit_Bear_Thunder_230: -387479998857875196
+      Spirit_Bear_Thunder_231: 8428962047179180095
+      Spirit_Bear_Thunder_232: 1372063149389153407
+      Spirit_Bear_Thunder_233: 3244102486402494545
+      Spirit_Bear_Thunder_234: -1612716168197862537
+      Spirit_Bear_Thunder_235: -1965203767484086552
+      Spirit_Bear_Thunder_24: -5393911745207691074
+      Spirit_Bear_Thunder_25: -6211866634933064676
+      Spirit_Bear_Thunder_26: 5047827820865942768
+      Spirit_Bear_Thunder_27: -5813417294531596828
+      Spirit_Bear_Thunder_28: 5632847017151303883
+      Spirit_Bear_Thunder_29: -4603983120338787282
+      Spirit_Bear_Thunder_3: 1605534463557310502
+      Spirit_Bear_Thunder_30: 4888075781763198600
+      Spirit_Bear_Thunder_31: 7386121659759301926
+      Spirit_Bear_Thunder_32: 6816408905829214781
+      Spirit_Bear_Thunder_33: -5938701099270216615
+      Spirit_Bear_Thunder_34: -6266244126194706656
+      Spirit_Bear_Thunder_35: 1932087267942516175
+      Spirit_Bear_Thunder_36: -6618855855511107140
+      Spirit_Bear_Thunder_37: 2793826289920453472
+      Spirit_Bear_Thunder_38: 3232471366177070086
+      Spirit_Bear_Thunder_39: -7444642760747027333
+      Spirit_Bear_Thunder_4: -6191995525096603013
+      Spirit_Bear_Thunder_40: -4468996252947466176
+      Spirit_Bear_Thunder_41: 8430970649225443253
+      Spirit_Bear_Thunder_42: -5094458332902286576
+      Spirit_Bear_Thunder_43: -4217912452217833601
+      Spirit_Bear_Thunder_44: 1431979719541397497
+      Spirit_Bear_Thunder_45: -5254112339836855499
+      Spirit_Bear_Thunder_46: -3866700183854029451
+      Spirit_Bear_Thunder_47: -4804141981802594616
+      Spirit_Bear_Thunder_48: -9120555569634390914
+      Spirit_Bear_Thunder_49: 5436517705427607640
+      Spirit_Bear_Thunder_5: 1019918507607412643
+      Spirit_Bear_Thunder_50: -5243584857478736315
+      Spirit_Bear_Thunder_51: -8584155921306230777
+      Spirit_Bear_Thunder_52: 8833397112697753599
+      Spirit_Bear_Thunder_53: 967884103826636904
+      Spirit_Bear_Thunder_54: -866913817402381343
+      Spirit_Bear_Thunder_55: -3245502570389402038
+      Spirit_Bear_Thunder_56: -4328889823250500141
+      Spirit_Bear_Thunder_57: 1488232526369395344
+      Spirit_Bear_Thunder_58: 3401501540395809052
+      Spirit_Bear_Thunder_59: 448689489862212315
+      Spirit_Bear_Thunder_6: -2389261810697231737
+      Spirit_Bear_Thunder_60: 4137358903523866043
+      Spirit_Bear_Thunder_61: -8147807463233330045
+      Spirit_Bear_Thunder_62: 3274085920475901436
+      Spirit_Bear_Thunder_63: -335686617073311186
+      Spirit_Bear_Thunder_64: 6239676604468657534
+      Spirit_Bear_Thunder_65: -1086295144958797063
+      Spirit_Bear_Thunder_66: -4536289610336039136
+      Spirit_Bear_Thunder_67: -2420244226219493323
+      Spirit_Bear_Thunder_68: 779162797354658697
+      Spirit_Bear_Thunder_69: -517689672490094663
+      Spirit_Bear_Thunder_7: 7185986681962110382
+      Spirit_Bear_Thunder_70: 9165478422391458446
+      Spirit_Bear_Thunder_71: 116986459863188706
+      Spirit_Bear_Thunder_72: 1868159811777222042
+      Spirit_Bear_Thunder_73: -5093454905335189282
+      Spirit_Bear_Thunder_74: -8327779548755591829
+      Spirit_Bear_Thunder_75: 2335667356879047387
+      Spirit_Bear_Thunder_76: -3709556617888566565
+      Spirit_Bear_Thunder_77: -2759928210703466315
+      Spirit_Bear_Thunder_78: 8666936684740690102
+      Spirit_Bear_Thunder_79: -1776593917429485587
+      Spirit_Bear_Thunder_8: 5021747388629506225
+      Spirit_Bear_Thunder_80: 1287797109366586351
+      Spirit_Bear_Thunder_81: -3819240335411153071
+      Spirit_Bear_Thunder_82: 961904696323312302
+      Spirit_Bear_Thunder_83: 372660741220575681
+      Spirit_Bear_Thunder_84: 4762194329145939844
+      Spirit_Bear_Thunder_85: -4441134444435329947
+      Spirit_Bear_Thunder_86: -2630109422643422318
+      Spirit_Bear_Thunder_87: -6135716698325193640
+      Spirit_Bear_Thunder_88: 2384709722714209960
+      Spirit_Bear_Thunder_89: -8192336255949644146
+      Spirit_Bear_Thunder_9: 4980380240421528958
+      Spirit_Bear_Thunder_90: -910508537636500610
+      Spirit_Bear_Thunder_91: -4246338113913771605
+      Spirit_Bear_Thunder_92: 1162440488988872696
+      Spirit_Bear_Thunder_93: -6127909467059027668
+      Spirit_Bear_Thunder_94: 33562867508231278
+      Spirit_Bear_Thunder_95: 4155667914073536758
+      Spirit_Bear_Thunder_96: 1875659514219461235
+      Spirit_Bear_Thunder_97: 8221841600595827690
+      Spirit_Bear_Thunder_98: -6535012470118808039
+      Spirit_Bear_Thunder_99: -5319985373207128634
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

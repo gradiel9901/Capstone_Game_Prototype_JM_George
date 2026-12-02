@@ -1,0 +1,2639 @@
+fileFormatVersion: 2
+guid: da2478ca9fb30de468708e09fd785aa7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4493764845061926404
+    second: Bow_Leg_BloodHands_0
+  - first:
+      213: 3802746717891154153
+    second: Bow_Leg_BloodHands_1
+  - first:
+      213: -3721620556058309417
+    second: Bow_Leg_BloodHands_2
+  - first:
+      213: 4120679821763462418
+    second: Bow_Leg_BloodHands_3
+  - first:
+      213: 9071428441378219497
+    second: Bow_Leg_BloodHands_4
+  - first:
+      213: 9009313777834811756
+    second: Bow_Leg_BloodHands_5
+  - first:
+      213: 2615021044896470746
+    second: Bow_Leg_BloodHands_6
+  - first:
+      213: 2532906650764781858
+    second: Bow_Leg_BloodHands_7
+  - first:
+      213: -4077991222181676206
+    second: Bow_Leg_BloodHands_8
+  - first:
+      213: 5131274890171550973
+    second: Bow_Leg_BloodHands_9
+  - first:
+      213: -5641573914710059597
+    second: Bow_Leg_BloodHands_10
+  - first:
+      213: 4125503285708112
+    second: Bow_Leg_BloodHands_11
+  - first:
+      213: -8831989087887872046
+    second: Bow_Leg_BloodHands_12
+  - first:
+      213: -4908216768887868661
+    second: Bow_Leg_BloodHands_13
+  - first:
+      213: 5255681558507285823
+    second: Bow_Leg_BloodHands_14
+  - first:
+      213: -4625500308521923136
+    second: Bow_Leg_BloodHands_15
+  - first:
+      213: -1761493744028738118
+    second: Bow_Leg_BloodHands_16
+  - first:
+      213: 210352535754962122
+    second: Bow_Leg_BloodHands_17
+  - first:
+      213: -2779130725173801683
+    second: Bow_Leg_BloodHands_18
+  - first:
+      213: 1616524001342742585
+    second: Bow_Leg_BloodHands_19
+  - first:
+      213: -7962624632545501142
+    second: Bow_Leg_BloodHands_20
+  - first:
+      213: 1876815784603312479
+    second: Bow_Leg_BloodHands_21
+  - first:
+      213: 6480266091447467819
+    second: Bow_Leg_BloodHands_22
+  - first:
+      213: 8578222310359126931
+    second: Bow_Leg_BloodHands_23
+  - first:
+      213: -2866431347106954186
+    second: Bow_Leg_BloodHands_24
+  - first:
+      213: 8647465612746992627
+    second: Bow_Leg_BloodHands_25
+  - first:
+      213: 4359497520364044392
+    second: Bow_Leg_BloodHands_26
+  - first:
+      213: -1339779018581474366
+    second: Bow_Leg_BloodHands_27
+  - first:
+      213: -3742480529578570897
+    second: Bow_Leg_BloodHands_28
+  - first:
+      213: -399675012318527068
+    second: Bow_Leg_BloodHands_29
+  - first:
+      213: -5871127933930125372
+    second: Bow_Leg_BloodHands_30
+  - first:
+      213: 3931623862655813517
+    second: Bow_Leg_BloodHands_31
+  - first:
+      213: 5351415899920655101
+    second: Bow_Leg_BloodHands_32
+  - first:
+      213: -4998029000291060917
+    second: Bow_Leg_BloodHands_33
+  - first:
+      213: 3207137386526045597
+    second: Bow_Leg_BloodHands_34
+  - first:
+      213: -2162096366947728794
+    second: Bow_Leg_BloodHands_35
+  - first:
+      213: 3498230756467857293
+    second: Bow_Leg_BloodHands_36
+  - first:
+      213: 4154781125125619837
+    second: Bow_Leg_BloodHands_37
+  - first:
+      213: -5697507177371946681
+    second: Bow_Leg_BloodHands_38
+  - first:
+      213: -3127704329101427362
+    second: Bow_Leg_BloodHands_39
+  - first:
+      213: 855907687184592942
+    second: Bow_Leg_BloodHands_40
+  - first:
+      213: -3087006171615524450
+    second: Bow_Leg_BloodHands_41
+  - first:
+      213: 9206021138662799026
+    second: Bow_Leg_BloodHands_42
+  - first:
+      213: 3915523983948849576
+    second: Bow_Leg_BloodHands_43
+  - first:
+      213: -1398709292493822566
+    second: Bow_Leg_BloodHands_44
+  - first:
+      213: -6549232080026772164
+    second: Bow_Leg_BloodHands_45
+  - first:
+      213: 7974877439966702745
+    second: Bow_Leg_BloodHands_46
+  - first:
+      213: -2804576784887950956
+    second: Bow_Leg_BloodHands_47
+  - first:
+      213: 3132135168224950030
+    second: Bow_Leg_BloodHands_48
+  - first:
+      213: 1307858367547664887
+    second: Bow_Leg_BloodHands_49
+  - first:
+      213: 2889180451474915349
+    second: Bow_Leg_BloodHands_50
+  - first:
+      213: -5065698169678010255
+    second: Bow_Leg_BloodHands_51
+  - first:
+      213: 9127270199442487204
+    second: Bow_Leg_BloodHands_52
+  - first:
+      213: -4607111688349180944
+    second: Bow_Leg_BloodHands_53
+  - first:
+      213: 8290583424129274067
+    second: Bow_Leg_BloodHands_54
+  - first:
+      213: 3864990074275975164
+    second: Bow_Leg_BloodHands_55
+  - first:
+      213: 7172412934531176445
+    second: Bow_Leg_BloodHands_56
+  - first:
+      213: 1855005447488933101
+    second: Bow_Leg_BloodHands_57
+  - first:
+      213: 2919541229951761362
+    second: Bow_Leg_BloodHands_58
+  - first:
+      213: 8657786775526602139
+    second: Bow_Leg_BloodHands_59
+  - first:
+      213: 4978550749841993605
+    second: Bow_Leg_BloodHands_60
+  - first:
+      213: -7743301560336902611
+    second: Bow_Leg_BloodHands_61
+  - first:
+      213: -8732638811050898054
+    second: Bow_Leg_BloodHands_62
+  - first:
+      213: -4556070647790564821
+    second: Bow_Leg_BloodHands_63
+  - first:
+      213: -5762695983501658365
+    second: Bow_Leg_BloodHands_64
+  - first:
+      213: -5294451015424819979
+    second: Bow_Leg_BloodHands_65
+  - first:
+      213: 7121317311948059941
+    second: Bow_Leg_BloodHands_66
+  - first:
+      213: -1921038158995419152
+    second: Bow_Leg_BloodHands_67
+  - first:
+      213: -4818232543466891269
+    second: Bow_Leg_BloodHands_68
+  - first:
+      213: 2128376217732585079
+    second: Bow_Leg_BloodHands_69
+  - first:
+      213: -5602144100465115384
+    second: Bow_Leg_BloodHands_70
+  - first:
+      213: 2368046590609050620
+    second: Bow_Leg_BloodHands_71
+  - first:
+      213: 6093343718639561224
+    second: Bow_Leg_BloodHands_72
+  - first:
+      213: 2354866548376532507
+    second: Bow_Leg_BloodHands_73
+  - first:
+      213: 3682793410385120196
+    second: Bow_Leg_BloodHands_74
+  - first:
+      213: 6470870070636996465
+    second: Bow_Leg_BloodHands_75
+  - first:
+      213: -4085949508729290578
+    second: Bow_Leg_BloodHands_76
+  - first:
+      213: -8646641012123343938
+    second: Bow_Leg_BloodHands_77
+  - first:
+      213: -3030692317455497131
+    second: Bow_Leg_BloodHands_78
+  - first:
+      213: 8454028148706028360
+    second: Bow_Leg_BloodHands_79
+  - first:
+      213: 5925779490680433185
+    second: Bow_Leg_BloodHands_80
+  - first:
+      213: 2363054518210987920
+    second: Bow_Leg_BloodHands_81
+  - first:
+      213: 6583818206984264934
+    second: Bow_Leg_BloodHands_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be9495be7283d69499505c8ae5d2bb77
+      internalID: 1988093347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_001
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fbaa57143ee4be4c86cc6635927fbd2
+      internalID: 1486348464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_002
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7ea2335b6c307645802495a37610e59
+      internalID: -557467149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_003
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: becaf050b76914a4585efdf5a7fa9920
+      internalID: 742442871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_004
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 198fc7af4702a9a4dacd5b1d31408573
+      internalID: -233745589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_005
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 166d1cb49c4297340bd98dd1b49a7dfe
+      internalID: -1317932577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_006
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2de1eb5be45258d429e97db2e064c158
+      internalID: 472258624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_007
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdf6a278478dcba47b905e552e6c4b8a
+      internalID: 1411918049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf347142cbc5c9429a69cc90553db21
+      internalID: -106003251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_009
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a73d4711252ad50419fe175a656f28b8
+      internalID: 1626693227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_010
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e64b25514dea2bb4686abf81c4d170d9
+      internalID: -8345504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_011
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157f3381c4f3a84418baad8584eaa5e5
+      internalID: 1340926884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_012
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5972c84fab6a6249b886784e569b8a2
+      internalID: -861176725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_013
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee0eaf1bfd6948346a47cb78f48ca591
+      internalID: 192856888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_014
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 775a0a4c9dcdec54db3c7e8c48c2356d
+      internalID: 1304821167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_015
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a6ef51759a3c9c4fbaef32725764e7c
+      internalID: -1817823780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85da6ca96da46d4478bf4a9f24b561a4
+      internalID: 1244263391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_017
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 590793a01e7a41c4680d88417365d4d4
+      internalID: -2056591351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_018
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21656c7c50ec0c546bc644daf47e7e35
+      internalID: -1423287586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_019
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93c18bda7c043f042aa6e114f840cd8d
+      internalID: -1956288457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_020
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966369fa4c49bff42bab020011f915d2
+      internalID: 1340471730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_021
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81749e5b2f5d80842a387ba4976f5502
+      internalID: -999496167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_022
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d09768049b186148a50405cc590b66a
+      internalID: 1498177200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_023
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fab13159ea691e45acffc31cfc78e55
+      internalID: 738671562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d037a74e43fe2ff43850abc6d2af1306
+      internalID: 289547295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_025
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ebc511b5f7240b489d1f235c9a0c815
+      internalID: 1580930358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_026
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7b075760637e9a4d89c299a663692ec
+      internalID: -1530678245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_027
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 667a4045bbfe5ed479ccc98da0e35c73
+      internalID: 1398561476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_028
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 357c6adaaca195843977b77250370133
+      internalID: 1498129607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_029
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa5b6f1b744a3d84899776c562e24092
+      internalID: -927829309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_030
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f53c15efe7d99e5439ad76ce418d67c0
+      internalID: -1717746298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_031
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f02d67d1e1d348b4ab63a60daa498273
+      internalID: 2137373069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b3a307bf1cf70f44b0fb9d5456335f6
+      internalID: 764878584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_033
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a1ca9d08c9a944b971210e3b71be1b
+      internalID: -301423957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_034
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18ae4d46576448c4cb98af4e4f448d2b
+      internalID: -1027213920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_035
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5da0054b371ab8444ab4c39e0d3656d8
+      internalID: -886157482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_036
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95d529bf9f72c3340b2975a561d1fa3e
+      internalID: -59853478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_037
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 329104dc3e46689438dcca024f38ba85
+      internalID: 1181055647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_038
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 029c651b883ad1b48a539e33836f4307
+      internalID: -1195996136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_039
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176efaef25469124ab0af4904300d129
+      internalID: 1415932529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd5af366bfee29d40a9a12b58c67148e
+      internalID: 292111680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_041
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20950a88eb582f54db97a3414e15b46d
+      internalID: -597295439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_042
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a21367b18ee95124d9492014f5a3da38
+      internalID: -1130858356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_043
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f5ca3a4aff37184eaf2f764bac5d966
+      internalID: 1944369158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_044
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d00174678c2f98a4387bb2fd023f6161
+      internalID: 1391616182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_045
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06e48b9df256fdf4883de1d8459bb0f7
+      internalID: 1638570971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_046
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d904fae4acd1be4a81a8a7a476be5d1
+      internalID: -2144718449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_047
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a3e0eb8a92701c4aa97b45a35cb94bd
+      internalID: 1818227731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c173dd8d9795b3c4db47a045217fc4d2
+      internalID: -635160530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_049
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5018106f10e6bdf4e9af4e8fdcda1281
+      internalID: -1930718453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_050
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af7613c3cceb98d41b28216641331758
+      internalID: 1216194943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_051
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8dd40ca373c58d469fa5492a17d43e1
+      internalID: 2066861873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_052
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25184b89f264b76468c3bf2f1adcf056
+      internalID: 71766714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_053
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8414ba92f62d1b24cbd48ee6111cc964
+      internalID: -2062100886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_054
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dabd1ffdee6e11e4da437b5ffb02dbf8
+      internalID: 19658977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_055
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08c20039b03c547489b8a61ac40186aa
+      internalID: -671770905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48c0edf2004cc484ca081a7b47b14610
+      internalID: 1669239452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_057
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51ac12dc48f9d96479ca0c7efd3887ef
+      internalID: -1738679919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_058
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f917ceb952a8634491f30dc91cdb954
+      internalID: -1848845021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_059
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffbd5af0f3affc2489e8b6dc181aba31
+      internalID: 1658149365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_060
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 326644c787bfd30479809082bf44c1ac
+      internalID: 755713839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_061
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6142a36c54cf1b94dab830607174ea1b
+      internalID: 1882361629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_062
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 267eb7abe5700d44f9d62029f30f64b2
+      internalID: -1642265360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_063
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 515f4dbc8db3c7443bf344ab1b50bad2
+      internalID: 1722519167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_064
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 974e39e6359a17042a93fd1cd0ab4d63
+      internalID: 860783905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_065
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6cec5ceb45c66b449f3e5c1ed630dc3
+      internalID: 432492786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_066
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5abf2b6d2c4264f42b51941f4b7d1567
+      internalID: 1713775429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_067
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58ca50cb183f24d4bb0434e4ec7189a0
+      internalID: -54402191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_068
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f6c4d4d6d298064c9d414d54034340f
+      internalID: -617032550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_069
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ba21fa2b795ff144b9258f54bcd849c
+      internalID: -2053223140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_070
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cee61dc6ee2a57b4195c49461ba8a1cb
+      internalID: 963341582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_071
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63c029727fd2aab4b93412bd6e5e4fcc
+      internalID: -35942352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1af21d554fc5b894081547f70cf4ee59
+      internalID: 714056321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_073
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e514139ad1bd703489f5d685c375c2bb
+      internalID: -903901465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_074
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 508e667671b67914e9283cd3b01caa52
+      internalID: -1114268341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_075
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c900c7423188de448bcdebf4361daf5
+      internalID: -1777731607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_076
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adfb851fcc7d2484aa1512e65f77cafd
+      internalID: -988097783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_077
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d17c38cf953aaf429596df05843c16d
+      internalID: 275495185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_078
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c376fd38b5bc88499fee00d548e5c1c
+      internalID: -546775539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_079
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ccc57eaccb04a24db22171b3ad7f012
+      internalID: -1984063900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf6ffe0b45a17f942a22e04329017a8e
+      internalID: -1089351744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_081
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 429c99bf7e4a5aa4d92045469ccecc01
+      internalID: 206580683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_082
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97158513729ad7e48bf654bb78ebe7f4
+      internalID: -1797834947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_083
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98a07bd725448e84db89b670c8f721a4
+      internalID: -7494014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_084
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a0d10247967d0f43a20fe9067a3a3ec
+      internalID: 1607417107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_085
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11063e6237234fa43b2fc683c8ab97d0
+      internalID: -715364691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_086
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3e88132dce6db94f9ed740ccba56518
+      internalID: -1176211677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_087
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0b2b472c270d0d4f9e8be4cb43fd2b6
+      internalID: -78753101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 065133f1a3230aa4b95b11a7537b9164
+      internalID: -180303040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_089
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39677331387735b4ab3fb3cdca9be7c0
+      internalID: 2053796458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_090
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6db839034b5f947b035b9eb76fa6bd
+      internalID: -2116596593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_091
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff532ab6ab8edd4a8d5234bb1a0563a
+      internalID: -1615331204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_092
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f97277f46398a6e40bb8cc99bdd7ff4b
+      internalID: -1471572922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Leg_BloodHands_093
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c26d4b654b2d1e543ba49c7f3720ab5e
+      internalID: 1131755372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f0642261d0b30e143b52c51600968068
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Leg_BloodHands_0: -4493764845061926404
+      Bow_Leg_BloodHands_000: 1988093347
+      Bow_Leg_BloodHands_001: 1486348464
+      Bow_Leg_BloodHands_002: -557467149
+      Bow_Leg_BloodHands_003: 742442871
+      Bow_Leg_BloodHands_004: -233745589
+      Bow_Leg_BloodHands_005: -1317932577
+      Bow_Leg_BloodHands_006: 472258624
+      Bow_Leg_BloodHands_007: 1411918049
+      Bow_Leg_BloodHands_008: -106003251
+      Bow_Leg_BloodHands_009: 1626693227
+      Bow_Leg_BloodHands_010: -8345504
+      Bow_Leg_BloodHands_011: 1340926884
+      Bow_Leg_BloodHands_012: -861176725
+      Bow_Leg_BloodHands_013: 192856888
+      Bow_Leg_BloodHands_014: 1304821167
+      Bow_Leg_BloodHands_015: -1817823780
+      Bow_Leg_BloodHands_016: 1244263391
+      Bow_Leg_BloodHands_017: -2056591351
+      Bow_Leg_BloodHands_018: -1423287586
+      Bow_Leg_BloodHands_019: -1956288457
+      Bow_Leg_BloodHands_020: 1340471730
+      Bow_Leg_BloodHands_021: -999496167
+      Bow_Leg_BloodHands_022: 1498177200
+      Bow_Leg_BloodHands_023: 738671562
+      Bow_Leg_BloodHands_024: 289547295
+      Bow_Leg_BloodHands_025: 1580930358
+      Bow_Leg_BloodHands_026: -1530678245
+      Bow_Leg_BloodHands_027: 1398561476
+      Bow_Leg_BloodHands_028: 1498129607
+      Bow_Leg_BloodHands_029: -927829309
+      Bow_Leg_BloodHands_030: -1717746298
+      Bow_Leg_BloodHands_031: 2137373069
+      Bow_Leg_BloodHands_032: 764878584
+      Bow_Leg_BloodHands_033: -301423957
+      Bow_Leg_BloodHands_034: -1027213920
+      Bow_Leg_BloodHands_035: -886157482
+      Bow_Leg_BloodHands_036: -59853478
+      Bow_Leg_BloodHands_037: 1181055647
+      Bow_Leg_BloodHands_038: -1195996136
+      Bow_Leg_BloodHands_039: 1415932529
+      Bow_Leg_BloodHands_040: 292111680
+      Bow_Leg_BloodHands_041: -597295439
+      Bow_Leg_BloodHands_042: -1130858356
+      Bow_Leg_BloodHands_043: 1944369158
+      Bow_Leg_BloodHands_044: 1391616182
+      Bow_Leg_BloodHands_045: 1638570971
+      Bow_Leg_BloodHands_046: -2144718449
+      Bow_Leg_BloodHands_047: 1818227731
+      Bow_Leg_BloodHands_048: -635160530
+      Bow_Leg_BloodHands_049: -1930718453
+      Bow_Leg_BloodHands_050: 1216194943
+      Bow_Leg_BloodHands_051: 2066861873
+      Bow_Leg_BloodHands_052: 71766714
+      Bow_Leg_BloodHands_053: -2062100886
+      Bow_Leg_BloodHands_054: 19658977
+      Bow_Leg_BloodHands_055: -671770905
+      Bow_Leg_BloodHands_056: 1669239452
+      Bow_Leg_BloodHands_057: -1738679919
+      Bow_Leg_BloodHands_058: -1848845021
+      Bow_Leg_BloodHands_059: 1658149365
+      Bow_Leg_BloodHands_060: 755713839
+      Bow_Leg_BloodHands_061: 1882361629
+      Bow_Leg_BloodHands_062: -1642265360
+      Bow_Leg_BloodHands_063: 1722519167
+      Bow_Leg_BloodHands_064: 860783905
+      Bow_Leg_BloodHands_065: 432492786
+      Bow_Leg_BloodHands_066: 1713775429
+      Bow_Leg_BloodHands_067: -54402191
+      Bow_Leg_BloodHands_068: -617032550
+      Bow_Leg_BloodHands_069: -2053223140
+      Bow_Leg_BloodHands_070: 963341582
+      Bow_Leg_BloodHands_071: -35942352
+      Bow_Leg_BloodHands_072: 714056321
+      Bow_Leg_BloodHands_073: -903901465
+      Bow_Leg_BloodHands_074: -1114268341
+      Bow_Leg_BloodHands_075: -1777731607
+      Bow_Leg_BloodHands_076: -988097783
+      Bow_Leg_BloodHands_077: 275495185
+      Bow_Leg_BloodHands_078: -546775539
+      Bow_Leg_BloodHands_079: -1984063900
+      Bow_Leg_BloodHands_080: -1089351744
+      Bow_Leg_BloodHands_081: 206580683
+      Bow_Leg_BloodHands_082: -1797834947
+      Bow_Leg_BloodHands_083: -7494014
+      Bow_Leg_BloodHands_084: 1607417107
+      Bow_Leg_BloodHands_085: -715364691
+      Bow_Leg_BloodHands_086: -1176211677
+      Bow_Leg_BloodHands_087: -78753101
+      Bow_Leg_BloodHands_088: -180303040
+      Bow_Leg_BloodHands_089: 2053796458
+      Bow_Leg_BloodHands_090: -2116596593
+      Bow_Leg_BloodHands_091: -1615331204
+      Bow_Leg_BloodHands_092: -1471572922
+      Bow_Leg_BloodHands_093: 1131755372
+      Bow_Leg_BloodHands_1: 3802746717891154153
+      Bow_Leg_BloodHands_10: -5641573914710059597
+      Bow_Leg_BloodHands_11: 4125503285708112
+      Bow_Leg_BloodHands_12: -8831989087887872046
+      Bow_Leg_BloodHands_13: -4908216768887868661
+      Bow_Leg_BloodHands_14: 5255681558507285823
+      Bow_Leg_BloodHands_15: -4625500308521923136
+      Bow_Leg_BloodHands_16: -1761493744028738118
+      Bow_Leg_BloodHands_17: 210352535754962122
+      Bow_Leg_BloodHands_18: -2779130725173801683
+      Bow_Leg_BloodHands_19: 1616524001342742585
+      Bow_Leg_BloodHands_2: -3721620556058309417
+      Bow_Leg_BloodHands_20: -7962624632545501142
+      Bow_Leg_BloodHands_21: 1876815784603312479
+      Bow_Leg_BloodHands_22: 6480266091447467819
+      Bow_Leg_BloodHands_23: 8578222310359126931
+      Bow_Leg_BloodHands_24: -2866431347106954186
+      Bow_Leg_BloodHands_25: 8647465612746992627
+      Bow_Leg_BloodHands_26: 4359497520364044392
+      Bow_Leg_BloodHands_27: -1339779018581474366
+      Bow_Leg_BloodHands_28: -3742480529578570897
+      Bow_Leg_BloodHands_29: -399675012318527068
+      Bow_Leg_BloodHands_3: 4120679821763462418
+      Bow_Leg_BloodHands_30: -5871127933930125372
+      Bow_Leg_BloodHands_31: 3931623862655813517
+      Bow_Leg_BloodHands_32: 5351415899920655101
+      Bow_Leg_BloodHands_33: -4998029000291060917
+      Bow_Leg_BloodHands_34: 3207137386526045597
+      Bow_Leg_BloodHands_35: -2162096366947728794
+      Bow_Leg_BloodHands_36: 3498230756467857293
+      Bow_Leg_BloodHands_37: 4154781125125619837
+      Bow_Leg_BloodHands_38: -5697507177371946681
+      Bow_Leg_BloodHands_39: -3127704329101427362
+      Bow_Leg_BloodHands_4: 9071428441378219497
+      Bow_Leg_BloodHands_40: 855907687184592942
+      Bow_Leg_BloodHands_41: -3087006171615524450
+      Bow_Leg_BloodHands_42: 9206021138662799026
+      Bow_Leg_BloodHands_43: 3915523983948849576
+      Bow_Leg_BloodHands_44: -1398709292493822566
+      Bow_Leg_BloodHands_45: -6549232080026772164
+      Bow_Leg_BloodHands_46: 7974877439966702745
+      Bow_Leg_BloodHands_47: -2804576784887950956
+      Bow_Leg_BloodHands_48: 3132135168224950030
+      Bow_Leg_BloodHands_49: 1307858367547664887
+      Bow_Leg_BloodHands_5: 9009313777834811756
+      Bow_Leg_BloodHands_50: 2889180451474915349
+      Bow_Leg_BloodHands_51: -5065698169678010255
+      Bow_Leg_BloodHands_52: 9127270199442487204
+      Bow_Leg_BloodHands_53: -4607111688349180944
+      Bow_Leg_BloodHands_54: 8290583424129274067
+      Bow_Leg_BloodHands_55: 3864990074275975164
+      Bow_Leg_BloodHands_56: 7172412934531176445
+      Bow_Leg_BloodHands_57: 1855005447488933101
+      Bow_Leg_BloodHands_58: 2919541229951761362
+      Bow_Leg_BloodHands_59: 8657786775526602139
+      Bow_Leg_BloodHands_6: 2615021044896470746
+      Bow_Leg_BloodHands_60: 4978550749841993605
+      Bow_Leg_BloodHands_61: -7743301560336902611
+      Bow_Leg_BloodHands_62: -8732638811050898054
+      Bow_Leg_BloodHands_63: -4556070647790564821
+      Bow_Leg_BloodHands_64: -5762695983501658365
+      Bow_Leg_BloodHands_65: -5294451015424819979
+      Bow_Leg_BloodHands_66: 7121317311948059941
+      Bow_Leg_BloodHands_67: -1921038158995419152
+      Bow_Leg_BloodHands_68: -4818232543466891269
+      Bow_Leg_BloodHands_69: 2128376217732585079
+      Bow_Leg_BloodHands_7: 2532906650764781858
+      Bow_Leg_BloodHands_70: -5602144100465115384
+      Bow_Leg_BloodHands_71: 2368046590609050620
+      Bow_Leg_BloodHands_72: 6093343718639561224
+      Bow_Leg_BloodHands_73: 2354866548376532507
+      Bow_Leg_BloodHands_74: 3682793410385120196
+      Bow_Leg_BloodHands_75: 6470870070636996465
+      Bow_Leg_BloodHands_76: -4085949508729290578
+      Bow_Leg_BloodHands_77: -8646641012123343938
+      Bow_Leg_BloodHands_78: -3030692317455497131
+      Bow_Leg_BloodHands_79: 8454028148706028360
+      Bow_Leg_BloodHands_8: -4077991222181676206
+      Bow_Leg_BloodHands_80: 5925779490680433185
+      Bow_Leg_BloodHands_81: 2363054518210987920
+      Bow_Leg_BloodHands_82: 6583818206984264934
+      Bow_Leg_BloodHands_9: 5131274890171550973
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

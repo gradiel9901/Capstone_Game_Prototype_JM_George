@@ -1,0 +1,3313 @@
+fileFormatVersion: 2
+guid: 591e476b8c5e50944a8aa35a5337c047
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 25941690409035872
+    second: Staff_Epic_StarFall_0
+  - first:
+      213: -101667548747122252
+    second: Staff_Epic_StarFall_1
+  - first:
+      213: -7347230988377457284
+    second: Staff_Epic_StarFall_2
+  - first:
+      213: 6885150587484284387
+    second: Staff_Epic_StarFall_3
+  - first:
+      213: 2973488616122511309
+    second: Staff_Epic_StarFall_4
+  - first:
+      213: 6211958174000827504
+    second: Staff_Epic_StarFall_5
+  - first:
+      213: 5402846291220464950
+    second: Staff_Epic_StarFall_6
+  - first:
+      213: 4768950718743798097
+    second: Staff_Epic_StarFall_7
+  - first:
+      213: 4656181105063818862
+    second: Staff_Epic_StarFall_8
+  - first:
+      213: 4878826006800058511
+    second: Staff_Epic_StarFall_9
+  - first:
+      213: 3998383400785897316
+    second: Staff_Epic_StarFall_10
+  - first:
+      213: 6559369059988695575
+    second: Staff_Epic_StarFall_11
+  - first:
+      213: -3040850526130699433
+    second: Staff_Epic_StarFall_12
+  - first:
+      213: 2028973685417460206
+    second: Staff_Epic_StarFall_13
+  - first:
+      213: -2956337323017583904
+    second: Staff_Epic_StarFall_14
+  - first:
+      213: 2880823561149327542
+    second: Staff_Epic_StarFall_15
+  - first:
+      213: 2262912028381813952
+    second: Staff_Epic_StarFall_16
+  - first:
+      213: -6205638736687273706
+    second: Staff_Epic_StarFall_17
+  - first:
+      213: 5085976284945366692
+    second: Staff_Epic_StarFall_18
+  - first:
+      213: 1872514626444280325
+    second: Staff_Epic_StarFall_19
+  - first:
+      213: -1477062031818030433
+    second: Staff_Epic_StarFall_20
+  - first:
+      213: -8447513490650804597
+    second: Staff_Epic_StarFall_21
+  - first:
+      213: -1634212269389815864
+    second: Staff_Epic_StarFall_22
+  - first:
+      213: 8007201691142938107
+    second: Staff_Epic_StarFall_23
+  - first:
+      213: -735314575509350809
+    second: Staff_Epic_StarFall_24
+  - first:
+      213: 7887034345454799927
+    second: Staff_Epic_StarFall_25
+  - first:
+      213: -679800101766641408
+    second: Staff_Epic_StarFall_26
+  - first:
+      213: 829177217102309929
+    second: Staff_Epic_StarFall_27
+  - first:
+      213: 9182440190986755095
+    second: Staff_Epic_StarFall_28
+  - first:
+      213: 8791003075887741128
+    second: Staff_Epic_StarFall_29
+  - first:
+      213: -2814471930491230080
+    second: Staff_Epic_StarFall_30
+  - first:
+      213: 8865086886149493161
+    second: Staff_Epic_StarFall_31
+  - first:
+      213: -2095757101890537526
+    second: Staff_Epic_StarFall_32
+  - first:
+      213: 7100946491434322627
+    second: Staff_Epic_StarFall_33
+  - first:
+      213: -4681876985899646821
+    second: Staff_Epic_StarFall_34
+  - first:
+      213: 3136663447342533819
+    second: Staff_Epic_StarFall_35
+  - first:
+      213: 3065682293617014171
+    second: Staff_Epic_StarFall_36
+  - first:
+      213: 1709915938548767520
+    second: Staff_Epic_StarFall_37
+  - first:
+      213: -3975948242223211595
+    second: Staff_Epic_StarFall_38
+  - first:
+      213: 3730695317680890992
+    second: Staff_Epic_StarFall_39
+  - first:
+      213: -6444935427821321427
+    second: Staff_Epic_StarFall_40
+  - first:
+      213: 5271889870603310694
+    second: Staff_Epic_StarFall_41
+  - first:
+      213: 4840762407300367904
+    second: Staff_Epic_StarFall_42
+  - first:
+      213: -9144266548893209264
+    second: Staff_Epic_StarFall_43
+  - first:
+      213: 843511207955327211
+    second: Staff_Epic_StarFall_44
+  - first:
+      213: -7470833835491888224
+    second: Staff_Epic_StarFall_45
+  - first:
+      213: 6980498517188249251
+    second: Staff_Epic_StarFall_46
+  - first:
+      213: -5060016896726536178
+    second: Staff_Epic_StarFall_47
+  - first:
+      213: 4157238020044089209
+    second: Staff_Epic_StarFall_48
+  - first:
+      213: -4212140365711198629
+    second: Staff_Epic_StarFall_49
+  - first:
+      213: -5278029765188809404
+    second: Staff_Epic_StarFall_50
+  - first:
+      213: 1904069742104108946
+    second: Staff_Epic_StarFall_51
+  - first:
+      213: 4157348775457652902
+    second: Staff_Epic_StarFall_52
+  - first:
+      213: -3689623054232501945
+    second: Staff_Epic_StarFall_53
+  - first:
+      213: -4590719117637798475
+    second: Staff_Epic_StarFall_54
+  - first:
+      213: -1958902398271196905
+    second: Staff_Epic_StarFall_55
+  - first:
+      213: 5968141499145621563
+    second: Staff_Epic_StarFall_56
+  - first:
+      213: 5544685521408973153
+    second: Staff_Epic_StarFall_57
+  - first:
+      213: 67662097760011286
+    second: Staff_Epic_StarFall_58
+  - first:
+      213: -5334714024697368644
+    second: Staff_Epic_StarFall_59
+  - first:
+      213: -7716905558191112997
+    second: Staff_Epic_StarFall_60
+  - first:
+      213: 6087942609272604794
+    second: Staff_Epic_StarFall_61
+  - first:
+      213: 54397106480313759
+    second: Staff_Epic_StarFall_62
+  - first:
+      213: -6063557799452846863
+    second: Staff_Epic_StarFall_63
+  - first:
+      213: 6053330602432031704
+    second: Staff_Epic_StarFall_64
+  - first:
+      213: -5162114781883908405
+    second: Staff_Epic_StarFall_65
+  - first:
+      213: 8548766940503199180
+    second: Staff_Epic_StarFall_66
+  - first:
+      213: 8339895262129151244
+    second: Staff_Epic_StarFall_67
+  - first:
+      213: -515852523762881913
+    second: Staff_Epic_StarFall_68
+  - first:
+      213: -2132070762168001826
+    second: Staff_Epic_StarFall_69
+  - first:
+      213: 1550870859152685595
+    second: Staff_Epic_StarFall_70
+  - first:
+      213: -3041677219899132850
+    second: Staff_Epic_StarFall_71
+  - first:
+      213: 3906344017858347931
+    second: Staff_Epic_StarFall_72
+  - first:
+      213: 8948892169247677304
+    second: Staff_Epic_StarFall_73
+  - first:
+      213: -2024846280645733755
+    second: Staff_Epic_StarFall_74
+  - first:
+      213: 7590005946513703491
+    second: Staff_Epic_StarFall_75
+  - first:
+      213: 272458458104958713
+    second: Staff_Epic_StarFall_76
+  - first:
+      213: -7588890150837587068
+    second: Staff_Epic_StarFall_77
+  - first:
+      213: -5662148906869823494
+    second: Staff_Epic_StarFall_78
+  - first:
+      213: 629491063987465656
+    second: Staff_Epic_StarFall_79
+  - first:
+      213: -1003221622740458902
+    second: Staff_Epic_StarFall_80
+  - first:
+      213: 4770880749542708211
+    second: Staff_Epic_StarFall_81
+  - first:
+      213: -374226748624609100
+    second: Staff_Epic_StarFall_82
+  - first:
+      213: -6653325121218786890
+    second: Staff_Epic_StarFall_83
+  - first:
+      213: -8271351201359516119
+    second: Staff_Epic_StarFall_84
+  - first:
+      213: 6609186911221389893
+    second: Staff_Epic_StarFall_85
+  - first:
+      213: -394676694071971300
+    second: Staff_Epic_StarFall_86
+  - first:
+      213: -8045229324679828831
+    second: Staff_Epic_StarFall_87
+  - first:
+      213: -7386840274418700231
+    second: Staff_Epic_StarFall_88
+  - first:
+      213: 7592869976511028606
+    second: Staff_Epic_StarFall_89
+  - first:
+      213: -8323381038250148538
+    second: Staff_Epic_StarFall_90
+  - first:
+      213: 6277396637091315892
+    second: Staff_Epic_StarFall_91
+  - first:
+      213: 4020916564283599621
+    second: Staff_Epic_StarFall_92
+  - first:
+      213: 5711288962277290799
+    second: Staff_Epic_StarFall_93
+  - first:
+      213: -4927737336044256019
+    second: Staff_Epic_StarFall_94
+  - first:
+      213: -2782033292524607189
+    second: Staff_Epic_StarFall_95
+  - first:
+      213: -918901406811647854
+    second: Staff_Epic_StarFall_96
+  - first:
+      213: 8798715766714929775
+    second: Staff_Epic_StarFall_97
+  - first:
+      213: 5252164384871206952
+    second: Staff_Epic_StarFall_98
+  - first:
+      213: 1438613759905470687
+    second: Staff_Epic_StarFall_99
+  - first:
+      213: -4394011202205103049
+    second: Staff_Epic_StarFall_100
+  - first:
+      213: 7727507353672598665
+    second: Staff_Epic_StarFall_101
+  - first:
+      213: 4079306870869787035
+    second: Staff_Epic_StarFall_102
+  - first:
+      213: 6662161738858708287
+    second: Staff_Epic_StarFall_103
+  - first:
+      213: 2507718608066074299
+    second: Staff_Epic_StarFall_104
+  - first:
+      213: 6451521904290934940
+    second: Staff_Epic_StarFall_105
+  - first:
+      213: 7716456092813496800
+    second: Staff_Epic_StarFall_106
+  - first:
+      213: 7439546236834654118
+    second: Staff_Epic_StarFall_107
+  - first:
+      213: 5499388781070354785
+    second: Staff_Epic_StarFall_108
+  - first:
+      213: -4480441082892921574
+    second: Staff_Epic_StarFall_109
+  - first:
+      213: -5616693426653190674
+    second: Staff_Epic_StarFall_110
+  - first:
+      213: 256070253438696980
+    second: Staff_Epic_StarFall_111
+  - first:
+      213: -7091875434000016297
+    second: Staff_Epic_StarFall_112
+  - first:
+      213: 3723184376842610842
+    second: Staff_Epic_StarFall_113
+  - first:
+      213: 6830426073749792841
+    second: Staff_Epic_StarFall_114
+  - first:
+      213: 7892400469535427445
+    second: Staff_Epic_StarFall_115
+  - first:
+      213: 9093297081760688502
+    second: Staff_Epic_StarFall_116
+  - first:
+      213: 315715689703972286
+    second: Staff_Epic_StarFall_117
+  - first:
+      213: -190516553959954023
+    second: Staff_Epic_StarFall_118
+  - first:
+      213: 480403826575447214
+    second: Staff_Epic_StarFall_119
+  - first:
+      213: 6085693646596294574
+    second: Staff_Epic_StarFall_120
+  - first:
+      213: -8274170375137811864
+    second: Staff_Epic_StarFall_121
+  - first:
+      213: 10962338492773349
+    second: Staff_Epic_StarFall_122
+  - first:
+      213: 2086290488409107984
+    second: Staff_Epic_StarFall_123
+  - first:
+      213: 4372493059056503665
+    second: Staff_Epic_StarFall_124
+  - first:
+      213: -8823809057389967655
+    second: Staff_Epic_StarFall_125
+  - first:
+      213: -7393772728662798023
+    second: Staff_Epic_StarFall_126
+  - first:
+      213: 3850529769026461767
+    second: Staff_Epic_StarFall_127
+  - first:
+      213: -1671788065770281900
+    second: Staff_Epic_StarFall_128
+  - first:
+      213: -9155272161424790916
+    second: Staff_Epic_StarFall_129
+  - first:
+      213: 2766807339495872511
+    second: Staff_Epic_StarFall_130
+  - first:
+      213: 1054010341435339164
+    second: Staff_Epic_StarFall_131
+  - first:
+      213: 2091963882620377165
+    second: Staff_Epic_StarFall_132
+  - first:
+      213: 5060214585127169665
+    second: Staff_Epic_StarFall_133
+  - first:
+      213: -5803547899876999765
+    second: Staff_Epic_StarFall_134
+  - first:
+      213: -1454134300037188289
+    second: Staff_Epic_StarFall_135
+  - first:
+      213: 5473180023908773958
+    second: Staff_Epic_StarFall_136
+  - first:
+      213: -8914043592155930545
+    second: Staff_Epic_StarFall_137
+  - first:
+      213: -5900085340754568460
+    second: Staff_Epic_StarFall_138
+  - first:
+      213: 5573915428857107423
+    second: Staff_Epic_StarFall_139
+  - first:
+      213: -7320316956172515517
+    second: Staff_Epic_StarFall_140
+  - first:
+      213: 2727372321876137906
+    second: Staff_Epic_StarFall_141
+  - first:
+      213: 5626867642344087946
+    second: Staff_Epic_StarFall_142
+  - first:
+      213: 8864595110429952844
+    second: Staff_Epic_StarFall_143
+  - first:
+      213: -5000681699548248454
+    second: Staff_Epic_StarFall_144
+  - first:
+      213: 1317686648939527396
+    second: Staff_Epic_StarFall_145
+  - first:
+      213: -1694616445951094836
+    second: Staff_Epic_StarFall_146
+  - first:
+      213: -2721150432449708472
+    second: Staff_Epic_StarFall_147
+  - first:
+      213: -3920082119696802157
+    second: Staff_Epic_StarFall_148
+  - first:
+      213: -9029657864945811427
+    second: Staff_Epic_StarFall_149
+  - first:
+      213: -3456661876036620511
+    second: Staff_Epic_StarFall_150
+  - first:
+      213: -7329578143770569629
+    second: Staff_Epic_StarFall_151
+  - first:
+      213: 596868015346875434
+    second: Staff_Epic_StarFall_152
+  - first:
+      213: 5141125577068018526
+    second: Staff_Epic_StarFall_153
+  - first:
+      213: 2156619461966928882
+    second: Staff_Epic_StarFall_154
+  - first:
+      213: 8854132730470275488
+    second: Staff_Epic_StarFall_155
+  - first:
+      213: 6182517341367055455
+    second: Staff_Epic_StarFall_156
+  - first:
+      213: 5835709570922068696
+    second: Staff_Epic_StarFall_157
+  - first:
+      213: 4331746583621957757
+    second: Staff_Epic_StarFall_158
+  - first:
+      213: -666856585180140669
+    second: Staff_Epic_StarFall_159
+  - first:
+      213: 6075957999102276128
+    second: Staff_Epic_StarFall_160
+  - first:
+      213: -3795643704896187142
+    second: Staff_Epic_StarFall_161
+  - first:
+      213: -317096508391670354
+    second: Staff_Epic_StarFall_162
+  - first:
+      213: 6369352545350507417
+    second: Staff_Epic_StarFall_163
+  - first:
+      213: 4971579677542944154
+    second: Staff_Epic_StarFall_164
+  - first:
+      213: -3121210463546239561
+    second: Staff_Epic_StarFall_165
+  - first:
+      213: 7023258268422193312
+    second: Staff_Epic_StarFall_166
+  - first:
+      213: 5244859087598050652
+    second: Staff_Epic_StarFall_167
+  - first:
+      213: 1366629958497519947
+    second: Staff_Epic_StarFall_168
+  - first:
+      213: -1795455329783359035
+    second: Staff_Epic_StarFall_169
+  - first:
+      213: -997453183095696638
+    second: Staff_Epic_StarFall_170
+  - first:
+      213: 2940590692670025915
+    second: Staff_Epic_StarFall_171
+  - first:
+      213: -397460413433692152
+    second: Staff_Epic_StarFall_172
+  - first:
+      213: 6046952198244428418
+    second: Staff_Epic_StarFall_173
+  - first:
+      213: -1704831911995079438
+    second: Staff_Epic_StarFall_174
+  - first:
+      213: -6030257638866103159
+    second: Staff_Epic_StarFall_175
+  - first:
+      213: -8661597846250210758
+    second: Staff_Epic_StarFall_176
+  - first:
+      213: 3470451110620007859
+    second: Staff_Epic_StarFall_177
+  - first:
+      213: -5537439804496787529
+    second: Staff_Epic_StarFall_178
+  - first:
+      213: -6089460423290054205
+    second: Staff_Epic_StarFall_179
+  - first:
+      213: -6495602726116803404
+    second: Staff_Epic_StarFall_180
+  - first:
+      213: 6984847509848028646
+    second: Staff_Epic_StarFall_181
+  - first:
+      213: -8316852204375400098
+    second: Staff_Epic_StarFall_182
+  - first:
+      213: -2310531029310236026
+    second: Staff_Epic_StarFall_183
+  - first:
+      213: 7978491127580452867
+    second: Staff_Epic_StarFall_184
+  - first:
+      213: 6905245522336907585
+    second: Staff_Epic_StarFall_185
+  - first:
+      213: -8596270636821099941
+    second: Staff_Epic_StarFall_186
+  - first:
+      213: 3632636412275638151
+    second: Staff_Epic_StarFall_187
+  - first:
+      213: 3520761951220956664
+    second: Staff_Epic_StarFall_188
+  - first:
+      213: 1182606801530767754
+    second: Staff_Epic_StarFall_189
+  - first:
+      213: 4842276582219254507
+    second: Staff_Epic_StarFall_190
+  - first:
+      213: 2939782783608953311
+    second: Staff_Epic_StarFall_191
+  - first:
+      213: 1761230471812076706
+    second: Staff_Epic_StarFall_192
+  - first:
+      213: 1801548164889265147
+    second: Staff_Epic_StarFall_193
+  - first:
+      213: 6021122545835995605
+    second: Staff_Epic_StarFall_194
+  - first:
+      213: 8925930300585184717
+    second: Staff_Epic_StarFall_195
+  - first:
+      213: 8682954898182577561
+    second: Staff_Epic_StarFall_196
+  - first:
+      213: 728789716438288920
+    second: Staff_Epic_StarFall_197
+  - first:
+      213: 8526113283062883993
+    second: Staff_Epic_StarFall_198
+  - first:
+      213: -5953914336103466919
+    second: Staff_Epic_StarFall_199
+  - first:
+      213: -8250458757799730716
+    second: Staff_Epic_StarFall_200
+  - first:
+      213: 2287749592291474978
+    second: Staff_Epic_StarFall_201
+  - first:
+      213: 7164928357752286255
+    second: Staff_Epic_StarFall_202
+  - first:
+      213: -2250140294826404162
+    second: Staff_Epic_StarFall_203
+  - first:
+      213: 8714670076069380919
+    second: Staff_Epic_StarFall_204
+  - first:
+      213: 4933629156883611887
+    second: Staff_Epic_StarFall_205
+  - first:
+      213: -7584410523800357808
+    second: Staff_Epic_StarFall_206
+  - first:
+      213: -2445311976265008573
+    second: Staff_Epic_StarFall_207
+  - first:
+      213: 2721025823741550857
+    second: Staff_Epic_StarFall_208
+  - first:
+      213: 2229871249001116330
+    second: Staff_Epic_StarFall_209
+  - first:
+      213: -4427042456174763776
+    second: Staff_Epic_StarFall_210
+  - first:
+      213: 4285450070932853107
+    second: Staff_Epic_StarFall_211
+  - first:
+      213: 7978399754119646325
+    second: Staff_Epic_StarFall_212
+  - first:
+      213: 5236257534365984286
+    second: Staff_Epic_StarFall_213
+  - first:
+      213: 1468112214131264618
+    second: Staff_Epic_StarFall_214
+  - first:
+      213: -3988583905761659032
+    second: Staff_Epic_StarFall_215
+  - first:
+      213: 3893679282863385860
+    second: Staff_Epic_StarFall_216
+  - first:
+      213: -6845180226672105328
+    second: Staff_Epic_StarFall_217
+  - first:
+      213: 309699834888977666
+    second: Staff_Epic_StarFall_218
+  - first:
+      213: 8435144178321276083
+    second: Staff_Epic_StarFall_219
+  - first:
+      213: 6517493632399191819
+    second: Staff_Epic_StarFall_220
+  - first:
+      213: 6640172782308187375
+    second: Staff_Epic_StarFall_221
+  - first:
+      213: 2905550744867156847
+    second: Staff_Epic_StarFall_222
+  - first:
+      213: 6736842163942725282
+    second: Staff_Epic_StarFall_223
+  - first:
+      213: 4591243509482892539
+    second: Staff_Epic_StarFall_224
+  - first:
+      213: 2752017201430749249
+    second: Staff_Epic_StarFall_225
+  - first:
+      213: 579617818519626944
+    second: Staff_Epic_StarFall_226
+  - first:
+      213: -3573157080653809662
+    second: Staff_Epic_StarFall_227
+  - first:
+      213: -3242944261706102075
+    second: Staff_Epic_StarFall_228
+  - first:
+      213: 9021865390930063780
+    second: Staff_Epic_StarFall_229
+  - first:
+      213: -6821767640896812772
+    second: Staff_Epic_StarFall_230
+  - first:
+      213: -2798443632695848775
+    second: Staff_Epic_StarFall_231
+  - first:
+      213: -3427340266959942468
+    second: Staff_Epic_StarFall_232
+  - first:
+      213: -5638511515398868451
+    second: Staff_Epic_StarFall_233
+  - first:
+      213: 1795310469390561727
+    second: Staff_Epic_StarFall_234
+  - first:
+      213: -2955512405526244969
+    second: Staff_Epic_StarFall_235
+  - first:
+      213: 8703725483351339293
+    second: Staff_Epic_StarFall_236
+  - first:
+      213: -1428891302897924664
+    second: Staff_Epic_StarFall_237
+  - first:
+      213: 6611151959984876035
+    second: Staff_Epic_StarFall_238
+  - first:
+      213: 6760482637394051009
+    second: Staff_Epic_StarFall_239
+  - first:
+      213: -3169453858726752316
+    second: Staff_Epic_StarFall_240
+  - first:
+      213: 1686662301269999363
+    second: Staff_Epic_StarFall_241
+  - first:
+      213: -9117436344657383128
+    second: Staff_Epic_StarFall_242
+  - first:
+      213: 2871112445935428211
+    second: Staff_Epic_StarFall_243
+  - first:
+      213: -7741283074338691
+    second: Staff_Epic_StarFall_244
+  - first:
+      213: 4698065682280865816
+    second: Staff_Epic_StarFall_245
+  - first:
+      213: -7566818308189182013
+    second: Staff_Epic_StarFall_246
+  - first:
+      213: -3910762101241871569
+    second: Staff_Epic_StarFall_247
+  - first:
+      213: 472110333145579310
+    second: Staff_Epic_StarFall_248
+  - first:
+      213: -6877689142427371466
+    second: Staff_Epic_StarFall_249
+  - first:
+      213: 54353890291053239
+    second: Staff_Epic_StarFall_250
+  - first:
+      213: -7708523074024110248
+    second: Staff_Epic_StarFall_251
+  - first:
+      213: 351933232265480149
+    second: Staff_Epic_StarFall_252
+  - first:
+      213: 7004837082291282563
+    second: Staff_Epic_StarFall_253
+  - first:
+      213: 2074948608911064346
+    second: Staff_Epic_StarFall_254
+  - first:
+      213: -7878194696290672771
+    second: Staff_Epic_StarFall_255
+  - first:
+      213: 7397208533467404935
+    second: Staff_Epic_StarFall_256
+  - first:
+      213: -8399573672312490213
+    second: Staff_Epic_StarFall_257
+  - first:
+      213: 4994718557350369672
+    second: Staff_Epic_StarFall_258
+  - first:
+      213: -920155061257622693
+    second: Staff_Epic_StarFall_259
+  - first:
+      213: 960712732077870310
+    second: Staff_Epic_StarFall_260
+  - first:
+      213: -4298075410261648149
+    second: Staff_Epic_StarFall_261
+  - first:
+      213: 8066474784419567163
+    second: Staff_Epic_StarFall_262
+  - first:
+      213: -4296803131123525108
+    second: Staff_Epic_StarFall_263
+  - first:
+      213: -757352377309615990
+    second: Staff_Epic_StarFall_264
+  - first:
+      213: 5602342271510287122
+    second: Staff_Epic_StarFall_265
+  - first:
+      213: -7066311082140523340
+    second: Staff_Epic_StarFall_266
+  - first:
+      213: 781748479321757443
+    second: Staff_Epic_StarFall_267
+  - first:
+      213: 1941364678486830025
+    second: Staff_Epic_StarFall_268
+  - first:
+      213: -4306005778440407094
+    second: Staff_Epic_StarFall_269
+  - first:
+      213: -5733723424918380349
+    second: Staff_Epic_StarFall_270
+  - first:
+      213: 2295501343888337261
+    second: Staff_Epic_StarFall_271
+  - first:
+      213: 4863039507669597879
+    second: Staff_Epic_StarFall_272
+  - first:
+      213: -3242440539767341423
+    second: Staff_Epic_StarFall_273
+  - first:
+      213: 6380160755191752032
+    second: Staff_Epic_StarFall_274
+  - first:
+      213: 1986475013911875833
+    second: Staff_Epic_StarFall_275
+  - first:
+      213: 6514654589352719925
+    second: Staff_Epic_StarFall_276
+  - first:
+      213: 7859309887716243169
+    second: Staff_Epic_StarFall_277
+  - first:
+      213: -1044297921380813312
+    second: Staff_Epic_StarFall_278
+  - first:
+      213: -3777339450803114441
+    second: Staff_Epic_StarFall_279
+  - first:
+      213: -2635157226627701579
+    second: Staff_Epic_StarFall_280
+  - first:
+      213: 832829455404653708
+    second: Staff_Epic_StarFall_281
+  - first:
+      213: 8798786602489505791
+    second: Staff_Epic_StarFall_282
+  - first:
+      213: -7163534083862792998
+    second: Staff_Epic_StarFall_283
+  - first:
+      213: -7973831010944755163
+    second: Staff_Epic_StarFall_284
+  - first:
+      213: 3954749170249155730
+    second: Staff_Epic_StarFall_285
+  - first:
+      213: 6238065669921091304
+    second: Staff_Epic_StarFall_286
+  - first:
+      213: -1627592354643247459
+    second: Staff_Epic_StarFall_287
+  - first:
+      213: 2932612621265215771
+    second: Staff_Epic_StarFall_288
+  - first:
+      213: -738566154192750781
+    second: Staff_Epic_StarFall_289
+  - first:
+      213: -4819309756591080088
+    second: Staff_Epic_StarFall_290
+  - first:
+      213: 5948444545459883051
+    second: Staff_Epic_StarFall_291
+  - first:
+      213: 2472199649374504393
+    second: Staff_Epic_StarFall_292
+  - first:
+      213: -7944515128857644076
+    second: Staff_Epic_StarFall_293
+  - first:
+      213: 9056876668397842150
+    second: Staff_Epic_StarFall_294
+  - first:
+      213: -8931704169690019287
+    second: Staff_Epic_StarFall_295
+  - first:
+      213: -3300046799032796773
+    second: Staff_Epic_StarFall_296
+  - first:
+      213: 7464391846398954705
+    second: Staff_Epic_StarFall_297
+  - first:
+      213: 4439797217136177828
+    second: Staff_Epic_StarFall_298
+  - first:
+      213: -4660264113957037018
+    second: Staff_Epic_StarFall_299
+  - first:
+      213: -6314744734658813706
+    second: Staff_Epic_StarFall_300
+  - first:
+      213: 5019045664256821756
+    second: Staff_Epic_StarFall_301
+  - first:
+      213: -8693746369863608650
+    second: Staff_Epic_StarFall_302
+  - first:
+      213: 1123498086057352893
+    second: Staff_Epic_StarFall_303
+  - first:
+      213: 635514610062501622
+    second: Staff_Epic_StarFall_304
+  - first:
+      213: -8386698616522157964
+    second: Staff_Epic_StarFall_305
+  - first:
+      213: -3332699487326615404
+    second: Staff_Epic_StarFall_306
+  - first:
+      213: 5801488689499155701
+    second: Staff_Epic_StarFall_307
+  - first:
+      213: -5014958969835017651
+    second: Staff_Epic_StarFall_308
+  - first:
+      213: 7744809004148505840
+    second: Staff_Epic_StarFall_309
+  - first:
+      213: 5696220235101819963
+    second: Staff_Epic_StarFall_310
+  - first:
+      213: 3529242965578809645
+    second: Staff_Epic_StarFall_311
+  - first:
+      213: -4611417609652204687
+    second: Staff_Epic_StarFall_312
+  - first:
+      213: 8532113908745877635
+    second: Staff_Epic_StarFall_313
+  - first:
+      213: 6198799723393050441
+    second: Staff_Epic_StarFall_314
+  - first:
+      213: -7208649723852791809
+    second: Staff_Epic_StarFall_315
+  - first:
+      213: -6406309559983614995
+    second: Staff_Epic_StarFall_316
+  - first:
+      213: -7367204500390491527
+    second: Staff_Epic_StarFall_317
+  - first:
+      213: -3349046627419338824
+    second: Staff_Epic_StarFall_318
+  - first:
+      213: 3265986925898628698
+    second: Staff_Epic_StarFall_319
+  - first:
+      213: 5640044814695049691
+    second: Staff_Epic_StarFall_320
+  - first:
+      213: 3011532271974268765
+    second: Staff_Epic_StarFall_321
+  - first:
+      213: -481713715979377204
+    second: Staff_Epic_StarFall_322
+  - first:
+      213: -6869081289677774256
+    second: Staff_Epic_StarFall_323
+  - first:
+      213: -7714965256423799815
+    second: Staff_Epic_StarFall_324
+  - first:
+      213: 4101279357278647881
+    second: Staff_Epic_StarFall_325
+  - first:
+      213: -267389136906012380
+    second: Staff_Epic_StarFall_326
+  - first:
+      213: 1747471944488508151
+    second: Staff_Epic_StarFall_327
+  - first:
+      213: -7452789105627023514
+    second: Staff_Epic_StarFall_328
+  - first:
+      213: 9175007441840021329
+    second: Staff_Epic_StarFall_329
+  - first:
+      213: 3430665675639799003
+    second: Staff_Epic_StarFall_330
+  - first:
+      213: -5675873651243334019
+    second: Staff_Epic_StarFall_331
+  - first:
+      213: 6246104588406688310
+    second: Staff_Epic_StarFall_332
+  - first:
+      213: 1452333865859995222
+    second: Staff_Epic_StarFall_333
+  - first:
+      213: 5692690047908047348
+    second: Staff_Epic_StarFall_334
+  - first:
+      213: 2253830211369859135
+    second: Staff_Epic_StarFall_335
+  - first:
+      213: -8077710682339374517
+    second: Staff_Epic_StarFall_336
+  - first:
+      213: -7967304161168486801
+    second: Staff_Epic_StarFall_337
+  - first:
+      213: 5138273742058447027
+    second: Staff_Epic_StarFall_338
+  - first:
+      213: 3111581496149180065
+    second: Staff_Epic_StarFall_339
+  - first:
+      213: -4261736367197624880
+    second: Staff_Epic_StarFall_340
+  - first:
+      213: 4682712287281843899
+    second: Staff_Epic_StarFall_341
+  - first:
+      213: -9038725650818164432
+    second: Staff_Epic_StarFall_342
+  - first:
+      213: -3227471286646258584
+    second: Staff_Epic_StarFall_343
+  - first:
+      213: -1060121110464863844
+    second: Staff_Epic_StarFall_344
+  - first:
+      213: -4379697020381682193
+    second: Staff_Epic_StarFall_345
+  - first:
+      213: 4572120821595098124
+    second: Staff_Epic_StarFall_346
+  - first:
+      213: -444146290142420882
+    second: Staff_Epic_StarFall_347
+  - first:
+      213: -5726409698991557812
+    second: Staff_Epic_StarFall_348
+  - first:
+      213: -8206847617058395898
+    second: Staff_Epic_StarFall_349
+  - first:
+      213: -5707465823903780319
+    second: Staff_Epic_StarFall_350
+  - first:
+      213: -2913918266341580061
+    second: Staff_Epic_StarFall_351
+  - first:
+      213: -3741596842985398321
+    second: Staff_Epic_StarFall_352
+  - first:
+      213: 3338321776746393715
+    second: Staff_Epic_StarFall_353
+  - first:
+      213: -4408844389317814233
+    second: Staff_Epic_StarFall_354
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1548
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 431c6ea94112ff241b8939a668a41cdf
+      internalID: -1630350773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_001
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1548
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58769cd566adad247ba3b9012e7c1160
+      internalID: 1998665406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_002
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1548
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cbd21bfec2b2c44d996d690af844d0d
+      internalID: 360213010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_003
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1548
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c5ad0565c8b485488843df362b09303
+      internalID: 380331754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_004
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1548
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ae4789239ba09845a760ccb5d00d3a3
+      internalID: -909481241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_005
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1548
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c4ded061b7109b4da6845bd7b6e4160
+      internalID: -41857615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_006
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 1548
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebb7790d31510e245810cbabcf47d174
+      internalID: -639766184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_007
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1548
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5f97a1df9a8bc74b9b45616bcf08a9b
+      internalID: 42157249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1376
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9010d16323fae7a448b8eb9e9ca0d2bd
+      internalID: -1887744806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_009
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1376
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc9434b4cd0947b4dae8ebed11a73d46
+      internalID: -1300286979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_010
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1376
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4b12f4bc01917848b2868617014c807
+      internalID: 978995727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_011
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1376
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1074923677130044e8c8ab8fdcb08d02
+      internalID: -1699342655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_012
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1376
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b7636b47637844408b2604e3e5ef33b
+      internalID: -2095870543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_013
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1376
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1080b08ce199a5a40b8270a98b037de9
+      internalID: 2022432163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_014
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 1376
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a72a7ed2e6c92e6478cca81c762a4c78
+      internalID: -1380573752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_015
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1376
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22529fba664532542845f97f0406e347
+      internalID: -194057322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1204
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79d5b87c6d848ae44a30a5252a8b32f8
+      internalID: -31075077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_017
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1204
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3957f4a13e58c9f4b8dd38c8b1cb4128
+      internalID: 803174104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_018
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1204
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8c3abd67a2b8b84389d4808e5c101c3
+      internalID: 1553362293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_019
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1204
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c0efa76891c41a4eb6799a333bffe9c
+      internalID: 1258025656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_020
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1204
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef730d58efc3d1b44afb09dfe1011634
+      internalID: 1214188530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_021
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1204
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bb428000c6631a4581501a1e9759ee2
+      internalID: 938947589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_022
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 1204
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a41733fc9838cf4ea10ab02a4a8f3a9
+      internalID: -2005260150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_023
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1204
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e8486cf9c61d746aa5e16d4133f073
+      internalID: -533466997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1032
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0425718ea9dac7408c3fdfe241bf0eb
+      internalID: 730862798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_025
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1032
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72a8bcf2720ef70448446a55759e24bf
+      internalID: -495360161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_026
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1032
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966d0537f910bc1498e110b80f53f077
+      internalID: 1357894847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_027
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 1032
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee8d75833486e9f408bd534878748cf3
+      internalID: 1154550554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_028
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 1032
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfad07fdddd935349bb570ec511b206f
+      internalID: 43339905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_029
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1032
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf7ac8f16d92dbe479df3e97f873808e
+      internalID: -1671732139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_030
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 1032
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a86ff54d002382044b62092d61117ed3
+      internalID: -180573760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_031
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 1032
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c7a32b1a28383429c363a603bdcadb
+      internalID: 1682284526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 860
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbd45d6a877f7f54192711c6f5fdc853
+      internalID: -3840877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_033
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 860
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcfd9d985e20b4c47bb442c36414dfef
+      internalID: 139414761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_034
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 860
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1728b0a5e01c0f4f8c87db037b6e236
+      internalID: 1124393665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_035
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 860
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8307b2ffe7d2e549a419bf5d5f8b113
+      internalID: -1892516355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_036
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 860
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f28097ec21150ab47ac317e20993bceb
+      internalID: 2115557314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_037
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 860
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a3cc015be1d1284d930c2992f51945f
+      internalID: -351238876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_038
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 860
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2da801d1e2a92884e830116e339c0efc
+      internalID: -419041599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_039
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 860
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 368de0c8f99e5ee48b4e1237561ef38a
+      internalID: 1123003109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 688
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746cb325b15aa784694ba1edae7330f9
+      internalID: 1883624052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_041
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 688
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f378299e52405bb428006850075843cc
+      internalID: -1892028900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_042
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 688
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff0d489fc643b1408244b063678d601
+      internalID: -328664552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_043
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 688
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a3954509e9974342b976cdb357ef281
+      internalID: -179038521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_044
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 688
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b429858bb67969b4f8a17d757fe07546
+      internalID: -94468632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_045
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 688
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67b332aca06f7ef46ab1ce7ceb60bd77
+      internalID: 836556900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_046
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 688
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2af8c4a68030ed84780b939fc8445634
+      internalID: -785467739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_047
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 688
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f42faeb9d3e7b2438d8f99223278c8c
+      internalID: 937169878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 516
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59a4d48bc4078594c8f2f55544176612
+      internalID: 1636531189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_049
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 516
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bea754d2b6e2f541be515da83b89c0c
+      internalID: 925805169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_050
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 516
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cd1d4262f867e54ea92523c34e3a5fe
+      internalID: -463395342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_051
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 516
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e988148f9a64fa34883e334621728695
+      internalID: 1155478141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_052
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 516
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29b2686e067156e4f90ab417bb1b6298
+      internalID: -612584382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_053
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 516
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d30e457a3f6b7845b7b9e517accf44b
+      internalID: -1886947735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_054
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 516
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa112ebd4cc87c947a606331849efe4d
+      internalID: 140790756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_055
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 516
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45e61157f30fd0646810a639f4d4103f
+      internalID: -1816527318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 344
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef500c85e31d3ec459b183217d60d123
+      internalID: -86711842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_057
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 344
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e76f59ec411623345a4a316412498562
+      internalID: 665551874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_058
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 344
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc5b5b6e422506648ad0cdcd329a01e8
+      internalID: -1407431404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_059
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 344
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a27f097dc05dde743a2effd57ac93fb8
+      internalID: 785878358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_060
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 344
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e5e30ecbcfbb44ea8ffc13749390ca
+      internalID: -1232152183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_061
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 344
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d14a432c9799421478c7cd5aeba35ff9
+      internalID: 1524707173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_062
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 344
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8066ce1f6bfff643965429116ca4cab
+      internalID: -94694401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_063
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 344
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84f9183ecc818f1429dd0af761f533c1
+      internalID: -222535464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_064
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 172
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 054d24985a5459c4c9f78639dd1147fe
+      internalID: -1851547116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_065
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 172
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a30ae94e67425e48b3047c09552f06d
+      internalID: -739784372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_066
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 172
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0b47c85800f9e848901cae636ae134a
+      internalID: -2018341624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_067
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 172
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2511a5aef5ed10e4cb90c8a8f3f45d0c
+      internalID: 1864434902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_068
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 172
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9d2eda87ef971f4a87df287dbfb5c69
+      internalID: -745015391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_069
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 172
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccbcf5cecd1bce441bbdaa513206b59c
+      internalID: -1709100322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_070
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 172
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 734716b08a866484eacf4f5ffe52ce6c
+      internalID: -502810886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_071
+      rect:
+        serializedVersion: 2
+        x: 1624
+        y: 172
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56ebe677a2c38c841a4bca1984400a24
+      internalID: -709248994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d70dc33f568a86b4190ef550e5b4d5b5
+      internalID: 871169959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_073
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 0
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccc0733f76a746f4788d03c32c076f4b
+      internalID: -1530422950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_074
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 0
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04eeeb74e845f614a93d9a6ecde30830
+      internalID: 190001696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_StarFall_075
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 0
+        width: 232
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5344828, y: 0.12790698}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f4fb5be30e8add4eb8d3a2fd88d9bbe
+      internalID: 839913193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e62f0880eac5c7f4da3d1fff1d2333c6
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Epic_StarFall_0: 25941690409035872
+      Staff_Epic_StarFall_000: -1630350773
+      Staff_Epic_StarFall_001: 1998665406
+      Staff_Epic_StarFall_002: 360213010
+      Staff_Epic_StarFall_003: 380331754
+      Staff_Epic_StarFall_004: -909481241
+      Staff_Epic_StarFall_005: -41857615
+      Staff_Epic_StarFall_006: -639766184
+      Staff_Epic_StarFall_007: 42157249
+      Staff_Epic_StarFall_008: -1887744806
+      Staff_Epic_StarFall_009: -1300286979
+      Staff_Epic_StarFall_010: 978995727
+      Staff_Epic_StarFall_011: -1699342655
+      Staff_Epic_StarFall_012: -2095870543
+      Staff_Epic_StarFall_013: 2022432163
+      Staff_Epic_StarFall_014: -1380573752
+      Staff_Epic_StarFall_015: -194057322
+      Staff_Epic_StarFall_016: -31075077
+      Staff_Epic_StarFall_017: 803174104
+      Staff_Epic_StarFall_018: 1553362293
+      Staff_Epic_StarFall_019: 1258025656
+      Staff_Epic_StarFall_020: 1214188530
+      Staff_Epic_StarFall_021: 938947589
+      Staff_Epic_StarFall_022: -2005260150
+      Staff_Epic_StarFall_023: -533466997
+      Staff_Epic_StarFall_024: 730862798
+      Staff_Epic_StarFall_025: -495360161
+      Staff_Epic_StarFall_026: 1357894847
+      Staff_Epic_StarFall_027: 1154550554
+      Staff_Epic_StarFall_028: 43339905
+      Staff_Epic_StarFall_029: -1671732139
+      Staff_Epic_StarFall_030: -180573760
+      Staff_Epic_StarFall_031: 1682284526
+      Staff_Epic_StarFall_032: -3840877
+      Staff_Epic_StarFall_033: 139414761
+      Staff_Epic_StarFall_034: 1124393665
+      Staff_Epic_StarFall_035: -1892516355
+      Staff_Epic_StarFall_036: 2115557314
+      Staff_Epic_StarFall_037: -351238876
+      Staff_Epic_StarFall_038: -419041599
+      Staff_Epic_StarFall_039: 1123003109
+      Staff_Epic_StarFall_040: 1883624052
+      Staff_Epic_StarFall_041: -1892028900
+      Staff_Epic_StarFall_042: -328664552
+      Staff_Epic_StarFall_043: -179038521
+      Staff_Epic_StarFall_044: -94468632
+      Staff_Epic_StarFall_045: 836556900
+      Staff_Epic_StarFall_046: -785467739
+      Staff_Epic_StarFall_047: 937169878
+      Staff_Epic_StarFall_048: 1636531189
+      Staff_Epic_StarFall_049: 925805169
+      Staff_Epic_StarFall_050: -463395342
+      Staff_Epic_StarFall_051: 1155478141
+      Staff_Epic_StarFall_052: -612584382
+      Staff_Epic_StarFall_053: -1886947735
+      Staff_Epic_StarFall_054: 140790756
+      Staff_Epic_StarFall_055: -1816527318
+      Staff_Epic_StarFall_056: -86711842
+      Staff_Epic_StarFall_057: 665551874
+      Staff_Epic_StarFall_058: -1407431404
+      Staff_Epic_StarFall_059: 785878358
+      Staff_Epic_StarFall_060: -1232152183
+      Staff_Epic_StarFall_061: 1524707173
+      Staff_Epic_StarFall_062: -94694401
+      Staff_Epic_StarFall_063: -222535464
+      Staff_Epic_StarFall_064: -1851547116
+      Staff_Epic_StarFall_065: -739784372
+      Staff_Epic_StarFall_066: -2018341624
+      Staff_Epic_StarFall_067: 1864434902
+      Staff_Epic_StarFall_068: -745015391
+      Staff_Epic_StarFall_069: -1709100322
+      Staff_Epic_StarFall_070: -502810886
+      Staff_Epic_StarFall_071: -709248994
+      Staff_Epic_StarFall_072: 871169959
+      Staff_Epic_StarFall_073: -1530422950
+      Staff_Epic_StarFall_074: 190001696
+      Staff_Epic_StarFall_075: 839913193
+      Staff_Epic_StarFall_1: -101667548747122252
+      Staff_Epic_StarFall_10: 3998383400785897316
+      Staff_Epic_StarFall_100: -4394011202205103049
+      Staff_Epic_StarFall_101: 7727507353672598665
+      Staff_Epic_StarFall_102: 4079306870869787035
+      Staff_Epic_StarFall_103: 6662161738858708287
+      Staff_Epic_StarFall_104: 2507718608066074299
+      Staff_Epic_StarFall_105: 6451521904290934940
+      Staff_Epic_StarFall_106: 7716456092813496800
+      Staff_Epic_StarFall_107: 7439546236834654118
+      Staff_Epic_StarFall_108: 5499388781070354785
+      Staff_Epic_StarFall_109: -4480441082892921574
+      Staff_Epic_StarFall_11: 6559369059988695575
+      Staff_Epic_StarFall_110: -5616693426653190674
+      Staff_Epic_StarFall_111: 256070253438696980
+      Staff_Epic_StarFall_112: -7091875434000016297
+      Staff_Epic_StarFall_113: 3723184376842610842
+      Staff_Epic_StarFall_114: 6830426073749792841
+      Staff_Epic_StarFall_115: 7892400469535427445
+      Staff_Epic_StarFall_116: 9093297081760688502
+      Staff_Epic_StarFall_117: 315715689703972286
+      Staff_Epic_StarFall_118: -190516553959954023
+      Staff_Epic_StarFall_119: 480403826575447214
+      Staff_Epic_StarFall_12: -3040850526130699433
+      Staff_Epic_StarFall_120: 6085693646596294574
+      Staff_Epic_StarFall_121: -8274170375137811864
+      Staff_Epic_StarFall_122: 10962338492773349
+      Staff_Epic_StarFall_123: 2086290488409107984
+      Staff_Epic_StarFall_124: 4372493059056503665
+      Staff_Epic_StarFall_125: -8823809057389967655
+      Staff_Epic_StarFall_126: -7393772728662798023
+      Staff_Epic_StarFall_127: 3850529769026461767
+      Staff_Epic_StarFall_128: -1671788065770281900
+      Staff_Epic_StarFall_129: -9155272161424790916
+      Staff_Epic_StarFall_13: 2028973685417460206
+      Staff_Epic_StarFall_130: 2766807339495872511
+      Staff_Epic_StarFall_131: 1054010341435339164
+      Staff_Epic_StarFall_132: 2091963882620377165
+      Staff_Epic_StarFall_133: 5060214585127169665
+      Staff_Epic_StarFall_134: -5803547899876999765
+      Staff_Epic_StarFall_135: -1454134300037188289
+      Staff_Epic_StarFall_136: 5473180023908773958
+      Staff_Epic_StarFall_137: -8914043592155930545
+      Staff_Epic_StarFall_138: -5900085340754568460
+      Staff_Epic_StarFall_139: 5573915428857107423
+      Staff_Epic_StarFall_14: -2956337323017583904
+      Staff_Epic_StarFall_140: -7320316956172515517
+      Staff_Epic_StarFall_141: 2727372321876137906
+      Staff_Epic_StarFall_142: 5626867642344087946
+      Staff_Epic_StarFall_143: 8864595110429952844
+      Staff_Epic_StarFall_144: -5000681699548248454
+      Staff_Epic_StarFall_145: 1317686648939527396
+      Staff_Epic_StarFall_146: -1694616445951094836
+      Staff_Epic_StarFall_147: -2721150432449708472
+      Staff_Epic_StarFall_148: -3920082119696802157
+      Staff_Epic_StarFall_149: -9029657864945811427
+      Staff_Epic_StarFall_15: 2880823561149327542
+      Staff_Epic_StarFall_150: -3456661876036620511
+      Staff_Epic_StarFall_151: -7329578143770569629
+      Staff_Epic_StarFall_152: 596868015346875434
+      Staff_Epic_StarFall_153: 5141125577068018526
+      Staff_Epic_StarFall_154: 2156619461966928882
+      Staff_Epic_StarFall_155: 8854132730470275488
+      Staff_Epic_StarFall_156: 6182517341367055455
+      Staff_Epic_StarFall_157: 5835709570922068696
+      Staff_Epic_StarFall_158: 4331746583621957757
+      Staff_Epic_StarFall_159: -666856585180140669
+      Staff_Epic_StarFall_16: 2262912028381813952
+      Staff_Epic_StarFall_160: 6075957999102276128
+      Staff_Epic_StarFall_161: -3795643704896187142
+      Staff_Epic_StarFall_162: -317096508391670354
+      Staff_Epic_StarFall_163: 6369352545350507417
+      Staff_Epic_StarFall_164: 4971579677542944154
+      Staff_Epic_StarFall_165: -3121210463546239561
+      Staff_Epic_StarFall_166: 7023258268422193312
+      Staff_Epic_StarFall_167: 5244859087598050652
+      Staff_Epic_StarFall_168: 1366629958497519947
+      Staff_Epic_StarFall_169: -1795455329783359035
+      Staff_Epic_StarFall_17: -6205638736687273706
+      Staff_Epic_StarFall_170: -997453183095696638
+      Staff_Epic_StarFall_171: 2940590692670025915
+      Staff_Epic_StarFall_172: -397460413433692152
+      Staff_Epic_StarFall_173: 6046952198244428418
+      Staff_Epic_StarFall_174: -1704831911995079438
+      Staff_Epic_StarFall_175: -6030257638866103159
+      Staff_Epic_StarFall_176: -8661597846250210758
+      Staff_Epic_StarFall_177: 3470451110620007859
+      Staff_Epic_StarFall_178: -5537439804496787529
+      Staff_Epic_StarFall_179: -6089460423290054205
+      Staff_Epic_StarFall_18: 5085976284945366692
+      Staff_Epic_StarFall_180: -6495602726116803404
+      Staff_Epic_StarFall_181: 6984847509848028646
+      Staff_Epic_StarFall_182: -8316852204375400098
+      Staff_Epic_StarFall_183: -2310531029310236026
+      Staff_Epic_StarFall_184: 7978491127580452867
+      Staff_Epic_StarFall_185: 6905245522336907585
+      Staff_Epic_StarFall_186: -8596270636821099941
+      Staff_Epic_StarFall_187: 3632636412275638151
+      Staff_Epic_StarFall_188: 3520761951220956664
+      Staff_Epic_StarFall_189: 1182606801530767754
+      Staff_Epic_StarFall_19: 1872514626444280325
+      Staff_Epic_StarFall_190: 4842276582219254507
+      Staff_Epic_StarFall_191: 2939782783608953311
+      Staff_Epic_StarFall_192: 1761230471812076706
+      Staff_Epic_StarFall_193: 1801548164889265147
+      Staff_Epic_StarFall_194: 6021122545835995605
+      Staff_Epic_StarFall_195: 8925930300585184717
+      Staff_Epic_StarFall_196: 8682954898182577561
+      Staff_Epic_StarFall_197: 728789716438288920
+      Staff_Epic_StarFall_198: 8526113283062883993
+      Staff_Epic_StarFall_199: -5953914336103466919
+      Staff_Epic_StarFall_2: -7347230988377457284
+      Staff_Epic_StarFall_20: -1477062031818030433
+      Staff_Epic_StarFall_200: -8250458757799730716
+      Staff_Epic_StarFall_201: 2287749592291474978
+      Staff_Epic_StarFall_202: 7164928357752286255
+      Staff_Epic_StarFall_203: -2250140294826404162
+      Staff_Epic_StarFall_204: 8714670076069380919
+      Staff_Epic_StarFall_205: 4933629156883611887
+      Staff_Epic_StarFall_206: -7584410523800357808
+      Staff_Epic_StarFall_207: -2445311976265008573
+      Staff_Epic_StarFall_208: 2721025823741550857
+      Staff_Epic_StarFall_209: 2229871249001116330
+      Staff_Epic_StarFall_21: -8447513490650804597
+      Staff_Epic_StarFall_210: -4427042456174763776
+      Staff_Epic_StarFall_211: 4285450070932853107
+      Staff_Epic_StarFall_212: 7978399754119646325
+      Staff_Epic_StarFall_213: 5236257534365984286
+      Staff_Epic_StarFall_214: 1468112214131264618
+      Staff_Epic_StarFall_215: -3988583905761659032
+      Staff_Epic_StarFall_216: 3893679282863385860
+      Staff_Epic_StarFall_217: -6845180226672105328
+      Staff_Epic_StarFall_218: 309699834888977666
+      Staff_Epic_StarFall_219: 8435144178321276083
+      Staff_Epic_StarFall_22: -1634212269389815864
+      Staff_Epic_StarFall_220: 6517493632399191819
+      Staff_Epic_StarFall_221: 6640172782308187375
+      Staff_Epic_StarFall_222: 2905550744867156847
+      Staff_Epic_StarFall_223: 6736842163942725282
+      Staff_Epic_StarFall_224: 4591243509482892539
+      Staff_Epic_StarFall_225: 2752017201430749249
+      Staff_Epic_StarFall_226: 579617818519626944
+      Staff_Epic_StarFall_227: -3573157080653809662
+      Staff_Epic_StarFall_228: -3242944261706102075
+      Staff_Epic_StarFall_229: 9021865390930063780
+      Staff_Epic_StarFall_23: 8007201691142938107
+      Staff_Epic_StarFall_230: -6821767640896812772
+      Staff_Epic_StarFall_231: -2798443632695848775
+      Staff_Epic_StarFall_232: -3427340266959942468
+      Staff_Epic_StarFall_233: -5638511515398868451
+      Staff_Epic_StarFall_234: 1795310469390561727
+      Staff_Epic_StarFall_235: -2955512405526244969
+      Staff_Epic_StarFall_236: 8703725483351339293
+      Staff_Epic_StarFall_237: -1428891302897924664
+      Staff_Epic_StarFall_238: 6611151959984876035
+      Staff_Epic_StarFall_239: 6760482637394051009
+      Staff_Epic_StarFall_24: -735314575509350809
+      Staff_Epic_StarFall_240: -3169453858726752316
+      Staff_Epic_StarFall_241: 1686662301269999363
+      Staff_Epic_StarFall_242: -9117436344657383128
+      Staff_Epic_StarFall_243: 2871112445935428211
+      Staff_Epic_StarFall_244: -7741283074338691
+      Staff_Epic_StarFall_245: 4698065682280865816
+      Staff_Epic_StarFall_246: -7566818308189182013
+      Staff_Epic_StarFall_247: -3910762101241871569
+      Staff_Epic_StarFall_248: 472110333145579310
+      Staff_Epic_StarFall_249: -6877689142427371466
+      Staff_Epic_StarFall_25: 7887034345454799927
+      Staff_Epic_StarFall_250: 54353890291053239
+      Staff_Epic_StarFall_251: -7708523074024110248
+      Staff_Epic_StarFall_252: 351933232265480149
+      Staff_Epic_StarFall_253: 7004837082291282563
+      Staff_Epic_StarFall_254: 2074948608911064346
+      Staff_Epic_StarFall_255: -7878194696290672771
+      Staff_Epic_StarFall_256: 7397208533467404935
+      Staff_Epic_StarFall_257: -8399573672312490213
+      Staff_Epic_StarFall_258: 4994718557350369672
+      Staff_Epic_StarFall_259: -920155061257622693
+      Staff_Epic_StarFall_26: -679800101766641408
+      Staff_Epic_StarFall_260: 960712732077870310
+      Staff_Epic_StarFall_261: -4298075410261648149
+      Staff_Epic_StarFall_262: 8066474784419567163
+      Staff_Epic_StarFall_263: -4296803131123525108
+      Staff_Epic_StarFall_264: -757352377309615990
+      Staff_Epic_StarFall_265: 5602342271510287122
+      Staff_Epic_StarFall_266: -7066311082140523340
+      Staff_Epic_StarFall_267: 781748479321757443
+      Staff_Epic_StarFall_268: 1941364678486830025
+      Staff_Epic_StarFall_269: -4306005778440407094
+      Staff_Epic_StarFall_27: 829177217102309929
+      Staff_Epic_StarFall_270: -5733723424918380349
+      Staff_Epic_StarFall_271: 2295501343888337261
+      Staff_Epic_StarFall_272: 4863039507669597879
+      Staff_Epic_StarFall_273: -3242440539767341423
+      Staff_Epic_StarFall_274: 6380160755191752032
+      Staff_Epic_StarFall_275: 1986475013911875833
+      Staff_Epic_StarFall_276: 6514654589352719925
+      Staff_Epic_StarFall_277: 7859309887716243169
+      Staff_Epic_StarFall_278: -1044297921380813312
+      Staff_Epic_StarFall_279: -3777339450803114441
+      Staff_Epic_StarFall_28: 9182440190986755095
+      Staff_Epic_StarFall_280: -2635157226627701579
+      Staff_Epic_StarFall_281: 832829455404653708
+      Staff_Epic_StarFall_282: 8798786602489505791
+      Staff_Epic_StarFall_283: -7163534083862792998
+      Staff_Epic_StarFall_284: -7973831010944755163
+      Staff_Epic_StarFall_285: 3954749170249155730
+      Staff_Epic_StarFall_286: 6238065669921091304
+      Staff_Epic_StarFall_287: -1627592354643247459
+      Staff_Epic_StarFall_288: 2932612621265215771
+      Staff_Epic_StarFall_289: -738566154192750781
+      Staff_Epic_StarFall_29: 8791003075887741128
+      Staff_Epic_StarFall_290: -4819309756591080088
+      Staff_Epic_StarFall_291: 5948444545459883051
+      Staff_Epic_StarFall_292: 2472199649374504393
+      Staff_Epic_StarFall_293: -7944515128857644076
+      Staff_Epic_StarFall_294: 9056876668397842150
+      Staff_Epic_StarFall_295: -8931704169690019287
+      Staff_Epic_StarFall_296: -3300046799032796773
+      Staff_Epic_StarFall_297: 7464391846398954705
+      Staff_Epic_StarFall_298: 4439797217136177828
+      Staff_Epic_StarFall_299: -4660264113957037018
+      Staff_Epic_StarFall_3: 6885150587484284387
+      Staff_Epic_StarFall_30: -2814471930491230080
+      Staff_Epic_StarFall_300: -6314744734658813706
+      Staff_Epic_StarFall_301: 5019045664256821756
+      Staff_Epic_StarFall_302: -8693746369863608650
+      Staff_Epic_StarFall_303: 1123498086057352893
+      Staff_Epic_StarFall_304: 635514610062501622
+      Staff_Epic_StarFall_305: -8386698616522157964
+      Staff_Epic_StarFall_306: -3332699487326615404
+      Staff_Epic_StarFall_307: 5801488689499155701
+      Staff_Epic_StarFall_308: -5014958969835017651
+      Staff_Epic_StarFall_309: 7744809004148505840
+      Staff_Epic_StarFall_31: 8865086886149493161
+      Staff_Epic_StarFall_310: 5696220235101819963
+      Staff_Epic_StarFall_311: 3529242965578809645
+      Staff_Epic_StarFall_312: -4611417609652204687
+      Staff_Epic_StarFall_313: 8532113908745877635
+      Staff_Epic_StarFall_314: 6198799723393050441
+      Staff_Epic_StarFall_315: -7208649723852791809
+      Staff_Epic_StarFall_316: -6406309559983614995
+      Staff_Epic_StarFall_317: -7367204500390491527
+      Staff_Epic_StarFall_318: -3349046627419338824
+      Staff_Epic_StarFall_319: 3265986925898628698
+      Staff_Epic_StarFall_32: -2095757101890537526
+      Staff_Epic_StarFall_320: 5640044814695049691
+      Staff_Epic_StarFall_321: 3011532271974268765
+      Staff_Epic_StarFall_322: -481713715979377204
+      Staff_Epic_StarFall_323: -6869081289677774256
+      Staff_Epic_StarFall_324: -7714965256423799815
+      Staff_Epic_StarFall_325: 4101279357278647881
+      Staff_Epic_StarFall_326: -267389136906012380
+      Staff_Epic_StarFall_327: 1747471944488508151
+      Staff_Epic_StarFall_328: -7452789105627023514
+      Staff_Epic_StarFall_329: 9175007441840021329
+      Staff_Epic_StarFall_33: 7100946491434322627
+      Staff_Epic_StarFall_330: 3430665675639799003
+      Staff_Epic_StarFall_331: -5675873651243334019
+      Staff_Epic_StarFall_332: 6246104588406688310
+      Staff_Epic_StarFall_333: 1452333865859995222
+      Staff_Epic_StarFall_334: 5692690047908047348
+      Staff_Epic_StarFall_335: 2253830211369859135
+      Staff_Epic_StarFall_336: -8077710682339374517
+      Staff_Epic_StarFall_337: -7967304161168486801
+      Staff_Epic_StarFall_338: 5138273742058447027
+      Staff_Epic_StarFall_339: 3111581496149180065
+      Staff_Epic_StarFall_34: -4681876985899646821
+      Staff_Epic_StarFall_340: -4261736367197624880
+      Staff_Epic_StarFall_341: 4682712287281843899
+      Staff_Epic_StarFall_342: -9038725650818164432
+      Staff_Epic_StarFall_343: -3227471286646258584
+      Staff_Epic_StarFall_344: -1060121110464863844
+      Staff_Epic_StarFall_345: -4379697020381682193
+      Staff_Epic_StarFall_346: 4572120821595098124
+      Staff_Epic_StarFall_347: -444146290142420882
+      Staff_Epic_StarFall_348: -5726409698991557812
+      Staff_Epic_StarFall_349: -8206847617058395898
+      Staff_Epic_StarFall_35: 3136663447342533819
+      Staff_Epic_StarFall_350: -5707465823903780319
+      Staff_Epic_StarFall_351: -2913918266341580061
+      Staff_Epic_StarFall_352: -3741596842985398321
+      Staff_Epic_StarFall_353: 3338321776746393715
+      Staff_Epic_StarFall_354: -4408844389317814233
+      Staff_Epic_StarFall_36: 3065682293617014171
+      Staff_Epic_StarFall_37: 1709915938548767520
+      Staff_Epic_StarFall_38: -3975948242223211595
+      Staff_Epic_StarFall_39: 3730695317680890992
+      Staff_Epic_StarFall_4: 2973488616122511309
+      Staff_Epic_StarFall_40: -6444935427821321427
+      Staff_Epic_StarFall_41: 5271889870603310694
+      Staff_Epic_StarFall_42: 4840762407300367904
+      Staff_Epic_StarFall_43: -9144266548893209264
+      Staff_Epic_StarFall_44: 843511207955327211
+      Staff_Epic_StarFall_45: -7470833835491888224
+      Staff_Epic_StarFall_46: 6980498517188249251
+      Staff_Epic_StarFall_47: -5060016896726536178
+      Staff_Epic_StarFall_48: 4157238020044089209
+      Staff_Epic_StarFall_49: -4212140365711198629
+      Staff_Epic_StarFall_5: 6211958174000827504
+      Staff_Epic_StarFall_50: -5278029765188809404
+      Staff_Epic_StarFall_51: 1904069742104108946
+      Staff_Epic_StarFall_52: 4157348775457652902
+      Staff_Epic_StarFall_53: -3689623054232501945
+      Staff_Epic_StarFall_54: -4590719117637798475
+      Staff_Epic_StarFall_55: -1958902398271196905
+      Staff_Epic_StarFall_56: 5968141499145621563
+      Staff_Epic_StarFall_57: 5544685521408973153
+      Staff_Epic_StarFall_58: 67662097760011286
+      Staff_Epic_StarFall_59: -5334714024697368644
+      Staff_Epic_StarFall_6: 5402846291220464950
+      Staff_Epic_StarFall_60: -7716905558191112997
+      Staff_Epic_StarFall_61: 6087942609272604794
+      Staff_Epic_StarFall_62: 54397106480313759
+      Staff_Epic_StarFall_63: -6063557799452846863
+      Staff_Epic_StarFall_64: 6053330602432031704
+      Staff_Epic_StarFall_65: -5162114781883908405
+      Staff_Epic_StarFall_66: 8548766940503199180
+      Staff_Epic_StarFall_67: 8339895262129151244
+      Staff_Epic_StarFall_68: -515852523762881913
+      Staff_Epic_StarFall_69: -2132070762168001826
+      Staff_Epic_StarFall_7: 4768950718743798097
+      Staff_Epic_StarFall_70: 1550870859152685595
+      Staff_Epic_StarFall_71: -3041677219899132850
+      Staff_Epic_StarFall_72: 3906344017858347931
+      Staff_Epic_StarFall_73: 8948892169247677304
+      Staff_Epic_StarFall_74: -2024846280645733755
+      Staff_Epic_StarFall_75: 7590005946513703491
+      Staff_Epic_StarFall_76: 272458458104958713
+      Staff_Epic_StarFall_77: -7588890150837587068
+      Staff_Epic_StarFall_78: -5662148906869823494
+      Staff_Epic_StarFall_79: 629491063987465656
+      Staff_Epic_StarFall_8: 4656181105063818862
+      Staff_Epic_StarFall_80: -1003221622740458902
+      Staff_Epic_StarFall_81: 4770880749542708211
+      Staff_Epic_StarFall_82: -374226748624609100
+      Staff_Epic_StarFall_83: -6653325121218786890
+      Staff_Epic_StarFall_84: -8271351201359516119
+      Staff_Epic_StarFall_85: 6609186911221389893
+      Staff_Epic_StarFall_86: -394676694071971300
+      Staff_Epic_StarFall_87: -8045229324679828831
+      Staff_Epic_StarFall_88: -7386840274418700231
+      Staff_Epic_StarFall_89: 7592869976511028606
+      Staff_Epic_StarFall_9: 4878826006800058511
+      Staff_Epic_StarFall_90: -8323381038250148538
+      Staff_Epic_StarFall_91: 6277396637091315892
+      Staff_Epic_StarFall_92: 4020916564283599621
+      Staff_Epic_StarFall_93: 5711288962277290799
+      Staff_Epic_StarFall_94: -4927737336044256019
+      Staff_Epic_StarFall_95: -2782033292524607189
+      Staff_Epic_StarFall_96: -918901406811647854
+      Staff_Epic_StarFall_97: 8798715766714929775
+      Staff_Epic_StarFall_98: 5252164384871206952
+      Staff_Epic_StarFall_99: 1438613759905470687
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,976 @@
+fileFormatVersion: 2
+guid: f6ca9bde29f092a48af7f14dcd93b758
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1495484965915299821
+    second: Sword_Basic_SkillE_Whirlwind_0
+  - first:
+      213: -8869235075828876937
+    second: Sword_Basic_SkillE_Whirlwind_1
+  - first:
+      213: -8008098997550685972
+    second: Sword_Basic_SkillE_Whirlwind_2
+  - first:
+      213: 4599103583619621473
+    second: Sword_Basic_SkillE_Whirlwind_3
+  - first:
+      213: -5953991085572180230
+    second: Sword_Basic_SkillE_Whirlwind_4
+  - first:
+      213: -4759225842205518661
+    second: Sword_Basic_SkillE_Whirlwind_5
+  - first:
+      213: -5162761141017019592
+    second: Sword_Basic_SkillE_Whirlwind_6
+  - first:
+      213: 6771942646659897743
+    second: Sword_Basic_SkillE_Whirlwind_7
+  - first:
+      213: 9018245534164511635
+    second: Sword_Basic_SkillE_Whirlwind_8
+  - first:
+      213: 3707094173687242308
+    second: Sword_Basic_SkillE_Whirlwind_9
+  - first:
+      213: 8094501494984340083
+    second: Sword_Basic_SkillE_Whirlwind_10
+  - first:
+      213: 9096522872030007127
+    second: Sword_Basic_SkillE_Whirlwind_11
+  - first:
+      213: -4741641695590301726
+    second: Sword_Basic_SkillE_Whirlwind_12
+  - first:
+      213: -4643779169229808746
+    second: Sword_Basic_SkillE_Whirlwind_13
+  - first:
+      213: -402601574303852256
+    second: Sword_Basic_SkillE_Whirlwind_14
+  - first:
+      213: 4985177099844395675
+    second: Sword_Basic_SkillE_Whirlwind_15
+  - first:
+      213: 4450587773131137643
+    second: Sword_Basic_SkillE_Whirlwind_16
+  - first:
+      213: -9030849289327482503
+    second: Sword_Basic_SkillE_Whirlwind_17
+  - first:
+      213: -1322554240349482581
+    second: Sword_Basic_SkillE_Whirlwind_18
+  - first:
+      213: 5183381773189968185
+    second: Sword_Basic_SkillE_Whirlwind_19
+  - first:
+      213: 1400283201106296547
+    second: Sword_Basic_SkillE_Whirlwind_20
+  - first:
+      213: 2719925332050988384
+    second: Sword_Basic_SkillE_Whirlwind_21
+  - first:
+      213: 7997166816446318458
+    second: Sword_Basic_SkillE_Whirlwind_22
+  - first:
+      213: 5679632179906202600
+    second: Sword_Basic_SkillE_Whirlwind_23
+  - first:
+      213: -3609106290972831192
+    second: Sword_Basic_SkillE_Whirlwind_24
+  - first:
+      213: 5087067512302169758
+    second: Sword_Basic_SkillE_Whirlwind_25
+  - first:
+      213: 5065318778160403394
+    second: Sword_Basic_SkillE_Whirlwind_26
+  - first:
+      213: 7358511039495083609
+    second: Sword_Basic_SkillE_Whirlwind_27
+  - first:
+      213: 3882758242909553064
+    second: Sword_Basic_SkillE_Whirlwind_28
+  - first:
+      213: -2826649008575390787
+    second: Sword_Basic_SkillE_Whirlwind_29
+  - first:
+      213: 6266088027612949041
+    second: Sword_Basic_SkillE_Whirlwind_30
+  - first:
+      213: -973716685537929054
+    second: Sword_Basic_SkillE_Whirlwind_31
+  - first:
+      213: 950653693430410417
+    second: Sword_Basic_SkillE_Whirlwind_32
+  - first:
+      213: -806527302141181267
+    second: Sword_Basic_SkillE_Whirlwind_33
+  - first:
+      213: 4028594360967581774
+    second: Sword_Basic_SkillE_Whirlwind_34
+  - first:
+      213: 5537166100254610897
+    second: Sword_Basic_SkillE_Whirlwind_35
+  - first:
+      213: 8640593604316432163
+    second: Sword_Basic_SkillE_Whirlwind_36
+  - first:
+      213: 312423097827998675
+    second: Sword_Basic_SkillE_Whirlwind_37
+  - first:
+      213: 7867444140100762271
+    second: Sword_Basic_SkillE_Whirlwind_38
+  - first:
+      213: -597837382860731220
+    second: Sword_Basic_SkillE_Whirlwind_39
+  - first:
+      213: 7517393518253512418
+    second: Sword_Basic_SkillE_Whirlwind_40
+  - first:
+      213: -6135992688079157385
+    second: Sword_Basic_SkillE_Whirlwind_41
+  - first:
+      213: -5599084436167072779
+    second: Sword_Basic_SkillE_Whirlwind_42
+  - first:
+      213: 6996176217720332072
+    second: Sword_Basic_SkillE_Whirlwind_43
+  - first:
+      213: 2860092082610744883
+    second: Sword_Basic_SkillE_Whirlwind_44
+  - first:
+      213: 4155423416862584940
+    second: Sword_Basic_SkillE_Whirlwind_45
+  - first:
+      213: 4701014172702469420
+    second: Sword_Basic_SkillE_Whirlwind_46
+  - first:
+      213: -7887149931378199620
+    second: Sword_Basic_SkillE_Whirlwind_47
+  - first:
+      213: -2438648859649615646
+    second: Sword_Basic_SkillE_Whirlwind_48
+  - first:
+      213: -4309665996935025486
+    second: Sword_Basic_SkillE_Whirlwind_49
+  - first:
+      213: 260083973311867182
+    second: Sword_Basic_SkillE_Whirlwind_50
+  - first:
+      213: 1713118550087628293
+    second: Sword_Basic_SkillE_Whirlwind_51
+  - first:
+      213: 5506640073572556135
+    second: Sword_Basic_SkillE_Whirlwind_52
+  - first:
+      213: 5279141173858957237
+    second: Sword_Basic_SkillE_Whirlwind_53
+  - first:
+      213: -6848733026676857711
+    second: Sword_Basic_SkillE_Whirlwind_54
+  - first:
+      213: 4401904615518168006
+    second: Sword_Basic_SkillE_Whirlwind_55
+  - first:
+      213: 3552635963166315828
+    second: Sword_Basic_SkillE_Whirlwind_56
+  - first:
+      213: -393923651556224413
+    second: Sword_Basic_SkillE_Whirlwind_57
+  - first:
+      213: -7046042955945791794
+    second: Sword_Basic_SkillE_Whirlwind_58
+  - first:
+      213: -6538897117073720903
+    second: Sword_Basic_SkillE_Whirlwind_59
+  - first:
+      213: 1531783456945822776
+    second: Sword_Basic_SkillE_Whirlwind_60
+  - first:
+      213: -5900487195693674893
+    second: Sword_Basic_SkillE_Whirlwind_61
+  - first:
+      213: -5900589476731424973
+    second: Sword_Basic_SkillE_Whirlwind_62
+  - first:
+      213: 2951595858861207321
+    second: Sword_Basic_SkillE_Whirlwind_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f77ed2b32005d3e41954bdc64f488ce4
+      internalID: 854079944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e31e4c361c2c104aa047ca4ba944200
+      internalID: 454015532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dec40d72708598449537e4ab7a56963
+      internalID: -446881063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 624
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c6ac6a7dddf3a049ba8f0d0f510beaa
+      internalID: -491392777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 295629c3f34c190488e94358d29ef7e8
+      internalID: -2052627672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_005
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e9923272522174ba27cde0d201768f
+      internalID: 87713965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_006
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c27c5f53942dfef4393f9bf9e761d010
+      internalID: 1457991940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_007
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 520
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cd44cf4f0028934f92c2b3e3a87ba5c
+      internalID: -965259908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c48cf6edb501b3649b4c5ca4a6228850
+      internalID: -982505968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_009
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 451b5536d7094064b928ce70f5dba621
+      internalID: 687346617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_010
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4106f73a849e787469e823ca07a14780
+      internalID: -1752600142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_011
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 416
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e93da7393997ac04a8bd7c117515fa5d
+      internalID: 1486759432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43ac5a1cbf5c76044ba585f0d1aaa929
+      internalID: 1888194598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_013
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d2c853618575de4abd7a70b927b2373
+      internalID: -1019713774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_014
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d08b59484fe45294383e0f84e193c247
+      internalID: 1208355308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 312
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 854d601821a8dc6418b35f30b72f910c
+      internalID: -1386469508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5505fc452d8f904ea24a45066456329
+      internalID: 685828540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_017
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33c80336bb0d603458c91657c99ebfa7
+      internalID: -2072411911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_018
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4cda4c5eda8d834cb0ca7f1e9b33c0f
+      internalID: -1941155361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_019
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 208
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e566ebdb54eef9a44b89c6e071d0262d
+      internalID: 2060459744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adb6b86361c057046a48297fdfb593fe
+      internalID: 1441794711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_021
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7042bc3848f416043b533577da21b521
+      internalID: 406081229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_022
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3abb88f6b1bb0cf4c8a502f5d89cf945
+      internalID: 328217261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_023
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 104
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b646d6fd8e348264897f98024af05628
+      internalID: -1661486781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Basic_SkillE_Whirlwind_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 104
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1923077}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 439ae41ae76da5541843e35871df5342
+      internalID: -1711513120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2fa12d68f592dd04c8c17b476d3f43a9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Basic_SkillE_Whirlwind_0: 1495484965915299821
+      Sword_Basic_SkillE_Whirlwind_000: 854079944
+      Sword_Basic_SkillE_Whirlwind_001: 454015532
+      Sword_Basic_SkillE_Whirlwind_002: -446881063
+      Sword_Basic_SkillE_Whirlwind_003: -491392777
+      Sword_Basic_SkillE_Whirlwind_004: -2052627672
+      Sword_Basic_SkillE_Whirlwind_005: 87713965
+      Sword_Basic_SkillE_Whirlwind_006: 1457991940
+      Sword_Basic_SkillE_Whirlwind_007: -965259908
+      Sword_Basic_SkillE_Whirlwind_008: -982505968
+      Sword_Basic_SkillE_Whirlwind_009: 687346617
+      Sword_Basic_SkillE_Whirlwind_010: -1752600142
+      Sword_Basic_SkillE_Whirlwind_011: 1486759432
+      Sword_Basic_SkillE_Whirlwind_012: 1888194598
+      Sword_Basic_SkillE_Whirlwind_013: -1019713774
+      Sword_Basic_SkillE_Whirlwind_014: 1208355308
+      Sword_Basic_SkillE_Whirlwind_015: -1386469508
+      Sword_Basic_SkillE_Whirlwind_016: 685828540
+      Sword_Basic_SkillE_Whirlwind_017: -2072411911
+      Sword_Basic_SkillE_Whirlwind_018: -1941155361
+      Sword_Basic_SkillE_Whirlwind_019: 2060459744
+      Sword_Basic_SkillE_Whirlwind_020: 1441794711
+      Sword_Basic_SkillE_Whirlwind_021: 406081229
+      Sword_Basic_SkillE_Whirlwind_022: 328217261
+      Sword_Basic_SkillE_Whirlwind_023: -1661486781
+      Sword_Basic_SkillE_Whirlwind_024: -1711513120
+      Sword_Basic_SkillE_Whirlwind_1: -8869235075828876937
+      Sword_Basic_SkillE_Whirlwind_10: 8094501494984340083
+      Sword_Basic_SkillE_Whirlwind_11: 9096522872030007127
+      Sword_Basic_SkillE_Whirlwind_12: -4741641695590301726
+      Sword_Basic_SkillE_Whirlwind_13: -4643779169229808746
+      Sword_Basic_SkillE_Whirlwind_14: -402601574303852256
+      Sword_Basic_SkillE_Whirlwind_15: 4985177099844395675
+      Sword_Basic_SkillE_Whirlwind_16: 4450587773131137643
+      Sword_Basic_SkillE_Whirlwind_17: -9030849289327482503
+      Sword_Basic_SkillE_Whirlwind_18: -1322554240349482581
+      Sword_Basic_SkillE_Whirlwind_19: 5183381773189968185
+      Sword_Basic_SkillE_Whirlwind_2: -8008098997550685972
+      Sword_Basic_SkillE_Whirlwind_20: 1400283201106296547
+      Sword_Basic_SkillE_Whirlwind_21: 2719925332050988384
+      Sword_Basic_SkillE_Whirlwind_22: 7997166816446318458
+      Sword_Basic_SkillE_Whirlwind_23: 5679632179906202600
+      Sword_Basic_SkillE_Whirlwind_24: -3609106290972831192
+      Sword_Basic_SkillE_Whirlwind_25: 5087067512302169758
+      Sword_Basic_SkillE_Whirlwind_26: 5065318778160403394
+      Sword_Basic_SkillE_Whirlwind_27: 7358511039495083609
+      Sword_Basic_SkillE_Whirlwind_28: 3882758242909553064
+      Sword_Basic_SkillE_Whirlwind_29: -2826649008575390787
+      Sword_Basic_SkillE_Whirlwind_3: 4599103583619621473
+      Sword_Basic_SkillE_Whirlwind_30: 6266088027612949041
+      Sword_Basic_SkillE_Whirlwind_31: -973716685537929054
+      Sword_Basic_SkillE_Whirlwind_32: 950653693430410417
+      Sword_Basic_SkillE_Whirlwind_33: -806527302141181267
+      Sword_Basic_SkillE_Whirlwind_34: 4028594360967581774
+      Sword_Basic_SkillE_Whirlwind_35: 5537166100254610897
+      Sword_Basic_SkillE_Whirlwind_36: 8640593604316432163
+      Sword_Basic_SkillE_Whirlwind_37: 312423097827998675
+      Sword_Basic_SkillE_Whirlwind_38: 7867444140100762271
+      Sword_Basic_SkillE_Whirlwind_39: -597837382860731220
+      Sword_Basic_SkillE_Whirlwind_4: -5953991085572180230
+      Sword_Basic_SkillE_Whirlwind_40: 7517393518253512418
+      Sword_Basic_SkillE_Whirlwind_41: -6135992688079157385
+      Sword_Basic_SkillE_Whirlwind_42: -5599084436167072779
+      Sword_Basic_SkillE_Whirlwind_43: 6996176217720332072
+      Sword_Basic_SkillE_Whirlwind_44: 2860092082610744883
+      Sword_Basic_SkillE_Whirlwind_45: 4155423416862584940
+      Sword_Basic_SkillE_Whirlwind_46: 4701014172702469420
+      Sword_Basic_SkillE_Whirlwind_47: -7887149931378199620
+      Sword_Basic_SkillE_Whirlwind_48: -2438648859649615646
+      Sword_Basic_SkillE_Whirlwind_49: -4309665996935025486
+      Sword_Basic_SkillE_Whirlwind_5: -4759225842205518661
+      Sword_Basic_SkillE_Whirlwind_50: 260083973311867182
+      Sword_Basic_SkillE_Whirlwind_51: 1713118550087628293
+      Sword_Basic_SkillE_Whirlwind_52: 5506640073572556135
+      Sword_Basic_SkillE_Whirlwind_53: 5279141173858957237
+      Sword_Basic_SkillE_Whirlwind_54: -6848733026676857711
+      Sword_Basic_SkillE_Whirlwind_55: 4401904615518168006
+      Sword_Basic_SkillE_Whirlwind_56: 3552635963166315828
+      Sword_Basic_SkillE_Whirlwind_57: -393923651556224413
+      Sword_Basic_SkillE_Whirlwind_58: -7046042955945791794
+      Sword_Basic_SkillE_Whirlwind_59: -6538897117073720903
+      Sword_Basic_SkillE_Whirlwind_6: -5162761141017019592
+      Sword_Basic_SkillE_Whirlwind_60: 1531783456945822776
+      Sword_Basic_SkillE_Whirlwind_61: -5900487195693674893
+      Sword_Basic_SkillE_Whirlwind_62: -5900589476731424973
+      Sword_Basic_SkillE_Whirlwind_63: 2951595858861207321
+      Sword_Basic_SkillE_Whirlwind_7: 6771942646659897743
+      Sword_Basic_SkillE_Whirlwind_8: 9018245534164511635
+      Sword_Basic_SkillE_Whirlwind_9: 3707094173687242308
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -480,6 +480,15 @@ public class Staff : MonoBehaviour, IWeapon, ISkillWeapon
                 break;
         }
 
+        Vector3 ownerPos = PlayerController.Instance != null ? PlayerController.Instance.transform.position : transform.position;
+        Vector2 vfxTarget = GetSpellTargetPoint(spawnPos, safeDir, Mathf.Min(range, 5.4f));
+        if (skillTheme == StaffSkillTheme.LegendaryNecromancy)
+            StaffCombatVfx.PlayLegendaryNecroStep(stepIdx, spawnPos, ownerPos, vfxTarget, safeDir);
+        else if (skillTheme == StaffSkillTheme.EpicCosmic)
+            StaffCombatVfx.PlayEpicCosmicStep(stepIdx, spawnPos, ownerPos, vfxTarget, safeDir);
+        else
+            StaffCombatVfx.PlayBasicCastStep(stepIdx, spawnPos, vfxTarget, safeDir);
+
         EmitCastParticles(stepIdx, spawnPos, safeDir);
 
         if (shake > 0f && ScreenShakeManager.Instance != null)
@@ -954,6 +963,8 @@ public class Staff : MonoBehaviour, IWeapon, ISkillWeapon
         {
             PlayerController.Instance?.TriggerSkillQAnimation(dir);
             SetSkeletonArmor(true);
+            if (PlayerController.Instance != null)
+                StaffCombatVfx.PlayLegendarySkeletonArmorActivate(PlayerController.Instance.transform.position);
             return;
         }
 
@@ -984,11 +995,12 @@ public class Staff : MonoBehaviour, IWeapon, ISkillWeapon
         {
             PlayerController.Instance.TriggerSkillEAnimation(dir);
             Vector2 originPos = PlayerController.Instance.transform.position;
+            StaffCombatVfx.PlayLegendaryAriseUltimate(originPos);
             var mgr = ShadowArmyManager.EnsureInstance();
             mgr.ConfigureAssets(soloLevelingShadowMaterial, necromancyShadowPillarSprite, shadowPoolSprite, shadowBoltSprite);
             mgr.CastNecromancyArise(originPos, 13f, 20f);
             StartCoroutine(NecromancyAriseCircleRoutine(originPos));
-            if (ScreenShakeManager.Instance != null) ScreenShakeManager.Instance.ShakeScreen(0.55f);
+            if (ScreenShakeManager.Instance != null) ScreenShakeManager.Instance.ShakeScreen(0.85f);
             return;
         }
 
@@ -1011,6 +1023,7 @@ public class Staff : MonoBehaviour, IWeapon, ISkillWeapon
         PlayerController.Instance.TriggerSkillEAnimation(dir);
         PlayerHealth.Instance?.GrantTemporaryInvulnerability(0.25f);
 
+        StaffCombatVfx.PlayBasicRiftShift(origin, dest);
         SpawnRiftPortalVfx(dest, 0.34f);
         EmitStaffSkillOrbs(dest, 14);
     }
@@ -1030,6 +1043,7 @@ public class Staff : MonoBehaviour, IWeapon, ISkillWeapon
 
     private IEnumerator ShootingStarsRoutine(Vector2 center)
     {
+        StaffCombatVfx.PlayEpicShootingStarZone(center);
         GameObject zoneObj = null;
         SpriteRenderer zoneSr = null;
         if (shootingStarZoneSprite != null)
@@ -1103,12 +1117,14 @@ public class Staff : MonoBehaviour, IWeapon, ISkillWeapon
         if (starObj != null) Destroy(starObj);
 
         DealCircleAoeDamage(impactPos, aoeRadius, dmg);
+        StaffCombatVfx.PlayEpicShootingStarImpact(impactPos);
         EmitCosmicExplosion(impactPos, 14, false);
         if (ScreenShakeManager.Instance != null) ScreenShakeManager.Instance.ShakeScreen(0.16f);
     }
 
     private IEnumerator ExtinctionRoutine(Vector2 center)
     {
+        StaffCombatVfx.PlayEpicExtinctionWarning(center);
         // Load crater & sky-eclipse fallback sprites safely if not serialized on older prefab instances
         Sprite craterSprite = extinctionCraterSprite != null ? extinctionCraterSprite : Resources.Load<Sprite>("VFX/EpicStaff_Extinction_Crater");
         Sprite warningSprite = Resources.Load<Sprite>("VFX/EpicStaff_Extinction_WarningSeal");
@@ -1208,6 +1224,7 @@ public class Staff : MonoBehaviour, IWeapon, ISkillWeapon
         if (shadowObj != null) Destroy(shadowObj);
 
         // 4. CATACLYSMIC EXTINCTION IMPACT!
+        StaffCombatVfx.PlayEpicExtinctionImpact(center);
         int baseDmg = weaponInfo != null ? weaponInfo.weaponDamage : 25;
         int massiveDmg = Mathf.Max(1, Mathf.RoundToInt(baseDmg * extinctionDamageMult));
         DealCircleAoeDamage(center, extinctionRadius, massiveDmg);

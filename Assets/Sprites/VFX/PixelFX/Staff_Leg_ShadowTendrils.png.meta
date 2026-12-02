@@ -1,0 +1,2728 @@
+fileFormatVersion: 2
+guid: d1b063be4303ec24d9899332675677e5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3301405250913392762
+    second: Staff_Leg_ShadowTendrils_0
+  - first:
+      213: 1878999020490976669
+    second: Staff_Leg_ShadowTendrils_1
+  - first:
+      213: 1047397592073544663
+    second: Staff_Leg_ShadowTendrils_2
+  - first:
+      213: -7038535640515006858
+    second: Staff_Leg_ShadowTendrils_3
+  - first:
+      213: 4835737357035027291
+    second: Staff_Leg_ShadowTendrils_4
+  - first:
+      213: -3460838841704244016
+    second: Staff_Leg_ShadowTendrils_5
+  - first:
+      213: -3593001061236594677
+    second: Staff_Leg_ShadowTendrils_6
+  - first:
+      213: -3810472974161067108
+    second: Staff_Leg_ShadowTendrils_7
+  - first:
+      213: -608287230948155501
+    second: Staff_Leg_ShadowTendrils_8
+  - first:
+      213: -7847752846182488134
+    second: Staff_Leg_ShadowTendrils_9
+  - first:
+      213: -219250745896653576
+    second: Staff_Leg_ShadowTendrils_10
+  - first:
+      213: -5206941384960162632
+    second: Staff_Leg_ShadowTendrils_11
+  - first:
+      213: 795632698018854433
+    second: Staff_Leg_ShadowTendrils_12
+  - first:
+      213: -1227074225446817240
+    second: Staff_Leg_ShadowTendrils_13
+  - first:
+      213: 8412573413272890061
+    second: Staff_Leg_ShadowTendrils_14
+  - first:
+      213: 5728050626216479666
+    second: Staff_Leg_ShadowTendrils_15
+  - first:
+      213: -2878495404746143534
+    second: Staff_Leg_ShadowTendrils_16
+  - first:
+      213: 5486444935698658415
+    second: Staff_Leg_ShadowTendrils_17
+  - first:
+      213: 2474877194052004657
+    second: Staff_Leg_ShadowTendrils_18
+  - first:
+      213: -971784630917945628
+    second: Staff_Leg_ShadowTendrils_19
+  - first:
+      213: 1390439304128896490
+    second: Staff_Leg_ShadowTendrils_20
+  - first:
+      213: -5848775371992330672
+    second: Staff_Leg_ShadowTendrils_21
+  - first:
+      213: -7233497922880814644
+    second: Staff_Leg_ShadowTendrils_22
+  - first:
+      213: -6179936329010711908
+    second: Staff_Leg_ShadowTendrils_23
+  - first:
+      213: 3803804088717075499
+    second: Staff_Leg_ShadowTendrils_24
+  - first:
+      213: 7455674797807091636
+    second: Staff_Leg_ShadowTendrils_25
+  - first:
+      213: 7605249806814535738
+    second: Staff_Leg_ShadowTendrils_26
+  - first:
+      213: -7403033428148740238
+    second: Staff_Leg_ShadowTendrils_27
+  - first:
+      213: 2210139618878905508
+    second: Staff_Leg_ShadowTendrils_28
+  - first:
+      213: 7413194428050228098
+    second: Staff_Leg_ShadowTendrils_29
+  - first:
+      213: -3796114387894740416
+    second: Staff_Leg_ShadowTendrils_30
+  - first:
+      213: 2011749083848749862
+    second: Staff_Leg_ShadowTendrils_31
+  - first:
+      213: 3424629234957791412
+    second: Staff_Leg_ShadowTendrils_32
+  - first:
+      213: -2738542079276711735
+    second: Staff_Leg_ShadowTendrils_33
+  - first:
+      213: 2791218778817384477
+    second: Staff_Leg_ShadowTendrils_34
+  - first:
+      213: -5227497208939228357
+    second: Staff_Leg_ShadowTendrils_35
+  - first:
+      213: 2370297031955890279
+    second: Staff_Leg_ShadowTendrils_36
+  - first:
+      213: -559143865051930241
+    second: Staff_Leg_ShadowTendrils_37
+  - first:
+      213: -1605790976775206070
+    second: Staff_Leg_ShadowTendrils_38
+  - first:
+      213: 1827506245945306568
+    second: Staff_Leg_ShadowTendrils_39
+  - first:
+      213: 3562436058887127739
+    second: Staff_Leg_ShadowTendrils_40
+  - first:
+      213: 8776927429558490554
+    second: Staff_Leg_ShadowTendrils_41
+  - first:
+      213: 3110468506141112532
+    second: Staff_Leg_ShadowTendrils_42
+  - first:
+      213: -2458052235423016269
+    second: Staff_Leg_ShadowTendrils_43
+  - first:
+      213: 1815681465564723629
+    second: Staff_Leg_ShadowTendrils_44
+  - first:
+      213: 7822506828946972606
+    second: Staff_Leg_ShadowTendrils_45
+  - first:
+      213: -8284601683110389509
+    second: Staff_Leg_ShadowTendrils_46
+  - first:
+      213: -3398024318473594862
+    second: Staff_Leg_ShadowTendrils_47
+  - first:
+      213: -486795029960690079
+    second: Staff_Leg_ShadowTendrils_48
+  - first:
+      213: 732909927958607193
+    second: Staff_Leg_ShadowTendrils_49
+  - first:
+      213: -2086260491832657423
+    second: Staff_Leg_ShadowTendrils_50
+  - first:
+      213: -2501431342771076917
+    second: Staff_Leg_ShadowTendrils_51
+  - first:
+      213: 5485011650489535868
+    second: Staff_Leg_ShadowTendrils_52
+  - first:
+      213: -3524726272773261570
+    second: Staff_Leg_ShadowTendrils_53
+  - first:
+      213: -4775869351652377452
+    second: Staff_Leg_ShadowTendrils_54
+  - first:
+      213: 1650942523133315519
+    second: Staff_Leg_ShadowTendrils_55
+  - first:
+      213: -6017506549696674902
+    second: Staff_Leg_ShadowTendrils_56
+  - first:
+      213: -5537286343390734490
+    second: Staff_Leg_ShadowTendrils_57
+  - first:
+      213: 4923795062556986365
+    second: Staff_Leg_ShadowTendrils_58
+  - first:
+      213: 2830749766688890567
+    second: Staff_Leg_ShadowTendrils_59
+  - first:
+      213: -7518708290297687365
+    second: Staff_Leg_ShadowTendrils_60
+  - first:
+      213: 19195820865310085
+    second: Staff_Leg_ShadowTendrils_61
+  - first:
+      213: 754154486141585927
+    second: Staff_Leg_ShadowTendrils_62
+  - first:
+      213: -8191684290785134331
+    second: Staff_Leg_ShadowTendrils_63
+  - first:
+      213: -3132792975578157379
+    second: Staff_Leg_ShadowTendrils_64
+  - first:
+      213: 5746725982724988894
+    second: Staff_Leg_ShadowTendrils_65
+  - first:
+      213: -244554809591679046
+    second: Staff_Leg_ShadowTendrils_66
+  - first:
+      213: -5406021809138666398
+    second: Staff_Leg_ShadowTendrils_67
+  - first:
+      213: 4245002411506225781
+    second: Staff_Leg_ShadowTendrils_68
+  - first:
+      213: 3622938292629724331
+    second: Staff_Leg_ShadowTendrils_69
+  - first:
+      213: 8287603767172854147
+    second: Staff_Leg_ShadowTendrils_70
+  - first:
+      213: -6472271744431444320
+    second: Staff_Leg_ShadowTendrils_71
+  - first:
+      213: -8334301202699151568
+    second: Staff_Leg_ShadowTendrils_72
+  - first:
+      213: 3644951159090981230
+    second: Staff_Leg_ShadowTendrils_73
+  - first:
+      213: -5985347493423199437
+    second: Staff_Leg_ShadowTendrils_74
+  - first:
+      213: -6650594772534221029
+    second: Staff_Leg_ShadowTendrils_75
+  - first:
+      213: -3723652335767833416
+    second: Staff_Leg_ShadowTendrils_76
+  - first:
+      213: -7302079542423108741
+    second: Staff_Leg_ShadowTendrils_77
+  - first:
+      213: 8284897113015773863
+    second: Staff_Leg_ShadowTendrils_78
+  - first:
+      213: -1138915109795079356
+    second: Staff_Leg_ShadowTendrils_79
+  - first:
+      213: 8574974308843514628
+    second: Staff_Leg_ShadowTendrils_80
+  - first:
+      213: 8305503345167666381
+    second: Staff_Leg_ShadowTendrils_81
+  - first:
+      213: 1272632968599115637
+    second: Staff_Leg_ShadowTendrils_82
+  - first:
+      213: -6811401258423152603
+    second: Staff_Leg_ShadowTendrils_83
+  - first:
+      213: 82711799578868138
+    second: Staff_Leg_ShadowTendrils_84
+  - first:
+      213: 4885990336241347915
+    second: Staff_Leg_ShadowTendrils_85
+  - first:
+      213: -6361035320045301168
+    second: Staff_Leg_ShadowTendrils_86
+  - first:
+      213: -2715902435405913716
+    second: Staff_Leg_ShadowTendrils_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11d812f29b394e3409cfc5f22aba66e8
+      internalID: 1353974934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c0ecb57eb8a1144197e1b675cab7ede
+      internalID: 774376580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 010200e1ce28be84a989f4aafeb63fd9
+      internalID: -1402587023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54bcf939be6e8354c967c8c4e658126f
+      internalID: -2131384824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcbfadd836aeba94592310070f05c0bb
+      internalID: 1789852033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 166abc342c7086b4c8dfa1232d317f53
+      internalID: -195898767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_006
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a63225fde3a11e49ab7e7d120b1deaf
+      internalID: -16891341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_007
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1560
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65713a3eb4c86114ca01173e350e0483
+      internalID: 755763914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb3b8f23ffc7208479a446848be0b7d4
+      internalID: 1935693266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_009
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4376d414cb1968d47b25bd1b603f00f5
+      internalID: -278770235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_010
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13ed9ba035a1b8f4caccb5b44530bc48
+      internalID: -1641099674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_011
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8345c91b06acc6147b56f73f34b6f6d5
+      internalID: 1465283040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_012
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96ae4e8a815133d42a170e928e0c63ed
+      internalID: 1809490855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_013
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dc7f66ded22abe49b4b9f628ccde58c
+      internalID: -1797455059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_014
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad66be0eb2cd2664b9202c3a5f051720
+      internalID: -1177647341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_015
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1430
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a76dbc9fc3ef2d4cac300b8e18a7d0f
+      internalID: 543590006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4afead5558df5e3469e43856a6ca95e1
+      internalID: -1099247131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_017
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21a98d63b3226c44a803c18bffa2eeff
+      internalID: -1569628204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_018
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc216f1a3622c6e4f8f4507732216f6d
+      internalID: 2047207476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_019
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f2bbc679e52f874fb370a5e93a653d8
+      internalID: 1470197822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_020
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27f08b1de24ad7b45ae90e6ca6c84b37
+      internalID: 85686679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_021
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ad55e846856a044284161000881ed1f
+      internalID: -1445744055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_022
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e770e5b7691f154198c14219baea540
+      internalID: -1600692237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_023
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1300
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53e5881d12768144a9d59f0449b3eab2
+      internalID: 314436438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3062a0951b06517488d78bae90a75015
+      internalID: 939319191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_025
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f488fa668e4ed64f8c1f962e2786a98
+      internalID: 785756895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_026
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cfd9e587caadcf4b9d7e78e0d952634
+      internalID: -792425919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_027
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b249eee2e562d742b6e7e0776284134
+      internalID: -1738378586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_028
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97940ffb4d9b91b4982ff04f9ba2535d
+      internalID: 1761877917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_029
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f6b686aa3773974489e654f22b36d80
+      internalID: 1061019147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_030
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3524ab6b81cd7348b0cf53247b69ac4
+      internalID: -864372023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_031
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1170
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5daeb59c4b131f94b9c4ae2994acb20c
+      internalID: -550487493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baeb522f9595d2144ae25d9648ec7bff
+      internalID: -1164111082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_033
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8812f82cec190542b5893bfbc2f2d2a
+      internalID: 1078694394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_034
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc0a6549096dfa47bc08687aa0b5528
+      internalID: -1084444181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_035
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e4e31161e4cc9244931526dd749c20f
+      internalID: -1035358919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_036
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 415256332d19a234ab6f5461f62daa29
+      internalID: -1293765765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_037
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3473eea6ccd18284fabba8971ac016cc
+      internalID: -1441035615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_038
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72e6afbe41f7da04dbb32cc66a084814
+      internalID: 1053551520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_039
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1040
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ca163a1ffff10449b85ac1b1cb401ec
+      internalID: -659452546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33cb905f57573d54ea92e73945c7fac8
+      internalID: -325088752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_041
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35e0285dc45ace445b191392ad7509b2
+      internalID: 1845496024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_042
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4589039dbb8fe874b89df7d53023f96d
+      internalID: -1765851493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_043
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 949d7b6a40d0bde40a763b12a521174a
+      internalID: -2086728861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_044
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56f56c7e970e6134089df200e18d6dfe
+      internalID: 1058716166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_045
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62eedf7415a663942ae0c45b0953ebed
+      internalID: 1504760141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_046
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ef64bef5b523f74985bbfce4dbacc17
+      internalID: -1198602102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_047
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 910
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b3ad7115d2b37948a69cf2889828024
+      internalID: -1454114248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9084c6515c042b4c9f1212f9b869918
+      internalID: -635348154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_049
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cf36f4576cd40542aa270b8f54a7a9b
+      internalID: -636296078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_050
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e946430674705545a57912b17d408bd
+      internalID: -1392569811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_051
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ef55bd90696efb4b97b0d554ecebe77
+      internalID: -806990738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_052
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 405e920836c925044a8a3f1bb8d84f59
+      internalID: 795201032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_053
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9767ba8c3ba34d640b5fe5baa66f4733
+      internalID: -280531012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_054
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c64410a69616a94d8534bdeeeaeaa01
+      internalID: -511457063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_055
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 780
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b8d19248e505a4e92e40993320b7c2
+      internalID: 1149736236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc1fa4369d21a2c4e9e98cfe0d19fc05
+      internalID: -94900656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_057
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c000a73dfb580a144b90d8c22bd09129
+      internalID: 993971557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_058
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efde39f0f130dbe459cfd430530a468a
+      internalID: 1510012869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_059
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a50a92acd71c4af4b924af153f6786c8
+      internalID: -826244565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_060
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2fd9fa17297e4429ebe379403cda3d
+      internalID: 193402310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_061
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b856d5bd0ab8534a9a352f59da28a9e
+      internalID: 549194390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_062
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5baa8fa7d13bbac43990e806ca7534d4
+      internalID: 876056911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_063
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 650
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84ff023a7c8f0f0408822e0aa223f4c2
+      internalID: -136124179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_064
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7db359d7d68a8304292f9b4b1688f8b7
+      internalID: 1078685773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_065
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 770d296b467e808498c0be3f10443648
+      internalID: -1816034781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_066
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac37c358de52f074791697f7fb6b248e
+      internalID: -1628859941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_067
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe1e6e6a30815f240baeab579f80365f
+      internalID: -323351383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_068
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf911a63063b19c40ae9384a5d72ad23
+      internalID: -763293511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_069
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57f33a336719ce54e9fda4f13e74e952
+      internalID: 1345838306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_070
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9af97883ce393284b8edee76101702c8
+      internalID: 1666412247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_071
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 520
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ea159174842b5449abaa95a30013fe
+      internalID: 2087979562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09fa699c19db331428aae568feafb20d
+      internalID: 1398480876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_073
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 133fdd877683d67458ec33775c9e04b9
+      internalID: 186602798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_074
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e135245518c4268448999cc63fc0d384
+      internalID: -1949930080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_075
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60dfb026d94be1f499dfd7ddacdbfda5
+      internalID: -866338788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_076
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb0bad65ce8710b4ebe03a046507c476
+      internalID: -1407091174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_077
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2797e80b0748d2745b63e591c8b57b5e
+      internalID: -1508435945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_078
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4be3471d0b0514446b7a12f2b22bb609
+      internalID: -816435039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_079
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 390
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25b876844fcc0304f90b141f553836fd
+      internalID: 1150118352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7575325bb70f0574da30de5cdcda7a16
+      internalID: -1508079980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_081
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ceb838b9dfd55b41a458fbd871c9c99
+      internalID: 1515191610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_082
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b022becbf8df804d9f3dab10f53adea
+      internalID: 1950489244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_083
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4d9074c1fa40e14b89311a0069266cd
+      internalID: -1069895878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_084
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1ae43c3dd567cb49b446a0197db462c
+      internalID: 463260282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_085
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11624aa33483ba34984669f6dd7cdf79
+      internalID: 1670778526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_086
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d651b4ce931527540bdb321326d69e2d
+      internalID: -214060894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_087
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 260
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6bff6568feffb14eadce3d78618a10f
+      internalID: -1514958928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5076d86c2d34ee041aa8fbf65524267a
+      internalID: 1242311051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_089
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c86ecd0a06dd6f459331b7737b91234
+      internalID: -1000523617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_090
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00953511a3e6fce49b1d2736c1917f74
+      internalID: -701194157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_091
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 549abd4e7a1b4b24eb4d11e2dbc7cf74
+      internalID: -1067050963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_092
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be1a54f8a0ccfad43a5eeeeca0c92fbe
+      internalID: -430049520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_093
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11d362ca4e1a46a48aba7ef53d822a6b
+      internalID: 594876090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_094
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a26b01b73e3de214b96947d531f935f1
+      internalID: -9693235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_095
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 130
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 222372186d14dfa4aa980b82552697f5
+      internalID: -529063797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_ShadowTendrils_096
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 130
+      alignment: 9
+      pivot: {x: 0.5, y: 0.18461539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ecb204662468164c95f5b4b221f01a3
+      internalID: 1237759637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8446c79e56cce674080ae7a05e0cc9e3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Leg_ShadowTendrils_0: -3301405250913392762
+      Staff_Leg_ShadowTendrils_000: 1353974934
+      Staff_Leg_ShadowTendrils_001: 774376580
+      Staff_Leg_ShadowTendrils_002: -1402587023
+      Staff_Leg_ShadowTendrils_003: -2131384824
+      Staff_Leg_ShadowTendrils_004: 1789852033
+      Staff_Leg_ShadowTendrils_005: -195898767
+      Staff_Leg_ShadowTendrils_006: -16891341
+      Staff_Leg_ShadowTendrils_007: 755763914
+      Staff_Leg_ShadowTendrils_008: 1935693266
+      Staff_Leg_ShadowTendrils_009: -278770235
+      Staff_Leg_ShadowTendrils_010: -1641099674
+      Staff_Leg_ShadowTendrils_011: 1465283040
+      Staff_Leg_ShadowTendrils_012: 1809490855
+      Staff_Leg_ShadowTendrils_013: -1797455059
+      Staff_Leg_ShadowTendrils_014: -1177647341
+      Staff_Leg_ShadowTendrils_015: 543590006
+      Staff_Leg_ShadowTendrils_016: -1099247131
+      Staff_Leg_ShadowTendrils_017: -1569628204
+      Staff_Leg_ShadowTendrils_018: 2047207476
+      Staff_Leg_ShadowTendrils_019: 1470197822
+      Staff_Leg_ShadowTendrils_020: 85686679
+      Staff_Leg_ShadowTendrils_021: -1445744055
+      Staff_Leg_ShadowTendrils_022: -1600692237
+      Staff_Leg_ShadowTendrils_023: 314436438
+      Staff_Leg_ShadowTendrils_024: 939319191
+      Staff_Leg_ShadowTendrils_025: 785756895
+      Staff_Leg_ShadowTendrils_026: -792425919
+      Staff_Leg_ShadowTendrils_027: -1738378586
+      Staff_Leg_ShadowTendrils_028: 1761877917
+      Staff_Leg_ShadowTendrils_029: 1061019147
+      Staff_Leg_ShadowTendrils_030: -864372023
+      Staff_Leg_ShadowTendrils_031: -550487493
+      Staff_Leg_ShadowTendrils_032: -1164111082
+      Staff_Leg_ShadowTendrils_033: 1078694394
+      Staff_Leg_ShadowTendrils_034: -1084444181
+      Staff_Leg_ShadowTendrils_035: -1035358919
+      Staff_Leg_ShadowTendrils_036: -1293765765
+      Staff_Leg_ShadowTendrils_037: -1441035615
+      Staff_Leg_ShadowTendrils_038: 1053551520
+      Staff_Leg_ShadowTendrils_039: -659452546
+      Staff_Leg_ShadowTendrils_040: -325088752
+      Staff_Leg_ShadowTendrils_041: 1845496024
+      Staff_Leg_ShadowTendrils_042: -1765851493
+      Staff_Leg_ShadowTendrils_043: -2086728861
+      Staff_Leg_ShadowTendrils_044: 1058716166
+      Staff_Leg_ShadowTendrils_045: 1504760141
+      Staff_Leg_ShadowTendrils_046: -1198602102
+      Staff_Leg_ShadowTendrils_047: -1454114248
+      Staff_Leg_ShadowTendrils_048: -635348154
+      Staff_Leg_ShadowTendrils_049: -636296078
+      Staff_Leg_ShadowTendrils_050: -1392569811
+      Staff_Leg_ShadowTendrils_051: -806990738
+      Staff_Leg_ShadowTendrils_052: 795201032
+      Staff_Leg_ShadowTendrils_053: -280531012
+      Staff_Leg_ShadowTendrils_054: -511457063
+      Staff_Leg_ShadowTendrils_055: 1149736236
+      Staff_Leg_ShadowTendrils_056: -94900656
+      Staff_Leg_ShadowTendrils_057: 993971557
+      Staff_Leg_ShadowTendrils_058: 1510012869
+      Staff_Leg_ShadowTendrils_059: -826244565
+      Staff_Leg_ShadowTendrils_060: 193402310
+      Staff_Leg_ShadowTendrils_061: 549194390
+      Staff_Leg_ShadowTendrils_062: 876056911
+      Staff_Leg_ShadowTendrils_063: -136124179
+      Staff_Leg_ShadowTendrils_064: 1078685773
+      Staff_Leg_ShadowTendrils_065: -1816034781
+      Staff_Leg_ShadowTendrils_066: -1628859941
+      Staff_Leg_ShadowTendrils_067: -323351383
+      Staff_Leg_ShadowTendrils_068: -763293511
+      Staff_Leg_ShadowTendrils_069: 1345838306
+      Staff_Leg_ShadowTendrils_070: 1666412247
+      Staff_Leg_ShadowTendrils_071: 2087979562
+      Staff_Leg_ShadowTendrils_072: 1398480876
+      Staff_Leg_ShadowTendrils_073: 186602798
+      Staff_Leg_ShadowTendrils_074: -1949930080
+      Staff_Leg_ShadowTendrils_075: -866338788
+      Staff_Leg_ShadowTendrils_076: -1407091174
+      Staff_Leg_ShadowTendrils_077: -1508435945
+      Staff_Leg_ShadowTendrils_078: -816435039
+      Staff_Leg_ShadowTendrils_079: 1150118352
+      Staff_Leg_ShadowTendrils_080: -1508079980
+      Staff_Leg_ShadowTendrils_081: 1515191610
+      Staff_Leg_ShadowTendrils_082: 1950489244
+      Staff_Leg_ShadowTendrils_083: -1069895878
+      Staff_Leg_ShadowTendrils_084: 463260282
+      Staff_Leg_ShadowTendrils_085: 1670778526
+      Staff_Leg_ShadowTendrils_086: -214060894
+      Staff_Leg_ShadowTendrils_087: -1514958928
+      Staff_Leg_ShadowTendrils_088: 1242311051
+      Staff_Leg_ShadowTendrils_089: -1000523617
+      Staff_Leg_ShadowTendrils_090: -701194157
+      Staff_Leg_ShadowTendrils_091: -1067050963
+      Staff_Leg_ShadowTendrils_092: -430049520
+      Staff_Leg_ShadowTendrils_093: 594876090
+      Staff_Leg_ShadowTendrils_094: -9693235
+      Staff_Leg_ShadowTendrils_095: -529063797
+      Staff_Leg_ShadowTendrils_096: 1237759637
+      Staff_Leg_ShadowTendrils_1: 1878999020490976669
+      Staff_Leg_ShadowTendrils_10: -219250745896653576
+      Staff_Leg_ShadowTendrils_11: -5206941384960162632
+      Staff_Leg_ShadowTendrils_12: 795632698018854433
+      Staff_Leg_ShadowTendrils_13: -1227074225446817240
+      Staff_Leg_ShadowTendrils_14: 8412573413272890061
+      Staff_Leg_ShadowTendrils_15: 5728050626216479666
+      Staff_Leg_ShadowTendrils_16: -2878495404746143534
+      Staff_Leg_ShadowTendrils_17: 5486444935698658415
+      Staff_Leg_ShadowTendrils_18: 2474877194052004657
+      Staff_Leg_ShadowTendrils_19: -971784630917945628
+      Staff_Leg_ShadowTendrils_2: 1047397592073544663
+      Staff_Leg_ShadowTendrils_20: 1390439304128896490
+      Staff_Leg_ShadowTendrils_21: -5848775371992330672
+      Staff_Leg_ShadowTendrils_22: -7233497922880814644
+      Staff_Leg_ShadowTendrils_23: -6179936329010711908
+      Staff_Leg_ShadowTendrils_24: 3803804088717075499
+      Staff_Leg_ShadowTendrils_25: 7455674797807091636
+      Staff_Leg_ShadowTendrils_26: 7605249806814535738
+      Staff_Leg_ShadowTendrils_27: -7403033428148740238
+      Staff_Leg_ShadowTendrils_28: 2210139618878905508
+      Staff_Leg_ShadowTendrils_29: 7413194428050228098
+      Staff_Leg_ShadowTendrils_3: -7038535640515006858
+      Staff_Leg_ShadowTendrils_30: -3796114387894740416
+      Staff_Leg_ShadowTendrils_31: 2011749083848749862
+      Staff_Leg_ShadowTendrils_32: 3424629234957791412
+      Staff_Leg_ShadowTendrils_33: -2738542079276711735
+      Staff_Leg_ShadowTendrils_34: 2791218778817384477
+      Staff_Leg_ShadowTendrils_35: -5227497208939228357
+      Staff_Leg_ShadowTendrils_36: 2370297031955890279
+      Staff_Leg_ShadowTendrils_37: -559143865051930241
+      Staff_Leg_ShadowTendrils_38: -1605790976775206070
+      Staff_Leg_ShadowTendrils_39: 1827506245945306568
+      Staff_Leg_ShadowTendrils_4: 4835737357035027291
+      Staff_Leg_ShadowTendrils_40: 3562436058887127739
+      Staff_Leg_ShadowTendrils_41: 8776927429558490554
+      Staff_Leg_ShadowTendrils_42: 3110468506141112532
+      Staff_Leg_ShadowTendrils_43: -2458052235423016269
+      Staff_Leg_ShadowTendrils_44: 1815681465564723629
+      Staff_Leg_ShadowTendrils_45: 7822506828946972606
+      Staff_Leg_ShadowTendrils_46: -8284601683110389509
+      Staff_Leg_ShadowTendrils_47: -3398024318473594862
+      Staff_Leg_ShadowTendrils_48: -486795029960690079
+      Staff_Leg_ShadowTendrils_49: 732909927958607193
+      Staff_Leg_ShadowTendrils_5: -3460838841704244016
+      Staff_Leg_ShadowTendrils_50: -2086260491832657423
+      Staff_Leg_ShadowTendrils_51: -2501431342771076917
+      Staff_Leg_ShadowTendrils_52: 5485011650489535868
+      Staff_Leg_ShadowTendrils_53: -3524726272773261570
+      Staff_Leg_ShadowTendrils_54: -4775869351652377452
+      Staff_Leg_ShadowTendrils_55: 1650942523133315519
+      Staff_Leg_ShadowTendrils_56: -6017506549696674902
+      Staff_Leg_ShadowTendrils_57: -5537286343390734490
+      Staff_Leg_ShadowTendrils_58: 4923795062556986365
+      Staff_Leg_ShadowTendrils_59: 2830749766688890567
+      Staff_Leg_ShadowTendrils_6: -3593001061236594677
+      Staff_Leg_ShadowTendrils_60: -7518708290297687365
+      Staff_Leg_ShadowTendrils_61: 19195820865310085
+      Staff_Leg_ShadowTendrils_62: 754154486141585927
+      Staff_Leg_ShadowTendrils_63: -8191684290785134331
+      Staff_Leg_ShadowTendrils_64: -3132792975578157379
+      Staff_Leg_ShadowTendrils_65: 5746725982724988894
+      Staff_Leg_ShadowTendrils_66: -244554809591679046
+      Staff_Leg_ShadowTendrils_67: -5406021809138666398
+      Staff_Leg_ShadowTendrils_68: 4245002411506225781
+      Staff_Leg_ShadowTendrils_69: 3622938292629724331
+      Staff_Leg_ShadowTendrils_7: -3810472974161067108
+      Staff_Leg_ShadowTendrils_70: 8287603767172854147
+      Staff_Leg_ShadowTendrils_71: -6472271744431444320
+      Staff_Leg_ShadowTendrils_72: -8334301202699151568
+      Staff_Leg_ShadowTendrils_73: 3644951159090981230
+      Staff_Leg_ShadowTendrils_74: -5985347493423199437
+      Staff_Leg_ShadowTendrils_75: -6650594772534221029
+      Staff_Leg_ShadowTendrils_76: -3723652335767833416
+      Staff_Leg_ShadowTendrils_77: -7302079542423108741
+      Staff_Leg_ShadowTendrils_78: 8284897113015773863
+      Staff_Leg_ShadowTendrils_79: -1138915109795079356
+      Staff_Leg_ShadowTendrils_8: -608287230948155501
+      Staff_Leg_ShadowTendrils_80: 8574974308843514628
+      Staff_Leg_ShadowTendrils_81: 8305503345167666381
+      Staff_Leg_ShadowTendrils_82: 1272632968599115637
+      Staff_Leg_ShadowTendrils_83: -6811401258423152603
+      Staff_Leg_ShadowTendrils_84: 82711799578868138
+      Staff_Leg_ShadowTendrils_85: 4885990336241347915
+      Staff_Leg_ShadowTendrils_86: -6361035320045301168
+      Staff_Leg_ShadowTendrils_87: -2715902435405913716
+      Staff_Leg_ShadowTendrils_9: -7847752846182488134
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

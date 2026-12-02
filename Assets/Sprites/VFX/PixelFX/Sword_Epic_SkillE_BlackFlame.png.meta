@@ -1,0 +1,2097 @@
+fileFormatVersion: 2
+guid: a40737950d617264ba2818339e081872
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5448171776665230909
+    second: Sword_Epic_SkillE_BlackFlame_0
+  - first:
+      213: 9070623508467382614
+    second: Sword_Epic_SkillE_BlackFlame_1
+  - first:
+      213: -5598272312158964831
+    second: Sword_Epic_SkillE_BlackFlame_2
+  - first:
+      213: -7291538936705496885
+    second: Sword_Epic_SkillE_BlackFlame_3
+  - first:
+      213: -1167143024074802453
+    second: Sword_Epic_SkillE_BlackFlame_4
+  - first:
+      213: 7955932550730607791
+    second: Sword_Epic_SkillE_BlackFlame_5
+  - first:
+      213: -225171445654878343
+    second: Sword_Epic_SkillE_BlackFlame_6
+  - first:
+      213: -6695464356460310563
+    second: Sword_Epic_SkillE_BlackFlame_7
+  - first:
+      213: 1472229856015492281
+    second: Sword_Epic_SkillE_BlackFlame_8
+  - first:
+      213: -9120088496687594038
+    second: Sword_Epic_SkillE_BlackFlame_9
+  - first:
+      213: -1906467889580408801
+    second: Sword_Epic_SkillE_BlackFlame_10
+  - first:
+      213: 2306545226280824737
+    second: Sword_Epic_SkillE_BlackFlame_11
+  - first:
+      213: -3895276775804342144
+    second: Sword_Epic_SkillE_BlackFlame_12
+  - first:
+      213: 2942123308228726373
+    second: Sword_Epic_SkillE_BlackFlame_13
+  - first:
+      213: 4636871136707440131
+    second: Sword_Epic_SkillE_BlackFlame_14
+  - first:
+      213: -9041482532429210060
+    second: Sword_Epic_SkillE_BlackFlame_15
+  - first:
+      213: -3042003889007813803
+    second: Sword_Epic_SkillE_BlackFlame_16
+  - first:
+      213: 3328092458022129481
+    second: Sword_Epic_SkillE_BlackFlame_17
+  - first:
+      213: 6973402544577587558
+    second: Sword_Epic_SkillE_BlackFlame_18
+  - first:
+      213: -1243455564861795161
+    second: Sword_Epic_SkillE_BlackFlame_19
+  - first:
+      213: 4895421373550529501
+    second: Sword_Epic_SkillE_BlackFlame_20
+  - first:
+      213: 6908091439637206571
+    second: Sword_Epic_SkillE_BlackFlame_21
+  - first:
+      213: 8507250453490797156
+    second: Sword_Epic_SkillE_BlackFlame_22
+  - first:
+      213: 7991683040013323278
+    second: Sword_Epic_SkillE_BlackFlame_23
+  - first:
+      213: 682674737208298757
+    second: Sword_Epic_SkillE_BlackFlame_24
+  - first:
+      213: -3115790920205288580
+    second: Sword_Epic_SkillE_BlackFlame_25
+  - first:
+      213: 2362861448893534930
+    second: Sword_Epic_SkillE_BlackFlame_26
+  - first:
+      213: -3497877843362119329
+    second: Sword_Epic_SkillE_BlackFlame_27
+  - first:
+      213: -3391273487925615923
+    second: Sword_Epic_SkillE_BlackFlame_28
+  - first:
+      213: 8871230457209767295
+    second: Sword_Epic_SkillE_BlackFlame_29
+  - first:
+      213: 8724512802772849414
+    second: Sword_Epic_SkillE_BlackFlame_30
+  - first:
+      213: -429382667923987491
+    second: Sword_Epic_SkillE_BlackFlame_31
+  - first:
+      213: 971545782515935027
+    second: Sword_Epic_SkillE_BlackFlame_32
+  - first:
+      213: -4302151546880892351
+    second: Sword_Epic_SkillE_BlackFlame_33
+  - first:
+      213: -1852611827756167096
+    second: Sword_Epic_SkillE_BlackFlame_34
+  - first:
+      213: -2289366491911487732
+    second: Sword_Epic_SkillE_BlackFlame_35
+  - first:
+      213: -7271336770539354145
+    second: Sword_Epic_SkillE_BlackFlame_36
+  - first:
+      213: -5432069673175610837
+    second: Sword_Epic_SkillE_BlackFlame_37
+  - first:
+      213: 6718225341041761377
+    second: Sword_Epic_SkillE_BlackFlame_38
+  - first:
+      213: 2538975459685753254
+    second: Sword_Epic_SkillE_BlackFlame_39
+  - first:
+      213: -4738481880036585310
+    second: Sword_Epic_SkillE_BlackFlame_40
+  - first:
+      213: -1167124417416397467
+    second: Sword_Epic_SkillE_BlackFlame_41
+  - first:
+      213: -8725474123697193727
+    second: Sword_Epic_SkillE_BlackFlame_42
+  - first:
+      213: 1049324844477304756
+    second: Sword_Epic_SkillE_BlackFlame_43
+  - first:
+      213: -8679934227435545022
+    second: Sword_Epic_SkillE_BlackFlame_44
+  - first:
+      213: -3862561652950531529
+    second: Sword_Epic_SkillE_BlackFlame_45
+  - first:
+      213: 2669119459389096855
+    second: Sword_Epic_SkillE_BlackFlame_46
+  - first:
+      213: 4303849161805087546
+    second: Sword_Epic_SkillE_BlackFlame_47
+  - first:
+      213: -7026764176174358175
+    second: Sword_Epic_SkillE_BlackFlame_48
+  - first:
+      213: 8078059891578919898
+    second: Sword_Epic_SkillE_BlackFlame_49
+  - first:
+      213: -6215675588613991514
+    second: Sword_Epic_SkillE_BlackFlame_50
+  - first:
+      213: 7596830644532225566
+    second: Sword_Epic_SkillE_BlackFlame_51
+  - first:
+      213: 8242242390609049182
+    second: Sword_Epic_SkillE_BlackFlame_52
+  - first:
+      213: 480920664341652625
+    second: Sword_Epic_SkillE_BlackFlame_53
+  - first:
+      213: -6870990806072121301
+    second: Sword_Epic_SkillE_BlackFlame_54
+  - first:
+      213: -33763593921645659
+    second: Sword_Epic_SkillE_BlackFlame_55
+  - first:
+      213: -4251775700519197894
+    second: Sword_Epic_SkillE_BlackFlame_56
+  - first:
+      213: 6946324806493310909
+    second: Sword_Epic_SkillE_BlackFlame_57
+  - first:
+      213: -7878567660601614819
+    second: Sword_Epic_SkillE_BlackFlame_58
+  - first:
+      213: 2204063194193027702
+    second: Sword_Epic_SkillE_BlackFlame_59
+  - first:
+      213: 201918361547319587
+    second: Sword_Epic_SkillE_BlackFlame_60
+  - first:
+      213: -2393221240416724077
+    second: Sword_Epic_SkillE_BlackFlame_61
+  - first:
+      213: 4775732845489889596
+    second: Sword_Epic_SkillE_BlackFlame_62
+  - first:
+      213: 4716700850087677467
+    second: Sword_Epic_SkillE_BlackFlame_63
+  - first:
+      213: -782969475316942029
+    second: Sword_Epic_SkillE_BlackFlame_64
+  - first:
+      213: 1749991830214105904
+    second: Sword_Epic_SkillE_BlackFlame_65
+  - first:
+      213: -5570855837446119061
+    second: Sword_Epic_SkillE_BlackFlame_66
+  - first:
+      213: -8254476343042356415
+    second: Sword_Epic_SkillE_BlackFlame_67
+  - first:
+      213: 4982259888600747861
+    second: Sword_Epic_SkillE_BlackFlame_68
+  - first:
+      213: -2801907592935362603
+    second: Sword_Epic_SkillE_BlackFlame_69
+  - first:
+      213: 4793421275898329710
+    second: Sword_Epic_SkillE_BlackFlame_70
+  - first:
+      213: -8220872145924956561
+    second: Sword_Epic_SkillE_BlackFlame_71
+  - first:
+      213: -13681459027822680
+    second: Sword_Epic_SkillE_BlackFlame_72
+  - first:
+      213: -1509179952309958720
+    second: Sword_Epic_SkillE_BlackFlame_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 784
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27162dfa06147934f9244e90bfbd902d
+      internalID: -2099068830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_001
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 784
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dca5fc25dc1ba7342b03a2f5a1fe7522
+      internalID: -1220212684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_002
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 784
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81853d518040be44790593dc1982124f
+      internalID: -1277029974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_003
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 784
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e3ce7920fa7c5b44a99ee86632067da
+      internalID: 1433191802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_004
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 784
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2733e069e75d65e45beb414bdaa8bbc5
+      internalID: -1538090640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_005
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 784
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67f54843ee4a7864e8b4caea9aca9550
+      internalID: 1095835503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_006
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 784
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 798ec24445c7ed442bf9f0e44d6873ec
+      internalID: 166642457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_007
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 784
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e4487c5e29759f4984765d3bd678f1f
+      internalID: -497760206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_008
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 784
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f247c5e089d0bcd4d8a4fbb9e57c9e5a
+      internalID: -1671741996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 672
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43460ecab976f4c4f9ff18a1008766e9
+      internalID: -597608644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_010
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 672
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 460c114ccb2a0e247976910c359a68eb
+      internalID: -1066234048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_011
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 672
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf274e61b449b6c498ca52973e979d55
+      internalID: 1069283050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_012
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 672
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aae04a954ff6254409f8b37ec6decf4c
+      internalID: 2057744922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_013
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 672
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb9da5d84ec54d54da31bd6bcabe379f
+      internalID: -390843546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_014
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 672
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bd67c6cbe2b13d478fabe56edbf70b5
+      internalID: 382363814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_015
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 672
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f5651b6efe996946a90080bd60470b1
+      internalID: 737403273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_016
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 672
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: becafbe5e92c62549a7da3c75456db8a
+      internalID: -412550591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_017
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 672
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e55dc5f0994b0a4790d12b87fcd4c21
+      internalID: 1950172905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_018
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 560
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91dd318e2b1e0a8478b438e98bff3524
+      internalID: 446356516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_019
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 560
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 390fb146b6df0574eaa335867ef2808b
+      internalID: -1085812547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_020
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 560
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 755bcfba25da0d54d85b4d528bd7471f
+      internalID: 1287380976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_021
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 560
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21fd42e1a7a89614b9018bc461ccb026
+      internalID: -349729319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_022
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 560
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086dce5a468b2a24e9fce8a5f7307ed3
+      internalID: 878979837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_023
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 560
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36c2aaef13d91864c83dd56bbfc70f7c
+      internalID: -1679225359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_024
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 560
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68cc7c5960e140a4aa1db966cc3c175f
+      internalID: 2027865174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_025
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 560
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 154b6b2b8ecf2e64f81e84d5875982fa
+      internalID: -1398318690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_026
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 560
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf5e8be4b60a3334fb6d26d46a69a69d
+      internalID: -1752545895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_027
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44f290db25f53a04eb764517ea3558b3
+      internalID: 983763390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_028
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 448
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fe81369d9a4d6843a0448159d0b66d4
+      internalID: 338393726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_029
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 448
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8de29608e7c34144b933a3be92d8c2f
+      internalID: -673179077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_030
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 448
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb8a4f84052044c4197add7c0be34f71
+      internalID: -78609670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_031
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 448
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffd4f59530083b84d93bfb99979da802
+      internalID: -922671440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_032
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 448
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf7a6c05d2ea2824e990f8179fb80881
+      internalID: -915259363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_033
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 448
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8180151fa8126d94793ca1c8af47737a
+      internalID: 377822851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_034
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 448
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84b38ac86033e4f4f953cb4ba09039b9
+      internalID: 2071347519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_035
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 448
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4ecc5ae2b8e10347878be036478ed87
+      internalID: -1942316162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa7c4c33c3e22b246a3c1ae7ef2ceb2a
+      internalID: -1220517666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_037
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 336
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3be8901079ec4d4bbd20b15db7cf5cd
+      internalID: 334884508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_038
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 336
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92494e9d5294051468343a054a63c02e
+      internalID: -980589222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_039
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 336
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17f1d6931ee80564b83165edd79ab14e
+      internalID: -576973434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_040
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 336
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d0f60f2618badd44914a24d0e70bb33
+      internalID: 2114263433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_041
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 336
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 346969e03b44ee64ca01990fe483f7a0
+      internalID: -14384506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_042
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 336
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb99f50ecff8e2549a32a91f655eb513
+      internalID: -30703063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_043
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 336
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5d48837e754f8e42a57939e44a42448
+      internalID: -123556959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_044
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 336
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f3f491f9b7b730428af33d984b62030
+      internalID: -628135714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_045
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f3f10a221e58e24fa57e7c98c444827
+      internalID: -847763876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_046
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 224
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eae1d6278033ea44887a34f3a0d29b06
+      internalID: 967196540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_047
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 224
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a6cd3632807b2d49b81f23577a40450
+      internalID: -1999381987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_048
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 224
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdff37f0b136ada43bf437b62e1b2d76
+      internalID: 659062717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_049
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 224
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 147ce70c9a0af6b4d9ecafedf06f6cf4
+      internalID: 1063158394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_050
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 224
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a252920e8c3521349b39da0f585fdaca
+      internalID: 1281377434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_051
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 224
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5665cd61ceeebcc4fbc9aa246e0686c5
+      internalID: 1288627768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_052
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 224
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45cb58007bb6ec940a62fc163b38d403
+      internalID: 1899096120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_053
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 224
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2713abb8ce601114e99d8dbd09258614
+      internalID: 811454240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_054
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d7b7e5a6a98ee6409eb4b69966f8b3b
+      internalID: -135603649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_055
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 112
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc14895f55638814a95faa9cc9807bac
+      internalID: -1214982721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_056
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 112
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de0332ac08362a847a17ae4ac485c2e8
+      internalID: 1579229030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_057
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 112
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dce2217777669f4895c13f3ad468227
+      internalID: -470416013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_058
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 112
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fda92379057c8d49b28057cda8aa629
+      internalID: 1159765543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_059
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 112
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0ee313eadb9e414b9e88570157e640d
+      internalID: 1918426647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_060
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 112
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb69715bff34544a92134e741f05ca4
+      internalID: 1599575133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_061
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 112
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c2895019ddec964a8283efe769d28d8
+      internalID: 923672448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_062
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 112
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bc6828647066ce45977dcfe2a5bc5d5
+      internalID: -474340086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2e58f12ea4cf8d4485299284b40b919
+      internalID: 1183418380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_064
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df18ec8a3925ddd4088c11b09942db61
+      internalID: 1131396163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_065
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb753982e42c3244793662ab743f15d2
+      internalID: -1505880786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_066
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b7cd2c53c7bfdc4ab1bf79cef710201
+      internalID: 1576819284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_067
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3bff23d82765a44da5c01669e8618d5
+      internalID: -642710109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_068
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 0
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69f9fc35b012ebb49a57bb93d555f41d
+      internalID: 727575557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_069
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6928a37516f87564bb4c01ee25d807c0
+      internalID: 859990906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_070
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 0
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 450fe6d9372a3304abce5a2bfdf366c0
+      internalID: -1346497182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Epic_SkillE_BlackFlame_071
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 104
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.08928572}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2dfd34a50bdb99448966ed8d79b58ac
+      internalID: 1910385541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bdb379a206dc09d49a7c3cc62e15c930
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Epic_SkillE_BlackFlame_0: -5448171776665230909
+      Sword_Epic_SkillE_BlackFlame_000: -2099068830
+      Sword_Epic_SkillE_BlackFlame_001: -1220212684
+      Sword_Epic_SkillE_BlackFlame_002: -1277029974
+      Sword_Epic_SkillE_BlackFlame_003: 1433191802
+      Sword_Epic_SkillE_BlackFlame_004: -1538090640
+      Sword_Epic_SkillE_BlackFlame_005: 1095835503
+      Sword_Epic_SkillE_BlackFlame_006: 166642457
+      Sword_Epic_SkillE_BlackFlame_007: -497760206
+      Sword_Epic_SkillE_BlackFlame_008: -1671741996
+      Sword_Epic_SkillE_BlackFlame_009: -597608644
+      Sword_Epic_SkillE_BlackFlame_010: -1066234048
+      Sword_Epic_SkillE_BlackFlame_011: 1069283050
+      Sword_Epic_SkillE_BlackFlame_012: 2057744922
+      Sword_Epic_SkillE_BlackFlame_013: -390843546
+      Sword_Epic_SkillE_BlackFlame_014: 382363814
+      Sword_Epic_SkillE_BlackFlame_015: 737403273
+      Sword_Epic_SkillE_BlackFlame_016: -412550591
+      Sword_Epic_SkillE_BlackFlame_017: 1950172905
+      Sword_Epic_SkillE_BlackFlame_018: 446356516
+      Sword_Epic_SkillE_BlackFlame_019: -1085812547
+      Sword_Epic_SkillE_BlackFlame_020: 1287380976
+      Sword_Epic_SkillE_BlackFlame_021: -349729319
+      Sword_Epic_SkillE_BlackFlame_022: 878979837
+      Sword_Epic_SkillE_BlackFlame_023: -1679225359
+      Sword_Epic_SkillE_BlackFlame_024: 2027865174
+      Sword_Epic_SkillE_BlackFlame_025: -1398318690
+      Sword_Epic_SkillE_BlackFlame_026: -1752545895
+      Sword_Epic_SkillE_BlackFlame_027: 983763390
+      Sword_Epic_SkillE_BlackFlame_028: 338393726
+      Sword_Epic_SkillE_BlackFlame_029: -673179077
+      Sword_Epic_SkillE_BlackFlame_030: -78609670
+      Sword_Epic_SkillE_BlackFlame_031: -922671440
+      Sword_Epic_SkillE_BlackFlame_032: -915259363
+      Sword_Epic_SkillE_BlackFlame_033: 377822851
+      Sword_Epic_SkillE_BlackFlame_034: 2071347519
+      Sword_Epic_SkillE_BlackFlame_035: -1942316162
+      Sword_Epic_SkillE_BlackFlame_036: -1220517666
+      Sword_Epic_SkillE_BlackFlame_037: 334884508
+      Sword_Epic_SkillE_BlackFlame_038: -980589222
+      Sword_Epic_SkillE_BlackFlame_039: -576973434
+      Sword_Epic_SkillE_BlackFlame_040: 2114263433
+      Sword_Epic_SkillE_BlackFlame_041: -14384506
+      Sword_Epic_SkillE_BlackFlame_042: -30703063
+      Sword_Epic_SkillE_BlackFlame_043: -123556959
+      Sword_Epic_SkillE_BlackFlame_044: -628135714
+      Sword_Epic_SkillE_BlackFlame_045: -847763876
+      Sword_Epic_SkillE_BlackFlame_046: 967196540
+      Sword_Epic_SkillE_BlackFlame_047: -1999381987
+      Sword_Epic_SkillE_BlackFlame_048: 659062717
+      Sword_Epic_SkillE_BlackFlame_049: 1063158394
+      Sword_Epic_SkillE_BlackFlame_050: 1281377434
+      Sword_Epic_SkillE_BlackFlame_051: 1288627768
+      Sword_Epic_SkillE_BlackFlame_052: 1899096120
+      Sword_Epic_SkillE_BlackFlame_053: 811454240
+      Sword_Epic_SkillE_BlackFlame_054: -135603649
+      Sword_Epic_SkillE_BlackFlame_055: -1214982721
+      Sword_Epic_SkillE_BlackFlame_056: 1579229030
+      Sword_Epic_SkillE_BlackFlame_057: -470416013
+      Sword_Epic_SkillE_BlackFlame_058: 1159765543
+      Sword_Epic_SkillE_BlackFlame_059: 1918426647
+      Sword_Epic_SkillE_BlackFlame_060: 1599575133
+      Sword_Epic_SkillE_BlackFlame_061: 923672448
+      Sword_Epic_SkillE_BlackFlame_062: -474340086
+      Sword_Epic_SkillE_BlackFlame_063: 1183418380
+      Sword_Epic_SkillE_BlackFlame_064: 1131396163
+      Sword_Epic_SkillE_BlackFlame_065: -1505880786
+      Sword_Epic_SkillE_BlackFlame_066: 1576819284
+      Sword_Epic_SkillE_BlackFlame_067: -642710109
+      Sword_Epic_SkillE_BlackFlame_068: 727575557
+      Sword_Epic_SkillE_BlackFlame_069: 859990906
+      Sword_Epic_SkillE_BlackFlame_070: -1346497182
+      Sword_Epic_SkillE_BlackFlame_071: 1910385541
+      Sword_Epic_SkillE_BlackFlame_1: 9070623508467382614
+      Sword_Epic_SkillE_BlackFlame_10: -1906467889580408801
+      Sword_Epic_SkillE_BlackFlame_11: 2306545226280824737
+      Sword_Epic_SkillE_BlackFlame_12: -3895276775804342144
+      Sword_Epic_SkillE_BlackFlame_13: 2942123308228726373
+      Sword_Epic_SkillE_BlackFlame_14: 4636871136707440131
+      Sword_Epic_SkillE_BlackFlame_15: -9041482532429210060
+      Sword_Epic_SkillE_BlackFlame_16: -3042003889007813803
+      Sword_Epic_SkillE_BlackFlame_17: 3328092458022129481
+      Sword_Epic_SkillE_BlackFlame_18: 6973402544577587558
+      Sword_Epic_SkillE_BlackFlame_19: -1243455564861795161
+      Sword_Epic_SkillE_BlackFlame_2: -5598272312158964831
+      Sword_Epic_SkillE_BlackFlame_20: 4895421373550529501
+      Sword_Epic_SkillE_BlackFlame_21: 6908091439637206571
+      Sword_Epic_SkillE_BlackFlame_22: 8507250453490797156
+      Sword_Epic_SkillE_BlackFlame_23: 7991683040013323278
+      Sword_Epic_SkillE_BlackFlame_24: 682674737208298757
+      Sword_Epic_SkillE_BlackFlame_25: -3115790920205288580
+      Sword_Epic_SkillE_BlackFlame_26: 2362861448893534930
+      Sword_Epic_SkillE_BlackFlame_27: -3497877843362119329
+      Sword_Epic_SkillE_BlackFlame_28: -3391273487925615923
+      Sword_Epic_SkillE_BlackFlame_29: 8871230457209767295
+      Sword_Epic_SkillE_BlackFlame_3: -7291538936705496885
+      Sword_Epic_SkillE_BlackFlame_30: 8724512802772849414
+      Sword_Epic_SkillE_BlackFlame_31: -429382667923987491
+      Sword_Epic_SkillE_BlackFlame_32: 971545782515935027
+      Sword_Epic_SkillE_BlackFlame_33: -4302151546880892351
+      Sword_Epic_SkillE_BlackFlame_34: -1852611827756167096
+      Sword_Epic_SkillE_BlackFlame_35: -2289366491911487732
+      Sword_Epic_SkillE_BlackFlame_36: -7271336770539354145
+      Sword_Epic_SkillE_BlackFlame_37: -5432069673175610837
+      Sword_Epic_SkillE_BlackFlame_38: 6718225341041761377
+      Sword_Epic_SkillE_BlackFlame_39: 2538975459685753254
+      Sword_Epic_SkillE_BlackFlame_4: -1167143024074802453
+      Sword_Epic_SkillE_BlackFlame_40: -4738481880036585310
+      Sword_Epic_SkillE_BlackFlame_41: -1167124417416397467
+      Sword_Epic_SkillE_BlackFlame_42: -8725474123697193727
+      Sword_Epic_SkillE_BlackFlame_43: 1049324844477304756
+      Sword_Epic_SkillE_BlackFlame_44: -8679934227435545022
+      Sword_Epic_SkillE_BlackFlame_45: -3862561652950531529
+      Sword_Epic_SkillE_BlackFlame_46: 2669119459389096855
+      Sword_Epic_SkillE_BlackFlame_47: 4303849161805087546
+      Sword_Epic_SkillE_BlackFlame_48: -7026764176174358175
+      Sword_Epic_SkillE_BlackFlame_49: 8078059891578919898
+      Sword_Epic_SkillE_BlackFlame_5: 7955932550730607791
+      Sword_Epic_SkillE_BlackFlame_50: -6215675588613991514
+      Sword_Epic_SkillE_BlackFlame_51: 7596830644532225566
+      Sword_Epic_SkillE_BlackFlame_52: 8242242390609049182
+      Sword_Epic_SkillE_BlackFlame_53: 480920664341652625
+      Sword_Epic_SkillE_BlackFlame_54: -6870990806072121301
+      Sword_Epic_SkillE_BlackFlame_55: -33763593921645659
+      Sword_Epic_SkillE_BlackFlame_56: -4251775700519197894
+      Sword_Epic_SkillE_BlackFlame_57: 6946324806493310909
+      Sword_Epic_SkillE_BlackFlame_58: -7878567660601614819
+      Sword_Epic_SkillE_BlackFlame_59: 2204063194193027702
+      Sword_Epic_SkillE_BlackFlame_6: -225171445654878343
+      Sword_Epic_SkillE_BlackFlame_60: 201918361547319587
+      Sword_Epic_SkillE_BlackFlame_61: -2393221240416724077
+      Sword_Epic_SkillE_BlackFlame_62: 4775732845489889596
+      Sword_Epic_SkillE_BlackFlame_63: 4716700850087677467
+      Sword_Epic_SkillE_BlackFlame_64: -782969475316942029
+      Sword_Epic_SkillE_BlackFlame_65: 1749991830214105904
+      Sword_Epic_SkillE_BlackFlame_66: -5570855837446119061
+      Sword_Epic_SkillE_BlackFlame_67: -8254476343042356415
+      Sword_Epic_SkillE_BlackFlame_68: 4982259888600747861
+      Sword_Epic_SkillE_BlackFlame_69: -2801907592935362603
+      Sword_Epic_SkillE_BlackFlame_7: -6695464356460310563
+      Sword_Epic_SkillE_BlackFlame_70: 4793421275898329710
+      Sword_Epic_SkillE_BlackFlame_71: -8220872145924956561
+      Sword_Epic_SkillE_BlackFlame_72: -13681459027822680
+      Sword_Epic_SkillE_BlackFlame_73: -1509179952309958720
+      Sword_Epic_SkillE_BlackFlame_8: 1472229856015492281
+      Sword_Epic_SkillE_BlackFlame_9: -9120088496687594038
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &741116163624498487
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8850437275937467794}
+  - component: {fileID: 6839929889145689049}
+  m_Layer: 0
+  m_Name: SpiritWalkersStone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8850437275937467794
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 741116163624498487}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6839929889145689049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 741116163624498487}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23f50b8bdbb37f84fa63815dd0370c85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpiritWalkersStone
+  weaponInfo: {fileID: 11400000, guid: 60050ed806756bb44bfd7caaea477f6a, type: 2}
+  playerAnimatorOverride: {fileID: 22100000, guid: e3c2c1d4d4eb5ec479b6c8c3215ca9e5, type: 2}
+  weaponColliderScale: 1.38
+  comboResetWindow: 1.85
+  tigerSpiritSprite: {fileID: 21300000, guid: b5896c73af98baf49bdccd8e757ba2b9, type: 3}
+  turtleSpiritSprite: {fileID: 21300000, guid: 4750cad60c518f644b2554f322c5a5b1, type: 3}
+  bearSpiritSprite: {fileID: 21300000, guid: a5ff4f65dfdfabb44a97db1692e126a5, type: 3}
+  phoenixSpiritSprite: {fileID: 21300000, guid: 5bcd60f95cf4b094ea35cf709e6c53e5, type: 3}
+  tigerAttackCooldown: 0.16
+  tigerSecondHitDelay: 0.065
+  tigerSecondHitDamageRatio: 0.75
+  turtleAttackCooldown: 0.28
+  turtleHealPercentPerHit: 0.12
+  turtleShieldPercentOfMaxHp: 0.35
+  bearAttackCooldown: 0.32
+  bearMoveSpeedMultiplier: 1.4
+  bearStunDuration: 1.65
+  phoenixAttackCooldown: 0.3
+  phoenixFinisherCooldown: 0.48
+  phoenixAuraRadius: 2.85
+  phoenixAuraTickInterval: 0.38
+  phoenixBurnDuration: 3.2
+  phoenixSlowDuration: 2.6
+  phoenixSlowMultiplier: 0.52

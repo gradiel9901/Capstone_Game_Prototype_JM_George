@@ -1,0 +1,1810 @@
+fileFormatVersion: 2
+guid: 47877cdbe5d4db34fa18dfec5f1bc795
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7907164315566910447
+    second: Bow_Epic_MuzzleFlash_0
+  - first:
+      213: -6608056963074147778
+    second: Bow_Epic_MuzzleFlash_1
+  - first:
+      213: -2000654360385601045
+    second: Bow_Epic_MuzzleFlash_2
+  - first:
+      213: 5439475437855011090
+    second: Bow_Epic_MuzzleFlash_3
+  - first:
+      213: -5068817453106406607
+    second: Bow_Epic_MuzzleFlash_4
+  - first:
+      213: 1646107529191309526
+    second: Bow_Epic_MuzzleFlash_5
+  - first:
+      213: -7676585588405260210
+    second: Bow_Epic_MuzzleFlash_6
+  - first:
+      213: 9196384060526089590
+    second: Bow_Epic_MuzzleFlash_7
+  - first:
+      213: -4625857583995099363
+    second: Bow_Epic_MuzzleFlash_8
+  - first:
+      213: 164106074373880107
+    second: Bow_Epic_MuzzleFlash_9
+  - first:
+      213: -1776270903620025359
+    second: Bow_Epic_MuzzleFlash_10
+  - first:
+      213: 1040431659212996384
+    second: Bow_Epic_MuzzleFlash_11
+  - first:
+      213: 6309726703498106810
+    second: Bow_Epic_MuzzleFlash_12
+  - first:
+      213: -3401561766773794033
+    second: Bow_Epic_MuzzleFlash_13
+  - first:
+      213: -3821748649369695990
+    second: Bow_Epic_MuzzleFlash_14
+  - first:
+      213: 211276503592624492
+    second: Bow_Epic_MuzzleFlash_15
+  - first:
+      213: 4439023176120252432
+    second: Bow_Epic_MuzzleFlash_16
+  - first:
+      213: 772512526948967111
+    second: Bow_Epic_MuzzleFlash_17
+  - first:
+      213: 1962430331997783082
+    second: Bow_Epic_MuzzleFlash_18
+  - first:
+      213: 24881957336352972
+    second: Bow_Epic_MuzzleFlash_19
+  - first:
+      213: 3481543781032041536
+    second: Bow_Epic_MuzzleFlash_20
+  - first:
+      213: -8342664371065262508
+    second: Bow_Epic_MuzzleFlash_21
+  - first:
+      213: -6737005606593950439
+    second: Bow_Epic_MuzzleFlash_22
+  - first:
+      213: -5669688143619203833
+    second: Bow_Epic_MuzzleFlash_23
+  - first:
+      213: -3708497533311879892
+    second: Bow_Epic_MuzzleFlash_24
+  - first:
+      213: -7714880851255258018
+    second: Bow_Epic_MuzzleFlash_25
+  - first:
+      213: -514132053116124747
+    second: Bow_Epic_MuzzleFlash_26
+  - first:
+      213: 4599861899375440225
+    second: Bow_Epic_MuzzleFlash_27
+  - first:
+      213: -5033246903373102120
+    second: Bow_Epic_MuzzleFlash_28
+  - first:
+      213: -8371344243268050862
+    second: Bow_Epic_MuzzleFlash_29
+  - first:
+      213: -868108051265546532
+    second: Bow_Epic_MuzzleFlash_30
+  - first:
+      213: -4626523050969587289
+    second: Bow_Epic_MuzzleFlash_31
+  - first:
+      213: -3038241985526943369
+    second: Bow_Epic_MuzzleFlash_32
+  - first:
+      213: -725389553875667804
+    second: Bow_Epic_MuzzleFlash_33
+  - first:
+      213: 5130603789834403816
+    second: Bow_Epic_MuzzleFlash_34
+  - first:
+      213: -1635339748851398050
+    second: Bow_Epic_MuzzleFlash_35
+  - first:
+      213: 884288488727866715
+    second: Bow_Epic_MuzzleFlash_36
+  - first:
+      213: -6274928156713624225
+    second: Bow_Epic_MuzzleFlash_37
+  - first:
+      213: -4527317888405498802
+    second: Bow_Epic_MuzzleFlash_38
+  - first:
+      213: -6622410164003159668
+    second: Bow_Epic_MuzzleFlash_39
+  - first:
+      213: 8611547822210071760
+    second: Bow_Epic_MuzzleFlash_40
+  - first:
+      213: 4813726053500836458
+    second: Bow_Epic_MuzzleFlash_41
+  - first:
+      213: 2825535918284929983
+    second: Bow_Epic_MuzzleFlash_42
+  - first:
+      213: -3767810678988617225
+    second: Bow_Epic_MuzzleFlash_43
+  - first:
+      213: 539991806520401921
+    second: Bow_Epic_MuzzleFlash_44
+  - first:
+      213: -3399316687069204641
+    second: Bow_Epic_MuzzleFlash_45
+  - first:
+      213: 6068598596467608441
+    second: Bow_Epic_MuzzleFlash_46
+  - first:
+      213: 7809884163724676327
+    second: Bow_Epic_MuzzleFlash_47
+  - first:
+      213: 1794867395766246946
+    second: Bow_Epic_MuzzleFlash_48
+  - first:
+      213: -8864937115285054850
+    second: Bow_Epic_MuzzleFlash_49
+  - first:
+      213: -4909771439462068683
+    second: Bow_Epic_MuzzleFlash_50
+  - first:
+      213: -1555470675632645277
+    second: Bow_Epic_MuzzleFlash_51
+  - first:
+      213: 4392642617435551385
+    second: Bow_Epic_MuzzleFlash_52
+  - first:
+      213: 9019238934164472740
+    second: Bow_Epic_MuzzleFlash_53
+  - first:
+      213: -5536989202485836041
+    second: Bow_Epic_MuzzleFlash_54
+  - first:
+      213: -506425382935219045
+    second: Bow_Epic_MuzzleFlash_55
+  - first:
+      213: 1152763602607829939
+    second: Bow_Epic_MuzzleFlash_56
+  - first:
+      213: -7333700883703733244
+    second: Bow_Epic_MuzzleFlash_57
+  - first:
+      213: 298376645113318642
+    second: Bow_Epic_MuzzleFlash_58
+  - first:
+      213: -8671831392617635030
+    second: Bow_Epic_MuzzleFlash_59
+  - first:
+      213: 4508100375859018171
+    second: Bow_Epic_MuzzleFlash_60
+  - first:
+      213: 3819767832241023835
+    second: Bow_Epic_MuzzleFlash_61
+  - first:
+      213: 4352180948770183002
+    second: Bow_Epic_MuzzleFlash_62
+  - first:
+      213: -7551066104091963620
+    second: Bow_Epic_MuzzleFlash_63
+  - first:
+      213: 7546029330656812063
+    second: Bow_Epic_MuzzleFlash_64
+  - first:
+      213: -4251749188421754585
+    second: Bow_Epic_MuzzleFlash_65
+  - first:
+      213: -6684644528505740131
+    second: Bow_Epic_MuzzleFlash_66
+  - first:
+      213: 200080375620437151
+    second: Bow_Epic_MuzzleFlash_67
+  - first:
+      213: 3887793041263626681
+    second: Bow_Epic_MuzzleFlash_68
+  - first:
+      213: -5080415846732253809
+    second: Bow_Epic_MuzzleFlash_69
+  - first:
+      213: -3965241049352762113
+    second: Bow_Epic_MuzzleFlash_70
+  - first:
+      213: -7689532051257705580
+    second: Bow_Epic_MuzzleFlash_71
+  - first:
+      213: -4571929491374183065
+    second: Bow_Epic_MuzzleFlash_72
+  - first:
+      213: -1761083494668925065
+    second: Bow_Epic_MuzzleFlash_73
+  - first:
+      213: -437320712575385294
+    second: Bow_Epic_MuzzleFlash_74
+  - first:
+      213: 8469169117165808909
+    second: Bow_Epic_MuzzleFlash_75
+  - first:
+      213: 4453731706190723792
+    second: Bow_Epic_MuzzleFlash_76
+  - first:
+      213: 3516315424961273006
+    second: Bow_Epic_MuzzleFlash_77
+  - first:
+      213: 1803865794929321175
+    second: Bow_Epic_MuzzleFlash_78
+  - first:
+      213: 3609676258783927497
+    second: Bow_Epic_MuzzleFlash_79
+  - first:
+      213: -6759608444489160716
+    second: Bow_Epic_MuzzleFlash_80
+  - first:
+      213: -5979018027454396624
+    second: Bow_Epic_MuzzleFlash_81
+  - first:
+      213: 6085162176860406159
+    second: Bow_Epic_MuzzleFlash_82
+  - first:
+      213: -5218175160674093271
+    second: Bow_Epic_MuzzleFlash_83
+  - first:
+      213: 9200200587102576639
+    second: Bow_Epic_MuzzleFlash_84
+  - first:
+      213: 685052272600386069
+    second: Bow_Epic_MuzzleFlash_85
+  - first:
+      213: 8175292393371459560
+    second: Bow_Epic_MuzzleFlash_86
+  - first:
+      213: 6870023060017384315
+    second: Bow_Epic_MuzzleFlash_87
+  - first:
+      213: 2717707206282745836
+    second: Bow_Epic_MuzzleFlash_88
+  - first:
+      213: 7883110519637690121
+    second: Bow_Epic_MuzzleFlash_89
+  - first:
+      213: 6618163364053513871
+    second: Bow_Epic_MuzzleFlash_90
+  - first:
+      213: -8008566535901738463
+    second: Bow_Epic_MuzzleFlash_91
+  - first:
+      213: 3703176868757490295
+    second: Bow_Epic_MuzzleFlash_92
+  - first:
+      213: 5604556029614470032
+    second: Bow_Epic_MuzzleFlash_93
+  - first:
+      213: -6629135369001691538
+    second: Bow_Epic_MuzzleFlash_94
+  - first:
+      213: 1672401694660687817
+    second: Bow_Epic_MuzzleFlash_95
+  - first:
+      213: 6103334145046860766
+    second: Bow_Epic_MuzzleFlash_96
+  - first:
+      213: 6199707470354384898
+    second: Bow_Epic_MuzzleFlash_97
+  - first:
+      213: 3891151241162665823
+    second: Bow_Epic_MuzzleFlash_98
+  - first:
+      213: -3536784151823887911
+    second: Bow_Epic_MuzzleFlash_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 48
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 504
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df36e76ab3d9a654586e2442ad6572a9
+      internalID: -342775511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_001
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 504
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 696155265588fbe43bc1d9b2c6da03b4
+      internalID: 1159041312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_002
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 504
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c0b82637a715854f9a5533dc207025b
+      internalID: -692750465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_003
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 504
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d1619be48daa6d41828032c54d1ff2c
+      internalID: -717367851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_004
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 504
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 705d316a08058c546a700937a8a337cb
+      internalID: 1711032175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_005
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 504
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e4865c4474a17849a71f526c977d799
+      internalID: -1564193495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_006
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 504
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 827d0525912fbda4094ad147047b09c8
+      internalID: -1173225047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb7d9d5be00ed0c4b816963ab81da145
+      internalID: 553816534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_008
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 432
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dc78b5563d44684ba0460c24a3a6fa6
+      internalID: -450919256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_009
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 432
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbe24a9c62aacfd4e854dfacd3936c93
+      internalID: 1446040626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_010
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 432
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76d0eee06d02ef344980ab464a06ab59
+      internalID: 1323366621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_011
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 432
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 330705d0e9041e44aa27d412e67799cd
+      internalID: -101204547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_012
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 432
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51b22a7d9c0b2d1458e6b6bfec676ba1
+      internalID: 618950551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_013
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 432
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7a4686cbc59ef0408cf8e76f166fb33
+      internalID: 1388892670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b43fd5c9ea41bd42aba212c7b37daff
+      internalID: -1227495156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_015
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 360
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4aac50500f7b974daaaaa26b4fc0d60
+      internalID: 2137258688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_016
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 360
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b9e6f6008879b44b9cdf5c68e86ea17
+      internalID: 755038381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_017
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 360
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e83a0d92dc60a3b4cb2b26c3f0f304f8
+      internalID: 2103423016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_018
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 360
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56d093249a054a446aad47d3ed6bce97
+      internalID: 1746234536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_019
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 360
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f8b84575d0727a469010f6f6e575c24
+      internalID: -1450277382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_020
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 360
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49f6e22414623ac4dbf701e1d5c946a5
+      internalID: -771987119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac6024848319e494095862aaea0a104f
+      internalID: -494050924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_022
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec36d408d9d827e48bc10f75d7cda149
+      internalID: 1296339990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_023
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cc4e5a484edadb458b90ad427fc9c21
+      internalID: -1878330366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_024
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 288
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24e3deab0951b33438cf18c216992e23
+      internalID: -781362132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_025
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 288
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e731caca2f7c2438d8db30bb5b1823
+      internalID: -1595074508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_026
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 288
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c1278a89383f44ea79dd77c22fc578
+      internalID: 516353177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_027
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 288
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6510ace9cc88bd4981d691839efcf80
+      internalID: -1811577304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 216
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8bb0f881219ee44b80779886638d357
+      internalID: -46625953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_029
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 216
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 480fe7d534c1709469e1753165483aab
+      internalID: 807781423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_030
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 216
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec60899ddb48e214e8883e51c0549c92
+      internalID: -419292479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_031
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 216
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 667811b6e4dba3443bac2e9e68ad622b
+      internalID: 342851633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_032
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 216
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e71c375610fc77d48a10e9b178ca6ffa
+      internalID: -22750992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_033
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 216
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a274bf0f90cee77419774b75b31272df
+      internalID: -183484387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_034
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 216
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0c167d66e4e96d489179c1d14a558ad
+      internalID: 36246697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 144
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 587a3d3eaabf5da4eaf12b777e0936d4
+      internalID: -1875767126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_036
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 144
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32037b3aad398a543bac232094cfc35c
+      internalID: -1257983221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_037
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 144
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1def0c8992f655a4c9baae5b3d64edd4
+      internalID: -457355765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_038
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 144
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16f35e6c7ee37d94cac22716138a3ad0
+      internalID: 1352195815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_039
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 144
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ffb3dcf273325b4ead780c711f1e99b
+      internalID: -909564316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_040
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 144
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05f07df86f59b8b45ba8affcb850d163
+      internalID: -2115583916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_041
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 144
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eddee46a13dbe2c4284e5261c10d2c3b
+      internalID: 1970429417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f482836cdcd4204087560b84efa79da
+      internalID: 1964463143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_043
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 72
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89ff7c870a6e7b043acedb6e9cfb5e7d
+      internalID: 613708438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_044
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 72
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d95b5203a2c5c44fa1f07f862861330
+      internalID: -398858233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_045
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 72
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9c2e09c4ae31d4428fede25ae308e7c
+      internalID: 1632646600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_046
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 72
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0e8a0b04d5477d4dab672a1cbb9e673
+      internalID: 121237335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_047
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 72
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 597bb435e33f1ba40b621598b8cd578e
+      internalID: -666350788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_048
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 72
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7be2e456dbc27e140b59b930c15d6ff6
+      internalID: 1543864298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 510e23ba29d5be94e80b2029dd4e4f07
+      internalID: -633435064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_050
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40e633c4b82e50e46b3bbc266c90b132
+      internalID: 1789750919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_051
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85395186149d6b246b06e6578ef7a5f6
+      internalID: 1443547871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_052
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccdf097e6f2d4b947920e41550583587
+      internalID: -1782810828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_053
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087c81bfd2810b847bd9b7313f75e781
+      internalID: 881168917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_MuzzleFlash_054
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 96
+        height: 72
+      alignment: 9
+      pivot: {x: 0.45833334, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c661b1310fc21d4d96d86c00655c527
+      internalID: 793832220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b09512840206e504c8c8f29717be82e2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Epic_MuzzleFlash_0: 7907164315566910447
+      Bow_Epic_MuzzleFlash_000: -342775511
+      Bow_Epic_MuzzleFlash_001: 1159041312
+      Bow_Epic_MuzzleFlash_002: -692750465
+      Bow_Epic_MuzzleFlash_003: -717367851
+      Bow_Epic_MuzzleFlash_004: 1711032175
+      Bow_Epic_MuzzleFlash_005: -1564193495
+      Bow_Epic_MuzzleFlash_006: -1173225047
+      Bow_Epic_MuzzleFlash_007: 553816534
+      Bow_Epic_MuzzleFlash_008: -450919256
+      Bow_Epic_MuzzleFlash_009: 1446040626
+      Bow_Epic_MuzzleFlash_010: 1323366621
+      Bow_Epic_MuzzleFlash_011: -101204547
+      Bow_Epic_MuzzleFlash_012: 618950551
+      Bow_Epic_MuzzleFlash_013: 1388892670
+      Bow_Epic_MuzzleFlash_014: -1227495156
+      Bow_Epic_MuzzleFlash_015: 2137258688
+      Bow_Epic_MuzzleFlash_016: 755038381
+      Bow_Epic_MuzzleFlash_017: 2103423016
+      Bow_Epic_MuzzleFlash_018: 1746234536
+      Bow_Epic_MuzzleFlash_019: -1450277382
+      Bow_Epic_MuzzleFlash_020: -771987119
+      Bow_Epic_MuzzleFlash_021: -494050924
+      Bow_Epic_MuzzleFlash_022: 1296339990
+      Bow_Epic_MuzzleFlash_023: -1878330366
+      Bow_Epic_MuzzleFlash_024: -781362132
+      Bow_Epic_MuzzleFlash_025: -1595074508
+      Bow_Epic_MuzzleFlash_026: 516353177
+      Bow_Epic_MuzzleFlash_027: -1811577304
+      Bow_Epic_MuzzleFlash_028: -46625953
+      Bow_Epic_MuzzleFlash_029: 807781423
+      Bow_Epic_MuzzleFlash_030: -419292479
+      Bow_Epic_MuzzleFlash_031: 342851633
+      Bow_Epic_MuzzleFlash_032: -22750992
+      Bow_Epic_MuzzleFlash_033: -183484387
+      Bow_Epic_MuzzleFlash_034: 36246697
+      Bow_Epic_MuzzleFlash_035: -1875767126
+      Bow_Epic_MuzzleFlash_036: -1257983221
+      Bow_Epic_MuzzleFlash_037: -457355765
+      Bow_Epic_MuzzleFlash_038: 1352195815
+      Bow_Epic_MuzzleFlash_039: -909564316
+      Bow_Epic_MuzzleFlash_040: -2115583916
+      Bow_Epic_MuzzleFlash_041: 1970429417
+      Bow_Epic_MuzzleFlash_042: 1964463143
+      Bow_Epic_MuzzleFlash_043: 613708438
+      Bow_Epic_MuzzleFlash_044: -398858233
+      Bow_Epic_MuzzleFlash_045: 1632646600
+      Bow_Epic_MuzzleFlash_046: 121237335
+      Bow_Epic_MuzzleFlash_047: -666350788
+      Bow_Epic_MuzzleFlash_048: 1543864298
+      Bow_Epic_MuzzleFlash_049: -633435064
+      Bow_Epic_MuzzleFlash_050: 1789750919
+      Bow_Epic_MuzzleFlash_051: 1443547871
+      Bow_Epic_MuzzleFlash_052: -1782810828
+      Bow_Epic_MuzzleFlash_053: 881168917
+      Bow_Epic_MuzzleFlash_054: 793832220
+      Bow_Epic_MuzzleFlash_1: -6608056963074147778
+      Bow_Epic_MuzzleFlash_10: -1776270903620025359
+      Bow_Epic_MuzzleFlash_11: 1040431659212996384
+      Bow_Epic_MuzzleFlash_12: 6309726703498106810
+      Bow_Epic_MuzzleFlash_13: -3401561766773794033
+      Bow_Epic_MuzzleFlash_14: -3821748649369695990
+      Bow_Epic_MuzzleFlash_15: 211276503592624492
+      Bow_Epic_MuzzleFlash_16: 4439023176120252432
+      Bow_Epic_MuzzleFlash_17: 772512526948967111
+      Bow_Epic_MuzzleFlash_18: 1962430331997783082
+      Bow_Epic_MuzzleFlash_19: 24881957336352972
+      Bow_Epic_MuzzleFlash_2: -2000654360385601045
+      Bow_Epic_MuzzleFlash_20: 3481543781032041536
+      Bow_Epic_MuzzleFlash_21: -8342664371065262508
+      Bow_Epic_MuzzleFlash_22: -6737005606593950439
+      Bow_Epic_MuzzleFlash_23: -5669688143619203833
+      Bow_Epic_MuzzleFlash_24: -3708497533311879892
+      Bow_Epic_MuzzleFlash_25: -7714880851255258018
+      Bow_Epic_MuzzleFlash_26: -514132053116124747
+      Bow_Epic_MuzzleFlash_27: 4599861899375440225
+      Bow_Epic_MuzzleFlash_28: -5033246903373102120
+      Bow_Epic_MuzzleFlash_29: -8371344243268050862
+      Bow_Epic_MuzzleFlash_3: 5439475437855011090
+      Bow_Epic_MuzzleFlash_30: -868108051265546532
+      Bow_Epic_MuzzleFlash_31: -4626523050969587289
+      Bow_Epic_MuzzleFlash_32: -3038241985526943369
+      Bow_Epic_MuzzleFlash_33: -725389553875667804
+      Bow_Epic_MuzzleFlash_34: 5130603789834403816
+      Bow_Epic_MuzzleFlash_35: -1635339748851398050
+      Bow_Epic_MuzzleFlash_36: 884288488727866715
+      Bow_Epic_MuzzleFlash_37: -6274928156713624225
+      Bow_Epic_MuzzleFlash_38: -4527317888405498802
+      Bow_Epic_MuzzleFlash_39: -6622410164003159668
+      Bow_Epic_MuzzleFlash_4: -5068817453106406607
+      Bow_Epic_MuzzleFlash_40: 8611547822210071760
+      Bow_Epic_MuzzleFlash_41: 4813726053500836458
+      Bow_Epic_MuzzleFlash_42: 2825535918284929983
+      Bow_Epic_MuzzleFlash_43: -3767810678988617225
+      Bow_Epic_MuzzleFlash_44: 539991806520401921
+      Bow_Epic_MuzzleFlash_45: -3399316687069204641
+      Bow_Epic_MuzzleFlash_46: 6068598596467608441
+      Bow_Epic_MuzzleFlash_47: 7809884163724676327
+      Bow_Epic_MuzzleFlash_48: 1794867395766246946
+      Bow_Epic_MuzzleFlash_49: -8864937115285054850
+      Bow_Epic_MuzzleFlash_5: 1646107529191309526
+      Bow_Epic_MuzzleFlash_50: -4909771439462068683
+      Bow_Epic_MuzzleFlash_51: -1555470675632645277
+      Bow_Epic_MuzzleFlash_52: 4392642617435551385
+      Bow_Epic_MuzzleFlash_53: 9019238934164472740
+      Bow_Epic_MuzzleFlash_54: -5536989202485836041
+      Bow_Epic_MuzzleFlash_55: -506425382935219045
+      Bow_Epic_MuzzleFlash_56: 1152763602607829939
+      Bow_Epic_MuzzleFlash_57: -7333700883703733244
+      Bow_Epic_MuzzleFlash_58: 298376645113318642
+      Bow_Epic_MuzzleFlash_59: -8671831392617635030
+      Bow_Epic_MuzzleFlash_6: -7676585588405260210
+      Bow_Epic_MuzzleFlash_60: 4508100375859018171
+      Bow_Epic_MuzzleFlash_61: 3819767832241023835
+      Bow_Epic_MuzzleFlash_62: 4352180948770183002
+      Bow_Epic_MuzzleFlash_63: -7551066104091963620
+      Bow_Epic_MuzzleFlash_64: 7546029330656812063
+      Bow_Epic_MuzzleFlash_65: -4251749188421754585
+      Bow_Epic_MuzzleFlash_66: -6684644528505740131
+      Bow_Epic_MuzzleFlash_67: 200080375620437151
+      Bow_Epic_MuzzleFlash_68: 3887793041263626681
+      Bow_Epic_MuzzleFlash_69: -5080415846732253809
+      Bow_Epic_MuzzleFlash_7: 9196384060526089590
+      Bow_Epic_MuzzleFlash_70: -3965241049352762113
+      Bow_Epic_MuzzleFlash_71: -7689532051257705580
+      Bow_Epic_MuzzleFlash_72: -4571929491374183065
+      Bow_Epic_MuzzleFlash_73: -1761083494668925065
+      Bow_Epic_MuzzleFlash_74: -437320712575385294
+      Bow_Epic_MuzzleFlash_75: 8469169117165808909
+      Bow_Epic_MuzzleFlash_76: 4453731706190723792
+      Bow_Epic_MuzzleFlash_77: 3516315424961273006
+      Bow_Epic_MuzzleFlash_78: 1803865794929321175
+      Bow_Epic_MuzzleFlash_79: 3609676258783927497
+      Bow_Epic_MuzzleFlash_8: -4625857583995099363
+      Bow_Epic_MuzzleFlash_80: -6759608444489160716
+      Bow_Epic_MuzzleFlash_81: -5979018027454396624
+      Bow_Epic_MuzzleFlash_82: 6085162176860406159
+      Bow_Epic_MuzzleFlash_83: -5218175160674093271
+      Bow_Epic_MuzzleFlash_84: 9200200587102576639
+      Bow_Epic_MuzzleFlash_85: 685052272600386069
+      Bow_Epic_MuzzleFlash_86: 8175292393371459560
+      Bow_Epic_MuzzleFlash_87: 6870023060017384315
+      Bow_Epic_MuzzleFlash_88: 2717707206282745836
+      Bow_Epic_MuzzleFlash_89: 7883110519637690121
+      Bow_Epic_MuzzleFlash_9: 164106074373880107
+      Bow_Epic_MuzzleFlash_90: 6618163364053513871
+      Bow_Epic_MuzzleFlash_91: -8008566535901738463
+      Bow_Epic_MuzzleFlash_92: 3703176868757490295
+      Bow_Epic_MuzzleFlash_93: 5604556029614470032
+      Bow_Epic_MuzzleFlash_94: -6629135369001691538
+      Bow_Epic_MuzzleFlash_95: 1672401694660687817
+      Bow_Epic_MuzzleFlash_96: 6103334145046860766
+      Bow_Epic_MuzzleFlash_97: 6199707470354384898
+      Bow_Epic_MuzzleFlash_98: 3891151241162665823
+      Bow_Epic_MuzzleFlash_99: -3536784151823887911
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

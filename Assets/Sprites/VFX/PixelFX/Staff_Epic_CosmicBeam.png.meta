@@ -1,0 +1,1265 @@
+fileFormatVersion: 2
+guid: 3c85017cbfcb66341b11cdbef437746b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7357467442534276960
+    second: Staff_Epic_CosmicBeam_0
+  - first:
+      213: 37473004057105396
+    second: Staff_Epic_CosmicBeam_1
+  - first:
+      213: -669016710183273854
+    second: Staff_Epic_CosmicBeam_2
+  - first:
+      213: -5389006403916631715
+    second: Staff_Epic_CosmicBeam_3
+  - first:
+      213: 4604061593763848067
+    second: Staff_Epic_CosmicBeam_4
+  - first:
+      213: 1604632413293332542
+    second: Staff_Epic_CosmicBeam_5
+  - first:
+      213: -2533386489328717794
+    second: Staff_Epic_CosmicBeam_6
+  - first:
+      213: -81072607260004728
+    second: Staff_Epic_CosmicBeam_7
+  - first:
+      213: -1451270516755589183
+    second: Staff_Epic_CosmicBeam_8
+  - first:
+      213: 1106425092167168120
+    second: Staff_Epic_CosmicBeam_9
+  - first:
+      213: -7078322546533009583
+    second: Staff_Epic_CosmicBeam_10
+  - first:
+      213: 5202744652788346657
+    second: Staff_Epic_CosmicBeam_11
+  - first:
+      213: 6152710386103083717
+    second: Staff_Epic_CosmicBeam_12
+  - first:
+      213: -8740076460119451987
+    second: Staff_Epic_CosmicBeam_13
+  - first:
+      213: -1759785088597550966
+    second: Staff_Epic_CosmicBeam_14
+  - first:
+      213: 4612042147758655997
+    second: Staff_Epic_CosmicBeam_15
+  - first:
+      213: 8264373847526884067
+    second: Staff_Epic_CosmicBeam_16
+  - first:
+      213: 686253309651925896
+    second: Staff_Epic_CosmicBeam_17
+  - first:
+      213: -7616366708662870382
+    second: Staff_Epic_CosmicBeam_18
+  - first:
+      213: -3963791355408843483
+    second: Staff_Epic_CosmicBeam_19
+  - first:
+      213: 1081332462407248798
+    second: Staff_Epic_CosmicBeam_20
+  - first:
+      213: 7495991898546027949
+    second: Staff_Epic_CosmicBeam_21
+  - first:
+      213: -3701589540028659092
+    second: Staff_Epic_CosmicBeam_22
+  - first:
+      213: 7700513633119732207
+    second: Staff_Epic_CosmicBeam_23
+  - first:
+      213: 3302687136583762186
+    second: Staff_Epic_CosmicBeam_24
+  - first:
+      213: -56511564840051382
+    second: Staff_Epic_CosmicBeam_25
+  - first:
+      213: -4720909807554307200
+    second: Staff_Epic_CosmicBeam_26
+  - first:
+      213: -2168150890232753350
+    second: Staff_Epic_CosmicBeam_27
+  - first:
+      213: -2247387321300169496
+    second: Staff_Epic_CosmicBeam_28
+  - first:
+      213: 4676851134762022124
+    second: Staff_Epic_CosmicBeam_29
+  - first:
+      213: -2059105753937113067
+    second: Staff_Epic_CosmicBeam_30
+  - first:
+      213: 2673344798743782858
+    second: Staff_Epic_CosmicBeam_31
+  - first:
+      213: -962886091310314695
+    second: Staff_Epic_CosmicBeam_32
+  - first:
+      213: -925417808782131464
+    second: Staff_Epic_CosmicBeam_33
+  - first:
+      213: 2936335774530416593
+    second: Staff_Epic_CosmicBeam_34
+  - first:
+      213: -4846947723622744527
+    second: Staff_Epic_CosmicBeam_35
+  - first:
+      213: -9198795024297629090
+    second: Staff_Epic_CosmicBeam_36
+  - first:
+      213: 1351865626469552486
+    second: Staff_Epic_CosmicBeam_37
+  - first:
+      213: -3176204510070999066
+    second: Staff_Epic_CosmicBeam_38
+  - first:
+      213: 9201755320459671299
+    second: Staff_Epic_CosmicBeam_39
+  - first:
+      213: 4228399256593382454
+    second: Staff_Epic_CosmicBeam_40
+  - first:
+      213: 7520338177288566103
+    second: Staff_Epic_CosmicBeam_41
+  - first:
+      213: -4944192677548696268
+    second: Staff_Epic_CosmicBeam_42
+  - first:
+      213: -4200214667161392467
+    second: Staff_Epic_CosmicBeam_43
+  - first:
+      213: 7652972945119800804
+    second: Staff_Epic_CosmicBeam_44
+  - first:
+      213: 1864563090572743102
+    second: Staff_Epic_CosmicBeam_45
+  - first:
+      213: 8589999825382516380
+    second: Staff_Epic_CosmicBeam_46
+  - first:
+      213: 1800465045068604435
+    second: Staff_Epic_CosmicBeam_47
+  - first:
+      213: -8425955216503529157
+    second: Staff_Epic_CosmicBeam_48
+  - first:
+      213: 7709889164720019285
+    second: Staff_Epic_CosmicBeam_49
+  - first:
+      213: 9148508598890682790
+    second: Staff_Epic_CosmicBeam_50
+  - first:
+      213: 5114802098767707448
+    second: Staff_Epic_CosmicBeam_51
+  - first:
+      213: -2020152883350631652
+    second: Staff_Epic_CosmicBeam_52
+  - first:
+      213: 860412498449090253
+    second: Staff_Epic_CosmicBeam_53
+  - first:
+      213: -3853750671813338673
+    second: Staff_Epic_CosmicBeam_54
+  - first:
+      213: -7353962254180463376
+    second: Staff_Epic_CosmicBeam_55
+  - first:
+      213: 2209026297439763116
+    second: Staff_Epic_CosmicBeam_56
+  - first:
+      213: 5099354527683795098
+    second: Staff_Epic_CosmicBeam_57
+  - first:
+      213: -8659315874709711516
+    second: Staff_Epic_CosmicBeam_58
+  - first:
+      213: 7655799144396682447
+    second: Staff_Epic_CosmicBeam_59
+  - first:
+      213: -5708461939166211135
+    second: Staff_Epic_CosmicBeam_60
+  - first:
+      213: -309917535211966697
+    second: Staff_Epic_CosmicBeam_61
+  - first:
+      213: 5642317447569232105
+    second: Staff_Epic_CosmicBeam_62
+  - first:
+      213: 7523490373202759806
+    second: Staff_Epic_CosmicBeam_63
+  - first:
+      213: -6770825706287174
+    second: Staff_Epic_CosmicBeam_64
+  - first:
+      213: -5393829588744849704
+    second: Staff_Epic_CosmicBeam_65
+  - first:
+      213: 3482822982429410155
+    second: Staff_Epic_CosmicBeam_66
+  - first:
+      213: -491780058545653626
+    second: Staff_Epic_CosmicBeam_67
+  - first:
+      213: 82242733728513682
+    second: Staff_Epic_CosmicBeam_68
+  - first:
+      213: 7710143325969671360
+    second: Staff_Epic_CosmicBeam_69
+  - first:
+      213: 6533646189426108768
+    second: Staff_Epic_CosmicBeam_70
+  - first:
+      213: 494602866830562548
+    second: Staff_Epic_CosmicBeam_71
+  - first:
+      213: 4706360466564625940
+    second: Staff_Epic_CosmicBeam_72
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9724f45d9677e6c4caa9fe48f9dfdb6b
+      internalID: 251383215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_001
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 800
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbe7c81daaf979f4a8d58eb53afe2b94
+      internalID: -563096388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_002
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 800
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 267cde6f526561f4f954e8d8c6cfd62b
+      internalID: 143491504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_003
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 800
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f90d377e30e89246acc671a887dd5b6
+      internalID: -2018807464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 700
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb9b114644013ff40ae69f0a4c912d91
+      internalID: 1105727702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_005
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 700
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df15e00a0fb41c54e9d2e521f6cecab5
+      internalID: 1696381152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_006
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 700
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c094eb8ee85cdc45bcaaf82eb9326ec
+      internalID: 1501520313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_007
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 700
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f59aa0e5e765dbf4dad3fd82fc6bc5a3
+      internalID: -1318449189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 180f97bc5cbe93e44ac5d9a424d7e3f8
+      internalID: -1954288802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_009
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 600
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfc1b6377d2c2a240806ce4831e84fbd
+      internalID: -179864645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_010
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 600
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cbd696611b0e0847a8040b902a62144
+      internalID: 575429124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_011
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 600
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b98df79a5b5f2bc47914cdb86bcb9ee1
+      internalID: -752430137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 500
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82388825a14aaec41bec663dcbce0f4c
+      internalID: -508618845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_013
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 500
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee796391b7bd16245903eda3eaff84a7
+      internalID: -294933950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_014
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 500
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f34d28908ba78d149a341e251c1c8615
+      internalID: 410828207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_015
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 500
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38d00a3f70082264cbb74cdf399e24eb
+      internalID: 982132991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 400
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcbc18b6fc718db49a4fe8fd6bf32de7
+      internalID: -1748058809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_017
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 400
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ce089580707272409fe60e722d587e6
+      internalID: -1031578019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_018
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 400
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30d532ec597476d4398fdb9a3c3443b4
+      internalID: 1335214598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_019
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 400
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e59f694eef87796438638b17efecc454
+      internalID: -1933381151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 491dac3589bbe8843957717cbe96e4fd
+      internalID: -1022671464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_021
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 300
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 721373e853c0d444d938339ee959bb24
+      internalID: 1368871537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_022
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 300
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b7a2af73202f9a42b1feb01f1e53b65
+      internalID: -1499295434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_023
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 300
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2361d390447acd94bbe6d8f6283b6c77
+      internalID: 1479056747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 200
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bc7c0d0411a0f54fa58f11956f26707
+      internalID: 1183532943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_025
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 200
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c26c28017c37a434595ea0d1bb667d22
+      internalID: 1059034137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_026
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 200
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 565fd87ebce7fec468c9fccfdad83618
+      internalID: 388501817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_027
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 200
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b25c025a15eb84195e7cdb7e6d8a75
+      internalID: 1441817012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 100
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c38504d23abef8e4c9550214931bd8e5
+      internalID: 2060442186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_029
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 100
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e49570c05a0721948a5fb787c39c3a42
+      internalID: -2071915217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_030
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 100
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daec7f107364e2a498b04db9c7487187
+      internalID: 938638047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_031
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 100
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe53cd6ba96b03b419a1ad01ed2c42b2
+      internalID: -1673817158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e7c044ec79a7194bba9c11502647f69
+      internalID: -1881545519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_033
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 0
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37fd9e410f4abba4f9a50f741703bcf0
+      internalID: 1427455077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_034
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 0
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f84079666732824fb1dd31b680bfdd0
+      internalID: -496954696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_CosmicBeam_035
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 0
+        width: 264
+        height: 100
+      alignment: 9
+      pivot: {x: 0.09848485, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdf02da1996e5f240a11820b354c1c06
+      internalID: -1998128882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fbc36ecb609ad9a41bdcb920491fc05c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Epic_CosmicBeam_0: -7357467442534276960
+      Staff_Epic_CosmicBeam_000: 251383215
+      Staff_Epic_CosmicBeam_001: -563096388
+      Staff_Epic_CosmicBeam_002: 143491504
+      Staff_Epic_CosmicBeam_003: -2018807464
+      Staff_Epic_CosmicBeam_004: 1105727702
+      Staff_Epic_CosmicBeam_005: 1696381152
+      Staff_Epic_CosmicBeam_006: 1501520313
+      Staff_Epic_CosmicBeam_007: -1318449189
+      Staff_Epic_CosmicBeam_008: -1954288802
+      Staff_Epic_CosmicBeam_009: -179864645
+      Staff_Epic_CosmicBeam_010: 575429124
+      Staff_Epic_CosmicBeam_011: -752430137
+      Staff_Epic_CosmicBeam_012: -508618845
+      Staff_Epic_CosmicBeam_013: -294933950
+      Staff_Epic_CosmicBeam_014: 410828207
+      Staff_Epic_CosmicBeam_015: 982132991
+      Staff_Epic_CosmicBeam_016: -1748058809
+      Staff_Epic_CosmicBeam_017: -1031578019
+      Staff_Epic_CosmicBeam_018: 1335214598
+      Staff_Epic_CosmicBeam_019: -1933381151
+      Staff_Epic_CosmicBeam_020: -1022671464
+      Staff_Epic_CosmicBeam_021: 1368871537
+      Staff_Epic_CosmicBeam_022: -1499295434
+      Staff_Epic_CosmicBeam_023: 1479056747
+      Staff_Epic_CosmicBeam_024: 1183532943
+      Staff_Epic_CosmicBeam_025: 1059034137
+      Staff_Epic_CosmicBeam_026: 388501817
+      Staff_Epic_CosmicBeam_027: 1441817012
+      Staff_Epic_CosmicBeam_028: 2060442186
+      Staff_Epic_CosmicBeam_029: -2071915217
+      Staff_Epic_CosmicBeam_030: 938638047
+      Staff_Epic_CosmicBeam_031: -1673817158
+      Staff_Epic_CosmicBeam_032: -1881545519
+      Staff_Epic_CosmicBeam_033: 1427455077
+      Staff_Epic_CosmicBeam_034: -496954696
+      Staff_Epic_CosmicBeam_035: -1998128882
+      Staff_Epic_CosmicBeam_1: 37473004057105396
+      Staff_Epic_CosmicBeam_10: -7078322546533009583
+      Staff_Epic_CosmicBeam_11: 5202744652788346657
+      Staff_Epic_CosmicBeam_12: 6152710386103083717
+      Staff_Epic_CosmicBeam_13: -8740076460119451987
+      Staff_Epic_CosmicBeam_14: -1759785088597550966
+      Staff_Epic_CosmicBeam_15: 4612042147758655997
+      Staff_Epic_CosmicBeam_16: 8264373847526884067
+      Staff_Epic_CosmicBeam_17: 686253309651925896
+      Staff_Epic_CosmicBeam_18: -7616366708662870382
+      Staff_Epic_CosmicBeam_19: -3963791355408843483
+      Staff_Epic_CosmicBeam_2: -669016710183273854
+      Staff_Epic_CosmicBeam_20: 1081332462407248798
+      Staff_Epic_CosmicBeam_21: 7495991898546027949
+      Staff_Epic_CosmicBeam_22: -3701589540028659092
+      Staff_Epic_CosmicBeam_23: 7700513633119732207
+      Staff_Epic_CosmicBeam_24: 3302687136583762186
+      Staff_Epic_CosmicBeam_25: -56511564840051382
+      Staff_Epic_CosmicBeam_26: -4720909807554307200
+      Staff_Epic_CosmicBeam_27: -2168150890232753350
+      Staff_Epic_CosmicBeam_28: -2247387321300169496
+      Staff_Epic_CosmicBeam_29: 4676851134762022124
+      Staff_Epic_CosmicBeam_3: -5389006403916631715
+      Staff_Epic_CosmicBeam_30: -2059105753937113067
+      Staff_Epic_CosmicBeam_31: 2673344798743782858
+      Staff_Epic_CosmicBeam_32: -962886091310314695
+      Staff_Epic_CosmicBeam_33: -925417808782131464
+      Staff_Epic_CosmicBeam_34: 2936335774530416593
+      Staff_Epic_CosmicBeam_35: -4846947723622744527
+      Staff_Epic_CosmicBeam_36: -9198795024297629090
+      Staff_Epic_CosmicBeam_37: 1351865626469552486
+      Staff_Epic_CosmicBeam_38: -3176204510070999066
+      Staff_Epic_CosmicBeam_39: 9201755320459671299
+      Staff_Epic_CosmicBeam_4: 4604061593763848067
+      Staff_Epic_CosmicBeam_40: 4228399256593382454
+      Staff_Epic_CosmicBeam_41: 7520338177288566103
+      Staff_Epic_CosmicBeam_42: -4944192677548696268
+      Staff_Epic_CosmicBeam_43: -4200214667161392467
+      Staff_Epic_CosmicBeam_44: 7652972945119800804
+      Staff_Epic_CosmicBeam_45: 1864563090572743102
+      Staff_Epic_CosmicBeam_46: 8589999825382516380
+      Staff_Epic_CosmicBeam_47: 1800465045068604435
+      Staff_Epic_CosmicBeam_48: -8425955216503529157
+      Staff_Epic_CosmicBeam_49: 7709889164720019285
+      Staff_Epic_CosmicBeam_5: 1604632413293332542
+      Staff_Epic_CosmicBeam_50: 9148508598890682790
+      Staff_Epic_CosmicBeam_51: 5114802098767707448
+      Staff_Epic_CosmicBeam_52: -2020152883350631652
+      Staff_Epic_CosmicBeam_53: 860412498449090253
+      Staff_Epic_CosmicBeam_54: -3853750671813338673
+      Staff_Epic_CosmicBeam_55: -7353962254180463376
+      Staff_Epic_CosmicBeam_56: 2209026297439763116
+      Staff_Epic_CosmicBeam_57: 5099354527683795098
+      Staff_Epic_CosmicBeam_58: -8659315874709711516
+      Staff_Epic_CosmicBeam_59: 7655799144396682447
+      Staff_Epic_CosmicBeam_6: -2533386489328717794
+      Staff_Epic_CosmicBeam_60: -5708461939166211135
+      Staff_Epic_CosmicBeam_61: -309917535211966697
+      Staff_Epic_CosmicBeam_62: 5642317447569232105
+      Staff_Epic_CosmicBeam_63: 7523490373202759806
+      Staff_Epic_CosmicBeam_64: -6770825706287174
+      Staff_Epic_CosmicBeam_65: -5393829588744849704
+      Staff_Epic_CosmicBeam_66: 3482822982429410155
+      Staff_Epic_CosmicBeam_67: -491780058545653626
+      Staff_Epic_CosmicBeam_68: 82242733728513682
+      Staff_Epic_CosmicBeam_69: 7710143325969671360
+      Staff_Epic_CosmicBeam_7: -81072607260004728
+      Staff_Epic_CosmicBeam_70: 6533646189426108768
+      Staff_Epic_CosmicBeam_71: 494602866830562548
+      Staff_Epic_CosmicBeam_72: 4706360466564625940
+      Staff_Epic_CosmicBeam_8: -1451270516755589183
+      Staff_Epic_CosmicBeam_9: 1106425092167168120
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

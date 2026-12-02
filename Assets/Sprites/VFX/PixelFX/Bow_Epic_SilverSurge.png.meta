@@ -1,0 +1,2662 @@
+fileFormatVersion: 2
+guid: 79b5c961090df924b923f126fc5898f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3635615927782996850
+    second: Bow_Epic_SilverSurge_0
+  - first:
+      213: -693637998577527491
+    second: Bow_Epic_SilverSurge_1
+  - first:
+      213: -4395747586654620874
+    second: Bow_Epic_SilverSurge_2
+  - first:
+      213: 9141382027863374121
+    second: Bow_Epic_SilverSurge_3
+  - first:
+      213: -370740537907001982
+    second: Bow_Epic_SilverSurge_4
+  - first:
+      213: 3401017842994266515
+    second: Bow_Epic_SilverSurge_5
+  - first:
+      213: 3921054826446569588
+    second: Bow_Epic_SilverSurge_6
+  - first:
+      213: -2045667054565168586
+    second: Bow_Epic_SilverSurge_7
+  - first:
+      213: 5686852652398120583
+    second: Bow_Epic_SilverSurge_8
+  - first:
+      213: 8417425169342901782
+    second: Bow_Epic_SilverSurge_9
+  - first:
+      213: -7990074375176369308
+    second: Bow_Epic_SilverSurge_10
+  - first:
+      213: 6991699893914705067
+    second: Bow_Epic_SilverSurge_11
+  - first:
+      213: -1003958531373245007
+    second: Bow_Epic_SilverSurge_12
+  - first:
+      213: -1666230392118759176
+    second: Bow_Epic_SilverSurge_13
+  - first:
+      213: -1040262902891119955
+    second: Bow_Epic_SilverSurge_14
+  - first:
+      213: 2109022622572953990
+    second: Bow_Epic_SilverSurge_15
+  - first:
+      213: 2658781414959430842
+    second: Bow_Epic_SilverSurge_16
+  - first:
+      213: 7473877632691483171
+    second: Bow_Epic_SilverSurge_17
+  - first:
+      213: 5583481056045264824
+    second: Bow_Epic_SilverSurge_18
+  - first:
+      213: -5675243758897861017
+    second: Bow_Epic_SilverSurge_19
+  - first:
+      213: -2362586549941994921
+    second: Bow_Epic_SilverSurge_20
+  - first:
+      213: 4071373444665645338
+    second: Bow_Epic_SilverSurge_21
+  - first:
+      213: -5192520312151796057
+    second: Bow_Epic_SilverSurge_22
+  - first:
+      213: 5719167448687561711
+    second: Bow_Epic_SilverSurge_23
+  - first:
+      213: 8781869643204013789
+    second: Bow_Epic_SilverSurge_24
+  - first:
+      213: -2806709908257751595
+    second: Bow_Epic_SilverSurge_25
+  - first:
+      213: 6420994472214344543
+    second: Bow_Epic_SilverSurge_26
+  - first:
+      213: 4026224631970300791
+    second: Bow_Epic_SilverSurge_27
+  - first:
+      213: -6842887432565154817
+    second: Bow_Epic_SilverSurge_28
+  - first:
+      213: 4814009079654926924
+    second: Bow_Epic_SilverSurge_29
+  - first:
+      213: 314892961544333411
+    second: Bow_Epic_SilverSurge_30
+  - first:
+      213: -5512553897283684251
+    second: Bow_Epic_SilverSurge_31
+  - first:
+      213: -8345918896397413738
+    second: Bow_Epic_SilverSurge_32
+  - first:
+      213: -4286012693149734135
+    second: Bow_Epic_SilverSurge_33
+  - first:
+      213: 6926491567026163858
+    second: Bow_Epic_SilverSurge_34
+  - first:
+      213: 3002232178573549740
+    second: Bow_Epic_SilverSurge_35
+  - first:
+      213: -1955856007027923263
+    second: Bow_Epic_SilverSurge_36
+  - first:
+      213: -5867726960436054428
+    second: Bow_Epic_SilverSurge_37
+  - first:
+      213: 515665894690894488
+    second: Bow_Epic_SilverSurge_38
+  - first:
+      213: -2917202986583044529
+    second: Bow_Epic_SilverSurge_39
+  - first:
+      213: -6681028074201761684
+    second: Bow_Epic_SilverSurge_40
+  - first:
+      213: -7463510623969200948
+    second: Bow_Epic_SilverSurge_41
+  - first:
+      213: 4277439311475878848
+    second: Bow_Epic_SilverSurge_42
+  - first:
+      213: -2998424346345149974
+    second: Bow_Epic_SilverSurge_43
+  - first:
+      213: 2444751280891732247
+    second: Bow_Epic_SilverSurge_44
+  - first:
+      213: 4805373683517423886
+    second: Bow_Epic_SilverSurge_45
+  - first:
+      213: 8214984883799301235
+    second: Bow_Epic_SilverSurge_46
+  - first:
+      213: 4801239582043657257
+    second: Bow_Epic_SilverSurge_47
+  - first:
+      213: 4962405066194909992
+    second: Bow_Epic_SilverSurge_48
+  - first:
+      213: -1578768971420219299
+    second: Bow_Epic_SilverSurge_49
+  - first:
+      213: 8138429594153630910
+    second: Bow_Epic_SilverSurge_50
+  - first:
+      213: 6521287082271496592
+    second: Bow_Epic_SilverSurge_51
+  - first:
+      213: -2987172783803924145
+    second: Bow_Epic_SilverSurge_52
+  - first:
+      213: 8182450608015787740
+    second: Bow_Epic_SilverSurge_53
+  - first:
+      213: 7106138845485514328
+    second: Bow_Epic_SilverSurge_54
+  - first:
+      213: 8740861604948471090
+    second: Bow_Epic_SilverSurge_55
+  - first:
+      213: 3075282602714659928
+    second: Bow_Epic_SilverSurge_56
+  - first:
+      213: 3648613562052526850
+    second: Bow_Epic_SilverSurge_57
+  - first:
+      213: 6658667308793416991
+    second: Bow_Epic_SilverSurge_58
+  - first:
+      213: 6937596399213779570
+    second: Bow_Epic_SilverSurge_59
+  - first:
+      213: -4850248968878531263
+    second: Bow_Epic_SilverSurge_60
+  - first:
+      213: 5108049282927633392
+    second: Bow_Epic_SilverSurge_61
+  - first:
+      213: 2539251397753679367
+    second: Bow_Epic_SilverSurge_62
+  - first:
+      213: -5433949503133386238
+    second: Bow_Epic_SilverSurge_63
+  - first:
+      213: 5756517171782861463
+    second: Bow_Epic_SilverSurge_64
+  - first:
+      213: 5251679582872310543
+    second: Bow_Epic_SilverSurge_65
+  - first:
+      213: -1911761815935544041
+    second: Bow_Epic_SilverSurge_66
+  - first:
+      213: -3927707183728339031
+    second: Bow_Epic_SilverSurge_67
+  - first:
+      213: -5617100457202698460
+    second: Bow_Epic_SilverSurge_68
+  - first:
+      213: -28888048416399649
+    second: Bow_Epic_SilverSurge_69
+  - first:
+      213: 7698859564362511478
+    second: Bow_Epic_SilverSurge_70
+  - first:
+      213: -2292679440165610971
+    second: Bow_Epic_SilverSurge_71
+  - first:
+      213: -655412087672837804
+    second: Bow_Epic_SilverSurge_72
+  - first:
+      213: -4732732490647680896
+    second: Bow_Epic_SilverSurge_73
+  - first:
+      213: 5833488517173301933
+    second: Bow_Epic_SilverSurge_74
+  - first:
+      213: -2505086819537959181
+    second: Bow_Epic_SilverSurge_75
+  - first:
+      213: 9083414339284211162
+    second: Bow_Epic_SilverSurge_76
+  - first:
+      213: 6048433801423351611
+    second: Bow_Epic_SilverSurge_77
+  - first:
+      213: -1967662123176114835
+    second: Bow_Epic_SilverSurge_78
+  - first:
+      213: 8455823611413573892
+    second: Bow_Epic_SilverSurge_79
+  - first:
+      213: 4374801282752005091
+    second: Bow_Epic_SilverSurge_80
+  - first:
+      213: -6523499597229372647
+    second: Bow_Epic_SilverSurge_81
+  - first:
+      213: -7804184603745973581
+    second: Bow_Epic_SilverSurge_82
+  - first:
+      213: -6683947248029287410
+    second: Bow_Epic_SilverSurge_83
+  - first:
+      213: -6254179463995758841
+    second: Bow_Epic_SilverSurge_84
+  - first:
+      213: -2011434372840889950
+    second: Bow_Epic_SilverSurge_85
+  - first:
+      213: 1716433551962402283
+    second: Bow_Epic_SilverSurge_86
+  - first:
+      213: -8358465849059522807
+    second: Bow_Epic_SilverSurge_87
+  - first:
+      213: 4190198638164704057
+    second: Bow_Epic_SilverSurge_88
+  - first:
+      213: -7568505615379231325
+    second: Bow_Epic_SilverSurge_89
+  - first:
+      213: -2313974616716246731
+    second: Bow_Epic_SilverSurge_90
+  - first:
+      213: 3730944507202130244
+    second: Bow_Epic_SilverSurge_91
+  - first:
+      213: 1246862153028850686
+    second: Bow_Epic_SilverSurge_92
+  - first:
+      213: 4534377217062808225
+    second: Bow_Epic_SilverSurge_93
+  - first:
+      213: 5131335619531019639
+    second: Bow_Epic_SilverSurge_94
+  - first:
+      213: -8379216633969691980
+    second: Bow_Epic_SilverSurge_95
+  - first:
+      213: 2597196788159119336
+    second: Bow_Epic_SilverSurge_96
+  - first:
+      213: -6777231993456498469
+    second: Bow_Epic_SilverSurge_97
+  - first:
+      213: 140616802979428273
+    second: Bow_Epic_SilverSurge_98
+  - first:
+      213: 8936727236476528848
+    second: Bow_Epic_SilverSurge_99
+  - first:
+      213: 647120238112072849
+    second: Bow_Epic_SilverSurge_100
+  - first:
+      213: 4025982178526210520
+    second: Bow_Epic_SilverSurge_101
+  - first:
+      213: -427334284575751190
+    second: Bow_Epic_SilverSurge_102
+  - first:
+      213: 5939993740310141622
+    second: Bow_Epic_SilverSurge_103
+  - first:
+      213: -7929971647240325994
+    second: Bow_Epic_SilverSurge_104
+  - first:
+      213: 861859708753990471
+    second: Bow_Epic_SilverSurge_105
+  - first:
+      213: -6505232378045474385
+    second: Bow_Epic_SilverSurge_106
+  - first:
+      213: 8285913440292060775
+    second: Bow_Epic_SilverSurge_107
+  - first:
+      213: 8396147780732627911
+    second: Bow_Epic_SilverSurge_108
+  - first:
+      213: 2073829112909954445
+    second: Bow_Epic_SilverSurge_109
+  - first:
+      213: 2448719168091664272
+    second: Bow_Epic_SilverSurge_110
+  - first:
+      213: -8943981149494146700
+    second: Bow_Epic_SilverSurge_111
+  - first:
+      213: 8706554898933964594
+    second: Bow_Epic_SilverSurge_112
+  - first:
+      213: 4141677658569583074
+    second: Bow_Epic_SilverSurge_113
+  - first:
+      213: 6409322572500416724
+    second: Bow_Epic_SilverSurge_114
+  - first:
+      213: -7072775459546564964
+    second: Bow_Epic_SilverSurge_115
+  - first:
+      213: -5859134895797456754
+    second: Bow_Epic_SilverSurge_116
+  - first:
+      213: -5122853441831237037
+    second: Bow_Epic_SilverSurge_117
+  - first:
+      213: -7328580013920475821
+    second: Bow_Epic_SilverSurge_118
+  - first:
+      213: -2606676866862177588
+    second: Bow_Epic_SilverSurge_119
+  - first:
+      213: 668651754563874876
+    second: Bow_Epic_SilverSurge_120
+  - first:
+      213: -2445950857056013570
+    second: Bow_Epic_SilverSurge_121
+  - first:
+      213: 1793532391157033690
+    second: Bow_Epic_SilverSurge_122
+  - first:
+      213: -2727072259262584162
+    second: Bow_Epic_SilverSurge_123
+  - first:
+      213: -4409491628716388977
+    second: Bow_Epic_SilverSurge_124
+  - first:
+      213: 6784486742928671445
+    second: Bow_Epic_SilverSurge_125
+  - first:
+      213: -520884513463907191
+    second: Bow_Epic_SilverSurge_126
+  - first:
+      213: -5476101709213220117
+    second: Bow_Epic_SilverSurge_127
+  - first:
+      213: 7125752519020530865
+    second: Bow_Epic_SilverSurge_128
+  - first:
+      213: 3200382897314482452
+    second: Bow_Epic_SilverSurge_129
+  - first:
+      213: 9042011763340148404
+    second: Bow_Epic_SilverSurge_130
+  - first:
+      213: -8387863295809897857
+    second: Bow_Epic_SilverSurge_131
+  - first:
+      213: 5183970107804771360
+    second: Bow_Epic_SilverSurge_132
+  - first:
+      213: 2727958140501976448
+    second: Bow_Epic_SilverSurge_133
+  - first:
+      213: -4019129302141191412
+    second: Bow_Epic_SilverSurge_134
+  - first:
+      213: 8233962207785540279
+    second: Bow_Epic_SilverSurge_135
+  - first:
+      213: 2677138820616012066
+    second: Bow_Epic_SilverSurge_136
+  - first:
+      213: -5045217508172114535
+    second: Bow_Epic_SilverSurge_137
+  - first:
+      213: -6989058786984875430
+    second: Bow_Epic_SilverSurge_138
+  - first:
+      213: -3678551849210188328
+    second: Bow_Epic_SilverSurge_139
+  - first:
+      213: 5922041542298266140
+    second: Bow_Epic_SilverSurge_140
+  - first:
+      213: 2533501246008187044
+    second: Bow_Epic_SilverSurge_141
+  - first:
+      213: 5820772696195551107
+    second: Bow_Epic_SilverSurge_142
+  - first:
+      213: 7161957562475553448
+    second: Bow_Epic_SilverSurge_143
+  - first:
+      213: -6582773457374445564
+    second: Bow_Epic_SilverSurge_144
+  - first:
+      213: -4261832858345614938
+    second: Bow_Epic_SilverSurge_145
+  - first:
+      213: 2457718501957693033
+    second: Bow_Epic_SilverSurge_146
+  - first:
+      213: 7688082803716208820
+    second: Bow_Epic_SilverSurge_147
+  - first:
+      213: -2766281791120988224
+    second: Bow_Epic_SilverSurge_148
+  - first:
+      213: 785898870120399354
+    second: Bow_Epic_SilverSurge_149
+  - first:
+      213: 3437594179863683072
+    second: Bow_Epic_SilverSurge_150
+  - first:
+      213: -5566764255507816040
+    second: Bow_Epic_SilverSurge_151
+  - first:
+      213: 7787987978497149880
+    second: Bow_Epic_SilverSurge_152
+  - first:
+      213: -3300933241334705753
+    second: Bow_Epic_SilverSurge_153
+  - first:
+      213: 4358098119334467489
+    second: Bow_Epic_SilverSurge_154
+  - first:
+      213: 8949094389196963681
+    second: Bow_Epic_SilverSurge_155
+  - first:
+      213: 6856631658364465226
+    second: Bow_Epic_SilverSurge_156
+  - first:
+      213: -3988140728886239760
+    second: Bow_Epic_SilverSurge_157
+  - first:
+      213: -8803188625653214779
+    second: Bow_Epic_SilverSurge_158
+  - first:
+      213: -5084374558154536434
+    second: Bow_Epic_SilverSurge_159
+  - first:
+      213: -1157631129408715304
+    second: Bow_Epic_SilverSurge_160
+  - first:
+      213: -8025222551463363989
+    second: Bow_Epic_SilverSurge_161
+  - first:
+      213: -2607982819116977568
+    second: Bow_Epic_SilverSurge_162
+  - first:
+      213: -1500901317162392315
+    second: Bow_Epic_SilverSurge_163
+  - first:
+      213: 6097647396236856388
+    second: Bow_Epic_SilverSurge_164
+  - first:
+      213: 8112327203183235071
+    second: Bow_Epic_SilverSurge_165
+  - first:
+      213: 8431217460563300995
+    second: Bow_Epic_SilverSurge_166
+  - first:
+      213: 7465278365603689504
+    second: Bow_Epic_SilverSurge_167
+  - first:
+      213: 1591134144324015553
+    second: Bow_Epic_SilverSurge_168
+  - first:
+      213: 7673594373676623195
+    second: Bow_Epic_SilverSurge_169
+  - first:
+      213: 8556997094680145792
+    second: Bow_Epic_SilverSurge_170
+  - first:
+      213: 8139006897969929903
+    second: Bow_Epic_SilverSurge_171
+  - first:
+      213: -6932144494949621098
+    second: Bow_Epic_SilverSurge_172
+  - first:
+      213: 4963220734259677184
+    second: Bow_Epic_SilverSurge_173
+  - first:
+      213: -1618126806798803234
+    second: Bow_Epic_SilverSurge_174
+  - first:
+      213: 1636542631252286826
+    second: Bow_Epic_SilverSurge_175
+  - first:
+      213: -151795848624887767
+    second: Bow_Epic_SilverSurge_176
+  - first:
+      213: -5932851002346682036
+    second: Bow_Epic_SilverSurge_177
+  - first:
+      213: 7917137092744626439
+    second: Bow_Epic_SilverSurge_178
+  - first:
+      213: -7106668269150981875
+    second: Bow_Epic_SilverSurge_179
+  - first:
+      213: 4214477160750134859
+    second: Bow_Epic_SilverSurge_180
+  - first:
+      213: -5719302138965980723
+    second: Bow_Epic_SilverSurge_181
+  - first:
+      213: 1260760231102902674
+    second: Bow_Epic_SilverSurge_182
+  - first:
+      213: 2276382643156441599
+    second: Bow_Epic_SilverSurge_183
+  - first:
+      213: 1079282499960941045
+    second: Bow_Epic_SilverSurge_184
+  - first:
+      213: 8006077914043489333
+    second: Bow_Epic_SilverSurge_185
+  - first:
+      213: -8411961107186010795
+    second: Bow_Epic_SilverSurge_186
+  - first:
+      213: -5129520046790723677
+    second: Bow_Epic_SilverSurge_187
+  - first:
+      213: 8067002993683915981
+    second: Bow_Epic_SilverSurge_188
+  - first:
+      213: 5830177629591610188
+    second: Bow_Epic_SilverSurge_189
+  - first:
+      213: -3716735549693448992
+    second: Bow_Epic_SilverSurge_190
+  - first:
+      213: -2387236346967422329
+    second: Bow_Epic_SilverSurge_191
+  - first:
+      213: -5380563766326897217
+    second: Bow_Epic_SilverSurge_192
+  - first:
+      213: -7709588922056461714
+    second: Bow_Epic_SilverSurge_193
+  - first:
+      213: -4104726342368063608
+    second: Bow_Epic_SilverSurge_194
+  - first:
+      213: 6606233157954778286
+    second: Bow_Epic_SilverSurge_195
+  - first:
+      213: -135935680708038468
+    second: Bow_Epic_SilverSurge_196
+  - first:
+      213: 7108147392402673881
+    second: Bow_Epic_SilverSurge_197
+  - first:
+      213: 5630914927877117740
+    second: Bow_Epic_SilverSurge_198
+  - first:
+      213: -8530550808658972472
+    second: Bow_Epic_SilverSurge_199
+  - first:
+      213: 7656048194814340016
+    second: Bow_Epic_SilverSurge_200
+  - first:
+      213: 9104525950545556741
+    second: Bow_Epic_SilverSurge_201
+  - first:
+      213: -2040538772831308892
+    second: Bow_Epic_SilverSurge_202
+  - first:
+      213: 8986684127464397027
+    second: Bow_Epic_SilverSurge_203
+  - first:
+      213: 4081038046022803903
+    second: Bow_Epic_SilverSurge_204
+  - first:
+      213: -4560731657958202306
+    second: Bow_Epic_SilverSurge_205
+  - first:
+      213: -3985032235488384950
+    second: Bow_Epic_SilverSurge_206
+  - first:
+      213: -495308740820538078
+    second: Bow_Epic_SilverSurge_207
+  - first:
+      213: 3995810441673069540
+    second: Bow_Epic_SilverSurge_208
+  - first:
+      213: 2566214178221360843
+    second: Bow_Epic_SilverSurge_209
+  - first:
+      213: 9817573079937230
+    second: Bow_Epic_SilverSurge_210
+  - first:
+      213: 6604103498676347506
+    second: Bow_Epic_SilverSurge_211
+  - first:
+      213: 1350633061036744584
+    second: Bow_Epic_SilverSurge_212
+  - first:
+      213: -2038919727468878877
+    second: Bow_Epic_SilverSurge_213
+  - first:
+      213: 5788178453259710697
+    second: Bow_Epic_SilverSurge_214
+  - first:
+      213: -3480319412684714668
+    second: Bow_Epic_SilverSurge_215
+  - first:
+      213: -1539850301500353917
+    second: Bow_Epic_SilverSurge_216
+  - first:
+      213: -9152402088410969677
+    second: Bow_Epic_SilverSurge_217
+  - first:
+      213: -3969202493382329382
+    second: Bow_Epic_SilverSurge_218
+  - first:
+      213: 2276970102611139546
+    second: Bow_Epic_SilverSurge_219
+  - first:
+      213: 2569734203212430916
+    second: Bow_Epic_SilverSurge_220
+  - first:
+      213: -5120245119578516187
+    second: Bow_Epic_SilverSurge_221
+  - first:
+      213: 1320177581936176022
+    second: Bow_Epic_SilverSurge_222
+  - first:
+      213: 1697039601399703553
+    second: Bow_Epic_SilverSurge_223
+  - first:
+      213: 1693565532546997163
+    second: Bow_Epic_SilverSurge_224
+  - first:
+      213: -4741825105902577566
+    second: Bow_Epic_SilverSurge_225
+  - first:
+      213: 8262814762673345449
+    second: Bow_Epic_SilverSurge_226
+  - first:
+      213: -5884331215352368381
+    second: Bow_Epic_SilverSurge_227
+  - first:
+      213: 1798359739362852839
+    second: Bow_Epic_SilverSurge_228
+  - first:
+      213: 6769648551332186523
+    second: Bow_Epic_SilverSurge_229
+  - first:
+      213: -4640808613195106357
+    second: Bow_Epic_SilverSurge_230
+  - first:
+      213: 6392073041246589026
+    second: Bow_Epic_SilverSurge_231
+  - first:
+      213: 2654288249855167647
+    second: Bow_Epic_SilverSurge_232
+  - first:
+      213: 126846246064772308
+    second: Bow_Epic_SilverSurge_233
+  - first:
+      213: 399300262213311437
+    second: Bow_Epic_SilverSurge_234
+  - first:
+      213: -8016444271852756423
+    second: Bow_Epic_SilverSurge_235
+  - first:
+      213: 6862496008236073254
+    second: Bow_Epic_SilverSurge_236
+  - first:
+      213: -2569097866799538843
+    second: Bow_Epic_SilverSurge_237
+  - first:
+      213: -2024170693252202849
+    second: Bow_Epic_SilverSurge_238
+  - first:
+      213: -6041163748043493460
+    second: Bow_Epic_SilverSurge_239
+  - first:
+      213: -5034998778867619375
+    second: Bow_Epic_SilverSurge_240
+  - first:
+      213: -2319414267801669160
+    second: Bow_Epic_SilverSurge_241
+  - first:
+      213: -295168780522963745
+    second: Bow_Epic_SilverSurge_242
+  - first:
+      213: -6404478353472857750
+    second: Bow_Epic_SilverSurge_243
+  - first:
+      213: -2998044261485831773
+    second: Bow_Epic_SilverSurge_244
+  - first:
+      213: 3210936881806457790
+    second: Bow_Epic_SilverSurge_245
+  - first:
+      213: -1389524301462781321
+    second: Bow_Epic_SilverSurge_246
+  - first:
+      213: 1876066884471706344
+    second: Bow_Epic_SilverSurge_247
+  - first:
+      213: 570243318408262792
+    second: Bow_Epic_SilverSurge_248
+  - first:
+      213: -3503768364394283997
+    second: Bow_Epic_SilverSurge_249
+  - first:
+      213: 4772772817943285115
+    second: Bow_Epic_SilverSurge_250
+  - first:
+      213: -7144854783082296983
+    second: Bow_Epic_SilverSurge_251
+  - first:
+      213: -2297344619260617651
+    second: Bow_Epic_SilverSurge_252
+  - first:
+      213: -1470045926507857648
+    second: Bow_Epic_SilverSurge_253
+  - first:
+      213: 7684117840496894676
+    second: Bow_Epic_SilverSurge_254
+  - first:
+      213: 7947362571996877288
+    second: Bow_Epic_SilverSurge_255
+  - first:
+      213: -5047489041031145692
+    second: Bow_Epic_SilverSurge_256
+  - first:
+      213: 3117095786417489800
+    second: Bow_Epic_SilverSurge_257
+  - first:
+      213: 4525491019928445589
+    second: Bow_Epic_SilverSurge_258
+  - first:
+      213: 1954485712895275573
+    second: Bow_Epic_SilverSurge_259
+  - first:
+      213: 6824286172553594516
+    second: Bow_Epic_SilverSurge_260
+  - first:
+      213: -1497120483174222930
+    second: Bow_Epic_SilverSurge_261
+  - first:
+      213: 1758481254147711789
+    second: Bow_Epic_SilverSurge_262
+  - first:
+      213: -7272323086693074417
+    second: Bow_Epic_SilverSurge_263
+  - first:
+      213: 2286379592909105348
+    second: Bow_Epic_SilverSurge_264
+  - first:
+      213: -1472936622748759121
+    second: Bow_Epic_SilverSurge_265
+  - first:
+      213: 6629922691246371938
+    second: Bow_Epic_SilverSurge_266
+  - first:
+      213: -7392562920307586009
+    second: Bow_Epic_SilverSurge_267
+  - first:
+      213: 7198850252295758707
+    second: Bow_Epic_SilverSurge_268
+  - first:
+      213: 4266864896600072910
+    second: Bow_Epic_SilverSurge_269
+  - first:
+      213: -1030377282021078148
+    second: Bow_Epic_SilverSurge_270
+  - first:
+      213: -6460346811777043840
+    second: Bow_Epic_SilverSurge_271
+  - first:
+      213: -7627877168478170532
+    second: Bow_Epic_SilverSurge_272
+  - first:
+      213: 3596806509767345907
+    second: Bow_Epic_SilverSurge_273
+  - first:
+      213: 1345164896874080552
+    second: Bow_Epic_SilverSurge_274
+  - first:
+      213: 6293646623026305038
+    second: Bow_Epic_SilverSurge_275
+  - first:
+      213: -7567865641873816108
+    second: Bow_Epic_SilverSurge_276
+  - first:
+      213: 6557085475702784568
+    second: Bow_Epic_SilverSurge_277
+  - first:
+      213: -7158663347297395333
+    second: Bow_Epic_SilverSurge_278
+  - first:
+      213: -9036048581337153755
+    second: Bow_Epic_SilverSurge_279
+  - first:
+      213: 4312913860202103927
+    second: Bow_Epic_SilverSurge_280
+  - first:
+      213: -3033980500920783141
+    second: Bow_Epic_SilverSurge_281
+  - first:
+      213: 598737180057016209
+    second: Bow_Epic_SilverSurge_282
+  - first:
+      213: 2986573709335810811
+    second: Bow_Epic_SilverSurge_283
+  - first:
+      213: -8103481829654454816
+    second: Bow_Epic_SilverSurge_284
+  - first:
+      213: 1227205384301960614
+    second: Bow_Epic_SilverSurge_285
+  - first:
+      213: -4669137809980250062
+    second: Bow_Epic_SilverSurge_286
+  - first:
+      213: 8655256742061426885
+    second: Bow_Epic_SilverSurge_287
+  - first:
+      213: 2024794531601222134
+    second: Bow_Epic_SilverSurge_288
+  - first:
+      213: 5785885105183229952
+    second: Bow_Epic_SilverSurge_289
+  - first:
+      213: -7252044958476862255
+    second: Bow_Epic_SilverSurge_290
+  - first:
+      213: 5396621464514979434
+    second: Bow_Epic_SilverSurge_291
+  - first:
+      213: 2375125667349401561
+    second: Bow_Epic_SilverSurge_292
+  - first:
+      213: -4375074293145441282
+    second: Bow_Epic_SilverSurge_293
+  - first:
+      213: -4701400717609442507
+    second: Bow_Epic_SilverSurge_294
+  - first:
+      213: 3325136190782450908
+    second: Bow_Epic_SilverSurge_295
+  - first:
+      213: 2183509624848548440
+    second: Bow_Epic_SilverSurge_296
+  - first:
+      213: -8700985057403603371
+    second: Bow_Epic_SilverSurge_297
+  - first:
+      213: 1140801145040078015
+    second: Bow_Epic_SilverSurge_298
+  - first:
+      213: -46281853372270646
+    second: Bow_Epic_SilverSurge_299
+  - first:
+      213: 3040437298647357891
+    second: Bow_Epic_SilverSurge_300
+  - first:
+      213: -4537182524810968300
+    second: Bow_Epic_SilverSurge_301
+  - first:
+      213: 1424531079695053358
+    second: Bow_Epic_SilverSurge_302
+  - first:
+      213: -5205681258281051597
+    second: Bow_Epic_SilverSurge_303
+  - first:
+      213: 8900457692235104299
+    second: Bow_Epic_SilverSurge_304
+  - first:
+      213: 840244155589700957
+    second: Bow_Epic_SilverSurge_305
+  - first:
+      213: 4550393967480487313
+    second: Bow_Epic_SilverSurge_306
+  - first:
+      213: -2379293887399499446
+    second: Bow_Epic_SilverSurge_307
+  - first:
+      213: -4396504820431318114
+    second: Bow_Epic_SilverSurge_308
+  - first:
+      213: 7026234911707088760
+    second: Bow_Epic_SilverSurge_309
+  - first:
+      213: 1205270745561865134
+    second: Bow_Epic_SilverSurge_310
+  - first:
+      213: 5098061710148268479
+    second: Bow_Epic_SilverSurge_311
+  - first:
+      213: -4045965205881192798
+    second: Bow_Epic_SilverSurge_312
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd033521fa2300446a3e3c58ab32a303
+      internalID: -1193085608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cfa417315b0b7f45aa6dfd63f256aee
+      internalID: -2065306233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 239aa144ee7eada4fa89b54ca73b6dba
+      internalID: -1487460731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52385312a16a4a640bfc54fd0f14a759
+      internalID: -77529165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86816da7f1b3a744dbc4510077476e8c
+      internalID: -1254812375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59659a61b976f2c46a89910ac79657b0
+      internalID: -583528664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_006
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1050
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0b27409d3430ef43bbbb02e7354fe07
+      internalID: 201510246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e0d8a0a16b037f4b97832418facd414
+      internalID: -106510272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_008
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3f3dcced256202409c36a585d3d558f
+      internalID: -358805812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_009
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85bf031f818643e438b032211fa446dd
+      internalID: -1826738314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_010
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63be20456fcfadb48b63fc7a97a022e7
+      internalID: 1916917161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_011
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ff76df02a418d3469b4974022e64c38
+      internalID: -1671397322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_012
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb83cff79f6396b4ea0ed6229c698512
+      internalID: -2115137995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_013
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 900
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc9f9a43fe601344db199edbd126318d
+      internalID: 1678919140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edebbf5f2223f2d46bf24b523e87a402
+      internalID: -543519783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_015
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6238ccf6a15237c4d979d3f7adbdd08f
+      internalID: -910557953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_016
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a09d7ff1eb93faf40b23ba575b18b66c
+      internalID: 955131449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_017
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6d921360c5fd674dace774dd3fd8a04
+      internalID: 214689002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_018
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94cf4e4e9415a2749b5ba1fd4147ee77
+      internalID: 1206289637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_019
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb303ff3ed138c4690b837dc147cd1d
+      internalID: 864417457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_020
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 750
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acef9d477f864c84793393422ddf87bf
+      internalID: 36403004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c199840a1aa315247aaa03c88241049e
+      internalID: 204430814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_022
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64544b0da80f7d24194621f1f9847069
+      internalID: -87517570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_023
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28efb9d906fb47d4f998d33c4aff7ca5
+      internalID: 49260653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_024
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64c6bf14f92e4f041bdc9195253776cc
+      internalID: -877102674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_025
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee151e352cee7014ba437b72964a0db0
+      internalID: -781304758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_026
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f22c077906325d64cbd95e562dc7ca57
+      internalID: -447148659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_027
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 600
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b60264b70ea9454b8b1e254622b983c
+      internalID: 169055427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d0e71d61a2bd54899fcc20772d28e1
+      internalID: 423744473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_029
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4270951a6ec8fd49afd32892e491351
+      internalID: -882648748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_030
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4de7777b49e0f4245b66660a8ceb077d
+      internalID: 469372713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_031
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffe817a2bea28b24792083845e00bdc7
+      internalID: 1472249862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_032
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 718f8d7ef15e5bb45987e3e281eb847c
+      internalID: 994659685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_033
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7675a169eae30c4984448e53517b67b
+      internalID: -879806152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_034
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 450
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1959202f37af6f489d8fe89baa0bcdf
+      internalID: -783901131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceb10a02fba7b7244bd2ea3d58438dd5
+      internalID: 985062450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_036
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c83c4460ec8f294abfe311f00368ec1
+      internalID: -47969299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_037
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1edcd236ca44ba4baa057eb0dc64c66
+      internalID: 1486704872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_038
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2855696f95ef35c4bad54985a9bc1f27
+      internalID: -1217690426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_039
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ccb027f19bed3345a94d4f3a8827783
+      internalID: -692653998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_040
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb9daa0a07df5d94e94622365348ab1f
+      internalID: -1540962187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_041
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 300
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 030aab775b60d3947b9c9b61600c52f1
+      internalID: -124213320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64789eb6518f44540a76da15f614c25e
+      internalID: -1564328420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_043
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6693e47b20e7d14b91a82cba4bcfc58
+      internalID: 1710596711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_044
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11249ef1add62fb488a1fb5bbcac6754
+      internalID: 278374908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_045
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 215d63a0fd0a557479d67502ad82926b
+      internalID: 885014708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_046
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 683e6454a0953ec4da7f28cf31b6a8df
+      internalID: 415440918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_047
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 706892eabb24d9a4b8d60a1403b449f6
+      internalID: -1029570593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_048
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 150
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91cbf50cb52c1e141a62c5036f3905cb
+      internalID: -1570915827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84e97e2ca17d03642866a01b87089e85
+      internalID: -2024449392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_050
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daee046f33406c549936b9b1a1641d97
+      internalID: -2009434315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_051
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8cb61583b599084ba0072b04c32a6ae
+      internalID: 612816609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_052
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fba334d9470e334eba7b4b4908216f7
+      internalID: -258470526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_053
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4eabc31c96f0c34d93b5a666afa61b3
+      internalID: -1802564976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Epic_SilverSurge_054
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 208
+        height: 150
+      alignment: 9
+      pivot: {x: 0.5, y: 0.17333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff7d57aec9631042babaa8c656c1961
+      internalID: -793751796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c232072d855a1d9418fb91d0da42272c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Epic_SilverSurge_0: 3635615927782996850
+      Bow_Epic_SilverSurge_000: -1193085608
+      Bow_Epic_SilverSurge_001: -2065306233
+      Bow_Epic_SilverSurge_002: -1487460731
+      Bow_Epic_SilverSurge_003: -77529165
+      Bow_Epic_SilverSurge_004: -1254812375
+      Bow_Epic_SilverSurge_005: -583528664
+      Bow_Epic_SilverSurge_006: 201510246
+      Bow_Epic_SilverSurge_007: -106510272
+      Bow_Epic_SilverSurge_008: -358805812
+      Bow_Epic_SilverSurge_009: -1826738314
+      Bow_Epic_SilverSurge_010: 1916917161
+      Bow_Epic_SilverSurge_011: -1671397322
+      Bow_Epic_SilverSurge_012: -2115137995
+      Bow_Epic_SilverSurge_013: 1678919140
+      Bow_Epic_SilverSurge_014: -543519783
+      Bow_Epic_SilverSurge_015: -910557953
+      Bow_Epic_SilverSurge_016: 955131449
+      Bow_Epic_SilverSurge_017: 214689002
+      Bow_Epic_SilverSurge_018: 1206289637
+      Bow_Epic_SilverSurge_019: 864417457
+      Bow_Epic_SilverSurge_020: 36403004
+      Bow_Epic_SilverSurge_021: 204430814
+      Bow_Epic_SilverSurge_022: -87517570
+      Bow_Epic_SilverSurge_023: 49260653
+      Bow_Epic_SilverSurge_024: -877102674
+      Bow_Epic_SilverSurge_025: -781304758
+      Bow_Epic_SilverSurge_026: -447148659
+      Bow_Epic_SilverSurge_027: 169055427
+      Bow_Epic_SilverSurge_028: 423744473
+      Bow_Epic_SilverSurge_029: -882648748
+      Bow_Epic_SilverSurge_030: 469372713
+      Bow_Epic_SilverSurge_031: 1472249862
+      Bow_Epic_SilverSurge_032: 994659685
+      Bow_Epic_SilverSurge_033: -879806152
+      Bow_Epic_SilverSurge_034: -783901131
+      Bow_Epic_SilverSurge_035: 985062450
+      Bow_Epic_SilverSurge_036: -47969299
+      Bow_Epic_SilverSurge_037: 1486704872
+      Bow_Epic_SilverSurge_038: -1217690426
+      Bow_Epic_SilverSurge_039: -692653998
+      Bow_Epic_SilverSurge_040: -1540962187
+      Bow_Epic_SilverSurge_041: -124213320
+      Bow_Epic_SilverSurge_042: -1564328420
+      Bow_Epic_SilverSurge_043: 1710596711
+      Bow_Epic_SilverSurge_044: 278374908
+      Bow_Epic_SilverSurge_045: 885014708
+      Bow_Epic_SilverSurge_046: 415440918
+      Bow_Epic_SilverSurge_047: -1029570593
+      Bow_Epic_SilverSurge_048: -1570915827
+      Bow_Epic_SilverSurge_049: -2024449392
+      Bow_Epic_SilverSurge_050: -2009434315
+      Bow_Epic_SilverSurge_051: 612816609
+      Bow_Epic_SilverSurge_052: -258470526
+      Bow_Epic_SilverSurge_053: -1802564976
+      Bow_Epic_SilverSurge_054: -793751796
+      Bow_Epic_SilverSurge_1: -693637998577527491
+      Bow_Epic_SilverSurge_10: -7990074375176369308
+      Bow_Epic_SilverSurge_100: 647120238112072849
+      Bow_Epic_SilverSurge_101: 4025982178526210520
+      Bow_Epic_SilverSurge_102: -427334284575751190
+      Bow_Epic_SilverSurge_103: 5939993740310141622
+      Bow_Epic_SilverSurge_104: -7929971647240325994
+      Bow_Epic_SilverSurge_105: 861859708753990471
+      Bow_Epic_SilverSurge_106: -6505232378045474385
+      Bow_Epic_SilverSurge_107: 8285913440292060775
+      Bow_Epic_SilverSurge_108: 8396147780732627911
+      Bow_Epic_SilverSurge_109: 2073829112909954445
+      Bow_Epic_SilverSurge_11: 6991699893914705067
+      Bow_Epic_SilverSurge_110: 2448719168091664272
+      Bow_Epic_SilverSurge_111: -8943981149494146700
+      Bow_Epic_SilverSurge_112: 8706554898933964594
+      Bow_Epic_SilverSurge_113: 4141677658569583074
+      Bow_Epic_SilverSurge_114: 6409322572500416724
+      Bow_Epic_SilverSurge_115: -7072775459546564964
+      Bow_Epic_SilverSurge_116: -5859134895797456754
+      Bow_Epic_SilverSurge_117: -5122853441831237037
+      Bow_Epic_SilverSurge_118: -7328580013920475821
+      Bow_Epic_SilverSurge_119: -2606676866862177588
+      Bow_Epic_SilverSurge_12: -1003958531373245007
+      Bow_Epic_SilverSurge_120: 668651754563874876
+      Bow_Epic_SilverSurge_121: -2445950857056013570
+      Bow_Epic_SilverSurge_122: 1793532391157033690
+      Bow_Epic_SilverSurge_123: -2727072259262584162
+      Bow_Epic_SilverSurge_124: -4409491628716388977
+      Bow_Epic_SilverSurge_125: 6784486742928671445
+      Bow_Epic_SilverSurge_126: -520884513463907191
+      Bow_Epic_SilverSurge_127: -5476101709213220117
+      Bow_Epic_SilverSurge_128: 7125752519020530865
+      Bow_Epic_SilverSurge_129: 3200382897314482452
+      Bow_Epic_SilverSurge_13: -1666230392118759176
+      Bow_Epic_SilverSurge_130: 9042011763340148404
+      Bow_Epic_SilverSurge_131: -8387863295809897857
+      Bow_Epic_SilverSurge_132: 5183970107804771360
+      Bow_Epic_SilverSurge_133: 2727958140501976448
+      Bow_Epic_SilverSurge_134: -4019129302141191412
+      Bow_Epic_SilverSurge_135: 8233962207785540279
+      Bow_Epic_SilverSurge_136: 2677138820616012066
+      Bow_Epic_SilverSurge_137: -5045217508172114535
+      Bow_Epic_SilverSurge_138: -6989058786984875430
+      Bow_Epic_SilverSurge_139: -3678551849210188328
+      Bow_Epic_SilverSurge_14: -1040262902891119955
+      Bow_Epic_SilverSurge_140: 5922041542298266140
+      Bow_Epic_SilverSurge_141: 2533501246008187044
+      Bow_Epic_SilverSurge_142: 5820772696195551107
+      Bow_Epic_SilverSurge_143: 7161957562475553448
+      Bow_Epic_SilverSurge_144: -6582773457374445564
+      Bow_Epic_SilverSurge_145: -4261832858345614938
+      Bow_Epic_SilverSurge_146: 2457718501957693033
+      Bow_Epic_SilverSurge_147: 7688082803716208820
+      Bow_Epic_SilverSurge_148: -2766281791120988224
+      Bow_Epic_SilverSurge_149: 785898870120399354
+      Bow_Epic_SilverSurge_15: 2109022622572953990
+      Bow_Epic_SilverSurge_150: 3437594179863683072
+      Bow_Epic_SilverSurge_151: -5566764255507816040
+      Bow_Epic_SilverSurge_152: 7787987978497149880
+      Bow_Epic_SilverSurge_153: -3300933241334705753
+      Bow_Epic_SilverSurge_154: 4358098119334467489
+      Bow_Epic_SilverSurge_155: 8949094389196963681
+      Bow_Epic_SilverSurge_156: 6856631658364465226
+      Bow_Epic_SilverSurge_157: -3988140728886239760
+      Bow_Epic_SilverSurge_158: -8803188625653214779
+      Bow_Epic_SilverSurge_159: -5084374558154536434
+      Bow_Epic_SilverSurge_16: 2658781414959430842
+      Bow_Epic_SilverSurge_160: -1157631129408715304
+      Bow_Epic_SilverSurge_161: -8025222551463363989
+      Bow_Epic_SilverSurge_162: -2607982819116977568
+      Bow_Epic_SilverSurge_163: -1500901317162392315
+      Bow_Epic_SilverSurge_164: 6097647396236856388
+      Bow_Epic_SilverSurge_165: 8112327203183235071
+      Bow_Epic_SilverSurge_166: 8431217460563300995
+      Bow_Epic_SilverSurge_167: 7465278365603689504
+      Bow_Epic_SilverSurge_168: 1591134144324015553
+      Bow_Epic_SilverSurge_169: 7673594373676623195
+      Bow_Epic_SilverSurge_17: 7473877632691483171
+      Bow_Epic_SilverSurge_170: 8556997094680145792
+      Bow_Epic_SilverSurge_171: 8139006897969929903
+      Bow_Epic_SilverSurge_172: -6932144494949621098
+      Bow_Epic_SilverSurge_173: 4963220734259677184
+      Bow_Epic_SilverSurge_174: -1618126806798803234
+      Bow_Epic_SilverSurge_175: 1636542631252286826
+      Bow_Epic_SilverSurge_176: -151795848624887767
+      Bow_Epic_SilverSurge_177: -5932851002346682036
+      Bow_Epic_SilverSurge_178: 7917137092744626439
+      Bow_Epic_SilverSurge_179: -7106668269150981875
+      Bow_Epic_SilverSurge_18: 5583481056045264824
+      Bow_Epic_SilverSurge_180: 4214477160750134859
+      Bow_Epic_SilverSurge_181: -5719302138965980723
+      Bow_Epic_SilverSurge_182: 1260760231102902674
+      Bow_Epic_SilverSurge_183: 2276382643156441599
+      Bow_Epic_SilverSurge_184: 1079282499960941045
+      Bow_Epic_SilverSurge_185: 8006077914043489333
+      Bow_Epic_SilverSurge_186: -8411961107186010795
+      Bow_Epic_SilverSurge_187: -5129520046790723677
+      Bow_Epic_SilverSurge_188: 8067002993683915981
+      Bow_Epic_SilverSurge_189: 5830177629591610188
+      Bow_Epic_SilverSurge_19: -5675243758897861017
+      Bow_Epic_SilverSurge_190: -3716735549693448992
+      Bow_Epic_SilverSurge_191: -2387236346967422329
+      Bow_Epic_SilverSurge_192: -5380563766326897217
+      Bow_Epic_SilverSurge_193: -7709588922056461714
+      Bow_Epic_SilverSurge_194: -4104726342368063608
+      Bow_Epic_SilverSurge_195: 6606233157954778286
+      Bow_Epic_SilverSurge_196: -135935680708038468
+      Bow_Epic_SilverSurge_197: 7108147392402673881
+      Bow_Epic_SilverSurge_198: 5630914927877117740
+      Bow_Epic_SilverSurge_199: -8530550808658972472
+      Bow_Epic_SilverSurge_2: -4395747586654620874
+      Bow_Epic_SilverSurge_20: -2362586549941994921
+      Bow_Epic_SilverSurge_200: 7656048194814340016
+      Bow_Epic_SilverSurge_201: 9104525950545556741
+      Bow_Epic_SilverSurge_202: -2040538772831308892
+      Bow_Epic_SilverSurge_203: 8986684127464397027
+      Bow_Epic_SilverSurge_204: 4081038046022803903
+      Bow_Epic_SilverSurge_205: -4560731657958202306
+      Bow_Epic_SilverSurge_206: -3985032235488384950
+      Bow_Epic_SilverSurge_207: -495308740820538078
+      Bow_Epic_SilverSurge_208: 3995810441673069540
+      Bow_Epic_SilverSurge_209: 2566214178221360843
+      Bow_Epic_SilverSurge_21: 4071373444665645338
+      Bow_Epic_SilverSurge_210: 9817573079937230
+      Bow_Epic_SilverSurge_211: 6604103498676347506
+      Bow_Epic_SilverSurge_212: 1350633061036744584
+      Bow_Epic_SilverSurge_213: -2038919727468878877
+      Bow_Epic_SilverSurge_214: 5788178453259710697
+      Bow_Epic_SilverSurge_215: -3480319412684714668
+      Bow_Epic_SilverSurge_216: -1539850301500353917
+      Bow_Epic_SilverSurge_217: -9152402088410969677
+      Bow_Epic_SilverSurge_218: -3969202493382329382
+      Bow_Epic_SilverSurge_219: 2276970102611139546
+      Bow_Epic_SilverSurge_22: -5192520312151796057
+      Bow_Epic_SilverSurge_220: 2569734203212430916
+      Bow_Epic_SilverSurge_221: -5120245119578516187
+      Bow_Epic_SilverSurge_222: 1320177581936176022
+      Bow_Epic_SilverSurge_223: 1697039601399703553
+      Bow_Epic_SilverSurge_224: 1693565532546997163
+      Bow_Epic_SilverSurge_225: -4741825105902577566
+      Bow_Epic_SilverSurge_226: 8262814762673345449
+      Bow_Epic_SilverSurge_227: -5884331215352368381
+      Bow_Epic_SilverSurge_228: 1798359739362852839
+      Bow_Epic_SilverSurge_229: 6769648551332186523
+      Bow_Epic_SilverSurge_23: 5719167448687561711
+      Bow_Epic_SilverSurge_230: -4640808613195106357
+      Bow_Epic_SilverSurge_231: 6392073041246589026
+      Bow_Epic_SilverSurge_232: 2654288249855167647
+      Bow_Epic_SilverSurge_233: 126846246064772308
+      Bow_Epic_SilverSurge_234: 399300262213311437
+      Bow_Epic_SilverSurge_235: -8016444271852756423
+      Bow_Epic_SilverSurge_236: 6862496008236073254
+      Bow_Epic_SilverSurge_237: -2569097866799538843
+      Bow_Epic_SilverSurge_238: -2024170693252202849
+      Bow_Epic_SilverSurge_239: -6041163748043493460
+      Bow_Epic_SilverSurge_24: 8781869643204013789
+      Bow_Epic_SilverSurge_240: -5034998778867619375
+      Bow_Epic_SilverSurge_241: -2319414267801669160
+      Bow_Epic_SilverSurge_242: -295168780522963745
+      Bow_Epic_SilverSurge_243: -6404478353472857750
+      Bow_Epic_SilverSurge_244: -2998044261485831773
+      Bow_Epic_SilverSurge_245: 3210936881806457790
+      Bow_Epic_SilverSurge_246: -1389524301462781321
+      Bow_Epic_SilverSurge_247: 1876066884471706344
+      Bow_Epic_SilverSurge_248: 570243318408262792
+      Bow_Epic_SilverSurge_249: -3503768364394283997
+      Bow_Epic_SilverSurge_25: -2806709908257751595
+      Bow_Epic_SilverSurge_250: 4772772817943285115
+      Bow_Epic_SilverSurge_251: -7144854783082296983
+      Bow_Epic_SilverSurge_252: -2297344619260617651
+      Bow_Epic_SilverSurge_253: -1470045926507857648
+      Bow_Epic_SilverSurge_254: 7684117840496894676
+      Bow_Epic_SilverSurge_255: 7947362571996877288
+      Bow_Epic_SilverSurge_256: -5047489041031145692
+      Bow_Epic_SilverSurge_257: 3117095786417489800
+      Bow_Epic_SilverSurge_258: 4525491019928445589
+      Bow_Epic_SilverSurge_259: 1954485712895275573
+      Bow_Epic_SilverSurge_26: 6420994472214344543
+      Bow_Epic_SilverSurge_260: 6824286172553594516
+      Bow_Epic_SilverSurge_261: -1497120483174222930
+      Bow_Epic_SilverSurge_262: 1758481254147711789
+      Bow_Epic_SilverSurge_263: -7272323086693074417
+      Bow_Epic_SilverSurge_264: 2286379592909105348
+      Bow_Epic_SilverSurge_265: -1472936622748759121
+      Bow_Epic_SilverSurge_266: 6629922691246371938
+      Bow_Epic_SilverSurge_267: -7392562920307586009
+      Bow_Epic_SilverSurge_268: 7198850252295758707
+      Bow_Epic_SilverSurge_269: 4266864896600072910
+      Bow_Epic_SilverSurge_27: 4026224631970300791
+      Bow_Epic_SilverSurge_270: -1030377282021078148
+      Bow_Epic_SilverSurge_271: -6460346811777043840
+      Bow_Epic_SilverSurge_272: -7627877168478170532
+      Bow_Epic_SilverSurge_273: 3596806509767345907
+      Bow_Epic_SilverSurge_274: 1345164896874080552
+      Bow_Epic_SilverSurge_275: 6293646623026305038
+      Bow_Epic_SilverSurge_276: -7567865641873816108
+      Bow_Epic_SilverSurge_277: 6557085475702784568
+      Bow_Epic_SilverSurge_278: -7158663347297395333
+      Bow_Epic_SilverSurge_279: -9036048581337153755
+      Bow_Epic_SilverSurge_28: -6842887432565154817
+      Bow_Epic_SilverSurge_280: 4312913860202103927
+      Bow_Epic_SilverSurge_281: -3033980500920783141
+      Bow_Epic_SilverSurge_282: 598737180057016209
+      Bow_Epic_SilverSurge_283: 2986573709335810811
+      Bow_Epic_SilverSurge_284: -8103481829654454816
+      Bow_Epic_SilverSurge_285: 1227205384301960614
+      Bow_Epic_SilverSurge_286: -4669137809980250062
+      Bow_Epic_SilverSurge_287: 8655256742061426885
+      Bow_Epic_SilverSurge_288: 2024794531601222134
+      Bow_Epic_SilverSurge_289: 5785885105183229952
+      Bow_Epic_SilverSurge_29: 4814009079654926924
+      Bow_Epic_SilverSurge_290: -7252044958476862255
+      Bow_Epic_SilverSurge_291: 5396621464514979434
+      Bow_Epic_SilverSurge_292: 2375125667349401561
+      Bow_Epic_SilverSurge_293: -4375074293145441282
+      Bow_Epic_SilverSurge_294: -4701400717609442507
+      Bow_Epic_SilverSurge_295: 3325136190782450908
+      Bow_Epic_SilverSurge_296: 2183509624848548440
+      Bow_Epic_SilverSurge_297: -8700985057403603371
+      Bow_Epic_SilverSurge_298: 1140801145040078015
+      Bow_Epic_SilverSurge_299: -46281853372270646
+      Bow_Epic_SilverSurge_3: 9141382027863374121
+      Bow_Epic_SilverSurge_30: 314892961544333411
+      Bow_Epic_SilverSurge_300: 3040437298647357891
+      Bow_Epic_SilverSurge_301: -4537182524810968300
+      Bow_Epic_SilverSurge_302: 1424531079695053358
+      Bow_Epic_SilverSurge_303: -5205681258281051597
+      Bow_Epic_SilverSurge_304: 8900457692235104299
+      Bow_Epic_SilverSurge_305: 840244155589700957
+      Bow_Epic_SilverSurge_306: 4550393967480487313
+      Bow_Epic_SilverSurge_307: -2379293887399499446
+      Bow_Epic_SilverSurge_308: -4396504820431318114
+      Bow_Epic_SilverSurge_309: 7026234911707088760
+      Bow_Epic_SilverSurge_31: -5512553897283684251
+      Bow_Epic_SilverSurge_310: 1205270745561865134
+      Bow_Epic_SilverSurge_311: 5098061710148268479
+      Bow_Epic_SilverSurge_312: -4045965205881192798
+      Bow_Epic_SilverSurge_32: -8345918896397413738
+      Bow_Epic_SilverSurge_33: -4286012693149734135
+      Bow_Epic_SilverSurge_34: 6926491567026163858
+      Bow_Epic_SilverSurge_35: 3002232178573549740
+      Bow_Epic_SilverSurge_36: -1955856007027923263
+      Bow_Epic_SilverSurge_37: -5867726960436054428
+      Bow_Epic_SilverSurge_38: 515665894690894488
+      Bow_Epic_SilverSurge_39: -2917202986583044529
+      Bow_Epic_SilverSurge_4: -370740537907001982
+      Bow_Epic_SilverSurge_40: -6681028074201761684
+      Bow_Epic_SilverSurge_41: -7463510623969200948
+      Bow_Epic_SilverSurge_42: 4277439311475878848
+      Bow_Epic_SilverSurge_43: -2998424346345149974
+      Bow_Epic_SilverSurge_44: 2444751280891732247
+      Bow_Epic_SilverSurge_45: 4805373683517423886
+      Bow_Epic_SilverSurge_46: 8214984883799301235
+      Bow_Epic_SilverSurge_47: 4801239582043657257
+      Bow_Epic_SilverSurge_48: 4962405066194909992
+      Bow_Epic_SilverSurge_49: -1578768971420219299
+      Bow_Epic_SilverSurge_5: 3401017842994266515
+      Bow_Epic_SilverSurge_50: 8138429594153630910
+      Bow_Epic_SilverSurge_51: 6521287082271496592
+      Bow_Epic_SilverSurge_52: -2987172783803924145
+      Bow_Epic_SilverSurge_53: 8182450608015787740
+      Bow_Epic_SilverSurge_54: 7106138845485514328
+      Bow_Epic_SilverSurge_55: 8740861604948471090
+      Bow_Epic_SilverSurge_56: 3075282602714659928
+      Bow_Epic_SilverSurge_57: 3648613562052526850
+      Bow_Epic_SilverSurge_58: 6658667308793416991
+      Bow_Epic_SilverSurge_59: 6937596399213779570
+      Bow_Epic_SilverSurge_6: 3921054826446569588
+      Bow_Epic_SilverSurge_60: -4850248968878531263
+      Bow_Epic_SilverSurge_61: 5108049282927633392
+      Bow_Epic_SilverSurge_62: 2539251397753679367
+      Bow_Epic_SilverSurge_63: -5433949503133386238
+      Bow_Epic_SilverSurge_64: 5756517171782861463
+      Bow_Epic_SilverSurge_65: 5251679582872310543
+      Bow_Epic_SilverSurge_66: -1911761815935544041
+      Bow_Epic_SilverSurge_67: -3927707183728339031
+      Bow_Epic_SilverSurge_68: -5617100457202698460
+      Bow_Epic_SilverSurge_69: -28888048416399649
+      Bow_Epic_SilverSurge_7: -2045667054565168586
+      Bow_Epic_SilverSurge_70: 7698859564362511478
+      Bow_Epic_SilverSurge_71: -2292679440165610971
+      Bow_Epic_SilverSurge_72: -655412087672837804
+      Bow_Epic_SilverSurge_73: -4732732490647680896
+      Bow_Epic_SilverSurge_74: 5833488517173301933
+      Bow_Epic_SilverSurge_75: -2505086819537959181
+      Bow_Epic_SilverSurge_76: 9083414339284211162
+      Bow_Epic_SilverSurge_77: 6048433801423351611
+      Bow_Epic_SilverSurge_78: -1967662123176114835
+      Bow_Epic_SilverSurge_79: 8455823611413573892
+      Bow_Epic_SilverSurge_8: 5686852652398120583
+      Bow_Epic_SilverSurge_80: 4374801282752005091
+      Bow_Epic_SilverSurge_81: -6523499597229372647
+      Bow_Epic_SilverSurge_82: -7804184603745973581
+      Bow_Epic_SilverSurge_83: -6683947248029287410
+      Bow_Epic_SilverSurge_84: -6254179463995758841
+      Bow_Epic_SilverSurge_85: -2011434372840889950
+      Bow_Epic_SilverSurge_86: 1716433551962402283
+      Bow_Epic_SilverSurge_87: -8358465849059522807
+      Bow_Epic_SilverSurge_88: 4190198638164704057
+      Bow_Epic_SilverSurge_89: -7568505615379231325
+      Bow_Epic_SilverSurge_9: 8417425169342901782
+      Bow_Epic_SilverSurge_90: -2313974616716246731
+      Bow_Epic_SilverSurge_91: 3730944507202130244
+      Bow_Epic_SilverSurge_92: 1246862153028850686
+      Bow_Epic_SilverSurge_93: 4534377217062808225
+      Bow_Epic_SilverSurge_94: 5131335619531019639
+      Bow_Epic_SilverSurge_95: -8379216633969691980
+      Bow_Epic_SilverSurge_96: 2597196788159119336
+      Bow_Epic_SilverSurge_97: -6777231993456498469
+      Bow_Epic_SilverSurge_98: 140616802979428273
+      Bow_Epic_SilverSurge_99: 8936727236476528848
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

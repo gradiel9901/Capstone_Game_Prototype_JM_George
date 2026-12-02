@@ -1,0 +1,4021 @@
+fileFormatVersion: 2
+guid: 24e7588b150e95f47a246d4be6eedf91
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2436821814499327441
+    second: Sword_Leg_SkillQ_HolyLight_0
+  - first:
+      213: 6936633041851953711
+    second: Sword_Leg_SkillQ_HolyLight_1
+  - first:
+      213: -3437665176077699324
+    second: Sword_Leg_SkillQ_HolyLight_2
+  - first:
+      213: 3185508803305016992
+    second: Sword_Leg_SkillQ_HolyLight_3
+  - first:
+      213: -2108861034376697761
+    second: Sword_Leg_SkillQ_HolyLight_4
+  - first:
+      213: -6066054715700304962
+    second: Sword_Leg_SkillQ_HolyLight_5
+  - first:
+      213: -8901548350327978499
+    second: Sword_Leg_SkillQ_HolyLight_6
+  - first:
+      213: 2465504930607233906
+    second: Sword_Leg_SkillQ_HolyLight_7
+  - first:
+      213: 5758344629787781849
+    second: Sword_Leg_SkillQ_HolyLight_8
+  - first:
+      213: -659369392743665783
+    second: Sword_Leg_SkillQ_HolyLight_9
+  - first:
+      213: -2714727943982025778
+    second: Sword_Leg_SkillQ_HolyLight_10
+  - first:
+      213: 2700889035050191925
+    second: Sword_Leg_SkillQ_HolyLight_11
+  - first:
+      213: 2035461625973576779
+    second: Sword_Leg_SkillQ_HolyLight_12
+  - first:
+      213: 1659969561454576139
+    second: Sword_Leg_SkillQ_HolyLight_13
+  - first:
+      213: -4492594733718089932
+    second: Sword_Leg_SkillQ_HolyLight_14
+  - first:
+      213: -9086040293161609544
+    second: Sword_Leg_SkillQ_HolyLight_15
+  - first:
+      213: -6303817247480325316
+    second: Sword_Leg_SkillQ_HolyLight_16
+  - first:
+      213: -894472770556744576
+    second: Sword_Leg_SkillQ_HolyLight_17
+  - first:
+      213: 21355195204604092
+    second: Sword_Leg_SkillQ_HolyLight_18
+  - first:
+      213: 5357755507386148344
+    second: Sword_Leg_SkillQ_HolyLight_19
+  - first:
+      213: 7198131556583658573
+    second: Sword_Leg_SkillQ_HolyLight_20
+  - first:
+      213: -8387542556614227610
+    second: Sword_Leg_SkillQ_HolyLight_21
+  - first:
+      213: -4922330240271549512
+    second: Sword_Leg_SkillQ_HolyLight_22
+  - first:
+      213: -4425397456868418527
+    second: Sword_Leg_SkillQ_HolyLight_23
+  - first:
+      213: -6171620880358324489
+    second: Sword_Leg_SkillQ_HolyLight_24
+  - first:
+      213: 5854351413102694907
+    second: Sword_Leg_SkillQ_HolyLight_25
+  - first:
+      213: -3456060669847422610
+    second: Sword_Leg_SkillQ_HolyLight_26
+  - first:
+      213: -5356630537189923632
+    second: Sword_Leg_SkillQ_HolyLight_27
+  - first:
+      213: -858543291074540318
+    second: Sword_Leg_SkillQ_HolyLight_28
+  - first:
+      213: -2015698133875971241
+    second: Sword_Leg_SkillQ_HolyLight_29
+  - first:
+      213: 1681554727443662979
+    second: Sword_Leg_SkillQ_HolyLight_30
+  - first:
+      213: 4240678014486931780
+    second: Sword_Leg_SkillQ_HolyLight_31
+  - first:
+      213: -6124785174294414770
+    second: Sword_Leg_SkillQ_HolyLight_32
+  - first:
+      213: 6959292741490249444
+    second: Sword_Leg_SkillQ_HolyLight_33
+  - first:
+      213: 5465195957404640415
+    second: Sword_Leg_SkillQ_HolyLight_34
+  - first:
+      213: -8218878843974512508
+    second: Sword_Leg_SkillQ_HolyLight_35
+  - first:
+      213: 7638451153585295764
+    second: Sword_Leg_SkillQ_HolyLight_36
+  - first:
+      213: -3297814212611508900
+    second: Sword_Leg_SkillQ_HolyLight_37
+  - first:
+      213: 2677698556642407621
+    second: Sword_Leg_SkillQ_HolyLight_38
+  - first:
+      213: -3536949218571767309
+    second: Sword_Leg_SkillQ_HolyLight_39
+  - first:
+      213: 2046390884774940491
+    second: Sword_Leg_SkillQ_HolyLight_40
+  - first:
+      213: -8983486697895738587
+    second: Sword_Leg_SkillQ_HolyLight_41
+  - first:
+      213: 1170243598459678662
+    second: Sword_Leg_SkillQ_HolyLight_42
+  - first:
+      213: 3674693291649496215
+    second: Sword_Leg_SkillQ_HolyLight_43
+  - first:
+      213: 9068090673956418769
+    second: Sword_Leg_SkillQ_HolyLight_44
+  - first:
+      213: 1486117113540470678
+    second: Sword_Leg_SkillQ_HolyLight_45
+  - first:
+      213: 1031771662448323168
+    second: Sword_Leg_SkillQ_HolyLight_46
+  - first:
+      213: -1695655566332815427
+    second: Sword_Leg_SkillQ_HolyLight_47
+  - first:
+      213: 3169605332827476793
+    second: Sword_Leg_SkillQ_HolyLight_48
+  - first:
+      213: 3147725105734165055
+    second: Sword_Leg_SkillQ_HolyLight_49
+  - first:
+      213: 8943126494599911190
+    second: Sword_Leg_SkillQ_HolyLight_50
+  - first:
+      213: -3951180161567365748
+    second: Sword_Leg_SkillQ_HolyLight_51
+  - first:
+      213: 9135032105102463307
+    second: Sword_Leg_SkillQ_HolyLight_52
+  - first:
+      213: -4956003228317545130
+    second: Sword_Leg_SkillQ_HolyLight_53
+  - first:
+      213: -5402584460601054637
+    second: Sword_Leg_SkillQ_HolyLight_54
+  - first:
+      213: -4013827302138848789
+    second: Sword_Leg_SkillQ_HolyLight_55
+  - first:
+      213: 7644723500617444176
+    second: Sword_Leg_SkillQ_HolyLight_56
+  - first:
+      213: -7776757230198685877
+    second: Sword_Leg_SkillQ_HolyLight_57
+  - first:
+      213: 304290455768395986
+    second: Sword_Leg_SkillQ_HolyLight_58
+  - first:
+      213: -3230434399280385290
+    second: Sword_Leg_SkillQ_HolyLight_59
+  - first:
+      213: 4872181131692998875
+    second: Sword_Leg_SkillQ_HolyLight_60
+  - first:
+      213: 7567656039629776256
+    second: Sword_Leg_SkillQ_HolyLight_61
+  - first:
+      213: -1275362485174660694
+    second: Sword_Leg_SkillQ_HolyLight_62
+  - first:
+      213: 8898596080200909270
+    second: Sword_Leg_SkillQ_HolyLight_63
+  - first:
+      213: 3906603440550168699
+    second: Sword_Leg_SkillQ_HolyLight_64
+  - first:
+      213: -6944313308353041047
+    second: Sword_Leg_SkillQ_HolyLight_65
+  - first:
+      213: -8414366838766355378
+    second: Sword_Leg_SkillQ_HolyLight_66
+  - first:
+      213: 2621822068553763890
+    second: Sword_Leg_SkillQ_HolyLight_67
+  - first:
+      213: 6957564853854655077
+    second: Sword_Leg_SkillQ_HolyLight_68
+  - first:
+      213: 5280166271316829890
+    second: Sword_Leg_SkillQ_HolyLight_69
+  - first:
+      213: 2870854516184592884
+    second: Sword_Leg_SkillQ_HolyLight_70
+  - first:
+      213: 1115290750902667322
+    second: Sword_Leg_SkillQ_HolyLight_71
+  - first:
+      213: 948456665615951579
+    second: Sword_Leg_SkillQ_HolyLight_72
+  - first:
+      213: 5402815711020850757
+    second: Sword_Leg_SkillQ_HolyLight_73
+  - first:
+      213: 1100747036866811879
+    second: Sword_Leg_SkillQ_HolyLight_74
+  - first:
+      213: -4002336588189654095
+    second: Sword_Leg_SkillQ_HolyLight_75
+  - first:
+      213: -6284796584240968294
+    second: Sword_Leg_SkillQ_HolyLight_76
+  - first:
+      213: 5330135039101620968
+    second: Sword_Leg_SkillQ_HolyLight_77
+  - first:
+      213: 889968054818410070
+    second: Sword_Leg_SkillQ_HolyLight_78
+  - first:
+      213: 54281250885722585
+    second: Sword_Leg_SkillQ_HolyLight_79
+  - first:
+      213: 6229690236994090153
+    second: Sword_Leg_SkillQ_HolyLight_80
+  - first:
+      213: 4300588558410652742
+    second: Sword_Leg_SkillQ_HolyLight_81
+  - first:
+      213: 1960326588336576178
+    second: Sword_Leg_SkillQ_HolyLight_82
+  - first:
+      213: -376401720098592328
+    second: Sword_Leg_SkillQ_HolyLight_83
+  - first:
+      213: 2203960242083551493
+    second: Sword_Leg_SkillQ_HolyLight_84
+  - first:
+      213: -6150179299792705991
+    second: Sword_Leg_SkillQ_HolyLight_85
+  - first:
+      213: 5650075144348131921
+    second: Sword_Leg_SkillQ_HolyLight_86
+  - first:
+      213: -3970887355965732221
+    second: Sword_Leg_SkillQ_HolyLight_87
+  - first:
+      213: 6198996426100393920
+    second: Sword_Leg_SkillQ_HolyLight_88
+  - first:
+      213: 3052655771629617631
+    second: Sword_Leg_SkillQ_HolyLight_89
+  - first:
+      213: 2016319806823415110
+    second: Sword_Leg_SkillQ_HolyLight_90
+  - first:
+      213: 3127299303893820978
+    second: Sword_Leg_SkillQ_HolyLight_91
+  - first:
+      213: 1058115271045967104
+    second: Sword_Leg_SkillQ_HolyLight_92
+  - first:
+      213: 3740321519111852737
+    second: Sword_Leg_SkillQ_HolyLight_93
+  - first:
+      213: 5709241783050920233
+    second: Sword_Leg_SkillQ_HolyLight_94
+  - first:
+      213: -7069340633368871981
+    second: Sword_Leg_SkillQ_HolyLight_95
+  - first:
+      213: -995767620462292167
+    second: Sword_Leg_SkillQ_HolyLight_96
+  - first:
+      213: -568818732912791415
+    second: Sword_Leg_SkillQ_HolyLight_97
+  - first:
+      213: -1940963866528289616
+    second: Sword_Leg_SkillQ_HolyLight_98
+  - first:
+      213: 3741489152079045834
+    second: Sword_Leg_SkillQ_HolyLight_99
+  - first:
+      213: 4810843414859837416
+    second: Sword_Leg_SkillQ_HolyLight_100
+  - first:
+      213: 2170860845354069502
+    second: Sword_Leg_SkillQ_HolyLight_101
+  - first:
+      213: -6473367888271671780
+    second: Sword_Leg_SkillQ_HolyLight_102
+  - first:
+      213: -7528125576237724611
+    second: Sword_Leg_SkillQ_HolyLight_103
+  - first:
+      213: -7436755898409873767
+    second: Sword_Leg_SkillQ_HolyLight_104
+  - first:
+      213: -2808404450271434491
+    second: Sword_Leg_SkillQ_HolyLight_105
+  - first:
+      213: -6461363724105105732
+    second: Sword_Leg_SkillQ_HolyLight_106
+  - first:
+      213: -1544329967897608660
+    second: Sword_Leg_SkillQ_HolyLight_107
+  - first:
+      213: 821767274836978323
+    second: Sword_Leg_SkillQ_HolyLight_108
+  - first:
+      213: 3447551253439077380
+    second: Sword_Leg_SkillQ_HolyLight_109
+  - first:
+      213: 3659344486580392062
+    second: Sword_Leg_SkillQ_HolyLight_110
+  - first:
+      213: 4020560305404959774
+    second: Sword_Leg_SkillQ_HolyLight_111
+  - first:
+      213: -2277582508434791909
+    second: Sword_Leg_SkillQ_HolyLight_112
+  - first:
+      213: -6563742641164957844
+    second: Sword_Leg_SkillQ_HolyLight_113
+  - first:
+      213: -6184841290992382035
+    second: Sword_Leg_SkillQ_HolyLight_114
+  - first:
+      213: -4871273918052145027
+    second: Sword_Leg_SkillQ_HolyLight_115
+  - first:
+      213: -2316610849913217434
+    second: Sword_Leg_SkillQ_HolyLight_116
+  - first:
+      213: -641319102524446749
+    second: Sword_Leg_SkillQ_HolyLight_117
+  - first:
+      213: -5916866433261812315
+    second: Sword_Leg_SkillQ_HolyLight_118
+  - first:
+      213: 2642936987829017550
+    second: Sword_Leg_SkillQ_HolyLight_119
+  - first:
+      213: -370949153704696244
+    second: Sword_Leg_SkillQ_HolyLight_120
+  - first:
+      213: -6609364646791552650
+    second: Sword_Leg_SkillQ_HolyLight_121
+  - first:
+      213: 4385939871285161058
+    second: Sword_Leg_SkillQ_HolyLight_122
+  - first:
+      213: 6486817160764841539
+    second: Sword_Leg_SkillQ_HolyLight_123
+  - first:
+      213: 4443758545436371059
+    second: Sword_Leg_SkillQ_HolyLight_124
+  - first:
+      213: -3503360923970882556
+    second: Sword_Leg_SkillQ_HolyLight_125
+  - first:
+      213: -467789776080511941
+    second: Sword_Leg_SkillQ_HolyLight_126
+  - first:
+      213: -6604444952231901717
+    second: Sword_Leg_SkillQ_HolyLight_127
+  - first:
+      213: 1849981217517473999
+    second: Sword_Leg_SkillQ_HolyLight_128
+  - first:
+      213: -1180646098891375159
+    second: Sword_Leg_SkillQ_HolyLight_129
+  - first:
+      213: 7144368855253750120
+    second: Sword_Leg_SkillQ_HolyLight_130
+  - first:
+      213: 1978065365873786900
+    second: Sword_Leg_SkillQ_HolyLight_131
+  - first:
+      213: 9184865874500016708
+    second: Sword_Leg_SkillQ_HolyLight_132
+  - first:
+      213: -3704622628196265568
+    second: Sword_Leg_SkillQ_HolyLight_133
+  - first:
+      213: 5190156257398875587
+    second: Sword_Leg_SkillQ_HolyLight_134
+  - first:
+      213: -1241599892942586880
+    second: Sword_Leg_SkillQ_HolyLight_135
+  - first:
+      213: -1386791484597981934
+    second: Sword_Leg_SkillQ_HolyLight_136
+  - first:
+      213: 6839188297392967028
+    second: Sword_Leg_SkillQ_HolyLight_137
+  - first:
+      213: 3080132770819170592
+    second: Sword_Leg_SkillQ_HolyLight_138
+  - first:
+      213: -8437168047576767853
+    second: Sword_Leg_SkillQ_HolyLight_139
+  - first:
+      213: -5964878920711078212
+    second: Sword_Leg_SkillQ_HolyLight_140
+  - first:
+      213: -2557642482317514077
+    second: Sword_Leg_SkillQ_HolyLight_141
+  - first:
+      213: -5489040752549296192
+    second: Sword_Leg_SkillQ_HolyLight_142
+  - first:
+      213: -8837849776855212664
+    second: Sword_Leg_SkillQ_HolyLight_143
+  - first:
+      213: -5391058247049826756
+    second: Sword_Leg_SkillQ_HolyLight_144
+  - first:
+      213: 5899269497598184367
+    second: Sword_Leg_SkillQ_HolyLight_145
+  - first:
+      213: -8706360316835196252
+    second: Sword_Leg_SkillQ_HolyLight_146
+  - first:
+      213: -676908956145471925
+    second: Sword_Leg_SkillQ_HolyLight_147
+  - first:
+      213: -3213587870551011941
+    second: Sword_Leg_SkillQ_HolyLight_148
+  - first:
+      213: 4944060549166303115
+    second: Sword_Leg_SkillQ_HolyLight_149
+  - first:
+      213: -4833402401239034455
+    second: Sword_Leg_SkillQ_HolyLight_150
+  - first:
+      213: -8319234295948271520
+    second: Sword_Leg_SkillQ_HolyLight_151
+  - first:
+      213: -425819285682561530
+    second: Sword_Leg_SkillQ_HolyLight_152
+  - first:
+      213: 3219944241899448242
+    second: Sword_Leg_SkillQ_HolyLight_153
+  - first:
+      213: 8198050692814358739
+    second: Sword_Leg_SkillQ_HolyLight_154
+  - first:
+      213: 6004277303803731552
+    second: Sword_Leg_SkillQ_HolyLight_155
+  - first:
+      213: -4467169976162996343
+    second: Sword_Leg_SkillQ_HolyLight_156
+  - first:
+      213: -4698028682891354324
+    second: Sword_Leg_SkillQ_HolyLight_157
+  - first:
+      213: 3972864961638326621
+    second: Sword_Leg_SkillQ_HolyLight_158
+  - first:
+      213: -5219014776545453829
+    second: Sword_Leg_SkillQ_HolyLight_159
+  - first:
+      213: -5676473163246525050
+    second: Sword_Leg_SkillQ_HolyLight_160
+  - first:
+      213: 6206439996630269495
+    second: Sword_Leg_SkillQ_HolyLight_161
+  - first:
+      213: -6017788159627644839
+    second: Sword_Leg_SkillQ_HolyLight_162
+  - first:
+      213: 3394891846342442032
+    second: Sword_Leg_SkillQ_HolyLight_163
+  - first:
+      213: -8918438451804230845
+    second: Sword_Leg_SkillQ_HolyLight_164
+  - first:
+      213: -1886715275924721444
+    second: Sword_Leg_SkillQ_HolyLight_165
+  - first:
+      213: -6962288459615849109
+    second: Sword_Leg_SkillQ_HolyLight_166
+  - first:
+      213: -6289828680873784586
+    second: Sword_Leg_SkillQ_HolyLight_167
+  - first:
+      213: 635000349474979144
+    second: Sword_Leg_SkillQ_HolyLight_168
+  - first:
+      213: -647459710935961183
+    second: Sword_Leg_SkillQ_HolyLight_169
+  - first:
+      213: -5678918751801846970
+    second: Sword_Leg_SkillQ_HolyLight_170
+  - first:
+      213: -8458662853726730130
+    second: Sword_Leg_SkillQ_HolyLight_171
+  - first:
+      213: 1801319608347872778
+    second: Sword_Leg_SkillQ_HolyLight_172
+  - first:
+      213: 7970448595484584851
+    second: Sword_Leg_SkillQ_HolyLight_173
+  - first:
+      213: -4310402928420083460
+    second: Sword_Leg_SkillQ_HolyLight_174
+  - first:
+      213: 4037017516512496683
+    second: Sword_Leg_SkillQ_HolyLight_175
+  - first:
+      213: -5246789362483968202
+    second: Sword_Leg_SkillQ_HolyLight_176
+  - first:
+      213: -8829587105100382164
+    second: Sword_Leg_SkillQ_HolyLight_177
+  - first:
+      213: 3600217399841936546
+    second: Sword_Leg_SkillQ_HolyLight_178
+  - first:
+      213: 6273297473981118291
+    second: Sword_Leg_SkillQ_HolyLight_179
+  - first:
+      213: 6559116942441929357
+    second: Sword_Leg_SkillQ_HolyLight_180
+  - first:
+      213: -3379699175331352080
+    second: Sword_Leg_SkillQ_HolyLight_181
+  - first:
+      213: -9149822771407320225
+    second: Sword_Leg_SkillQ_HolyLight_182
+  - first:
+      213: 684123089107217613
+    second: Sword_Leg_SkillQ_HolyLight_183
+  - first:
+      213: -2678387849332394490
+    second: Sword_Leg_SkillQ_HolyLight_184
+  - first:
+      213: 2882142838945842225
+    second: Sword_Leg_SkillQ_HolyLight_185
+  - first:
+      213: 2850894202924528695
+    second: Sword_Leg_SkillQ_HolyLight_186
+  - first:
+      213: 6242936050915418946
+    second: Sword_Leg_SkillQ_HolyLight_187
+  - first:
+      213: -1400831746965746372
+    second: Sword_Leg_SkillQ_HolyLight_188
+  - first:
+      213: -1371324023439801083
+    second: Sword_Leg_SkillQ_HolyLight_189
+  - first:
+      213: 8914179733970534436
+    second: Sword_Leg_SkillQ_HolyLight_190
+  - first:
+      213: -5454423375849690905
+    second: Sword_Leg_SkillQ_HolyLight_191
+  - first:
+      213: -8825658620932648405
+    second: Sword_Leg_SkillQ_HolyLight_192
+  - first:
+      213: 2096059856865990305
+    second: Sword_Leg_SkillQ_HolyLight_193
+  - first:
+      213: -7571735783967893014
+    second: Sword_Leg_SkillQ_HolyLight_194
+  - first:
+      213: -678989073958303725
+    second: Sword_Leg_SkillQ_HolyLight_195
+  - first:
+      213: -3980316115492308348
+    second: Sword_Leg_SkillQ_HolyLight_196
+  - first:
+      213: 6214264404335525365
+    second: Sword_Leg_SkillQ_HolyLight_197
+  - first:
+      213: 6171158331312704236
+    second: Sword_Leg_SkillQ_HolyLight_198
+  - first:
+      213: 5169151082596099137
+    second: Sword_Leg_SkillQ_HolyLight_199
+  - first:
+      213: 1119040916644696142
+    second: Sword_Leg_SkillQ_HolyLight_200
+  - first:
+      213: 1217192618900971207
+    second: Sword_Leg_SkillQ_HolyLight_201
+  - first:
+      213: -6186817467743764686
+    second: Sword_Leg_SkillQ_HolyLight_202
+  - first:
+      213: 3599441750629004103
+    second: Sword_Leg_SkillQ_HolyLight_203
+  - first:
+      213: -6235086291491590937
+    second: Sword_Leg_SkillQ_HolyLight_204
+  - first:
+      213: -8635009272970501149
+    second: Sword_Leg_SkillQ_HolyLight_205
+  - first:
+      213: 7123955255453012712
+    second: Sword_Leg_SkillQ_HolyLight_206
+  - first:
+      213: -5072208324099655805
+    second: Sword_Leg_SkillQ_HolyLight_207
+  - first:
+      213: 8199762983580370484
+    second: Sword_Leg_SkillQ_HolyLight_208
+  - first:
+      213: -8616762595012474064
+    second: Sword_Leg_SkillQ_HolyLight_209
+  - first:
+      213: 5692378259777011808
+    second: Sword_Leg_SkillQ_HolyLight_210
+  - first:
+      213: 4275152587091321035
+    second: Sword_Leg_SkillQ_HolyLight_211
+  - first:
+      213: -3722269591643338661
+    second: Sword_Leg_SkillQ_HolyLight_212
+  - first:
+      213: -147441991402020453
+    second: Sword_Leg_SkillQ_HolyLight_213
+  - first:
+      213: -2249911999348346574
+    second: Sword_Leg_SkillQ_HolyLight_214
+  - first:
+      213: 7099116569530307418
+    second: Sword_Leg_SkillQ_HolyLight_215
+  - first:
+      213: 6380706756759982022
+    second: Sword_Leg_SkillQ_HolyLight_216
+  - first:
+      213: 7404424117505405534
+    second: Sword_Leg_SkillQ_HolyLight_217
+  - first:
+      213: -6191296428753617396
+    second: Sword_Leg_SkillQ_HolyLight_218
+  - first:
+      213: -6795845558580335310
+    second: Sword_Leg_SkillQ_HolyLight_219
+  - first:
+      213: 656248840243971437
+    second: Sword_Leg_SkillQ_HolyLight_220
+  - first:
+      213: 1833251520624829225
+    second: Sword_Leg_SkillQ_HolyLight_221
+  - first:
+      213: 6118053114436928858
+    second: Sword_Leg_SkillQ_HolyLight_222
+  - first:
+      213: -7656785780089431337
+    second: Sword_Leg_SkillQ_HolyLight_223
+  - first:
+      213: -149602233601812972
+    second: Sword_Leg_SkillQ_HolyLight_224
+  - first:
+      213: -5231759281438275116
+    second: Sword_Leg_SkillQ_HolyLight_225
+  - first:
+      213: 4424683172807767510
+    second: Sword_Leg_SkillQ_HolyLight_226
+  - first:
+      213: -7185840523610084808
+    second: Sword_Leg_SkillQ_HolyLight_227
+  - first:
+      213: 6124324810920449394
+    second: Sword_Leg_SkillQ_HolyLight_228
+  - first:
+      213: -5851990518993871389
+    second: Sword_Leg_SkillQ_HolyLight_229
+  - first:
+      213: -2837069771657834723
+    second: Sword_Leg_SkillQ_HolyLight_230
+  - first:
+      213: 54260392318086923
+    second: Sword_Leg_SkillQ_HolyLight_231
+  - first:
+      213: 2158372980354130962
+    second: Sword_Leg_SkillQ_HolyLight_232
+  - first:
+      213: -992124365050391952
+    second: Sword_Leg_SkillQ_HolyLight_233
+  - first:
+      213: 6303066314837257318
+    second: Sword_Leg_SkillQ_HolyLight_234
+  - first:
+      213: 5580582983935384515
+    second: Sword_Leg_SkillQ_HolyLight_235
+  - first:
+      213: 2847365230291520455
+    second: Sword_Leg_SkillQ_HolyLight_236
+  - first:
+      213: -2000955246559217488
+    second: Sword_Leg_SkillQ_HolyLight_237
+  - first:
+      213: 8288019817510507373
+    second: Sword_Leg_SkillQ_HolyLight_238
+  - first:
+      213: 1140696809755741821
+    second: Sword_Leg_SkillQ_HolyLight_239
+  - first:
+      213: 704797981441467264
+    second: Sword_Leg_SkillQ_HolyLight_240
+  - first:
+      213: -8290467944073864584
+    second: Sword_Leg_SkillQ_HolyLight_241
+  - first:
+      213: 3156706294303204597
+    second: Sword_Leg_SkillQ_HolyLight_242
+  - first:
+      213: -8778370037595927054
+    second: Sword_Leg_SkillQ_HolyLight_243
+  - first:
+      213: 4626388778721578154
+    second: Sword_Leg_SkillQ_HolyLight_244
+  - first:
+      213: -2011248736154586718
+    second: Sword_Leg_SkillQ_HolyLight_245
+  - first:
+      213: -6604667268999170840
+    second: Sword_Leg_SkillQ_HolyLight_246
+  - first:
+      213: -666428825530041542
+    second: Sword_Leg_SkillQ_HolyLight_247
+  - first:
+      213: -2883337969025009692
+    second: Sword_Leg_SkillQ_HolyLight_248
+  - first:
+      213: 8475603769356015818
+    second: Sword_Leg_SkillQ_HolyLight_249
+  - first:
+      213: -7332201699216255598
+    second: Sword_Leg_SkillQ_HolyLight_250
+  - first:
+      213: 2017712501859428404
+    second: Sword_Leg_SkillQ_HolyLight_251
+  - first:
+      213: 1245263763497567977
+    second: Sword_Leg_SkillQ_HolyLight_252
+  - first:
+      213: 691384385336697308
+    second: Sword_Leg_SkillQ_HolyLight_253
+  - first:
+      213: 6302175163000460994
+    second: Sword_Leg_SkillQ_HolyLight_254
+  - first:
+      213: -3535711433045809442
+    second: Sword_Leg_SkillQ_HolyLight_255
+  - first:
+      213: -7140729743866633416
+    second: Sword_Leg_SkillQ_HolyLight_256
+  - first:
+      213: -851663873311365988
+    second: Sword_Leg_SkillQ_HolyLight_257
+  - first:
+      213: -101711282619344134
+    second: Sword_Leg_SkillQ_HolyLight_258
+  - first:
+      213: -752402222317974271
+    second: Sword_Leg_SkillQ_HolyLight_259
+  - first:
+      213: -4511390910791236633
+    second: Sword_Leg_SkillQ_HolyLight_260
+  - first:
+      213: -6224269587300589645
+    second: Sword_Leg_SkillQ_HolyLight_261
+  - first:
+      213: 3395282685877251190
+    second: Sword_Leg_SkillQ_HolyLight_262
+  - first:
+      213: 6960261058826641628
+    second: Sword_Leg_SkillQ_HolyLight_263
+  - first:
+      213: 4652896513067634598
+    second: Sword_Leg_SkillQ_HolyLight_264
+  - first:
+      213: -4969335820836365059
+    second: Sword_Leg_SkillQ_HolyLight_265
+  - first:
+      213: 3136257498449086733
+    second: Sword_Leg_SkillQ_HolyLight_266
+  - first:
+      213: -961823735638231575
+    second: Sword_Leg_SkillQ_HolyLight_267
+  - first:
+      213: 4171903106682079680
+    second: Sword_Leg_SkillQ_HolyLight_268
+  - first:
+      213: -3905033692145309446
+    second: Sword_Leg_SkillQ_HolyLight_269
+  - first:
+      213: 2702409649885245633
+    second: Sword_Leg_SkillQ_HolyLight_270
+  - first:
+      213: 7822261850055977701
+    second: Sword_Leg_SkillQ_HolyLight_271
+  - first:
+      213: -1816319839399755583
+    second: Sword_Leg_SkillQ_HolyLight_272
+  - first:
+      213: -2424709648905995127
+    second: Sword_Leg_SkillQ_HolyLight_273
+  - first:
+      213: -5771547227413857427
+    second: Sword_Leg_SkillQ_HolyLight_274
+  - first:
+      213: 4118979609713730663
+    second: Sword_Leg_SkillQ_HolyLight_275
+  - first:
+      213: 6518040491166557455
+    second: Sword_Leg_SkillQ_HolyLight_276
+  - first:
+      213: 4290772800082543383
+    second: Sword_Leg_SkillQ_HolyLight_277
+  - first:
+      213: -2947232991601683079
+    second: Sword_Leg_SkillQ_HolyLight_278
+  - first:
+      213: -7502232368204585479
+    second: Sword_Leg_SkillQ_HolyLight_279
+  - first:
+      213: 4755960742998971562
+    second: Sword_Leg_SkillQ_HolyLight_280
+  - first:
+      213: 7650381776301434465
+    second: Sword_Leg_SkillQ_HolyLight_281
+  - first:
+      213: 1620741173111828860
+    second: Sword_Leg_SkillQ_HolyLight_282
+  - first:
+      213: -5357980425384310804
+    second: Sword_Leg_SkillQ_HolyLight_283
+  - first:
+      213: -3517130167666639520
+    second: Sword_Leg_SkillQ_HolyLight_284
+  - first:
+      213: 1731004090817818608
+    second: Sword_Leg_SkillQ_HolyLight_285
+  - first:
+      213: -4198127693865846852
+    second: Sword_Leg_SkillQ_HolyLight_286
+  - first:
+      213: -2550739528193019707
+    second: Sword_Leg_SkillQ_HolyLight_287
+  - first:
+      213: -5057241913506184451
+    second: Sword_Leg_SkillQ_HolyLight_288
+  - first:
+      213: 396754027979974424
+    second: Sword_Leg_SkillQ_HolyLight_289
+  - first:
+      213: 7985674983976415428
+    second: Sword_Leg_SkillQ_HolyLight_290
+  - first:
+      213: -3648373036394990632
+    second: Sword_Leg_SkillQ_HolyLight_291
+  - first:
+      213: -934736679715134649
+    second: Sword_Leg_SkillQ_HolyLight_292
+  - first:
+      213: 4652582498494357806
+    second: Sword_Leg_SkillQ_HolyLight_293
+  - first:
+      213: -8506215794807170066
+    second: Sword_Leg_SkillQ_HolyLight_294
+  - first:
+      213: -4038554561779478975
+    second: Sword_Leg_SkillQ_HolyLight_295
+  - first:
+      213: -1437112307578049721
+    second: Sword_Leg_SkillQ_HolyLight_296
+  - first:
+      213: -1983030586333818179
+    second: Sword_Leg_SkillQ_HolyLight_297
+  - first:
+      213: -3422458886335113772
+    second: Sword_Leg_SkillQ_HolyLight_298
+  - first:
+      213: 5363938886460363985
+    second: Sword_Leg_SkillQ_HolyLight_299
+  - first:
+      213: 375482298951441689
+    second: Sword_Leg_SkillQ_HolyLight_300
+  - first:
+      213: -8601001545564887515
+    second: Sword_Leg_SkillQ_HolyLight_301
+  - first:
+      213: 7466659642244695549
+    second: Sword_Leg_SkillQ_HolyLight_302
+  - first:
+      213: -6257361664568122745
+    second: Sword_Leg_SkillQ_HolyLight_303
+  - first:
+      213: -1379478290571732696
+    second: Sword_Leg_SkillQ_HolyLight_304
+  - first:
+      213: -1791121712360561567
+    second: Sword_Leg_SkillQ_HolyLight_305
+  - first:
+      213: 8284381263529273430
+    second: Sword_Leg_SkillQ_HolyLight_306
+  - first:
+      213: -4116785871028245645
+    second: Sword_Leg_SkillQ_HolyLight_307
+  - first:
+      213: -6329831674411243789
+    second: Sword_Leg_SkillQ_HolyLight_308
+  - first:
+      213: -4654730430535863740
+    second: Sword_Leg_SkillQ_HolyLight_309
+  - first:
+      213: 7728948750325641453
+    second: Sword_Leg_SkillQ_HolyLight_310
+  - first:
+      213: -1759907001674509618
+    second: Sword_Leg_SkillQ_HolyLight_311
+  - first:
+      213: 8304918829247783309
+    second: Sword_Leg_SkillQ_HolyLight_312
+  - first:
+      213: 6868687367010663282
+    second: Sword_Leg_SkillQ_HolyLight_313
+  - first:
+      213: 3991841288292172193
+    second: Sword_Leg_SkillQ_HolyLight_314
+  - first:
+      213: -2400827994051554145
+    second: Sword_Leg_SkillQ_HolyLight_315
+  - first:
+      213: 7647327594869479092
+    second: Sword_Leg_SkillQ_HolyLight_316
+  - first:
+      213: 728595091777233917
+    second: Sword_Leg_SkillQ_HolyLight_317
+  - first:
+      213: 3574323032978376337
+    second: Sword_Leg_SkillQ_HolyLight_318
+  - first:
+      213: -3715525346569002162
+    second: Sword_Leg_SkillQ_HolyLight_319
+  - first:
+      213: 4663294005669877164
+    second: Sword_Leg_SkillQ_HolyLight_320
+  - first:
+      213: -6208129580970228651
+    second: Sword_Leg_SkillQ_HolyLight_321
+  - first:
+      213: -1919856384900006970
+    second: Sword_Leg_SkillQ_HolyLight_322
+  - first:
+      213: 5221818181367121487
+    second: Sword_Leg_SkillQ_HolyLight_323
+  - first:
+      213: 327954933572390247
+    second: Sword_Leg_SkillQ_HolyLight_324
+  - first:
+      213: -1434537264869200162
+    second: Sword_Leg_SkillQ_HolyLight_325
+  - first:
+      213: 724801847571566682
+    second: Sword_Leg_SkillQ_HolyLight_326
+  - first:
+      213: 5845845161653570137
+    second: Sword_Leg_SkillQ_HolyLight_327
+  - first:
+      213: -8176864149580234747
+    second: Sword_Leg_SkillQ_HolyLight_328
+  - first:
+      213: 1081089736886042855
+    second: Sword_Leg_SkillQ_HolyLight_329
+  - first:
+      213: -7610889657131386033
+    second: Sword_Leg_SkillQ_HolyLight_330
+  - first:
+      213: 5503705988915387681
+    second: Sword_Leg_SkillQ_HolyLight_331
+  - first:
+      213: 5349601991244032990
+    second: Sword_Leg_SkillQ_HolyLight_332
+  - first:
+      213: 8025725482386892477
+    second: Sword_Leg_SkillQ_HolyLight_333
+  - first:
+      213: 1183844271859061051
+    second: Sword_Leg_SkillQ_HolyLight_334
+  - first:
+      213: -6459834464593774065
+    second: Sword_Leg_SkillQ_HolyLight_335
+  - first:
+      213: -1376459394144596549
+    second: Sword_Leg_SkillQ_HolyLight_336
+  - first:
+      213: 7015269559653470588
+    second: Sword_Leg_SkillQ_HolyLight_337
+  - first:
+      213: 394401765614679516
+    second: Sword_Leg_SkillQ_HolyLight_338
+  - first:
+      213: -3487232235170147923
+    second: Sword_Leg_SkillQ_HolyLight_339
+  - first:
+      213: 3520512538374442904
+    second: Sword_Leg_SkillQ_HolyLight_340
+  - first:
+      213: 1428034410518776398
+    second: Sword_Leg_SkillQ_HolyLight_341
+  - first:
+      213: 2857002674392036506
+    second: Sword_Leg_SkillQ_HolyLight_342
+  - first:
+      213: -9058985731186074353
+    second: Sword_Leg_SkillQ_HolyLight_343
+  - first:
+      213: 8306733470972800223
+    second: Sword_Leg_SkillQ_HolyLight_344
+  - first:
+      213: -7939712136647585891
+    second: Sword_Leg_SkillQ_HolyLight_345
+  - first:
+      213: 4867230453796891329
+    second: Sword_Leg_SkillQ_HolyLight_346
+  - first:
+      213: 4727155598707591792
+    second: Sword_Leg_SkillQ_HolyLight_347
+  - first:
+      213: -8209539988637845377
+    second: Sword_Leg_SkillQ_HolyLight_348
+  - first:
+      213: -371131988363353914
+    second: Sword_Leg_SkillQ_HolyLight_349
+  - first:
+      213: 7440544278572628083
+    second: Sword_Leg_SkillQ_HolyLight_350
+  - first:
+      213: -1813699265441661089
+    second: Sword_Leg_SkillQ_HolyLight_351
+  - first:
+      213: -5492256989850989372
+    second: Sword_Leg_SkillQ_HolyLight_352
+  - first:
+      213: -2086221296860540295
+    second: Sword_Leg_SkillQ_HolyLight_353
+  - first:
+      213: 6782797796283244980
+    second: Sword_Leg_SkillQ_HolyLight_354
+  - first:
+      213: 1677093386720885386
+    second: Sword_Leg_SkillQ_HolyLight_355
+  - first:
+      213: -6111200742416204246
+    second: Sword_Leg_SkillQ_HolyLight_356
+  - first:
+      213: -8199897167985481048
+    second: Sword_Leg_SkillQ_HolyLight_357
+  - first:
+      213: 7435313846660367189
+    second: Sword_Leg_SkillQ_HolyLight_358
+  - first:
+      213: -2465446744536934139
+    second: Sword_Leg_SkillQ_HolyLight_359
+  - first:
+      213: -1955656874475768072
+    second: Sword_Leg_SkillQ_HolyLight_360
+  - first:
+      213: 741867168987808173
+    second: Sword_Leg_SkillQ_HolyLight_361
+  - first:
+      213: 7501569934156541678
+    second: Sword_Leg_SkillQ_HolyLight_362
+  - first:
+      213: -6935770231256265670
+    second: Sword_Leg_SkillQ_HolyLight_363
+  - first:
+      213: -5157139459773121192
+    second: Sword_Leg_SkillQ_HolyLight_364
+  - first:
+      213: -6017292269447083233
+    second: Sword_Leg_SkillQ_HolyLight_365
+  - first:
+      213: 2051797129266418524
+    second: Sword_Leg_SkillQ_HolyLight_366
+  - first:
+      213: 2372151859832833787
+    second: Sword_Leg_SkillQ_HolyLight_367
+  - first:
+      213: 531088557303681151
+    second: Sword_Leg_SkillQ_HolyLight_368
+  - first:
+      213: 1903191242852236655
+    second: Sword_Leg_SkillQ_HolyLight_369
+  - first:
+      213: 360714327956439040
+    second: Sword_Leg_SkillQ_HolyLight_370
+  - first:
+      213: -82207099487472600
+    second: Sword_Leg_SkillQ_HolyLight_371
+  - first:
+      213: 4224357465802460702
+    second: Sword_Leg_SkillQ_HolyLight_372
+  - first:
+      213: -2854766001550365704
+    second: Sword_Leg_SkillQ_HolyLight_373
+  - first:
+      213: -2015956986485864242
+    second: Sword_Leg_SkillQ_HolyLight_374
+  - first:
+      213: -4943351800988223652
+    second: Sword_Leg_SkillQ_HolyLight_375
+  - first:
+      213: 3580538726756039156
+    second: Sword_Leg_SkillQ_HolyLight_376
+  - first:
+      213: -6216013660244232164
+    second: Sword_Leg_SkillQ_HolyLight_377
+  - first:
+      213: -7216031526357995437
+    second: Sword_Leg_SkillQ_HolyLight_378
+  - first:
+      213: 6163017911172482977
+    second: Sword_Leg_SkillQ_HolyLight_379
+  - first:
+      213: 590117902822434354
+    second: Sword_Leg_SkillQ_HolyLight_380
+  - first:
+      213: 8853609706017929310
+    second: Sword_Leg_SkillQ_HolyLight_381
+  - first:
+      213: 1673145534388006857
+    second: Sword_Leg_SkillQ_HolyLight_382
+  - first:
+      213: -886234720771431107
+    second: Sword_Leg_SkillQ_HolyLight_383
+  - first:
+      213: 8769435486386148839
+    second: Sword_Leg_SkillQ_HolyLight_384
+  - first:
+      213: 1426072254591066069
+    second: Sword_Leg_SkillQ_HolyLight_385
+  - first:
+      213: 4592112033496173792
+    second: Sword_Leg_SkillQ_HolyLight_386
+  - first:
+      213: -6246067945507900871
+    second: Sword_Leg_SkillQ_HolyLight_387
+  - first:
+      213: 489322992525309064
+    second: Sword_Leg_SkillQ_HolyLight_388
+  - first:
+      213: 8664535991408573810
+    second: Sword_Leg_SkillQ_HolyLight_389
+  - first:
+      213: 6817314297024728730
+    second: Sword_Leg_SkillQ_HolyLight_390
+  - first:
+      213: 2045386467804313631
+    second: Sword_Leg_SkillQ_HolyLight_391
+  - first:
+      213: 7628552355425405040
+    second: Sword_Leg_SkillQ_HolyLight_392
+  - first:
+      213: 6204403055700456935
+    second: Sword_Leg_SkillQ_HolyLight_393
+  - first:
+      213: -590661494095785232
+    second: Sword_Leg_SkillQ_HolyLight_394
+  - first:
+      213: 5664753566804427540
+    second: Sword_Leg_SkillQ_HolyLight_395
+  - first:
+      213: 4459071090273627351
+    second: Sword_Leg_SkillQ_HolyLight_396
+  - first:
+      213: 7338872265666231870
+    second: Sword_Leg_SkillQ_HolyLight_397
+  - first:
+      213: 5950236344866672985
+    second: Sword_Leg_SkillQ_HolyLight_398
+  - first:
+      213: -7158336158558924114
+    second: Sword_Leg_SkillQ_HolyLight_399
+  - first:
+      213: 8310378779546283709
+    second: Sword_Leg_SkillQ_HolyLight_400
+  - first:
+      213: -7912072636190450011
+    second: Sword_Leg_SkillQ_HolyLight_401
+  - first:
+      213: -8157755891692760781
+    second: Sword_Leg_SkillQ_HolyLight_402
+  - first:
+      213: -3644126093902396245
+    second: Sword_Leg_SkillQ_HolyLight_403
+  - first:
+      213: -3788092875467145551
+    second: Sword_Leg_SkillQ_HolyLight_404
+  - first:
+      213: -5193838729101961525
+    second: Sword_Leg_SkillQ_HolyLight_405
+  - first:
+      213: -7313770251271861852
+    second: Sword_Leg_SkillQ_HolyLight_406
+  - first:
+      213: 7155713707870079052
+    second: Sword_Leg_SkillQ_HolyLight_407
+  - first:
+      213: -6159064436576724357
+    second: Sword_Leg_SkillQ_HolyLight_408
+  - first:
+      213: -3177010176188809104
+    second: Sword_Leg_SkillQ_HolyLight_409
+  - first:
+      213: -9033866672175853664
+    second: Sword_Leg_SkillQ_HolyLight_410
+  - first:
+      213: 7366207991792024485
+    second: Sword_Leg_SkillQ_HolyLight_411
+  - first:
+      213: -1524771779819246796
+    second: Sword_Leg_SkillQ_HolyLight_412
+  - first:
+      213: 6728183743762643271
+    second: Sword_Leg_SkillQ_HolyLight_413
+  - first:
+      213: 4702387082208886013
+    second: Sword_Leg_SkillQ_HolyLight_414
+  - first:
+      213: 6840116221524252964
+    second: Sword_Leg_SkillQ_HolyLight_415
+  - first:
+      213: -1351553386932415085
+    second: Sword_Leg_SkillQ_HolyLight_416
+  - first:
+      213: 9124753932349487510
+    second: Sword_Leg_SkillQ_HolyLight_417
+  - first:
+      213: -1454191714493865733
+    second: Sword_Leg_SkillQ_HolyLight_418
+  - first:
+      213: -5246863100543309835
+    second: Sword_Leg_SkillQ_HolyLight_419
+  - first:
+      213: -3413968565404794015
+    second: Sword_Leg_SkillQ_HolyLight_420
+  - first:
+      213: -8458401822972133986
+    second: Sword_Leg_SkillQ_HolyLight_421
+  - first:
+      213: 3526080871512694531
+    second: Sword_Leg_SkillQ_HolyLight_422
+  - first:
+      213: -7953893272546421497
+    second: Sword_Leg_SkillQ_HolyLight_423
+  - first:
+      213: -5490727621201235779
+    second: Sword_Leg_SkillQ_HolyLight_424
+  - first:
+      213: 7501891557439583227
+    second: Sword_Leg_SkillQ_HolyLight_425
+  - first:
+      213: -2128164748591169705
+    second: Sword_Leg_SkillQ_HolyLight_426
+  - first:
+      213: 2294675735745247411
+    second: Sword_Leg_SkillQ_HolyLight_427
+  - first:
+      213: -125704289981878229
+    second: Sword_Leg_SkillQ_HolyLight_428
+  - first:
+      213: -1626055146051798869
+    second: Sword_Leg_SkillQ_HolyLight_429
+  - first:
+      213: -2317723169447181332
+    second: Sword_Leg_SkillQ_HolyLight_430
+  - first:
+      213: 1921904813902555394
+    second: Sword_Leg_SkillQ_HolyLight_431
+  - first:
+      213: -5688563848763219803
+    second: Sword_Leg_SkillQ_HolyLight_432
+  - first:
+      213: -780071011263618388
+    second: Sword_Leg_SkillQ_HolyLight_433
+  - first:
+      213: -5164363782658213690
+    second: Sword_Leg_SkillQ_HolyLight_434
+  - first:
+      213: -4380297908505688173
+    second: Sword_Leg_SkillQ_HolyLight_435
+  - first:
+      213: 599912643144616394
+    second: Sword_Leg_SkillQ_HolyLight_436
+  - first:
+      213: 981730182800539403
+    second: Sword_Leg_SkillQ_HolyLight_437
+  - first:
+      213: -1836455953409772141
+    second: Sword_Leg_SkillQ_HolyLight_438
+  - first:
+      213: 8804110390335057919
+    second: Sword_Leg_SkillQ_HolyLight_439
+  - first:
+      213: 3683424145927588466
+    second: Sword_Leg_SkillQ_HolyLight_440
+  - first:
+      213: 4550027526226924268
+    second: Sword_Leg_SkillQ_HolyLight_441
+  - first:
+      213: -3020264675336239591
+    second: Sword_Leg_SkillQ_HolyLight_442
+  - first:
+      213: 5617569322186495300
+    second: Sword_Leg_SkillQ_HolyLight_443
+  - first:
+      213: -6203796615947767416
+    second: Sword_Leg_SkillQ_HolyLight_444
+  - first:
+      213: -6973264602081861228
+    second: Sword_Leg_SkillQ_HolyLight_445
+  - first:
+      213: 3936177784906646534
+    second: Sword_Leg_SkillQ_HolyLight_446
+  - first:
+      213: -5368496541567261962
+    second: Sword_Leg_SkillQ_HolyLight_447
+  - first:
+      213: 2640074341166338393
+    second: Sword_Leg_SkillQ_HolyLight_448
+  - first:
+      213: -7164913759189460524
+    second: Sword_Leg_SkillQ_HolyLight_449
+  - first:
+      213: 4911700995270693497
+    second: Sword_Leg_SkillQ_HolyLight_450
+  - first:
+      213: -5424995741385345450
+    second: Sword_Leg_SkillQ_HolyLight_451
+  - first:
+      213: 5814237068070938051
+    second: Sword_Leg_SkillQ_HolyLight_452
+  - first:
+      213: -515544197488765830
+    second: Sword_Leg_SkillQ_HolyLight_453
+  - first:
+      213: 7594292326387137450
+    second: Sword_Leg_SkillQ_HolyLight_454
+  - first:
+      213: -3169312976140892116
+    second: Sword_Leg_SkillQ_HolyLight_455
+  - first:
+      213: -2009830369309899367
+    second: Sword_Leg_SkillQ_HolyLight_456
+  - first:
+      213: -7828801284444485491
+    second: Sword_Leg_SkillQ_HolyLight_457
+  - first:
+      213: -2668841657278959934
+    second: Sword_Leg_SkillQ_HolyLight_458
+  - first:
+      213: -2280793347925605944
+    second: Sword_Leg_SkillQ_HolyLight_459
+  - first:
+      213: 6271564976574458017
+    second: Sword_Leg_SkillQ_HolyLight_460
+  - first:
+      213: 5182686799900931143
+    second: Sword_Leg_SkillQ_HolyLight_461
+  - first:
+      213: -1776090315813765446
+    second: Sword_Leg_SkillQ_HolyLight_462
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 937344e2afcae8349bfaba047de3f725
+      internalID: 1289740789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_001
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3abb9773d2497b4e9afe47b9ea310d9
+      internalID: -1600108987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_002
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ad5844a15b5143469c23419bc4da659
+      internalID: -1148611652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_003
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aaecd882f59552f44a38a605928cf4dd
+      internalID: -914254992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_004
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d542eaad682cd45459c78e0642dcc491
+      internalID: -827052470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_005
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2a1298a116963f41b89193ffc08ac27
+      internalID: -2016502940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_006
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1632
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44be81432e056c441aac3e017795702f
+      internalID: 2138696388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee36401c75d77ff4ebf2d73d12176743
+      internalID: -1548040842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_008
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a0a5522db2421648b8a634402c9c289
+      internalID: -1015256979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_009
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 764ad509edc7ca84cb29b82fe30429d1
+      internalID: 1659786695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_010
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a53edf670792a3541a9412666ea74742
+      internalID: 1115368825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_011
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 427e84386bfa59b438e262cfa18c6590
+      internalID: -1388123713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_012
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6a61d59657ad884a8510348b6c1bc16
+      internalID: 831210580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_013
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1496
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d03ee532f3d9e9846953380958af8583
+      internalID: 266250605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9c06f7066763ad4c9d2ffa6fbcc9e45
+      internalID: -703284554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_015
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c297436085a0cf2458436ad077558435
+      internalID: 1774070698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_016
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9a125f129d48b8469e6ba6cca8d5df1
+      internalID: -2136029284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_017
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff162ced440ae8544aee68a4f43af0f8
+      internalID: -434169108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_018
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 299c3438cbac91c4a9eea729b30feedd
+      internalID: 644561743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_019
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c651c35eded4ce4ba97577095c585a4
+      internalID: -529594891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_020
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1360
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f991f466ab9aeb4c954fbf6277c39f4
+      internalID: -1863517848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 335a863e94d3b8f43912b17297c49218
+      internalID: 1442426536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_022
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c63183919abec743bb0296a6b74c5ff
+      internalID: -1196593060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_023
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60c7babfef6eda344b3d0becb8725281
+      internalID: -1705940225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_024
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d7ca2e83c7b5d246baf3864a575718b
+      internalID: 416580726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_025
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d43bf46ab88c5d40b49b8bf08a201a3
+      internalID: -1062216864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_026
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49d25d1eb83f7d34583532d4df944f42
+      internalID: -567766029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_027
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1224
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4bf8ffc1bf80374ebda97af4880423a
+      internalID: 221361696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 575b533fcd70c7a488a785693cadb1d4
+      internalID: 53807246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_029
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1a6c47c8dfbfce4d85d42aadbe8eb9d
+      internalID: -244476003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_030
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46ab1a13fe0e8d0468fbad3c0ebc3da2
+      internalID: 1731678213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_031
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 714c10c8cd6c205468786cd519e1e139
+      internalID: 820125880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_032
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a93cd55bec5251b44a07aa908682c682
+      internalID: -1020637888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_033
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dab43484af402b149a9ca426c136079d
+      internalID: 19557946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_034
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1088
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb1e6f73de520304683cb90ba7b2d13d
+      internalID: -767194347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92c17e520b57fe448a190ebc98179a33
+      internalID: -1584251844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_036
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 655630a5fd248284880c14b120ed1a06
+      internalID: 86762563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_037
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a31b1e94ee8db564eb104b668574f19b
+      internalID: 353034994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_038
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a466bc65b125f9f499225e151db8e567
+      internalID: 1858472125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_039
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f7e0da510d67374ba11801b92085c3f
+      internalID: 484554072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_040
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee6439542a0614c4091f34cc1b28e98c
+      internalID: -1712081771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_041
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 952
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74daa475f5c95854da45f903e95611c6
+      internalID: -139376357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff9e95bb9e9ccb145be7501b0c0fce55
+      internalID: -121763717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_043
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec7c8a9f69adaf4c8d3dd159d0b1bd0
+      internalID: -690269455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_044
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8946b0d0b488b3345ad314aebef156e5
+      internalID: -1772369631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_045
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0340a1e2a3b08d14ba3201c37cbf0a35
+      internalID: -1691641582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_046
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e8db6883b963324ca28ca1e97efd22a
+      internalID: 1647163255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_047
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fc31804c8e2d9c44970d4c910c32323
+      internalID: -738013694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_048
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 816
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 925b5df724fab4b4c8848b4352153ca1
+      internalID: -232489186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34fd2619a0f6cfa47a3d2533c59f5965
+      internalID: 413320970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_050
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d489165857264c40b77a75b597b2fec
+      internalID: -1424751373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_051
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 506a2f26eb692564e9bab795c19a20f8
+      internalID: 744038421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_052
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b38d560bca96914498cb17db9737fada
+      internalID: 1588794591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_053
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d5344f300dae33439452464c8eae3c0
+      internalID: 967157030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_054
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbfc2fcb2cf5c6e41b52093a4f43259c
+      internalID: 1044914940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_055
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 680
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af08eae247b3c5546919293832f17ec2
+      internalID: 1390977691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63a72e4951053ec4b84d9fbaadfc2f67
+      internalID: -1163265138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_057
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c703ec83aabfb39419a78c197f35ea8b
+      internalID: 1660011844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_058
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dc07bb33c114dd4c8aaecbd8738c88f
+      internalID: -989922090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_059
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c1e42cecc67a5549acd0b7df2bea341
+      internalID: -2017115019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_060
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05709eee32cc7e446bec8f0df1206bc5
+      internalID: 2140855218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_061
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b12a84264d6d754b8f51cca4d1629bd
+      internalID: -1493472477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_062
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 544
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fc82444bd9fdb747a5f00bd0ad0856e
+      internalID: -2019851474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_063
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 682439edf4182e046b6b72353f408286
+      internalID: 76270348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_064
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 832d2a70d7dc2ed41b4caf5523472749
+      internalID: -949171166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_065
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e457bced4f06d6b41845fd21db0405cb
+      internalID: -1617728286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_066
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9ceb6fa2434cb645b33bc0346bea33d
+      internalID: 1836951020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_067
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819b479fd49bc824c9ae6c71dd9cb0d6
+      internalID: 1394480212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_068
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55377aa28c99bd40ba1f40b9e08787e
+      internalID: 1629513799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_069
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 408
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae3cc3f697f74664b97f9515abaf789e
+      internalID: 1419957838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_070
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99ed0a7c2aaac2243979362ef2843e22
+      internalID: -144090969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_071
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4bb1d0e8d3c3c147861d5b7371664a7
+      internalID: 2078396900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_072
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a8fcafb51b560d4bb659daa4efa02cb
+      internalID: 1913813933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_073
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d51b9a0338ed244fae91e7d749b1b7b
+      internalID: 56511126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_074
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1c8975a5e81ef14d85fcf6c1dccb99f
+      internalID: 1163841542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_075
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 480da5337955e6f40a54136a301229bf
+      internalID: 1311104312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_076
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 272
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a53307a1708a444dba28daa187949cd
+      internalID: -1740298439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26ef0d1ef8d05e64f9cd8a5a8a685ef7
+      internalID: -1603219266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_078
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c0b160e43d15d945a1dd39e99ae30e5
+      internalID: 622262941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_079
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fdd951c1aec0924981a5e090e10a9af
+      internalID: 398041451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_080
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bae36bc368bd1a24b857f107c64cb1ed
+      internalID: 969722986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_081
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c02ed2468753289429e134704b743eb9
+      internalID: -117324038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_082
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fc63c3391da2684cbc68113aa000d31
+      internalID: 1308377919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_083
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 136
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60094f9a549bd5948bbeaab098d866f0
+      internalID: -1487380414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c355b240870108349868773a562a97e4
+      internalID: 1466588780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_085
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92164467b6ba76e42986c33087463b27
+      internalID: -1323619428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_086
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15fb6e5625a28f54391712c693487228
+      internalID: 91512169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sword_Leg_SkillQ_HolyLight_087
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 136
+      alignment: 9
+      pivot: {x: 0.5, y: 0.23529412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa297d8b6e3e79247bdae469cbcd9572
+      internalID: -1342158629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7f958b2816013b84698f44233a8608b9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sword_Leg_SkillQ_HolyLight_0: -2436821814499327441
+      Sword_Leg_SkillQ_HolyLight_000: 1289740789
+      Sword_Leg_SkillQ_HolyLight_001: -1600108987
+      Sword_Leg_SkillQ_HolyLight_002: -1148611652
+      Sword_Leg_SkillQ_HolyLight_003: -914254992
+      Sword_Leg_SkillQ_HolyLight_004: -827052470
+      Sword_Leg_SkillQ_HolyLight_005: -2016502940
+      Sword_Leg_SkillQ_HolyLight_006: 2138696388
+      Sword_Leg_SkillQ_HolyLight_007: -1548040842
+      Sword_Leg_SkillQ_HolyLight_008: -1015256979
+      Sword_Leg_SkillQ_HolyLight_009: 1659786695
+      Sword_Leg_SkillQ_HolyLight_010: 1115368825
+      Sword_Leg_SkillQ_HolyLight_011: -1388123713
+      Sword_Leg_SkillQ_HolyLight_012: 831210580
+      Sword_Leg_SkillQ_HolyLight_013: 266250605
+      Sword_Leg_SkillQ_HolyLight_014: -703284554
+      Sword_Leg_SkillQ_HolyLight_015: 1774070698
+      Sword_Leg_SkillQ_HolyLight_016: -2136029284
+      Sword_Leg_SkillQ_HolyLight_017: -434169108
+      Sword_Leg_SkillQ_HolyLight_018: 644561743
+      Sword_Leg_SkillQ_HolyLight_019: -529594891
+      Sword_Leg_SkillQ_HolyLight_020: -1863517848
+      Sword_Leg_SkillQ_HolyLight_021: 1442426536
+      Sword_Leg_SkillQ_HolyLight_022: -1196593060
+      Sword_Leg_SkillQ_HolyLight_023: -1705940225
+      Sword_Leg_SkillQ_HolyLight_024: 416580726
+      Sword_Leg_SkillQ_HolyLight_025: -1062216864
+      Sword_Leg_SkillQ_HolyLight_026: -567766029
+      Sword_Leg_SkillQ_HolyLight_027: 221361696
+      Sword_Leg_SkillQ_HolyLight_028: 53807246
+      Sword_Leg_SkillQ_HolyLight_029: -244476003
+      Sword_Leg_SkillQ_HolyLight_030: 1731678213
+      Sword_Leg_SkillQ_HolyLight_031: 820125880
+      Sword_Leg_SkillQ_HolyLight_032: -1020637888
+      Sword_Leg_SkillQ_HolyLight_033: 19557946
+      Sword_Leg_SkillQ_HolyLight_034: -767194347
+      Sword_Leg_SkillQ_HolyLight_035: -1584251844
+      Sword_Leg_SkillQ_HolyLight_036: 86762563
+      Sword_Leg_SkillQ_HolyLight_037: 353034994
+      Sword_Leg_SkillQ_HolyLight_038: 1858472125
+      Sword_Leg_SkillQ_HolyLight_039: 484554072
+      Sword_Leg_SkillQ_HolyLight_040: -1712081771
+      Sword_Leg_SkillQ_HolyLight_041: -139376357
+      Sword_Leg_SkillQ_HolyLight_042: -121763717
+      Sword_Leg_SkillQ_HolyLight_043: -690269455
+      Sword_Leg_SkillQ_HolyLight_044: -1772369631
+      Sword_Leg_SkillQ_HolyLight_045: -1691641582
+      Sword_Leg_SkillQ_HolyLight_046: 1647163255
+      Sword_Leg_SkillQ_HolyLight_047: -738013694
+      Sword_Leg_SkillQ_HolyLight_048: -232489186
+      Sword_Leg_SkillQ_HolyLight_049: 413320970
+      Sword_Leg_SkillQ_HolyLight_050: -1424751373
+      Sword_Leg_SkillQ_HolyLight_051: 744038421
+      Sword_Leg_SkillQ_HolyLight_052: 1588794591
+      Sword_Leg_SkillQ_HolyLight_053: 967157030
+      Sword_Leg_SkillQ_HolyLight_054: 1044914940
+      Sword_Leg_SkillQ_HolyLight_055: 1390977691
+      Sword_Leg_SkillQ_HolyLight_056: -1163265138
+      Sword_Leg_SkillQ_HolyLight_057: 1660011844
+      Sword_Leg_SkillQ_HolyLight_058: -989922090
+      Sword_Leg_SkillQ_HolyLight_059: -2017115019
+      Sword_Leg_SkillQ_HolyLight_060: 2140855218
+      Sword_Leg_SkillQ_HolyLight_061: -1493472477
+      Sword_Leg_SkillQ_HolyLight_062: -2019851474
+      Sword_Leg_SkillQ_HolyLight_063: 76270348
+      Sword_Leg_SkillQ_HolyLight_064: -949171166
+      Sword_Leg_SkillQ_HolyLight_065: -1617728286
+      Sword_Leg_SkillQ_HolyLight_066: 1836951020
+      Sword_Leg_SkillQ_HolyLight_067: 1394480212
+      Sword_Leg_SkillQ_HolyLight_068: 1629513799
+      Sword_Leg_SkillQ_HolyLight_069: 1419957838
+      Sword_Leg_SkillQ_HolyLight_070: -144090969
+      Sword_Leg_SkillQ_HolyLight_071: 2078396900
+      Sword_Leg_SkillQ_HolyLight_072: 1913813933
+      Sword_Leg_SkillQ_HolyLight_073: 56511126
+      Sword_Leg_SkillQ_HolyLight_074: 1163841542
+      Sword_Leg_SkillQ_HolyLight_075: 1311104312
+      Sword_Leg_SkillQ_HolyLight_076: -1740298439
+      Sword_Leg_SkillQ_HolyLight_077: -1603219266
+      Sword_Leg_SkillQ_HolyLight_078: 622262941
+      Sword_Leg_SkillQ_HolyLight_079: 398041451
+      Sword_Leg_SkillQ_HolyLight_080: 969722986
+      Sword_Leg_SkillQ_HolyLight_081: -117324038
+      Sword_Leg_SkillQ_HolyLight_082: 1308377919
+      Sword_Leg_SkillQ_HolyLight_083: -1487380414
+      Sword_Leg_SkillQ_HolyLight_084: 1466588780
+      Sword_Leg_SkillQ_HolyLight_085: -1323619428
+      Sword_Leg_SkillQ_HolyLight_086: 91512169
+      Sword_Leg_SkillQ_HolyLight_087: -1342158629
+      Sword_Leg_SkillQ_HolyLight_1: 6936633041851953711
+      Sword_Leg_SkillQ_HolyLight_10: -2714727943982025778
+      Sword_Leg_SkillQ_HolyLight_100: 4810843414859837416
+      Sword_Leg_SkillQ_HolyLight_101: 2170860845354069502
+      Sword_Leg_SkillQ_HolyLight_102: -6473367888271671780
+      Sword_Leg_SkillQ_HolyLight_103: -7528125576237724611
+      Sword_Leg_SkillQ_HolyLight_104: -7436755898409873767
+      Sword_Leg_SkillQ_HolyLight_105: -2808404450271434491
+      Sword_Leg_SkillQ_HolyLight_106: -6461363724105105732
+      Sword_Leg_SkillQ_HolyLight_107: -1544329967897608660
+      Sword_Leg_SkillQ_HolyLight_108: 821767274836978323
+      Sword_Leg_SkillQ_HolyLight_109: 3447551253439077380
+      Sword_Leg_SkillQ_HolyLight_11: 2700889035050191925
+      Sword_Leg_SkillQ_HolyLight_110: 3659344486580392062
+      Sword_Leg_SkillQ_HolyLight_111: 4020560305404959774
+      Sword_Leg_SkillQ_HolyLight_112: -2277582508434791909
+      Sword_Leg_SkillQ_HolyLight_113: -6563742641164957844
+      Sword_Leg_SkillQ_HolyLight_114: -6184841290992382035
+      Sword_Leg_SkillQ_HolyLight_115: -4871273918052145027
+      Sword_Leg_SkillQ_HolyLight_116: -2316610849913217434
+      Sword_Leg_SkillQ_HolyLight_117: -641319102524446749
+      Sword_Leg_SkillQ_HolyLight_118: -5916866433261812315
+      Sword_Leg_SkillQ_HolyLight_119: 2642936987829017550
+      Sword_Leg_SkillQ_HolyLight_12: 2035461625973576779
+      Sword_Leg_SkillQ_HolyLight_120: -370949153704696244
+      Sword_Leg_SkillQ_HolyLight_121: -6609364646791552650
+      Sword_Leg_SkillQ_HolyLight_122: 4385939871285161058
+      Sword_Leg_SkillQ_HolyLight_123: 6486817160764841539
+      Sword_Leg_SkillQ_HolyLight_124: 4443758545436371059
+      Sword_Leg_SkillQ_HolyLight_125: -3503360923970882556
+      Sword_Leg_SkillQ_HolyLight_126: -467789776080511941
+      Sword_Leg_SkillQ_HolyLight_127: -6604444952231901717
+      Sword_Leg_SkillQ_HolyLight_128: 1849981217517473999
+      Sword_Leg_SkillQ_HolyLight_129: -1180646098891375159
+      Sword_Leg_SkillQ_HolyLight_13: 1659969561454576139
+      Sword_Leg_SkillQ_HolyLight_130: 7144368855253750120
+      Sword_Leg_SkillQ_HolyLight_131: 1978065365873786900
+      Sword_Leg_SkillQ_HolyLight_132: 9184865874500016708
+      Sword_Leg_SkillQ_HolyLight_133: -3704622628196265568
+      Sword_Leg_SkillQ_HolyLight_134: 5190156257398875587
+      Sword_Leg_SkillQ_HolyLight_135: -1241599892942586880
+      Sword_Leg_SkillQ_HolyLight_136: -1386791484597981934
+      Sword_Leg_SkillQ_HolyLight_137: 6839188297392967028
+      Sword_Leg_SkillQ_HolyLight_138: 3080132770819170592
+      Sword_Leg_SkillQ_HolyLight_139: -8437168047576767853
+      Sword_Leg_SkillQ_HolyLight_14: -4492594733718089932
+      Sword_Leg_SkillQ_HolyLight_140: -5964878920711078212
+      Sword_Leg_SkillQ_HolyLight_141: -2557642482317514077
+      Sword_Leg_SkillQ_HolyLight_142: -5489040752549296192
+      Sword_Leg_SkillQ_HolyLight_143: -8837849776855212664
+      Sword_Leg_SkillQ_HolyLight_144: -5391058247049826756
+      Sword_Leg_SkillQ_HolyLight_145: 5899269497598184367
+      Sword_Leg_SkillQ_HolyLight_146: -8706360316835196252
+      Sword_Leg_SkillQ_HolyLight_147: -676908956145471925
+      Sword_Leg_SkillQ_HolyLight_148: -3213587870551011941
+      Sword_Leg_SkillQ_HolyLight_149: 4944060549166303115
+      Sword_Leg_SkillQ_HolyLight_15: -9086040293161609544
+      Sword_Leg_SkillQ_HolyLight_150: -4833402401239034455
+      Sword_Leg_SkillQ_HolyLight_151: -8319234295948271520
+      Sword_Leg_SkillQ_HolyLight_152: -425819285682561530
+      Sword_Leg_SkillQ_HolyLight_153: 3219944241899448242
+      Sword_Leg_SkillQ_HolyLight_154: 8198050692814358739
+      Sword_Leg_SkillQ_HolyLight_155: 6004277303803731552
+      Sword_Leg_SkillQ_HolyLight_156: -4467169976162996343
+      Sword_Leg_SkillQ_HolyLight_157: -4698028682891354324
+      Sword_Leg_SkillQ_HolyLight_158: 3972864961638326621
+      Sword_Leg_SkillQ_HolyLight_159: -5219014776545453829
+      Sword_Leg_SkillQ_HolyLight_16: -6303817247480325316
+      Sword_Leg_SkillQ_HolyLight_160: -5676473163246525050
+      Sword_Leg_SkillQ_HolyLight_161: 6206439996630269495
+      Sword_Leg_SkillQ_HolyLight_162: -6017788159627644839
+      Sword_Leg_SkillQ_HolyLight_163: 3394891846342442032
+      Sword_Leg_SkillQ_HolyLight_164: -8918438451804230845
+      Sword_Leg_SkillQ_HolyLight_165: -1886715275924721444
+      Sword_Leg_SkillQ_HolyLight_166: -6962288459615849109
+      Sword_Leg_SkillQ_HolyLight_167: -6289828680873784586
+      Sword_Leg_SkillQ_HolyLight_168: 635000349474979144
+      Sword_Leg_SkillQ_HolyLight_169: -647459710935961183
+      Sword_Leg_SkillQ_HolyLight_17: -894472770556744576
+      Sword_Leg_SkillQ_HolyLight_170: -5678918751801846970
+      Sword_Leg_SkillQ_HolyLight_171: -8458662853726730130
+      Sword_Leg_SkillQ_HolyLight_172: 1801319608347872778
+      Sword_Leg_SkillQ_HolyLight_173: 7970448595484584851
+      Sword_Leg_SkillQ_HolyLight_174: -4310402928420083460
+      Sword_Leg_SkillQ_HolyLight_175: 4037017516512496683
+      Sword_Leg_SkillQ_HolyLight_176: -5246789362483968202
+      Sword_Leg_SkillQ_HolyLight_177: -8829587105100382164
+      Sword_Leg_SkillQ_HolyLight_178: 3600217399841936546
+      Sword_Leg_SkillQ_HolyLight_179: 6273297473981118291
+      Sword_Leg_SkillQ_HolyLight_18: 21355195204604092
+      Sword_Leg_SkillQ_HolyLight_180: 6559116942441929357
+      Sword_Leg_SkillQ_HolyLight_181: -3379699175331352080
+      Sword_Leg_SkillQ_HolyLight_182: -9149822771407320225
+      Sword_Leg_SkillQ_HolyLight_183: 684123089107217613
+      Sword_Leg_SkillQ_HolyLight_184: -2678387849332394490
+      Sword_Leg_SkillQ_HolyLight_185: 2882142838945842225
+      Sword_Leg_SkillQ_HolyLight_186: 2850894202924528695
+      Sword_Leg_SkillQ_HolyLight_187: 6242936050915418946
+      Sword_Leg_SkillQ_HolyLight_188: -1400831746965746372
+      Sword_Leg_SkillQ_HolyLight_189: -1371324023439801083
+      Sword_Leg_SkillQ_HolyLight_19: 5357755507386148344
+      Sword_Leg_SkillQ_HolyLight_190: 8914179733970534436
+      Sword_Leg_SkillQ_HolyLight_191: -5454423375849690905
+      Sword_Leg_SkillQ_HolyLight_192: -8825658620932648405
+      Sword_Leg_SkillQ_HolyLight_193: 2096059856865990305
+      Sword_Leg_SkillQ_HolyLight_194: -7571735783967893014
+      Sword_Leg_SkillQ_HolyLight_195: -678989073958303725
+      Sword_Leg_SkillQ_HolyLight_196: -3980316115492308348
+      Sword_Leg_SkillQ_HolyLight_197: 6214264404335525365
+      Sword_Leg_SkillQ_HolyLight_198: 6171158331312704236
+      Sword_Leg_SkillQ_HolyLight_199: 5169151082596099137
+      Sword_Leg_SkillQ_HolyLight_2: -3437665176077699324
+      Sword_Leg_SkillQ_HolyLight_20: 7198131556583658573
+      Sword_Leg_SkillQ_HolyLight_200: 1119040916644696142
+      Sword_Leg_SkillQ_HolyLight_201: 1217192618900971207
+      Sword_Leg_SkillQ_HolyLight_202: -6186817467743764686
+      Sword_Leg_SkillQ_HolyLight_203: 3599441750629004103
+      Sword_Leg_SkillQ_HolyLight_204: -6235086291491590937
+      Sword_Leg_SkillQ_HolyLight_205: -8635009272970501149
+      Sword_Leg_SkillQ_HolyLight_206: 7123955255453012712
+      Sword_Leg_SkillQ_HolyLight_207: -5072208324099655805
+      Sword_Leg_SkillQ_HolyLight_208: 8199762983580370484
+      Sword_Leg_SkillQ_HolyLight_209: -8616762595012474064
+      Sword_Leg_SkillQ_HolyLight_21: -8387542556614227610
+      Sword_Leg_SkillQ_HolyLight_210: 5692378259777011808
+      Sword_Leg_SkillQ_HolyLight_211: 4275152587091321035
+      Sword_Leg_SkillQ_HolyLight_212: -3722269591643338661
+      Sword_Leg_SkillQ_HolyLight_213: -147441991402020453
+      Sword_Leg_SkillQ_HolyLight_214: -2249911999348346574
+      Sword_Leg_SkillQ_HolyLight_215: 7099116569530307418
+      Sword_Leg_SkillQ_HolyLight_216: 6380706756759982022
+      Sword_Leg_SkillQ_HolyLight_217: 7404424117505405534
+      Sword_Leg_SkillQ_HolyLight_218: -6191296428753617396
+      Sword_Leg_SkillQ_HolyLight_219: -6795845558580335310
+      Sword_Leg_SkillQ_HolyLight_22: -4922330240271549512
+      Sword_Leg_SkillQ_HolyLight_220: 656248840243971437
+      Sword_Leg_SkillQ_HolyLight_221: 1833251520624829225
+      Sword_Leg_SkillQ_HolyLight_222: 6118053114436928858
+      Sword_Leg_SkillQ_HolyLight_223: -7656785780089431337
+      Sword_Leg_SkillQ_HolyLight_224: -149602233601812972
+      Sword_Leg_SkillQ_HolyLight_225: -5231759281438275116
+      Sword_Leg_SkillQ_HolyLight_226: 4424683172807767510
+      Sword_Leg_SkillQ_HolyLight_227: -7185840523610084808
+      Sword_Leg_SkillQ_HolyLight_228: 6124324810920449394
+      Sword_Leg_SkillQ_HolyLight_229: -5851990518993871389
+      Sword_Leg_SkillQ_HolyLight_23: -4425397456868418527
+      Sword_Leg_SkillQ_HolyLight_230: -2837069771657834723
+      Sword_Leg_SkillQ_HolyLight_231: 54260392318086923
+      Sword_Leg_SkillQ_HolyLight_232: 2158372980354130962
+      Sword_Leg_SkillQ_HolyLight_233: -992124365050391952
+      Sword_Leg_SkillQ_HolyLight_234: 6303066314837257318
+      Sword_Leg_SkillQ_HolyLight_235: 5580582983935384515
+      Sword_Leg_SkillQ_HolyLight_236: 2847365230291520455
+      Sword_Leg_SkillQ_HolyLight_237: -2000955246559217488
+      Sword_Leg_SkillQ_HolyLight_238: 8288019817510507373
+      Sword_Leg_SkillQ_HolyLight_239: 1140696809755741821
+      Sword_Leg_SkillQ_HolyLight_24: -6171620880358324489
+      Sword_Leg_SkillQ_HolyLight_240: 704797981441467264
+      Sword_Leg_SkillQ_HolyLight_241: -8290467944073864584
+      Sword_Leg_SkillQ_HolyLight_242: 3156706294303204597
+      Sword_Leg_SkillQ_HolyLight_243: -8778370037595927054
+      Sword_Leg_SkillQ_HolyLight_244: 4626388778721578154
+      Sword_Leg_SkillQ_HolyLight_245: -2011248736154586718
+      Sword_Leg_SkillQ_HolyLight_246: -6604667268999170840
+      Sword_Leg_SkillQ_HolyLight_247: -666428825530041542
+      Sword_Leg_SkillQ_HolyLight_248: -2883337969025009692
+      Sword_Leg_SkillQ_HolyLight_249: 8475603769356015818
+      Sword_Leg_SkillQ_HolyLight_25: 5854351413102694907
+      Sword_Leg_SkillQ_HolyLight_250: -7332201699216255598
+      Sword_Leg_SkillQ_HolyLight_251: 2017712501859428404
+      Sword_Leg_SkillQ_HolyLight_252: 1245263763497567977
+      Sword_Leg_SkillQ_HolyLight_253: 691384385336697308
+      Sword_Leg_SkillQ_HolyLight_254: 6302175163000460994
+      Sword_Leg_SkillQ_HolyLight_255: -3535711433045809442
+      Sword_Leg_SkillQ_HolyLight_256: -7140729743866633416
+      Sword_Leg_SkillQ_HolyLight_257: -851663873311365988
+      Sword_Leg_SkillQ_HolyLight_258: -101711282619344134
+      Sword_Leg_SkillQ_HolyLight_259: -752402222317974271
+      Sword_Leg_SkillQ_HolyLight_26: -3456060669847422610
+      Sword_Leg_SkillQ_HolyLight_260: -4511390910791236633
+      Sword_Leg_SkillQ_HolyLight_261: -6224269587300589645
+      Sword_Leg_SkillQ_HolyLight_262: 3395282685877251190
+      Sword_Leg_SkillQ_HolyLight_263: 6960261058826641628
+      Sword_Leg_SkillQ_HolyLight_264: 4652896513067634598
+      Sword_Leg_SkillQ_HolyLight_265: -4969335820836365059
+      Sword_Leg_SkillQ_HolyLight_266: 3136257498449086733
+      Sword_Leg_SkillQ_HolyLight_267: -961823735638231575
+      Sword_Leg_SkillQ_HolyLight_268: 4171903106682079680
+      Sword_Leg_SkillQ_HolyLight_269: -3905033692145309446
+      Sword_Leg_SkillQ_HolyLight_27: -5356630537189923632
+      Sword_Leg_SkillQ_HolyLight_270: 2702409649885245633
+      Sword_Leg_SkillQ_HolyLight_271: 7822261850055977701
+      Sword_Leg_SkillQ_HolyLight_272: -1816319839399755583
+      Sword_Leg_SkillQ_HolyLight_273: -2424709648905995127
+      Sword_Leg_SkillQ_HolyLight_274: -5771547227413857427
+      Sword_Leg_SkillQ_HolyLight_275: 4118979609713730663
+      Sword_Leg_SkillQ_HolyLight_276: 6518040491166557455
+      Sword_Leg_SkillQ_HolyLight_277: 4290772800082543383
+      Sword_Leg_SkillQ_HolyLight_278: -2947232991601683079
+      Sword_Leg_SkillQ_HolyLight_279: -7502232368204585479
+      Sword_Leg_SkillQ_HolyLight_28: -858543291074540318
+      Sword_Leg_SkillQ_HolyLight_280: 4755960742998971562
+      Sword_Leg_SkillQ_HolyLight_281: 7650381776301434465
+      Sword_Leg_SkillQ_HolyLight_282: 1620741173111828860
+      Sword_Leg_SkillQ_HolyLight_283: -5357980425384310804
+      Sword_Leg_SkillQ_HolyLight_284: -3517130167666639520
+      Sword_Leg_SkillQ_HolyLight_285: 1731004090817818608
+      Sword_Leg_SkillQ_HolyLight_286: -4198127693865846852
+      Sword_Leg_SkillQ_HolyLight_287: -2550739528193019707
+      Sword_Leg_SkillQ_HolyLight_288: -5057241913506184451
+      Sword_Leg_SkillQ_HolyLight_289: 396754027979974424
+      Sword_Leg_SkillQ_HolyLight_29: -2015698133875971241
+      Sword_Leg_SkillQ_HolyLight_290: 7985674983976415428
+      Sword_Leg_SkillQ_HolyLight_291: -3648373036394990632
+      Sword_Leg_SkillQ_HolyLight_292: -934736679715134649
+      Sword_Leg_SkillQ_HolyLight_293: 4652582498494357806
+      Sword_Leg_SkillQ_HolyLight_294: -8506215794807170066
+      Sword_Leg_SkillQ_HolyLight_295: -4038554561779478975
+      Sword_Leg_SkillQ_HolyLight_296: -1437112307578049721
+      Sword_Leg_SkillQ_HolyLight_297: -1983030586333818179
+      Sword_Leg_SkillQ_HolyLight_298: -3422458886335113772
+      Sword_Leg_SkillQ_HolyLight_299: 5363938886460363985
+      Sword_Leg_SkillQ_HolyLight_3: 3185508803305016992
+      Sword_Leg_SkillQ_HolyLight_30: 1681554727443662979
+      Sword_Leg_SkillQ_HolyLight_300: 375482298951441689
+      Sword_Leg_SkillQ_HolyLight_301: -8601001545564887515
+      Sword_Leg_SkillQ_HolyLight_302: 7466659642244695549
+      Sword_Leg_SkillQ_HolyLight_303: -6257361664568122745
+      Sword_Leg_SkillQ_HolyLight_304: -1379478290571732696
+      Sword_Leg_SkillQ_HolyLight_305: -1791121712360561567
+      Sword_Leg_SkillQ_HolyLight_306: 8284381263529273430
+      Sword_Leg_SkillQ_HolyLight_307: -4116785871028245645
+      Sword_Leg_SkillQ_HolyLight_308: -6329831674411243789
+      Sword_Leg_SkillQ_HolyLight_309: -4654730430535863740
+      Sword_Leg_SkillQ_HolyLight_31: 4240678014486931780
+      Sword_Leg_SkillQ_HolyLight_310: 7728948750325641453
+      Sword_Leg_SkillQ_HolyLight_311: -1759907001674509618
+      Sword_Leg_SkillQ_HolyLight_312: 8304918829247783309
+      Sword_Leg_SkillQ_HolyLight_313: 6868687367010663282
+      Sword_Leg_SkillQ_HolyLight_314: 3991841288292172193
+      Sword_Leg_SkillQ_HolyLight_315: -2400827994051554145
+      Sword_Leg_SkillQ_HolyLight_316: 7647327594869479092
+      Sword_Leg_SkillQ_HolyLight_317: 728595091777233917
+      Sword_Leg_SkillQ_HolyLight_318: 3574323032978376337
+      Sword_Leg_SkillQ_HolyLight_319: -3715525346569002162
+      Sword_Leg_SkillQ_HolyLight_32: -6124785174294414770
+      Sword_Leg_SkillQ_HolyLight_320: 4663294005669877164
+      Sword_Leg_SkillQ_HolyLight_321: -6208129580970228651
+      Sword_Leg_SkillQ_HolyLight_322: -1919856384900006970
+      Sword_Leg_SkillQ_HolyLight_323: 5221818181367121487
+      Sword_Leg_SkillQ_HolyLight_324: 327954933572390247
+      Sword_Leg_SkillQ_HolyLight_325: -1434537264869200162
+      Sword_Leg_SkillQ_HolyLight_326: 724801847571566682
+      Sword_Leg_SkillQ_HolyLight_327: 5845845161653570137
+      Sword_Leg_SkillQ_HolyLight_328: -8176864149580234747
+      Sword_Leg_SkillQ_HolyLight_329: 1081089736886042855
+      Sword_Leg_SkillQ_HolyLight_33: 6959292741490249444
+      Sword_Leg_SkillQ_HolyLight_330: -7610889657131386033
+      Sword_Leg_SkillQ_HolyLight_331: 5503705988915387681
+      Sword_Leg_SkillQ_HolyLight_332: 5349601991244032990
+      Sword_Leg_SkillQ_HolyLight_333: 8025725482386892477
+      Sword_Leg_SkillQ_HolyLight_334: 1183844271859061051
+      Sword_Leg_SkillQ_HolyLight_335: -6459834464593774065
+      Sword_Leg_SkillQ_HolyLight_336: -1376459394144596549
+      Sword_Leg_SkillQ_HolyLight_337: 7015269559653470588
+      Sword_Leg_SkillQ_HolyLight_338: 394401765614679516
+      Sword_Leg_SkillQ_HolyLight_339: -3487232235170147923
+      Sword_Leg_SkillQ_HolyLight_34: 5465195957404640415
+      Sword_Leg_SkillQ_HolyLight_340: 3520512538374442904
+      Sword_Leg_SkillQ_HolyLight_341: 1428034410518776398
+      Sword_Leg_SkillQ_HolyLight_342: 2857002674392036506
+      Sword_Leg_SkillQ_HolyLight_343: -9058985731186074353
+      Sword_Leg_SkillQ_HolyLight_344: 8306733470972800223
+      Sword_Leg_SkillQ_HolyLight_345: -7939712136647585891
+      Sword_Leg_SkillQ_HolyLight_346: 4867230453796891329
+      Sword_Leg_SkillQ_HolyLight_347: 4727155598707591792
+      Sword_Leg_SkillQ_HolyLight_348: -8209539988637845377
+      Sword_Leg_SkillQ_HolyLight_349: -371131988363353914
+      Sword_Leg_SkillQ_HolyLight_35: -8218878843974512508
+      Sword_Leg_SkillQ_HolyLight_350: 7440544278572628083
+      Sword_Leg_SkillQ_HolyLight_351: -1813699265441661089
+      Sword_Leg_SkillQ_HolyLight_352: -5492256989850989372
+      Sword_Leg_SkillQ_HolyLight_353: -2086221296860540295
+      Sword_Leg_SkillQ_HolyLight_354: 6782797796283244980
+      Sword_Leg_SkillQ_HolyLight_355: 1677093386720885386
+      Sword_Leg_SkillQ_HolyLight_356: -6111200742416204246
+      Sword_Leg_SkillQ_HolyLight_357: -8199897167985481048
+      Sword_Leg_SkillQ_HolyLight_358: 7435313846660367189
+      Sword_Leg_SkillQ_HolyLight_359: -2465446744536934139
+      Sword_Leg_SkillQ_HolyLight_36: 7638451153585295764
+      Sword_Leg_SkillQ_HolyLight_360: -1955656874475768072
+      Sword_Leg_SkillQ_HolyLight_361: 741867168987808173
+      Sword_Leg_SkillQ_HolyLight_362: 7501569934156541678
+      Sword_Leg_SkillQ_HolyLight_363: -6935770231256265670
+      Sword_Leg_SkillQ_HolyLight_364: -5157139459773121192
+      Sword_Leg_SkillQ_HolyLight_365: -6017292269447083233
+      Sword_Leg_SkillQ_HolyLight_366: 2051797129266418524
+      Sword_Leg_SkillQ_HolyLight_367: 2372151859832833787
+      Sword_Leg_SkillQ_HolyLight_368: 531088557303681151
+      Sword_Leg_SkillQ_HolyLight_369: 1903191242852236655
+      Sword_Leg_SkillQ_HolyLight_37: -3297814212611508900
+      Sword_Leg_SkillQ_HolyLight_370: 360714327956439040
+      Sword_Leg_SkillQ_HolyLight_371: -82207099487472600
+      Sword_Leg_SkillQ_HolyLight_372: 4224357465802460702
+      Sword_Leg_SkillQ_HolyLight_373: -2854766001550365704
+      Sword_Leg_SkillQ_HolyLight_374: -2015956986485864242
+      Sword_Leg_SkillQ_HolyLight_375: -4943351800988223652
+      Sword_Leg_SkillQ_HolyLight_376: 3580538726756039156
+      Sword_Leg_SkillQ_HolyLight_377: -6216013660244232164
+      Sword_Leg_SkillQ_HolyLight_378: -7216031526357995437
+      Sword_Leg_SkillQ_HolyLight_379: 6163017911172482977
+      Sword_Leg_SkillQ_HolyLight_38: 2677698556642407621
+      Sword_Leg_SkillQ_HolyLight_380: 590117902822434354
+      Sword_Leg_SkillQ_HolyLight_381: 8853609706017929310
+      Sword_Leg_SkillQ_HolyLight_382: 1673145534388006857
+      Sword_Leg_SkillQ_HolyLight_383: -886234720771431107
+      Sword_Leg_SkillQ_HolyLight_384: 8769435486386148839
+      Sword_Leg_SkillQ_HolyLight_385: 1426072254591066069
+      Sword_Leg_SkillQ_HolyLight_386: 4592112033496173792
+      Sword_Leg_SkillQ_HolyLight_387: -6246067945507900871
+      Sword_Leg_SkillQ_HolyLight_388: 489322992525309064
+      Sword_Leg_SkillQ_HolyLight_389: 8664535991408573810
+      Sword_Leg_SkillQ_HolyLight_39: -3536949218571767309
+      Sword_Leg_SkillQ_HolyLight_390: 6817314297024728730
+      Sword_Leg_SkillQ_HolyLight_391: 2045386467804313631
+      Sword_Leg_SkillQ_HolyLight_392: 7628552355425405040
+      Sword_Leg_SkillQ_HolyLight_393: 6204403055700456935
+      Sword_Leg_SkillQ_HolyLight_394: -590661494095785232
+      Sword_Leg_SkillQ_HolyLight_395: 5664753566804427540
+      Sword_Leg_SkillQ_HolyLight_396: 4459071090273627351
+      Sword_Leg_SkillQ_HolyLight_397: 7338872265666231870
+      Sword_Leg_SkillQ_HolyLight_398: 5950236344866672985
+      Sword_Leg_SkillQ_HolyLight_399: -7158336158558924114
+      Sword_Leg_SkillQ_HolyLight_4: -2108861034376697761
+      Sword_Leg_SkillQ_HolyLight_40: 2046390884774940491
+      Sword_Leg_SkillQ_HolyLight_400: 8310378779546283709
+      Sword_Leg_SkillQ_HolyLight_401: -7912072636190450011
+      Sword_Leg_SkillQ_HolyLight_402: -8157755891692760781
+      Sword_Leg_SkillQ_HolyLight_403: -3644126093902396245
+      Sword_Leg_SkillQ_HolyLight_404: -3788092875467145551
+      Sword_Leg_SkillQ_HolyLight_405: -5193838729101961525
+      Sword_Leg_SkillQ_HolyLight_406: -7313770251271861852
+      Sword_Leg_SkillQ_HolyLight_407: 7155713707870079052
+      Sword_Leg_SkillQ_HolyLight_408: -6159064436576724357
+      Sword_Leg_SkillQ_HolyLight_409: -3177010176188809104
+      Sword_Leg_SkillQ_HolyLight_41: -8983486697895738587
+      Sword_Leg_SkillQ_HolyLight_410: -9033866672175853664
+      Sword_Leg_SkillQ_HolyLight_411: 7366207991792024485
+      Sword_Leg_SkillQ_HolyLight_412: -1524771779819246796
+      Sword_Leg_SkillQ_HolyLight_413: 6728183743762643271
+      Sword_Leg_SkillQ_HolyLight_414: 4702387082208886013
+      Sword_Leg_SkillQ_HolyLight_415: 6840116221524252964
+      Sword_Leg_SkillQ_HolyLight_416: -1351553386932415085
+      Sword_Leg_SkillQ_HolyLight_417: 9124753932349487510
+      Sword_Leg_SkillQ_HolyLight_418: -1454191714493865733
+      Sword_Leg_SkillQ_HolyLight_419: -5246863100543309835
+      Sword_Leg_SkillQ_HolyLight_42: 1170243598459678662
+      Sword_Leg_SkillQ_HolyLight_420: -3413968565404794015
+      Sword_Leg_SkillQ_HolyLight_421: -8458401822972133986
+      Sword_Leg_SkillQ_HolyLight_422: 3526080871512694531
+      Sword_Leg_SkillQ_HolyLight_423: -7953893272546421497
+      Sword_Leg_SkillQ_HolyLight_424: -5490727621201235779
+      Sword_Leg_SkillQ_HolyLight_425: 7501891557439583227
+      Sword_Leg_SkillQ_HolyLight_426: -2128164748591169705
+      Sword_Leg_SkillQ_HolyLight_427: 2294675735745247411
+      Sword_Leg_SkillQ_HolyLight_428: -125704289981878229
+      Sword_Leg_SkillQ_HolyLight_429: -1626055146051798869
+      Sword_Leg_SkillQ_HolyLight_43: 3674693291649496215
+      Sword_Leg_SkillQ_HolyLight_430: -2317723169447181332
+      Sword_Leg_SkillQ_HolyLight_431: 1921904813902555394
+      Sword_Leg_SkillQ_HolyLight_432: -5688563848763219803
+      Sword_Leg_SkillQ_HolyLight_433: -780071011263618388
+      Sword_Leg_SkillQ_HolyLight_434: -5164363782658213690
+      Sword_Leg_SkillQ_HolyLight_435: -4380297908505688173
+      Sword_Leg_SkillQ_HolyLight_436: 599912643144616394
+      Sword_Leg_SkillQ_HolyLight_437: 981730182800539403
+      Sword_Leg_SkillQ_HolyLight_438: -1836455953409772141
+      Sword_Leg_SkillQ_HolyLight_439: 8804110390335057919
+      Sword_Leg_SkillQ_HolyLight_44: 9068090673956418769
+      Sword_Leg_SkillQ_HolyLight_440: 3683424145927588466
+      Sword_Leg_SkillQ_HolyLight_441: 4550027526226924268
+      Sword_Leg_SkillQ_HolyLight_442: -3020264675336239591
+      Sword_Leg_SkillQ_HolyLight_443: 5617569322186495300
+      Sword_Leg_SkillQ_HolyLight_444: -6203796615947767416
+      Sword_Leg_SkillQ_HolyLight_445: -6973264602081861228
+      Sword_Leg_SkillQ_HolyLight_446: 3936177784906646534
+      Sword_Leg_SkillQ_HolyLight_447: -5368496541567261962
+      Sword_Leg_SkillQ_HolyLight_448: 2640074341166338393
+      Sword_Leg_SkillQ_HolyLight_449: -7164913759189460524
+      Sword_Leg_SkillQ_HolyLight_45: 1486117113540470678
+      Sword_Leg_SkillQ_HolyLight_450: 4911700995270693497
+      Sword_Leg_SkillQ_HolyLight_451: -5424995741385345450
+      Sword_Leg_SkillQ_HolyLight_452: 5814237068070938051
+      Sword_Leg_SkillQ_HolyLight_453: -515544197488765830
+      Sword_Leg_SkillQ_HolyLight_454: 7594292326387137450
+      Sword_Leg_SkillQ_HolyLight_455: -3169312976140892116
+      Sword_Leg_SkillQ_HolyLight_456: -2009830369309899367
+      Sword_Leg_SkillQ_HolyLight_457: -7828801284444485491
+      Sword_Leg_SkillQ_HolyLight_458: -2668841657278959934
+      Sword_Leg_SkillQ_HolyLight_459: -2280793347925605944
+      Sword_Leg_SkillQ_HolyLight_46: 1031771662448323168
+      Sword_Leg_SkillQ_HolyLight_460: 6271564976574458017
+      Sword_Leg_SkillQ_HolyLight_461: 5182686799900931143
+      Sword_Leg_SkillQ_HolyLight_462: -1776090315813765446
+      Sword_Leg_SkillQ_HolyLight_47: -1695655566332815427
+      Sword_Leg_SkillQ_HolyLight_48: 3169605332827476793
+      Sword_Leg_SkillQ_HolyLight_49: 3147725105734165055
+      Sword_Leg_SkillQ_HolyLight_5: -6066054715700304962
+      Sword_Leg_SkillQ_HolyLight_50: 8943126494599911190
+      Sword_Leg_SkillQ_HolyLight_51: -3951180161567365748
+      Sword_Leg_SkillQ_HolyLight_52: 9135032105102463307
+      Sword_Leg_SkillQ_HolyLight_53: -4956003228317545130
+      Sword_Leg_SkillQ_HolyLight_54: -5402584460601054637
+      Sword_Leg_SkillQ_HolyLight_55: -4013827302138848789
+      Sword_Leg_SkillQ_HolyLight_56: 7644723500617444176
+      Sword_Leg_SkillQ_HolyLight_57: -7776757230198685877
+      Sword_Leg_SkillQ_HolyLight_58: 304290455768395986
+      Sword_Leg_SkillQ_HolyLight_59: -3230434399280385290
+      Sword_Leg_SkillQ_HolyLight_6: -8901548350327978499
+      Sword_Leg_SkillQ_HolyLight_60: 4872181131692998875
+      Sword_Leg_SkillQ_HolyLight_61: 7567656039629776256
+      Sword_Leg_SkillQ_HolyLight_62: -1275362485174660694
+      Sword_Leg_SkillQ_HolyLight_63: 8898596080200909270
+      Sword_Leg_SkillQ_HolyLight_64: 3906603440550168699
+      Sword_Leg_SkillQ_HolyLight_65: -6944313308353041047
+      Sword_Leg_SkillQ_HolyLight_66: -8414366838766355378
+      Sword_Leg_SkillQ_HolyLight_67: 2621822068553763890
+      Sword_Leg_SkillQ_HolyLight_68: 6957564853854655077
+      Sword_Leg_SkillQ_HolyLight_69: 5280166271316829890
+      Sword_Leg_SkillQ_HolyLight_7: 2465504930607233906
+      Sword_Leg_SkillQ_HolyLight_70: 2870854516184592884
+      Sword_Leg_SkillQ_HolyLight_71: 1115290750902667322
+      Sword_Leg_SkillQ_HolyLight_72: 948456665615951579
+      Sword_Leg_SkillQ_HolyLight_73: 5402815711020850757
+      Sword_Leg_SkillQ_HolyLight_74: 1100747036866811879
+      Sword_Leg_SkillQ_HolyLight_75: -4002336588189654095
+      Sword_Leg_SkillQ_HolyLight_76: -6284796584240968294
+      Sword_Leg_SkillQ_HolyLight_77: 5330135039101620968
+      Sword_Leg_SkillQ_HolyLight_78: 889968054818410070
+      Sword_Leg_SkillQ_HolyLight_79: 54281250885722585
+      Sword_Leg_SkillQ_HolyLight_8: 5758344629787781849
+      Sword_Leg_SkillQ_HolyLight_80: 6229690236994090153
+      Sword_Leg_SkillQ_HolyLight_81: 4300588558410652742
+      Sword_Leg_SkillQ_HolyLight_82: 1960326588336576178
+      Sword_Leg_SkillQ_HolyLight_83: -376401720098592328
+      Sword_Leg_SkillQ_HolyLight_84: 2203960242083551493
+      Sword_Leg_SkillQ_HolyLight_85: -6150179299792705991
+      Sword_Leg_SkillQ_HolyLight_86: 5650075144348131921
+      Sword_Leg_SkillQ_HolyLight_87: -3970887355965732221
+      Sword_Leg_SkillQ_HolyLight_88: 6198996426100393920
+      Sword_Leg_SkillQ_HolyLight_89: 3052655771629617631
+      Sword_Leg_SkillQ_HolyLight_9: -659369392743665783
+      Sword_Leg_SkillQ_HolyLight_90: 2016319806823415110
+      Sword_Leg_SkillQ_HolyLight_91: 3127299303893820978
+      Sword_Leg_SkillQ_HolyLight_92: 1058115271045967104
+      Sword_Leg_SkillQ_HolyLight_93: 3740321519111852737
+      Sword_Leg_SkillQ_HolyLight_94: 5709241783050920233
+      Sword_Leg_SkillQ_HolyLight_95: -7069340633368871981
+      Sword_Leg_SkillQ_HolyLight_96: -995767620462292167
+      Sword_Leg_SkillQ_HolyLight_97: -568818732912791415
+      Sword_Leg_SkillQ_HolyLight_98: -1940963866528289616
+      Sword_Leg_SkillQ_HolyLight_99: 3741489152079045834
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

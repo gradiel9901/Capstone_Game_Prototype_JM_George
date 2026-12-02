@@ -1,0 +1,2190 @@
+fileFormatVersion: 2
+guid: e8923971747522345b12ef58cc6671b4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8574968206515843811
+    second: Staff_Epic_Implosion_0
+  - first:
+      213: -5560383625782001614
+    second: Staff_Epic_Implosion_1
+  - first:
+      213: 7351613893640976359
+    second: Staff_Epic_Implosion_2
+  - first:
+      213: -6362318227652947463
+    second: Staff_Epic_Implosion_3
+  - first:
+      213: -5418635934620859997
+    second: Staff_Epic_Implosion_4
+  - first:
+      213: -4295341730901128073
+    second: Staff_Epic_Implosion_5
+  - first:
+      213: 8204429827351858278
+    second: Staff_Epic_Implosion_6
+  - first:
+      213: -767298284515281108
+    second: Staff_Epic_Implosion_7
+  - first:
+      213: -7766701579427639140
+    second: Staff_Epic_Implosion_8
+  - first:
+      213: 7292739019351094648
+    second: Staff_Epic_Implosion_9
+  - first:
+      213: -8639959970673821358
+    second: Staff_Epic_Implosion_10
+  - first:
+      213: 95647756576331812
+    second: Staff_Epic_Implosion_11
+  - first:
+      213: -5907675148863938141
+    second: Staff_Epic_Implosion_12
+  - first:
+      213: 7515961309396703559
+    second: Staff_Epic_Implosion_13
+  - first:
+      213: 2812381819611506331
+    second: Staff_Epic_Implosion_14
+  - first:
+      213: -2281875331482519700
+    second: Staff_Epic_Implosion_15
+  - first:
+      213: 6707897233694350602
+    second: Staff_Epic_Implosion_16
+  - first:
+      213: -4211272735621665885
+    second: Staff_Epic_Implosion_17
+  - first:
+      213: -8767526105186139341
+    second: Staff_Epic_Implosion_18
+  - first:
+      213: -8207803388102004151
+    second: Staff_Epic_Implosion_19
+  - first:
+      213: -3688633054659813423
+    second: Staff_Epic_Implosion_20
+  - first:
+      213: -72529670179534754
+    second: Staff_Epic_Implosion_21
+  - first:
+      213: -5947530021377860266
+    second: Staff_Epic_Implosion_22
+  - first:
+      213: 6697361228110735282
+    second: Staff_Epic_Implosion_23
+  - first:
+      213: 4242753621756196366
+    second: Staff_Epic_Implosion_24
+  - first:
+      213: -4684012524757163884
+    second: Staff_Epic_Implosion_25
+  - first:
+      213: -547763149931155651
+    second: Staff_Epic_Implosion_26
+  - first:
+      213: 124218220121867360
+    second: Staff_Epic_Implosion_27
+  - first:
+      213: 4373129640415867801
+    second: Staff_Epic_Implosion_28
+  - first:
+      213: -5909322339263523524
+    second: Staff_Epic_Implosion_29
+  - first:
+      213: -7316526823742676590
+    second: Staff_Epic_Implosion_30
+  - first:
+      213: -8225833674244071096
+    second: Staff_Epic_Implosion_31
+  - first:
+      213: -5788233075568890895
+    second: Staff_Epic_Implosion_32
+  - first:
+      213: -7853469802253164620
+    second: Staff_Epic_Implosion_33
+  - first:
+      213: 5047174848326499327
+    second: Staff_Epic_Implosion_34
+  - first:
+      213: -91821134422827251
+    second: Staff_Epic_Implosion_35
+  - first:
+      213: -2338868254623539534
+    second: Staff_Epic_Implosion_36
+  - first:
+      213: -6166759169407505928
+    second: Staff_Epic_Implosion_37
+  - first:
+      213: -5110485707808654359
+    second: Staff_Epic_Implosion_38
+  - first:
+      213: -6557922522082157633
+    second: Staff_Epic_Implosion_39
+  - first:
+      213: -8489638862907338112
+    second: Staff_Epic_Implosion_40
+  - first:
+      213: -1182780894067560839
+    second: Staff_Epic_Implosion_41
+  - first:
+      213: -2132948023284893813
+    second: Staff_Epic_Implosion_42
+  - first:
+      213: 2332022729273237594
+    second: Staff_Epic_Implosion_43
+  - first:
+      213: -6295116448583934676
+    second: Staff_Epic_Implosion_44
+  - first:
+      213: 993963604640464865
+    second: Staff_Epic_Implosion_45
+  - first:
+      213: 7689356720245912441
+    second: Staff_Epic_Implosion_46
+  - first:
+      213: -6143267462212326817
+    second: Staff_Epic_Implosion_47
+  - first:
+      213: -6039811603398838980
+    second: Staff_Epic_Implosion_48
+  - first:
+      213: -8749514424209303451
+    second: Staff_Epic_Implosion_49
+  - first:
+      213: 8336573354434217795
+    second: Staff_Epic_Implosion_50
+  - first:
+      213: 7542322359057708112
+    second: Staff_Epic_Implosion_51
+  - first:
+      213: -8979536873371572300
+    second: Staff_Epic_Implosion_52
+  - first:
+      213: -2923542585826700995
+    second: Staff_Epic_Implosion_53
+  - first:
+      213: 1748675381218723429
+    second: Staff_Epic_Implosion_54
+  - first:
+      213: -1424299677209423871
+    second: Staff_Epic_Implosion_55
+  - first:
+      213: -5700153079084597692
+    second: Staff_Epic_Implosion_56
+  - first:
+      213: -6639303105951212969
+    second: Staff_Epic_Implosion_57
+  - first:
+      213: 4436812964306168676
+    second: Staff_Epic_Implosion_58
+  - first:
+      213: 4307737410606430883
+    second: Staff_Epic_Implosion_59
+  - first:
+      213: -6749631192183210050
+    second: Staff_Epic_Implosion_60
+  - first:
+      213: 5843441543840108859
+    second: Staff_Epic_Implosion_61
+  - first:
+      213: 3868167901552445660
+    second: Staff_Epic_Implosion_62
+  - first:
+      213: -7794472428601376031
+    second: Staff_Epic_Implosion_63
+  - first:
+      213: -9143329843564276220
+    second: Staff_Epic_Implosion_64
+  - first:
+      213: 294534244141155578
+    second: Staff_Epic_Implosion_65
+  - first:
+      213: 4490684545337807199
+    second: Staff_Epic_Implosion_66
+  - first:
+      213: -6550654768907341587
+    second: Staff_Epic_Implosion_67
+  - first:
+      213: -2547096184394149564
+    second: Staff_Epic_Implosion_68
+  - first:
+      213: 8637044675994267780
+    second: Staff_Epic_Implosion_69
+  - first:
+      213: 5275425326674949110
+    second: Staff_Epic_Implosion_70
+  - first:
+      213: -7938616248633142000
+    second: Staff_Epic_Implosion_71
+  - first:
+      213: -4077843643765814093
+    second: Staff_Epic_Implosion_72
+  - first:
+      213: -4448554388236376
+    second: Staff_Epic_Implosion_73
+  - first:
+      213: 1190696349908277862
+    second: Staff_Epic_Implosion_74
+  - first:
+      213: 1297987991924200598
+    second: Staff_Epic_Implosion_75
+  - first:
+      213: -2540480053467079692
+    second: Staff_Epic_Implosion_76
+  - first:
+      213: 8447366103531350133
+    second: Staff_Epic_Implosion_77
+  - first:
+      213: 9019528067328861061
+    second: Staff_Epic_Implosion_78
+  - first:
+      213: 7559423805833582018
+    second: Staff_Epic_Implosion_79
+  - first:
+      213: 3193129049922965982
+    second: Staff_Epic_Implosion_80
+  - first:
+      213: 8833260893828406677
+    second: Staff_Epic_Implosion_81
+  - first:
+      213: 3412508212269286561
+    second: Staff_Epic_Implosion_82
+  - first:
+      213: -3841139990999773670
+    second: Staff_Epic_Implosion_83
+  - first:
+      213: -7279713659530788547
+    second: Staff_Epic_Implosion_84
+  - first:
+      213: -3376547500091865811
+    second: Staff_Epic_Implosion_85
+  - first:
+      213: 2579496701648623011
+    second: Staff_Epic_Implosion_86
+  - first:
+      213: 5083197063046414520
+    second: Staff_Epic_Implosion_87
+  - first:
+      213: -7112527916239139644
+    second: Staff_Epic_Implosion_88
+  - first:
+      213: 6912785236319502132
+    second: Staff_Epic_Implosion_89
+  - first:
+      213: 8957169462426933388
+    second: Staff_Epic_Implosion_90
+  - first:
+      213: 3611331069795858580
+    second: Staff_Epic_Implosion_91
+  - first:
+      213: 4531045435437747790
+    second: Staff_Epic_Implosion_92
+  - first:
+      213: 7599646914183811026
+    second: Staff_Epic_Implosion_93
+  - first:
+      213: -126288593640761368
+    second: Staff_Epic_Implosion_94
+  - first:
+      213: 3010723480722920803
+    second: Staff_Epic_Implosion_95
+  - first:
+      213: 5800431943980863437
+    second: Staff_Epic_Implosion_96
+  - first:
+      213: 1501908464597987038
+    second: Staff_Epic_Implosion_97
+  - first:
+      213: -2131935259494589993
+    second: Staff_Epic_Implosion_98
+  - first:
+      213: -7643679775473914696
+    second: Staff_Epic_Implosion_99
+  - first:
+      213: -7217319394390043298
+    second: Staff_Epic_Implosion_100
+  - first:
+      213: -1515595264016697964
+    second: Staff_Epic_Implosion_101
+  - first:
+      213: 1961801730009606232
+    second: Staff_Epic_Implosion_102
+  - first:
+      213: -448401082169436278
+    second: Staff_Epic_Implosion_103
+  - first:
+      213: 6651194723372123790
+    second: Staff_Epic_Implosion_104
+  - first:
+      213: -235077750673793790
+    second: Staff_Epic_Implosion_105
+  - first:
+      213: 3228916171070703038
+    second: Staff_Epic_Implosion_106
+  - first:
+      213: 628276411013714875
+    second: Staff_Epic_Implosion_107
+  - first:
+      213: 6529091995845073951
+    second: Staff_Epic_Implosion_108
+  - first:
+      213: 700746224733237101
+    second: Staff_Epic_Implosion_109
+  - first:
+      213: 3162119808380812795
+    second: Staff_Epic_Implosion_110
+  - first:
+      213: 7788883473054375265
+    second: Staff_Epic_Implosion_111
+  - first:
+      213: -8316604379155046431
+    second: Staff_Epic_Implosion_112
+  - first:
+      213: -1404947117345088804
+    second: Staff_Epic_Implosion_113
+  - first:
+      213: -4651270775875247600
+    second: Staff_Epic_Implosion_114
+  - first:
+      213: 5745710872442956507
+    second: Staff_Epic_Implosion_115
+  - first:
+      213: -8749228832802950661
+    second: Staff_Epic_Implosion_116
+  - first:
+      213: -6403258835600253697
+    second: Staff_Epic_Implosion_117
+  - first:
+      213: -6804356747740650632
+    second: Staff_Epic_Implosion_118
+  - first:
+      213: -7543561254669018152
+    second: Staff_Epic_Implosion_119
+  - first:
+      213: 1740139143475244140
+    second: Staff_Epic_Implosion_120
+  - first:
+      213: -2427119494197958363
+    second: Staff_Epic_Implosion_121
+  - first:
+      213: -494839779127691933
+    second: Staff_Epic_Implosion_122
+  - first:
+      213: -3761204761622228658
+    second: Staff_Epic_Implosion_123
+  - first:
+      213: 403415790840936355
+    second: Staff_Epic_Implosion_124
+  - first:
+      213: 8991190191121447660
+    second: Staff_Epic_Implosion_125
+  - first:
+      213: 7845674120500825559
+    second: Staff_Epic_Implosion_126
+  - first:
+      213: 914314468281268573
+    second: Staff_Epic_Implosion_127
+  - first:
+      213: 2917038557372837507
+    second: Staff_Epic_Implosion_128
+  - first:
+      213: 4554848859300891494
+    second: Staff_Epic_Implosion_129
+  - first:
+      213: 4708337801382837400
+    second: Staff_Epic_Implosion_130
+  - first:
+      213: -6020427351306549259
+    second: Staff_Epic_Implosion_131
+  - first:
+      213: -4436678107172997355
+    second: Staff_Epic_Implosion_132
+  - first:
+      213: -386847935378664978
+    second: Staff_Epic_Implosion_133
+  - first:
+      213: 7527407396568956929
+    second: Staff_Epic_Implosion_134
+  - first:
+      213: -8906354121559293200
+    second: Staff_Epic_Implosion_135
+  - first:
+      213: -2312755632429507462
+    second: Staff_Epic_Implosion_136
+  - first:
+      213: -5557425016759263859
+    second: Staff_Epic_Implosion_137
+  - first:
+      213: 1802668941074631563
+    second: Staff_Epic_Implosion_138
+  - first:
+      213: -3252426071676873379
+    second: Staff_Epic_Implosion_139
+  - first:
+      213: 3900642105587668539
+    second: Staff_Epic_Implosion_140
+  - first:
+      213: 7839503327901087980
+    second: Staff_Epic_Implosion_141
+  - first:
+      213: 509725695196320643
+    second: Staff_Epic_Implosion_142
+  - first:
+      213: 1944846311051359552
+    second: Staff_Epic_Implosion_143
+  - first:
+      213: -7533938081600636239
+    second: Staff_Epic_Implosion_144
+  - first:
+      213: 6530440625500527161
+    second: Staff_Epic_Implosion_145
+  - first:
+      213: 4081975959405035152
+    second: Staff_Epic_Implosion_146
+  - first:
+      213: -2602417919384755546
+    second: Staff_Epic_Implosion_147
+  - first:
+      213: -764707277372182729
+    second: Staff_Epic_Implosion_148
+  - first:
+      213: -1038634093478333397
+    second: Staff_Epic_Implosion_149
+  - first:
+      213: -4399384864750927862
+    second: Staff_Epic_Implosion_150
+  - first:
+      213: -1188763031002454716
+    second: Staff_Epic_Implosion_151
+  - first:
+      213: -719499428400503760
+    second: Staff_Epic_Implosion_152
+  - first:
+      213: -6369298529453191271
+    second: Staff_Epic_Implosion_153
+  - first:
+      213: 3938228252258906156
+    second: Staff_Epic_Implosion_154
+  - first:
+      213: -1577947468845075798
+    second: Staff_Epic_Implosion_155
+  - first:
+      213: -6262732530041878228
+    second: Staff_Epic_Implosion_156
+  - first:
+      213: -5355566497460815557
+    second: Staff_Epic_Implosion_157
+  - first:
+      213: -7239324457049119648
+    second: Staff_Epic_Implosion_158
+  - first:
+      213: 7707779082027507042
+    second: Staff_Epic_Implosion_159
+  - first:
+      213: 3540600425644670982
+    second: Staff_Epic_Implosion_160
+  - first:
+      213: 772676590296243466
+    second: Staff_Epic_Implosion_161
+  - first:
+      213: 8842335789401705282
+    second: Staff_Epic_Implosion_162
+  - first:
+      213: 4947509743539296106
+    second: Staff_Epic_Implosion_163
+  - first:
+      213: -8604358514877906900
+    second: Staff_Epic_Implosion_164
+  - first:
+      213: 3495858344426327304
+    second: Staff_Epic_Implosion_165
+  - first:
+      213: -8405295445155956791
+    second: Staff_Epic_Implosion_166
+  - first:
+      213: 6718055453758236895
+    second: Staff_Epic_Implosion_167
+  - first:
+      213: 5701838577076663124
+    second: Staff_Epic_Implosion_168
+  - first:
+      213: 2087684940703478121
+    second: Staff_Epic_Implosion_169
+  - first:
+      213: -770671819459810480
+    second: Staff_Epic_Implosion_170
+  - first:
+      213: -4197052672947031303
+    second: Staff_Epic_Implosion_171
+  - first:
+      213: 9171852826223327996
+    second: Staff_Epic_Implosion_172
+  - first:
+      213: -5703160986057279535
+    second: Staff_Epic_Implosion_173
+  - first:
+      213: 5331367985769443935
+    second: Staff_Epic_Implosion_174
+  - first:
+      213: -7343179990374993329
+    second: Staff_Epic_Implosion_175
+  - first:
+      213: 2223248865255022352
+    second: Staff_Epic_Implosion_176
+  - first:
+      213: -8092469140268239550
+    second: Staff_Epic_Implosion_177
+  - first:
+      213: -448582160517038735
+    second: Staff_Epic_Implosion_178
+  - first:
+      213: -3258844689551732477
+    second: Staff_Epic_Implosion_179
+  - first:
+      213: -2457551749346966698
+    second: Staff_Epic_Implosion_180
+  - first:
+      213: -6350753468600126693
+    second: Staff_Epic_Implosion_181
+  - first:
+      213: 3729684299867866392
+    second: Staff_Epic_Implosion_182
+  - first:
+      213: 2912915948474153918
+    second: Staff_Epic_Implosion_183
+  - first:
+      213: -7531960892224252440
+    second: Staff_Epic_Implosion_184
+  - first:
+      213: 8584642937686565520
+    second: Staff_Epic_Implosion_185
+  - first:
+      213: -3356700662131517441
+    second: Staff_Epic_Implosion_186
+  - first:
+      213: -6839466531352130668
+    second: Staff_Epic_Implosion_187
+  - first:
+      213: 8647223494295577200
+    second: Staff_Epic_Implosion_188
+  - first:
+      213: -6146956224389068396
+    second: Staff_Epic_Implosion_189
+  - first:
+      213: 8004584220295131466
+    second: Staff_Epic_Implosion_190
+  - first:
+      213: -823456181787325824
+    second: Staff_Epic_Implosion_191
+  - first:
+      213: -8598488803453291740
+    second: Staff_Epic_Implosion_192
+  - first:
+      213: 5043977601737737920
+    second: Staff_Epic_Implosion_193
+  - first:
+      213: -1845333787492485620
+    second: Staff_Epic_Implosion_194
+  - first:
+      213: 6151332709352054051
+    second: Staff_Epic_Implosion_195
+  - first:
+      213: 8377545639559771127
+    second: Staff_Epic_Implosion_196
+  - first:
+      213: 4770727372590367358
+    second: Staff_Epic_Implosion_197
+  - first:
+      213: -6429640140732916916
+    second: Staff_Epic_Implosion_198
+  - first:
+      213: 2547610084294548615
+    second: Staff_Epic_Implosion_199
+  - first:
+      213: -2437652185410396621
+    second: Staff_Epic_Implosion_200
+  - first:
+      213: -3916250557308905649
+    second: Staff_Epic_Implosion_201
+  - first:
+      213: -541322749436328943
+    second: Staff_Epic_Implosion_202
+  - first:
+      213: -4774723934097010969
+    second: Staff_Epic_Implosion_203
+  - first:
+      213: 55680062657682180
+    second: Staff_Epic_Implosion_204
+  - first:
+      213: -7113809650493756116
+    second: Staff_Epic_Implosion_205
+  - first:
+      213: 3495046301337788797
+    second: Staff_Epic_Implosion_206
+  - first:
+      213: 7004409553890219247
+    second: Staff_Epic_Implosion_207
+  - first:
+      213: 4384951294770429289
+    second: Staff_Epic_Implosion_208
+  - first:
+      213: -2844628337181738591
+    second: Staff_Epic_Implosion_209
+  - first:
+      213: 7058342089875599133
+    second: Staff_Epic_Implosion_210
+  - first:
+      213: -8851291898287428136
+    second: Staff_Epic_Implosion_211
+  - first:
+      213: 3898803476437251477
+    second: Staff_Epic_Implosion_212
+  - first:
+      213: 3874672915728848444
+    second: Staff_Epic_Implosion_213
+  - first:
+      213: 7636989606673133147
+    second: Staff_Epic_Implosion_214
+  - first:
+      213: -8660850749848663317
+    second: Staff_Epic_Implosion_215
+  - first:
+      213: -6018959484461425079
+    second: Staff_Epic_Implosion_216
+  - first:
+      213: 7697152789124909657
+    second: Staff_Epic_Implosion_217
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1288
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4398000ab179bd048becb04210b64b5d
+      internalID: -1146181490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1288
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 073249088170092489bcd3294af1e581
+      internalID: -52889740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1288
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19fdbb2762c3ad140b15eb252611bac8
+      internalID: -1546341471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1288
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b4ac81b3d0a84c45af27cf351abc143
+      internalID: -1521878264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1288
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e209e61d2cbab18429af3d6ac0f1b03e
+      internalID: -1363530222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1288
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2390e24378c022343b0883c1ec8a757b
+      internalID: 14571548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_006
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1288
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e2bd41829f43054689fbc0c33cdca5d
+      internalID: 877120970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1104
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49f4b07710c7b2c4f9e2813654ea649d
+      internalID: -183858685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_008
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1104
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d998b1abef63044aa1554c20e2221f7
+      internalID: -1754393150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_009
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1104
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 527336d476cc1754e9f428e65f45fcca
+      internalID: 1018330213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_010
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1104
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef502aa283683704fbb7ce00ecf339dc
+      internalID: -677594389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_011
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1104
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cb37f6230e149d4a85cc3d0ff3f703f
+      internalID: -1828249125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_012
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1104
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efcc180beec44364fba8280137052a8f
+      internalID: 360852504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_013
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1104
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc98a2b395f891d40be12c7de8c62c31
+      internalID: -1406629416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 920
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ce469083ec5ded4dacf23476ece695d
+      internalID: 1261749261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_015
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 920
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da127f2cb2d4dea4081f0ddd9787ea4a
+      internalID: 430098251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_016
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 920
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e39f309640fa4644b6641e4068d3b82
+      internalID: -1909805582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_017
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 920
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b2ca42161882024d9ea3a315e78c519
+      internalID: -1223413835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_018
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 920
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ae32293505e23040b8b1d8ae58a23af
+      internalID: 647380796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_019
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 920
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff97f002b7cfaa7498ea12516500bf41
+      internalID: 912026299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_020
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 920
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64f22aceca9a805409e9ff2702a75497
+      internalID: 437909250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_021
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 736
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f8ac16e29f5698479d8faa3db3f314c
+      internalID: -1739651751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_022
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 736
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 320eb15a665213145849765ee7bad854
+      internalID: 737436150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_023
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 736
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 821edbfd28a38494da22366348a416d3
+      internalID: 1605641959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_024
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 736
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95268e72bbbe1644aaa2611fc0d6343b
+      internalID: 1402401936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_025
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 736
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8680e977ec19b449a6d2fe55529c3d8
+      internalID: 222415217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_026
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 736
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819c3c73e9a096247af02574d25e6a49
+      internalID: -1413162856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_027
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 736
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea43042f2fa645c4d85adbd566aa9137
+      internalID: -1902228637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_028
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 552
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc2ce642f11746438639bc17ddeb421
+      internalID: 1393563194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_029
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 552
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29fdcf2f6e8a2e44db842728564926e1
+      internalID: 1136943048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_030
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 552
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11f304a75869831468069ca2ee5a2a37
+      internalID: -188462712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_031
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 552
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d2a59afee8da24b9ac8e93008d0abd
+      internalID: 2032795755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_032
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 552
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d52f065be1b60c4a97b168fe6545c60
+      internalID: 2113245249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_033
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 552
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f024f8bb45491b4290575c9ac0eb78b
+      internalID: -1462404694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_034
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 552
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a0342334e9cfe4f9cd5166d36bd0a6
+      internalID: -1636345208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 368
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 527f52e99f5513943bf9a91fa5dc8ca6
+      internalID: 1313845589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_036
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 368
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 322944f66a4c0f847b35aec082625681
+      internalID: 116651194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_037
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 368
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11573a0af11b58c4bb90d71bcc9b7e30
+      internalID: -629194719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_038
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 368
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16afc577d3fac1041932c20bf2eb1cf2
+      internalID: -1898057182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_039
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 368
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49828cea021b4ab4eaacd994b3360de7
+      internalID: 2032795785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_040
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 368
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a47cedb777c6cd245b23fda502e59fce
+      internalID: -1753379052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_041
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 368
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 368ffe859c1b74d499c91eee71396ccc
+      internalID: -326020300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_042
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 184
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f554d4efef4994e929cfe5ba4c1ec7
+      internalID: 10765740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_043
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 184
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8928cf1ed33f59a45853a02343095345
+      internalID: 485672128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_044
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 184
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d8120f54c347424ebcb752c6177d6c5
+      internalID: -813691453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_045
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 184
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8459785e37d73b4285f331bea9f1546
+      internalID: 1750932812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_046
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 184
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5eb211c4ec17c6479fc730bc71f449d
+      internalID: -1031255857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_047
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 184
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cbfbb22cc6217840927a0c3a4b07b17
+      internalID: 2137774643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_048
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 184
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c53e73a4b3608e42adb6b163d2aed5f
+      internalID: -303714018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_049
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b93779897659404aa65e88e758ba98c
+      internalID: -1481344380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Epic_Implosion_050
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26f3d2ada129d1d4881c3e263600bd96
+      internalID: 1303892395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c9fc7fae4d8b39345b620564f3edf59e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Epic_Implosion_0: -8574968206515843811
+      Staff_Epic_Implosion_000: -1146181490
+      Staff_Epic_Implosion_001: -52889740
+      Staff_Epic_Implosion_002: -1546341471
+      Staff_Epic_Implosion_003: -1521878264
+      Staff_Epic_Implosion_004: -1363530222
+      Staff_Epic_Implosion_005: 14571548
+      Staff_Epic_Implosion_006: 877120970
+      Staff_Epic_Implosion_007: -183858685
+      Staff_Epic_Implosion_008: -1754393150
+      Staff_Epic_Implosion_009: 1018330213
+      Staff_Epic_Implosion_010: -677594389
+      Staff_Epic_Implosion_011: -1828249125
+      Staff_Epic_Implosion_012: 360852504
+      Staff_Epic_Implosion_013: -1406629416
+      Staff_Epic_Implosion_014: 1261749261
+      Staff_Epic_Implosion_015: 430098251
+      Staff_Epic_Implosion_016: -1909805582
+      Staff_Epic_Implosion_017: -1223413835
+      Staff_Epic_Implosion_018: 647380796
+      Staff_Epic_Implosion_019: 912026299
+      Staff_Epic_Implosion_020: 437909250
+      Staff_Epic_Implosion_021: -1739651751
+      Staff_Epic_Implosion_022: 737436150
+      Staff_Epic_Implosion_023: 1605641959
+      Staff_Epic_Implosion_024: 1402401936
+      Staff_Epic_Implosion_025: 222415217
+      Staff_Epic_Implosion_026: -1413162856
+      Staff_Epic_Implosion_027: -1902228637
+      Staff_Epic_Implosion_028: 1393563194
+      Staff_Epic_Implosion_029: 1136943048
+      Staff_Epic_Implosion_030: -188462712
+      Staff_Epic_Implosion_031: 2032795755
+      Staff_Epic_Implosion_032: 2113245249
+      Staff_Epic_Implosion_033: -1462404694
+      Staff_Epic_Implosion_034: -1636345208
+      Staff_Epic_Implosion_035: 1313845589
+      Staff_Epic_Implosion_036: 116651194
+      Staff_Epic_Implosion_037: -629194719
+      Staff_Epic_Implosion_038: -1898057182
+      Staff_Epic_Implosion_039: 2032795785
+      Staff_Epic_Implosion_040: -1753379052
+      Staff_Epic_Implosion_041: -326020300
+      Staff_Epic_Implosion_042: 10765740
+      Staff_Epic_Implosion_043: 485672128
+      Staff_Epic_Implosion_044: -813691453
+      Staff_Epic_Implosion_045: 1750932812
+      Staff_Epic_Implosion_046: -1031255857
+      Staff_Epic_Implosion_047: 2137774643
+      Staff_Epic_Implosion_048: -303714018
+      Staff_Epic_Implosion_049: -1481344380
+      Staff_Epic_Implosion_050: 1303892395
+      Staff_Epic_Implosion_1: -5560383625782001614
+      Staff_Epic_Implosion_10: -8639959970673821358
+      Staff_Epic_Implosion_100: -7217319394390043298
+      Staff_Epic_Implosion_101: -1515595264016697964
+      Staff_Epic_Implosion_102: 1961801730009606232
+      Staff_Epic_Implosion_103: -448401082169436278
+      Staff_Epic_Implosion_104: 6651194723372123790
+      Staff_Epic_Implosion_105: -235077750673793790
+      Staff_Epic_Implosion_106: 3228916171070703038
+      Staff_Epic_Implosion_107: 628276411013714875
+      Staff_Epic_Implosion_108: 6529091995845073951
+      Staff_Epic_Implosion_109: 700746224733237101
+      Staff_Epic_Implosion_11: 95647756576331812
+      Staff_Epic_Implosion_110: 3162119808380812795
+      Staff_Epic_Implosion_111: 7788883473054375265
+      Staff_Epic_Implosion_112: -8316604379155046431
+      Staff_Epic_Implosion_113: -1404947117345088804
+      Staff_Epic_Implosion_114: -4651270775875247600
+      Staff_Epic_Implosion_115: 5745710872442956507
+      Staff_Epic_Implosion_116: -8749228832802950661
+      Staff_Epic_Implosion_117: -6403258835600253697
+      Staff_Epic_Implosion_118: -6804356747740650632
+      Staff_Epic_Implosion_119: -7543561254669018152
+      Staff_Epic_Implosion_12: -5907675148863938141
+      Staff_Epic_Implosion_120: 1740139143475244140
+      Staff_Epic_Implosion_121: -2427119494197958363
+      Staff_Epic_Implosion_122: -494839779127691933
+      Staff_Epic_Implosion_123: -3761204761622228658
+      Staff_Epic_Implosion_124: 403415790840936355
+      Staff_Epic_Implosion_125: 8991190191121447660
+      Staff_Epic_Implosion_126: 7845674120500825559
+      Staff_Epic_Implosion_127: 914314468281268573
+      Staff_Epic_Implosion_128: 2917038557372837507
+      Staff_Epic_Implosion_129: 4554848859300891494
+      Staff_Epic_Implosion_13: 7515961309396703559
+      Staff_Epic_Implosion_130: 4708337801382837400
+      Staff_Epic_Implosion_131: -6020427351306549259
+      Staff_Epic_Implosion_132: -4436678107172997355
+      Staff_Epic_Implosion_133: -386847935378664978
+      Staff_Epic_Implosion_134: 7527407396568956929
+      Staff_Epic_Implosion_135: -8906354121559293200
+      Staff_Epic_Implosion_136: -2312755632429507462
+      Staff_Epic_Implosion_137: -5557425016759263859
+      Staff_Epic_Implosion_138: 1802668941074631563
+      Staff_Epic_Implosion_139: -3252426071676873379
+      Staff_Epic_Implosion_14: 2812381819611506331
+      Staff_Epic_Implosion_140: 3900642105587668539
+      Staff_Epic_Implosion_141: 7839503327901087980
+      Staff_Epic_Implosion_142: 509725695196320643
+      Staff_Epic_Implosion_143: 1944846311051359552
+      Staff_Epic_Implosion_144: -7533938081600636239
+      Staff_Epic_Implosion_145: 6530440625500527161
+      Staff_Epic_Implosion_146: 4081975959405035152
+      Staff_Epic_Implosion_147: -2602417919384755546
+      Staff_Epic_Implosion_148: -764707277372182729
+      Staff_Epic_Implosion_149: -1038634093478333397
+      Staff_Epic_Implosion_15: -2281875331482519700
+      Staff_Epic_Implosion_150: -4399384864750927862
+      Staff_Epic_Implosion_151: -1188763031002454716
+      Staff_Epic_Implosion_152: -719499428400503760
+      Staff_Epic_Implosion_153: -6369298529453191271
+      Staff_Epic_Implosion_154: 3938228252258906156
+      Staff_Epic_Implosion_155: -1577947468845075798
+      Staff_Epic_Implosion_156: -6262732530041878228
+      Staff_Epic_Implosion_157: -5355566497460815557
+      Staff_Epic_Implosion_158: -7239324457049119648
+      Staff_Epic_Implosion_159: 7707779082027507042
+      Staff_Epic_Implosion_16: 6707897233694350602
+      Staff_Epic_Implosion_160: 3540600425644670982
+      Staff_Epic_Implosion_161: 772676590296243466
+      Staff_Epic_Implosion_162: 8842335789401705282
+      Staff_Epic_Implosion_163: 4947509743539296106
+      Staff_Epic_Implosion_164: -8604358514877906900
+      Staff_Epic_Implosion_165: 3495858344426327304
+      Staff_Epic_Implosion_166: -8405295445155956791
+      Staff_Epic_Implosion_167: 6718055453758236895
+      Staff_Epic_Implosion_168: 5701838577076663124
+      Staff_Epic_Implosion_169: 2087684940703478121
+      Staff_Epic_Implosion_17: -4211272735621665885
+      Staff_Epic_Implosion_170: -770671819459810480
+      Staff_Epic_Implosion_171: -4197052672947031303
+      Staff_Epic_Implosion_172: 9171852826223327996
+      Staff_Epic_Implosion_173: -5703160986057279535
+      Staff_Epic_Implosion_174: 5331367985769443935
+      Staff_Epic_Implosion_175: -7343179990374993329
+      Staff_Epic_Implosion_176: 2223248865255022352
+      Staff_Epic_Implosion_177: -8092469140268239550
+      Staff_Epic_Implosion_178: -448582160517038735
+      Staff_Epic_Implosion_179: -3258844689551732477
+      Staff_Epic_Implosion_18: -8767526105186139341
+      Staff_Epic_Implosion_180: -2457551749346966698
+      Staff_Epic_Implosion_181: -6350753468600126693
+      Staff_Epic_Implosion_182: 3729684299867866392
+      Staff_Epic_Implosion_183: 2912915948474153918
+      Staff_Epic_Implosion_184: -7531960892224252440
+      Staff_Epic_Implosion_185: 8584642937686565520
+      Staff_Epic_Implosion_186: -3356700662131517441
+      Staff_Epic_Implosion_187: -6839466531352130668
+      Staff_Epic_Implosion_188: 8647223494295577200
+      Staff_Epic_Implosion_189: -6146956224389068396
+      Staff_Epic_Implosion_19: -8207803388102004151
+      Staff_Epic_Implosion_190: 8004584220295131466
+      Staff_Epic_Implosion_191: -823456181787325824
+      Staff_Epic_Implosion_192: -8598488803453291740
+      Staff_Epic_Implosion_193: 5043977601737737920
+      Staff_Epic_Implosion_194: -1845333787492485620
+      Staff_Epic_Implosion_195: 6151332709352054051
+      Staff_Epic_Implosion_196: 8377545639559771127
+      Staff_Epic_Implosion_197: 4770727372590367358
+      Staff_Epic_Implosion_198: -6429640140732916916
+      Staff_Epic_Implosion_199: 2547610084294548615
+      Staff_Epic_Implosion_2: 7351613893640976359
+      Staff_Epic_Implosion_20: -3688633054659813423
+      Staff_Epic_Implosion_200: -2437652185410396621
+      Staff_Epic_Implosion_201: -3916250557308905649
+      Staff_Epic_Implosion_202: -541322749436328943
+      Staff_Epic_Implosion_203: -4774723934097010969
+      Staff_Epic_Implosion_204: 55680062657682180
+      Staff_Epic_Implosion_205: -7113809650493756116
+      Staff_Epic_Implosion_206: 3495046301337788797
+      Staff_Epic_Implosion_207: 7004409553890219247
+      Staff_Epic_Implosion_208: 4384951294770429289
+      Staff_Epic_Implosion_209: -2844628337181738591
+      Staff_Epic_Implosion_21: -72529670179534754
+      Staff_Epic_Implosion_210: 7058342089875599133
+      Staff_Epic_Implosion_211: -8851291898287428136
+      Staff_Epic_Implosion_212: 3898803476437251477
+      Staff_Epic_Implosion_213: 3874672915728848444
+      Staff_Epic_Implosion_214: 7636989606673133147
+      Staff_Epic_Implosion_215: -8660850749848663317
+      Staff_Epic_Implosion_216: -6018959484461425079
+      Staff_Epic_Implosion_217: 7697152789124909657
+      Staff_Epic_Implosion_22: -5947530021377860266
+      Staff_Epic_Implosion_23: 6697361228110735282
+      Staff_Epic_Implosion_24: 4242753621756196366
+      Staff_Epic_Implosion_25: -4684012524757163884
+      Staff_Epic_Implosion_26: -547763149931155651
+      Staff_Epic_Implosion_27: 124218220121867360
+      Staff_Epic_Implosion_28: 4373129640415867801
+      Staff_Epic_Implosion_29: -5909322339263523524
+      Staff_Epic_Implosion_3: -6362318227652947463
+      Staff_Epic_Implosion_30: -7316526823742676590
+      Staff_Epic_Implosion_31: -8225833674244071096
+      Staff_Epic_Implosion_32: -5788233075568890895
+      Staff_Epic_Implosion_33: -7853469802253164620
+      Staff_Epic_Implosion_34: 5047174848326499327
+      Staff_Epic_Implosion_35: -91821134422827251
+      Staff_Epic_Implosion_36: -2338868254623539534
+      Staff_Epic_Implosion_37: -6166759169407505928
+      Staff_Epic_Implosion_38: -5110485707808654359
+      Staff_Epic_Implosion_39: -6557922522082157633
+      Staff_Epic_Implosion_4: -5418635934620859997
+      Staff_Epic_Implosion_40: -8489638862907338112
+      Staff_Epic_Implosion_41: -1182780894067560839
+      Staff_Epic_Implosion_42: -2132948023284893813
+      Staff_Epic_Implosion_43: 2332022729273237594
+      Staff_Epic_Implosion_44: -6295116448583934676
+      Staff_Epic_Implosion_45: 993963604640464865
+      Staff_Epic_Implosion_46: 7689356720245912441
+      Staff_Epic_Implosion_47: -6143267462212326817
+      Staff_Epic_Implosion_48: -6039811603398838980
+      Staff_Epic_Implosion_49: -8749514424209303451
+      Staff_Epic_Implosion_5: -4295341730901128073
+      Staff_Epic_Implosion_50: 8336573354434217795
+      Staff_Epic_Implosion_51: 7542322359057708112
+      Staff_Epic_Implosion_52: -8979536873371572300
+      Staff_Epic_Implosion_53: -2923542585826700995
+      Staff_Epic_Implosion_54: 1748675381218723429
+      Staff_Epic_Implosion_55: -1424299677209423871
+      Staff_Epic_Implosion_56: -5700153079084597692
+      Staff_Epic_Implosion_57: -6639303105951212969
+      Staff_Epic_Implosion_58: 4436812964306168676
+      Staff_Epic_Implosion_59: 4307737410606430883
+      Staff_Epic_Implosion_6: 8204429827351858278
+      Staff_Epic_Implosion_60: -6749631192183210050
+      Staff_Epic_Implosion_61: 5843441543840108859
+      Staff_Epic_Implosion_62: 3868167901552445660
+      Staff_Epic_Implosion_63: -7794472428601376031
+      Staff_Epic_Implosion_64: -9143329843564276220
+      Staff_Epic_Implosion_65: 294534244141155578
+      Staff_Epic_Implosion_66: 4490684545337807199
+      Staff_Epic_Implosion_67: -6550654768907341587
+      Staff_Epic_Implosion_68: -2547096184394149564
+      Staff_Epic_Implosion_69: 8637044675994267780
+      Staff_Epic_Implosion_7: -767298284515281108
+      Staff_Epic_Implosion_70: 5275425326674949110
+      Staff_Epic_Implosion_71: -7938616248633142000
+      Staff_Epic_Implosion_72: -4077843643765814093
+      Staff_Epic_Implosion_73: -4448554388236376
+      Staff_Epic_Implosion_74: 1190696349908277862
+      Staff_Epic_Implosion_75: 1297987991924200598
+      Staff_Epic_Implosion_76: -2540480053467079692
+      Staff_Epic_Implosion_77: 8447366103531350133
+      Staff_Epic_Implosion_78: 9019528067328861061
+      Staff_Epic_Implosion_79: 7559423805833582018
+      Staff_Epic_Implosion_8: -7766701579427639140
+      Staff_Epic_Implosion_80: 3193129049922965982
+      Staff_Epic_Implosion_81: 8833260893828406677
+      Staff_Epic_Implosion_82: 3412508212269286561
+      Staff_Epic_Implosion_83: -3841139990999773670
+      Staff_Epic_Implosion_84: -7279713659530788547
+      Staff_Epic_Implosion_85: -3376547500091865811
+      Staff_Epic_Implosion_86: 2579496701648623011
+      Staff_Epic_Implosion_87: 5083197063046414520
+      Staff_Epic_Implosion_88: -7112527916239139644
+      Staff_Epic_Implosion_89: 6912785236319502132
+      Staff_Epic_Implosion_9: 7292739019351094648
+      Staff_Epic_Implosion_90: 8957169462426933388
+      Staff_Epic_Implosion_91: 3611331069795858580
+      Staff_Epic_Implosion_92: 4531045435437747790
+      Staff_Epic_Implosion_93: 7599646914183811026
+      Staff_Epic_Implosion_94: -126288593640761368
+      Staff_Epic_Implosion_95: 3010723480722920803
+      Staff_Epic_Implosion_96: 5800431943980863437
+      Staff_Epic_Implosion_97: 1501908464597987038
+      Staff_Epic_Implosion_98: -2131935259494589993
+      Staff_Epic_Implosion_99: -7643679775473914696
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

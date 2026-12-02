@@ -1,0 +1,1117 @@
+fileFormatVersion: 2
+guid: 1fd67e0f5993a3a468163266c1eca0db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5731593510773327783
+    second: Bow_Basic_RollWind_0
+  - first:
+      213: -7083585810006795239
+    second: Bow_Basic_RollWind_1
+  - first:
+      213: -7985090313671407694
+    second: Bow_Basic_RollWind_2
+  - first:
+      213: 8583518662162244903
+    second: Bow_Basic_RollWind_3
+  - first:
+      213: -3753250390326884758
+    second: Bow_Basic_RollWind_4
+  - first:
+      213: -2480927381595730698
+    second: Bow_Basic_RollWind_5
+  - first:
+      213: -364141064967707529
+    second: Bow_Basic_RollWind_6
+  - first:
+      213: 7651769472810935736
+    second: Bow_Basic_RollWind_7
+  - first:
+      213: 3543989353461698286
+    second: Bow_Basic_RollWind_8
+  - first:
+      213: -1039476594962453188
+    second: Bow_Basic_RollWind_9
+  - first:
+      213: 3854710586419490669
+    second: Bow_Basic_RollWind_10
+  - first:
+      213: 2783784029504636181
+    second: Bow_Basic_RollWind_11
+  - first:
+      213: 8372115799492975145
+    second: Bow_Basic_RollWind_12
+  - first:
+      213: 1307137273828539489
+    second: Bow_Basic_RollWind_13
+  - first:
+      213: -879802003777655884
+    second: Bow_Basic_RollWind_14
+  - first:
+      213: -6309896612105296193
+    second: Bow_Basic_RollWind_15
+  - first:
+      213: 2217307912021493156
+    second: Bow_Basic_RollWind_16
+  - first:
+      213: -8810234827326697180
+    second: Bow_Basic_RollWind_17
+  - first:
+      213: 9065980947534809113
+    second: Bow_Basic_RollWind_18
+  - first:
+      213: 94270325812569572
+    second: Bow_Basic_RollWind_19
+  - first:
+      213: 518798727717110855
+    second: Bow_Basic_RollWind_20
+  - first:
+      213: -264545721992367775
+    second: Bow_Basic_RollWind_21
+  - first:
+      213: -8018567751781694601
+    second: Bow_Basic_RollWind_22
+  - first:
+      213: 4059159319628835095
+    second: Bow_Basic_RollWind_23
+  - first:
+      213: 8123740269230053830
+    second: Bow_Basic_RollWind_24
+  - first:
+      213: 2255522124593096555
+    second: Bow_Basic_RollWind_25
+  - first:
+      213: 2402457403823897381
+    second: Bow_Basic_RollWind_26
+  - first:
+      213: -6486933828564880840
+    second: Bow_Basic_RollWind_27
+  - first:
+      213: 3883475613943529953
+    second: Bow_Basic_RollWind_28
+  - first:
+      213: 8061774726482147686
+    second: Bow_Basic_RollWind_29
+  - first:
+      213: -1427157629402015301
+    second: Bow_Basic_RollWind_30
+  - first:
+      213: 3723661120370000326
+    second: Bow_Basic_RollWind_31
+  - first:
+      213: -8650487956140760971
+    second: Bow_Basic_RollWind_32
+  - first:
+      213: 4281044110119028643
+    second: Bow_Basic_RollWind_33
+  - first:
+      213: -7805981094911961372
+    second: Bow_Basic_RollWind_34
+  - first:
+      213: -880908549549747093
+    second: Bow_Basic_RollWind_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 392
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d66466e18886596498bf435f868af7de
+      internalID: 146638044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_001
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 392
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b36c1098ae44794490b979e5ed262e1
+      internalID: 84323097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_002
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 392
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ce34524a7befbf41b6a12c5ddfc7163
+      internalID: -2144448911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_003
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 392
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ff4804fbbe24604b80970d3ab178fd5
+      internalID: 1624742661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_004
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 392
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70f3fed1efcf61148873613b0289c1b0
+      internalID: -481362315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 336
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a2efea5a881b5740a7f2908b8f2e432
+      internalID: -2106538434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_006
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 336
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dccfa426ba505f54e9f79334a3d414db
+      internalID: -185121330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_007
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 336
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15037e6900e719e4a9e5e5e22cf3be26
+      internalID: 2092809157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_008
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 336
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3e9f0bdd653e4144afd548f170cf939
+      internalID: -1882315068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_009
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 336
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b606de233e871a741b57c7b13665683c
+      internalID: -95445590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 280
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 747f81944c15974408e0b01e084ba3f3
+      internalID: -2123884745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_011
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 280
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e9113d03c2bbb74fa3073a3f8816a9a
+      internalID: -1797397329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_012
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 280
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac35e057cb1d411409b8a53ba9214d91
+      internalID: 660102500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_013
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 280
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 276a8be10662b8649bc75b6555ef3171
+      internalID: -480637302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_014
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 280
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c1029cd693d7724691c197c80c18ca1
+      internalID: 1742899576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 224
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 560036de16fb4ec4c85042b9b49c87d3
+      internalID: 788475799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_016
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 224
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dddad400c49fa84d939748593afc1fb
+      internalID: -2146546888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_017
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 224
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3643812b7cd3efb4dba5b806a46632a9
+      internalID: 645565203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_018
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 224
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91dfa6654751ddb48b436288aa9f68fa
+      internalID: 314869803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_019
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 224
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 304ae23f8b981b247b968a0beeff0fbe
+      internalID: -321835590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 168
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21e99cdc9a8dfad40af9bbec8eea23b4
+      internalID: -2071507981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_021
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 168
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de5938dd54c366e4b8f3c4a6b0227424
+      internalID: 276200032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_022
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 168
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88d5ce8a5cf0ff34a82452c4e2e41aa4
+      internalID: 267233481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_023
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 168
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 008b0a416db49f94b9d198ac19546f6f
+      internalID: 21986192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_024
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 168
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6f38e175b5c48b45ae159d5bcb4a817
+      internalID: 1598723867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f083365c66a2f8d448388d06f5c911b8
+      internalID: 1368478846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_026
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 112
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b114264b3f210b44b842de5d9cc71c8
+      internalID: 1593144995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_027
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 112
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b036afb2d4b6a96498879c8095918eaa
+      internalID: -1822994066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_028
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 112
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9954b2487ba04b42b04487ee38d051a
+      internalID: 1267319168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_029
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 112
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7181fb9fdf640e7418fa8fb0f1a42208
+      internalID: -952353588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 56
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d700d9767236e3c4b8e8783ce037d98c
+      internalID: -917151481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_031
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 56
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02f68eb912e4e9744bbbb0e47d4c451a
+      internalID: 1085148978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_032
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 56
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20c9f4211926b3a4dabd74e8c741dba0
+      internalID: -1108391994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_033
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 56
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6c75088f97edd54b9bf6493713bc638
+      internalID: -1570897480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_034
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 56
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b96d3e31320012345ac547fbc1a29f92
+      internalID: -1275928247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bow_Basic_RollWind_035
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 100
+        height: 56
+      alignment: 9
+      pivot: {x: 0.64, y: 0.14285715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10597b0d00a3a734097777df5ca8914c
+      internalID: 727573408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e2bb73b7e6b68a34d8a5a6ff1f5c26ea
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bow_Basic_RollWind_0: 5731593510773327783
+      Bow_Basic_RollWind_000: 146638044
+      Bow_Basic_RollWind_001: 84323097
+      Bow_Basic_RollWind_002: -2144448911
+      Bow_Basic_RollWind_003: 1624742661
+      Bow_Basic_RollWind_004: -481362315
+      Bow_Basic_RollWind_005: -2106538434
+      Bow_Basic_RollWind_006: -185121330
+      Bow_Basic_RollWind_007: 2092809157
+      Bow_Basic_RollWind_008: -1882315068
+      Bow_Basic_RollWind_009: -95445590
+      Bow_Basic_RollWind_010: -2123884745
+      Bow_Basic_RollWind_011: -1797397329
+      Bow_Basic_RollWind_012: 660102500
+      Bow_Basic_RollWind_013: -480637302
+      Bow_Basic_RollWind_014: 1742899576
+      Bow_Basic_RollWind_015: 788475799
+      Bow_Basic_RollWind_016: -2146546888
+      Bow_Basic_RollWind_017: 645565203
+      Bow_Basic_RollWind_018: 314869803
+      Bow_Basic_RollWind_019: -321835590
+      Bow_Basic_RollWind_020: -2071507981
+      Bow_Basic_RollWind_021: 276200032
+      Bow_Basic_RollWind_022: 267233481
+      Bow_Basic_RollWind_023: 21986192
+      Bow_Basic_RollWind_024: 1598723867
+      Bow_Basic_RollWind_025: 1368478846
+      Bow_Basic_RollWind_026: 1593144995
+      Bow_Basic_RollWind_027: -1822994066
+      Bow_Basic_RollWind_028: 1267319168
+      Bow_Basic_RollWind_029: -952353588
+      Bow_Basic_RollWind_030: -917151481
+      Bow_Basic_RollWind_031: 1085148978
+      Bow_Basic_RollWind_032: -1108391994
+      Bow_Basic_RollWind_033: -1570897480
+      Bow_Basic_RollWind_034: -1275928247
+      Bow_Basic_RollWind_035: 727573408
+      Bow_Basic_RollWind_1: -7083585810006795239
+      Bow_Basic_RollWind_10: 3854710586419490669
+      Bow_Basic_RollWind_11: 2783784029504636181
+      Bow_Basic_RollWind_12: 8372115799492975145
+      Bow_Basic_RollWind_13: 1307137273828539489
+      Bow_Basic_RollWind_14: -879802003777655884
+      Bow_Basic_RollWind_15: -6309896612105296193
+      Bow_Basic_RollWind_16: 2217307912021493156
+      Bow_Basic_RollWind_17: -8810234827326697180
+      Bow_Basic_RollWind_18: 9065980947534809113
+      Bow_Basic_RollWind_19: 94270325812569572
+      Bow_Basic_RollWind_2: -7985090313671407694
+      Bow_Basic_RollWind_20: 518798727717110855
+      Bow_Basic_RollWind_21: -264545721992367775
+      Bow_Basic_RollWind_22: -8018567751781694601
+      Bow_Basic_RollWind_23: 4059159319628835095
+      Bow_Basic_RollWind_24: 8123740269230053830
+      Bow_Basic_RollWind_25: 2255522124593096555
+      Bow_Basic_RollWind_26: 2402457403823897381
+      Bow_Basic_RollWind_27: -6486933828564880840
+      Bow_Basic_RollWind_28: 3883475613943529953
+      Bow_Basic_RollWind_29: 8061774726482147686
+      Bow_Basic_RollWind_3: 8583518662162244903
+      Bow_Basic_RollWind_30: -1427157629402015301
+      Bow_Basic_RollWind_31: 3723661120370000326
+      Bow_Basic_RollWind_32: -8650487956140760971
+      Bow_Basic_RollWind_33: 4281044110119028643
+      Bow_Basic_RollWind_34: -7805981094911961372
+      Bow_Basic_RollWind_35: -880908549549747093
+      Bow_Basic_RollWind_4: -3753250390326884758
+      Bow_Basic_RollWind_5: -2480927381595730698
+      Bow_Basic_RollWind_6: -364141064967707529
+      Bow_Basic_RollWind_7: 7651769472810935736
+      Bow_Basic_RollWind_8: 3543989353461698286
+      Bow_Basic_RollWind_9: -1039476594962453188
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

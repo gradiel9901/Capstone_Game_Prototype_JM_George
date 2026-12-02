@@ -1,0 +1,2639 @@
+fileFormatVersion: 2
+guid: 124c4fa77cd13cd4ea59cf648a640edc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -527403610597239247
+    second: Staff_Leg_GraspingHands_0
+  - first:
+      213: 4922680874884322147
+    second: Staff_Leg_GraspingHands_1
+  - first:
+      213: -2600351365758645087
+    second: Staff_Leg_GraspingHands_2
+  - first:
+      213: -782293105382128439
+    second: Staff_Leg_GraspingHands_3
+  - first:
+      213: -6994038504249852778
+    second: Staff_Leg_GraspingHands_4
+  - first:
+      213: -5068947194342496509
+    second: Staff_Leg_GraspingHands_5
+  - first:
+      213: 5658406702035517480
+    second: Staff_Leg_GraspingHands_6
+  - first:
+      213: -6783410687895698650
+    second: Staff_Leg_GraspingHands_7
+  - first:
+      213: 4606438180794794577
+    second: Staff_Leg_GraspingHands_8
+  - first:
+      213: 7347455511376508064
+    second: Staff_Leg_GraspingHands_9
+  - first:
+      213: -5078733377192283276
+    second: Staff_Leg_GraspingHands_10
+  - first:
+      213: 6828121017426617973
+    second: Staff_Leg_GraspingHands_11
+  - first:
+      213: 8395203235456892058
+    second: Staff_Leg_GraspingHands_12
+  - first:
+      213: -5381006139414217467
+    second: Staff_Leg_GraspingHands_13
+  - first:
+      213: 8402996417221550914
+    second: Staff_Leg_GraspingHands_14
+  - first:
+      213: -5885121142033577659
+    second: Staff_Leg_GraspingHands_15
+  - first:
+      213: 1697970026921650217
+    second: Staff_Leg_GraspingHands_16
+  - first:
+      213: -4208946089101704872
+    second: Staff_Leg_GraspingHands_17
+  - first:
+      213: -2517444283258985228
+    second: Staff_Leg_GraspingHands_18
+  - first:
+      213: -6416484958770106260
+    second: Staff_Leg_GraspingHands_19
+  - first:
+      213: -6896504600957033657
+    second: Staff_Leg_GraspingHands_20
+  - first:
+      213: 7360333608414790611
+    second: Staff_Leg_GraspingHands_21
+  - first:
+      213: -4792234496007102044
+    second: Staff_Leg_GraspingHands_22
+  - first:
+      213: 8418530388151971700
+    second: Staff_Leg_GraspingHands_23
+  - first:
+      213: -4481223071266326720
+    second: Staff_Leg_GraspingHands_24
+  - first:
+      213: 3035190702667777645
+    second: Staff_Leg_GraspingHands_25
+  - first:
+      213: -4830896032531736384
+    second: Staff_Leg_GraspingHands_26
+  - first:
+      213: -1069962404501193864
+    second: Staff_Leg_GraspingHands_27
+  - first:
+      213: -3362081059255436873
+    second: Staff_Leg_GraspingHands_28
+  - first:
+      213: -6552164781156607878
+    second: Staff_Leg_GraspingHands_29
+  - first:
+      213: -2965896008525816545
+    second: Staff_Leg_GraspingHands_30
+  - first:
+      213: 243969540418598009
+    second: Staff_Leg_GraspingHands_31
+  - first:
+      213: 2298780630685589463
+    second: Staff_Leg_GraspingHands_32
+  - first:
+      213: 5758147037860656825
+    second: Staff_Leg_GraspingHands_33
+  - first:
+      213: -2502423439200598027
+    second: Staff_Leg_GraspingHands_34
+  - first:
+      213: -1678191186481336241
+    second: Staff_Leg_GraspingHands_35
+  - first:
+      213: 8605809152231377587
+    second: Staff_Leg_GraspingHands_36
+  - first:
+      213: -2966030982559099859
+    second: Staff_Leg_GraspingHands_37
+  - first:
+      213: 8251377149648780440
+    second: Staff_Leg_GraspingHands_38
+  - first:
+      213: -5255479500276022423
+    second: Staff_Leg_GraspingHands_39
+  - first:
+      213: -4057344819888290045
+    second: Staff_Leg_GraspingHands_40
+  - first:
+      213: -8522973569483513365
+    second: Staff_Leg_GraspingHands_41
+  - first:
+      213: -5860484306085230609
+    second: Staff_Leg_GraspingHands_42
+  - first:
+      213: 6549496438345455831
+    second: Staff_Leg_GraspingHands_43
+  - first:
+      213: 9130163139147936154
+    second: Staff_Leg_GraspingHands_44
+  - first:
+      213: -2099350451001585588
+    second: Staff_Leg_GraspingHands_45
+  - first:
+      213: 4473269345731928677
+    second: Staff_Leg_GraspingHands_46
+  - first:
+      213: -478764231356337288
+    second: Staff_Leg_GraspingHands_47
+  - first:
+      213: 6248081153034218621
+    second: Staff_Leg_GraspingHands_48
+  - first:
+      213: -373678953074442391
+    second: Staff_Leg_GraspingHands_49
+  - first:
+      213: 2972042758272410026
+    second: Staff_Leg_GraspingHands_50
+  - first:
+      213: 5148988544882273267
+    second: Staff_Leg_GraspingHands_51
+  - first:
+      213: 6380255327984735128
+    second: Staff_Leg_GraspingHands_52
+  - first:
+      213: -3823438206262287137
+    second: Staff_Leg_GraspingHands_53
+  - first:
+      213: -8244702975191707905
+    second: Staff_Leg_GraspingHands_54
+  - first:
+      213: 3787648254877926853
+    second: Staff_Leg_GraspingHands_55
+  - first:
+      213: 5833713556333120794
+    second: Staff_Leg_GraspingHands_56
+  - first:
+      213: 3543200659703476964
+    second: Staff_Leg_GraspingHands_57
+  - first:
+      213: 3437136313768129479
+    second: Staff_Leg_GraspingHands_58
+  - first:
+      213: 4981364783150674503
+    second: Staff_Leg_GraspingHands_59
+  - first:
+      213: 2369266490287940011
+    second: Staff_Leg_GraspingHands_60
+  - first:
+      213: -9169538620895001072
+    second: Staff_Leg_GraspingHands_61
+  - first:
+      213: 721771751313400366
+    second: Staff_Leg_GraspingHands_62
+  - first:
+      213: -3686123377693640038
+    second: Staff_Leg_GraspingHands_63
+  - first:
+      213: 8342824273251649767
+    second: Staff_Leg_GraspingHands_64
+  - first:
+      213: -4871939422589088109
+    second: Staff_Leg_GraspingHands_65
+  - first:
+      213: 6104666593384919199
+    second: Staff_Leg_GraspingHands_66
+  - first:
+      213: -7780774203436964295
+    second: Staff_Leg_GraspingHands_67
+  - first:
+      213: -5492026994390718747
+    second: Staff_Leg_GraspingHands_68
+  - first:
+      213: -677341216955895999
+    second: Staff_Leg_GraspingHands_69
+  - first:
+      213: -1732263862481152808
+    second: Staff_Leg_GraspingHands_70
+  - first:
+      213: -4295524410847831050
+    second: Staff_Leg_GraspingHands_71
+  - first:
+      213: -7365695244170062028
+    second: Staff_Leg_GraspingHands_72
+  - first:
+      213: 1890952204011951164
+    second: Staff_Leg_GraspingHands_73
+  - first:
+      213: 224315377789861258
+    second: Staff_Leg_GraspingHands_74
+  - first:
+      213: -341302837879128955
+    second: Staff_Leg_GraspingHands_75
+  - first:
+      213: 3496506195197534619
+    second: Staff_Leg_GraspingHands_76
+  - first:
+      213: -4872119866554363526
+    second: Staff_Leg_GraspingHands_77
+  - first:
+      213: 904762239748414030
+    second: Staff_Leg_GraspingHands_78
+  - first:
+      213: -4531569643860252827
+    second: Staff_Leg_GraspingHands_79
+  - first:
+      213: 4929213427450893079
+    second: Staff_Leg_GraspingHands_80
+  - first:
+      213: 5309951132915906141
+    second: Staff_Leg_GraspingHands_81
+  - first:
+      213: 4037463258048198369
+    second: Staff_Leg_GraspingHands_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7b37035863cadd4886619ecd0865930
+      internalID: -2015034522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_001
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b0045273bcbfeb4083257883eed931d
+      internalID: -348386255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_002
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8890464d4b822da418d639b85981e65c
+      internalID: 915466588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_003
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f833acec62407847940a68450437100
+      internalID: -1563398081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_004
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d7d3fdf693e3914aad44e61feff0f4a
+      internalID: 1398471041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_005
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da8b6428f2c848e44882587665b16367
+      internalID: -2057509132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_006
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 901905cbbf92df54c88cf2bda63d67fa
+      internalID: 861515416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_007
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1276
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bab5fa36bdc1dc4badb7b8f05c28f15
+      internalID: 86272324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 471d53451e15c0f4ca2b75c5eb66318a
+      internalID: -1964543561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_009
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe8667a3d035cd843b166b5c654fee13
+      internalID: -554977289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_010
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5479e0d8b1a615745bc57669ca1ec96b
+      internalID: -884666473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_011
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b75e9e29edda424884364e9cc7cfa48
+      internalID: 836563983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_012
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9eb3aef333a9a6d4aacbf96b4194c857
+      internalID: 489150880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_013
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc64763a12e3c74418353eeb8dd204f4
+      internalID: 1460755443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_014
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef00d5ce275ada648bafde16acf13166
+      internalID: 1004528582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_015
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1160
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e6ade843d394de419b667fd67752338
+      internalID: -563924424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6dca8b83a32a0f4fa265ae73ab2d1b8
+      internalID: 866868544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_017
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe9587e7352cdf7429b844ddfb3e1f7c
+      internalID: -2003619195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_018
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e62bd3abdaaa2459e22045193b8664
+      internalID: -1506940198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_019
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2e21661839bf4a40a3bb99777e98159
+      internalID: -910666253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_020
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfbef6f9b5b522945824eb1a6d08b450
+      internalID: 1029754693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_021
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fbe8634615e22d4d8292458e7273e22
+      internalID: -372679356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_022
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16f2ccbc6b849dc458aff01882ddb753
+      internalID: 1323177850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_023
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 1044
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 224efda47207b384db13c0d2d698ac19
+      internalID: 202238105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b622afc09db3af4aaeb4807fd98a430
+      internalID: -765428328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_025
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e6c3db63eebca47b403e435e5cdf8c
+      internalID: 345511730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_026
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddaedda44ef8c8f4f9ba8f5be1c019ab
+      internalID: -121946768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_027
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45bf941fc9354f44091b89148a15def9
+      internalID: 1714866144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_028
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f710cffb36f9dac41838bec13ce3538b
+      internalID: -927195938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_029
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d53b40c48a7521645888857a0b57d588
+      internalID: 618051016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_030
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f98c2544bb2c7f5448b65e5bc148180a
+      internalID: -106831360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_031
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 928
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d24995801a33d90409f8907526f1d9bb
+      internalID: -1170643558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07ae69be62794b7499867f1b027af571
+      internalID: -1614277125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_033
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed91e6b67ed41c24eb1df0495b5a6f07
+      internalID: -2034978622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_034
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c43e16208e3a5f5498dfae71242f16b7
+      internalID: 70351243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_035
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bf30f4ba34aba04e84867a76e418a6f
+      internalID: -1372941601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_036
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3638b9e6bc702b4a8eaa6d8e3bb0ded
+      internalID: 4121741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_037
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05ae6fa8fab13a9498cb553995282fa0
+      internalID: -1269451989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_038
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9769b0acc52b32945a1bc2f690d7f4b7
+      internalID: 558594953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_039
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 812
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d17ee8321e7bca4c926371873883b65
+      internalID: -1716016668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01b75c333aab1b54d9d0d34d976dba43
+      internalID: 792633659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_041
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5efdbdead06508499a9acb2ca897234
+      internalID: 1391997265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_042
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f7ff8fdd510114a86326f9183294ec
+      internalID: 542073427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_043
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deef2ac8d684a4949b24c677fea5bed6
+      internalID: 1903503142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_044
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54392fbae944c1a4fb68dcece4b70ebc
+      internalID: -1897904782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_045
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f9d293056c58134ba2b147f9910cd7f
+      internalID: 1015770487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_046
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4539b226b3661b24298451381ad3f8c7
+      internalID: -1662708532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_047
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 696
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ace69eb7effa3a14b8f1b0a0e181eca9
+      internalID: -1840812347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51e4bbb1b7c5e3f459bb067f6ac86efb
+      internalID: -1560121555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_049
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edfc59f66c6f063449f8cf7ca52e40a9
+      internalID: -1732608674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_050
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5d47eacd2384dc45b49861082d2c250
+      internalID: -394930064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_051
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70d89b044b461324f850f834e4f577cf
+      internalID: -564352014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_052
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b0f430f8f54ec24d859565fdaf6dd7b
+      internalID: 1906873060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_053
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02df06f8fb28d48478aa032aa5f59a0b
+      internalID: -2077347618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_054
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccaa716aa6d66e64ca74cf90908e182c
+      internalID: 887065827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_055
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 580
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cb7b159cf4ac374d82593fb8d0c3346
+      internalID: 85654765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c2e03e88d991d742962b37ec76aa809
+      internalID: -1231062970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_057
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99ebfce05a2eb904fa884cd99b8bdec3
+      internalID: -612193862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_058
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef83777cf421cc84e9eb63a28dd7de36
+      internalID: 1886233431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_059
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32a1dfcc0e37b464fb96128f82ce7b0c
+      internalID: 1160027484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_060
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd511adf928c32242be05c89fbc64755
+      internalID: 1251792581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_061
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ae2b5a7862d8e7449d6fd3e756ba884
+      internalID: 921384912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_062
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adb1b5f2a5e182c4198f4d10a0757459
+      internalID: 1500884335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_063
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 464
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc69ae2d8e64b724e936e878f820862e
+      internalID: -566289102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_064
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b59e8750e1fb82f4d81ac249a131086d
+      internalID: -1662694374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_065
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443ae4e1875f3844f94b4446b81b1e0c
+      internalID: 1979502124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_066
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 196bbd6d03c2e9c4c94dbbc76c50651a
+      internalID: -958600105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_067
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68f01cd01bc7efb41889d60f2f1dec17
+      internalID: 1965447992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_068
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deab350461fb51f4185d227ec81822ba
+      internalID: 713388390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_069
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6ef2c34065613d4088943085198d827
+      internalID: -1630611991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_070
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae6f22f2d2ccc394889efbf72f98168f
+      internalID: -464508291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_071
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 348
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2e9552800b686249b31a51332135932
+      internalID: 544241432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1a097364f68076479f86746f0c7d525
+      internalID: 620000983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_073
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 226d71a63b9e58f418829c5b199fd638
+      internalID: -117162379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_074
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cb7f97e0a8710d49bcac20eb76d91bb
+      internalID: 636120331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_075
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5c7928447a72f444b9bc33af90e8923
+      internalID: -1846738877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_076
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0c125b2654fb6340b61cba115e85140
+      internalID: -1058151456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_077
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fffc3c3765639f43bc2350f385d847f
+      internalID: 1415967360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_078
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79f1782f167f7ae41b8e38c02ece6a6b
+      internalID: 1307767477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_079
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 232
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ccd483dc38ee1c4bbc38a848be5cf3b
+      internalID: -1816447447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f9f1f51b3a137240ae77d5989b32a39
+      internalID: 1427981064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_081
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad604312c012b8d4e8b89bab8c4398c0
+      internalID: -1125529440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_082
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bfb7cc9ebaf36d4785fee88afaa7c8a
+      internalID: 49469245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_083
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6c2b8bb20e5b2a44af6880f82a0003f
+      internalID: 1061669362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_084
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af525b8f35bf5ce4e99f03d5bf64a60d
+      internalID: 484316844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_085
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 587f8f5d8777f3b4283de246337b6310
+      internalID: 1314326536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_086
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bdc48fc973982843b040fefb36cc70e
+      internalID: 990515119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_087
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 116
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72bb9594f3155044f8d58cfafc830684
+      internalID: 1072176112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cfe04dd28c4e2049b0a3d6db36a5f84
+      internalID: 460949617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_089
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe63d812bd335024dafa36bc9f1e51db
+      internalID: 464416584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_090
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c48833138d2bb249b7eaf2a20616153
+      internalID: -2095402610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_091
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b82b20df88145ab4fbd0676c3a4ea3db
+      internalID: 1489040055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_092
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1466d047336769a4d96740a7262a3b05
+      internalID: -1922494499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_GraspingHands_093
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 0
+        width: 200
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13793103}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 231c73653cf7f66478a979c1a06beb25
+      internalID: -318846464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2001e9f81474bf749bf85acf24c99fda
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Leg_GraspingHands_0: -527403610597239247
+      Staff_Leg_GraspingHands_000: -2015034522
+      Staff_Leg_GraspingHands_001: -348386255
+      Staff_Leg_GraspingHands_002: 915466588
+      Staff_Leg_GraspingHands_003: -1563398081
+      Staff_Leg_GraspingHands_004: 1398471041
+      Staff_Leg_GraspingHands_005: -2057509132
+      Staff_Leg_GraspingHands_006: 861515416
+      Staff_Leg_GraspingHands_007: 86272324
+      Staff_Leg_GraspingHands_008: -1964543561
+      Staff_Leg_GraspingHands_009: -554977289
+      Staff_Leg_GraspingHands_010: -884666473
+      Staff_Leg_GraspingHands_011: 836563983
+      Staff_Leg_GraspingHands_012: 489150880
+      Staff_Leg_GraspingHands_013: 1460755443
+      Staff_Leg_GraspingHands_014: 1004528582
+      Staff_Leg_GraspingHands_015: -563924424
+      Staff_Leg_GraspingHands_016: 866868544
+      Staff_Leg_GraspingHands_017: -2003619195
+      Staff_Leg_GraspingHands_018: -1506940198
+      Staff_Leg_GraspingHands_019: -910666253
+      Staff_Leg_GraspingHands_020: 1029754693
+      Staff_Leg_GraspingHands_021: -372679356
+      Staff_Leg_GraspingHands_022: 1323177850
+      Staff_Leg_GraspingHands_023: 202238105
+      Staff_Leg_GraspingHands_024: -765428328
+      Staff_Leg_GraspingHands_025: 345511730
+      Staff_Leg_GraspingHands_026: -121946768
+      Staff_Leg_GraspingHands_027: 1714866144
+      Staff_Leg_GraspingHands_028: -927195938
+      Staff_Leg_GraspingHands_029: 618051016
+      Staff_Leg_GraspingHands_030: -106831360
+      Staff_Leg_GraspingHands_031: -1170643558
+      Staff_Leg_GraspingHands_032: -1614277125
+      Staff_Leg_GraspingHands_033: -2034978622
+      Staff_Leg_GraspingHands_034: 70351243
+      Staff_Leg_GraspingHands_035: -1372941601
+      Staff_Leg_GraspingHands_036: 4121741
+      Staff_Leg_GraspingHands_037: -1269451989
+      Staff_Leg_GraspingHands_038: 558594953
+      Staff_Leg_GraspingHands_039: -1716016668
+      Staff_Leg_GraspingHands_040: 792633659
+      Staff_Leg_GraspingHands_041: 1391997265
+      Staff_Leg_GraspingHands_042: 542073427
+      Staff_Leg_GraspingHands_043: 1903503142
+      Staff_Leg_GraspingHands_044: -1897904782
+      Staff_Leg_GraspingHands_045: 1015770487
+      Staff_Leg_GraspingHands_046: -1662708532
+      Staff_Leg_GraspingHands_047: -1840812347
+      Staff_Leg_GraspingHands_048: -1560121555
+      Staff_Leg_GraspingHands_049: -1732608674
+      Staff_Leg_GraspingHands_050: -394930064
+      Staff_Leg_GraspingHands_051: -564352014
+      Staff_Leg_GraspingHands_052: 1906873060
+      Staff_Leg_GraspingHands_053: -2077347618
+      Staff_Leg_GraspingHands_054: 887065827
+      Staff_Leg_GraspingHands_055: 85654765
+      Staff_Leg_GraspingHands_056: -1231062970
+      Staff_Leg_GraspingHands_057: -612193862
+      Staff_Leg_GraspingHands_058: 1886233431
+      Staff_Leg_GraspingHands_059: 1160027484
+      Staff_Leg_GraspingHands_060: 1251792581
+      Staff_Leg_GraspingHands_061: 921384912
+      Staff_Leg_GraspingHands_062: 1500884335
+      Staff_Leg_GraspingHands_063: -566289102
+      Staff_Leg_GraspingHands_064: -1662694374
+      Staff_Leg_GraspingHands_065: 1979502124
+      Staff_Leg_GraspingHands_066: -958600105
+      Staff_Leg_GraspingHands_067: 1965447992
+      Staff_Leg_GraspingHands_068: 713388390
+      Staff_Leg_GraspingHands_069: -1630611991
+      Staff_Leg_GraspingHands_070: -464508291
+      Staff_Leg_GraspingHands_071: 544241432
+      Staff_Leg_GraspingHands_072: 620000983
+      Staff_Leg_GraspingHands_073: -117162379
+      Staff_Leg_GraspingHands_074: 636120331
+      Staff_Leg_GraspingHands_075: -1846738877
+      Staff_Leg_GraspingHands_076: -1058151456
+      Staff_Leg_GraspingHands_077: 1415967360
+      Staff_Leg_GraspingHands_078: 1307767477
+      Staff_Leg_GraspingHands_079: -1816447447
+      Staff_Leg_GraspingHands_080: 1427981064
+      Staff_Leg_GraspingHands_081: -1125529440
+      Staff_Leg_GraspingHands_082: 49469245
+      Staff_Leg_GraspingHands_083: 1061669362
+      Staff_Leg_GraspingHands_084: 484316844
+      Staff_Leg_GraspingHands_085: 1314326536
+      Staff_Leg_GraspingHands_086: 990515119
+      Staff_Leg_GraspingHands_087: 1072176112
+      Staff_Leg_GraspingHands_088: 460949617
+      Staff_Leg_GraspingHands_089: 464416584
+      Staff_Leg_GraspingHands_090: -2095402610
+      Staff_Leg_GraspingHands_091: 1489040055
+      Staff_Leg_GraspingHands_092: -1922494499
+      Staff_Leg_GraspingHands_093: -318846464
+      Staff_Leg_GraspingHands_1: 4922680874884322147
+      Staff_Leg_GraspingHands_10: -5078733377192283276
+      Staff_Leg_GraspingHands_11: 6828121017426617973
+      Staff_Leg_GraspingHands_12: 8395203235456892058
+      Staff_Leg_GraspingHands_13: -5381006139414217467
+      Staff_Leg_GraspingHands_14: 8402996417221550914
+      Staff_Leg_GraspingHands_15: -5885121142033577659
+      Staff_Leg_GraspingHands_16: 1697970026921650217
+      Staff_Leg_GraspingHands_17: -4208946089101704872
+      Staff_Leg_GraspingHands_18: -2517444283258985228
+      Staff_Leg_GraspingHands_19: -6416484958770106260
+      Staff_Leg_GraspingHands_2: -2600351365758645087
+      Staff_Leg_GraspingHands_20: -6896504600957033657
+      Staff_Leg_GraspingHands_21: 7360333608414790611
+      Staff_Leg_GraspingHands_22: -4792234496007102044
+      Staff_Leg_GraspingHands_23: 8418530388151971700
+      Staff_Leg_GraspingHands_24: -4481223071266326720
+      Staff_Leg_GraspingHands_25: 3035190702667777645
+      Staff_Leg_GraspingHands_26: -4830896032531736384
+      Staff_Leg_GraspingHands_27: -1069962404501193864
+      Staff_Leg_GraspingHands_28: -3362081059255436873
+      Staff_Leg_GraspingHands_29: -6552164781156607878
+      Staff_Leg_GraspingHands_3: -782293105382128439
+      Staff_Leg_GraspingHands_30: -2965896008525816545
+      Staff_Leg_GraspingHands_31: 243969540418598009
+      Staff_Leg_GraspingHands_32: 2298780630685589463
+      Staff_Leg_GraspingHands_33: 5758147037860656825
+      Staff_Leg_GraspingHands_34: -2502423439200598027
+      Staff_Leg_GraspingHands_35: -1678191186481336241
+      Staff_Leg_GraspingHands_36: 8605809152231377587
+      Staff_Leg_GraspingHands_37: -2966030982559099859
+      Staff_Leg_GraspingHands_38: 8251377149648780440
+      Staff_Leg_GraspingHands_39: -5255479500276022423
+      Staff_Leg_GraspingHands_4: -6994038504249852778
+      Staff_Leg_GraspingHands_40: -4057344819888290045
+      Staff_Leg_GraspingHands_41: -8522973569483513365
+      Staff_Leg_GraspingHands_42: -5860484306085230609
+      Staff_Leg_GraspingHands_43: 6549496438345455831
+      Staff_Leg_GraspingHands_44: 9130163139147936154
+      Staff_Leg_GraspingHands_45: -2099350451001585588
+      Staff_Leg_GraspingHands_46: 4473269345731928677
+      Staff_Leg_GraspingHands_47: -478764231356337288
+      Staff_Leg_GraspingHands_48: 6248081153034218621
+      Staff_Leg_GraspingHands_49: -373678953074442391
+      Staff_Leg_GraspingHands_5: -5068947194342496509
+      Staff_Leg_GraspingHands_50: 2972042758272410026
+      Staff_Leg_GraspingHands_51: 5148988544882273267
+      Staff_Leg_GraspingHands_52: 6380255327984735128
+      Staff_Leg_GraspingHands_53: -3823438206262287137
+      Staff_Leg_GraspingHands_54: -8244702975191707905
+      Staff_Leg_GraspingHands_55: 3787648254877926853
+      Staff_Leg_GraspingHands_56: 5833713556333120794
+      Staff_Leg_GraspingHands_57: 3543200659703476964
+      Staff_Leg_GraspingHands_58: 3437136313768129479
+      Staff_Leg_GraspingHands_59: 4981364783150674503
+      Staff_Leg_GraspingHands_6: 5658406702035517480
+      Staff_Leg_GraspingHands_60: 2369266490287940011
+      Staff_Leg_GraspingHands_61: -9169538620895001072
+      Staff_Leg_GraspingHands_62: 721771751313400366
+      Staff_Leg_GraspingHands_63: -3686123377693640038
+      Staff_Leg_GraspingHands_64: 8342824273251649767
+      Staff_Leg_GraspingHands_65: -4871939422589088109
+      Staff_Leg_GraspingHands_66: 6104666593384919199
+      Staff_Leg_GraspingHands_67: -7780774203436964295
+      Staff_Leg_GraspingHands_68: -5492026994390718747
+      Staff_Leg_GraspingHands_69: -677341216955895999
+      Staff_Leg_GraspingHands_7: -6783410687895698650
+      Staff_Leg_GraspingHands_70: -1732263862481152808
+      Staff_Leg_GraspingHands_71: -4295524410847831050
+      Staff_Leg_GraspingHands_72: -7365695244170062028
+      Staff_Leg_GraspingHands_73: 1890952204011951164
+      Staff_Leg_GraspingHands_74: 224315377789861258
+      Staff_Leg_GraspingHands_75: -341302837879128955
+      Staff_Leg_GraspingHands_76: 3496506195197534619
+      Staff_Leg_GraspingHands_77: -4872119866554363526
+      Staff_Leg_GraspingHands_78: 904762239748414030
+      Staff_Leg_GraspingHands_79: -4531569643860252827
+      Staff_Leg_GraspingHands_8: 4606438180794794577
+      Staff_Leg_GraspingHands_80: 4929213427450893079
+      Staff_Leg_GraspingHands_81: 5309951132915906141
+      Staff_Leg_GraspingHands_82: 4037463258048198369
+      Staff_Leg_GraspingHands_9: 7347455511376508064
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

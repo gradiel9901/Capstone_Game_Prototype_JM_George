@@ -240,19 +240,101 @@ public class Sword : MonoBehaviour, IWeapon, ISkillWeapon
         return weaponInfo;
     }
 
+    public int GetComboLength()
+    {
+        if (skillTheme == SwordSkillTheme.BasicWhirlwind) return 3;
+        if (skillTheme == SwordSkillTheme.LegendaryHoly) return 4;
+        return 5; // EpicDarkFlame: blistering 5-hit dual-cutlass flurry
+    }
+
+    private int GetAnimStepForCombo(int stepIdx)
+    {
+        if (skillTheme == SwordSkillTheme.LegendaryHoly)
+        {
+            // 4-Hit Sovereign Greatsword: Sweep(1) -> Cross(2) -> Heavy Cleave(4) -> Excalibur Finisher(5)
+            int[] map = { 1, 2, 4, 5 };
+            return map[Mathf.Clamp(stepIdx, 0, map.Length - 1)];
+        }
+        return stepIdx + 1;
+    }
+
+    private float GetStyleCooldown(int stepIdx)
+    {
+        if (skillTheme == SwordSkillTheme.BasicWhirlwind)
+        {
+            float[] cd = { 0.26f, 0.28f, 0.48f };
+            return cd[Mathf.Clamp(stepIdx, 0, cd.Length - 1)];
+        }
+        if (skillTheme == SwordSkillTheme.EpicDarkFlame)
+        {
+            float[] cd = { 0.19f, 0.19f, 0.22f, 0.24f, 0.46f };
+            return cd[Mathf.Clamp(stepIdx, 0, cd.Length - 1)];
+        }
+        float[] legCd = { 0.30f, 0.30f, 0.38f, 0.56f };
+        return legCd[Mathf.Clamp(stepIdx, 0, legCd.Length - 1)];
+    }
+
+    private float GetStyleDamageMult(int stepIdx, bool isBlackFlame, bool isHolyArmor)
+    {
+        if (skillTheme == SwordSkillTheme.BasicWhirlwind)
+        {
+            float[] m = { 1.0f, 1.25f, 1.95f };
+            return m[Mathf.Clamp(stepIdx, 0, m.Length - 1)];
+        }
+        if (skillTheme == SwordSkillTheme.EpicDarkFlame)
+        {
+            if (isBlackFlame && blackFlameComboDamageMults != null && stepIdx < blackFlameComboDamageMults.Length)
+                return blackFlameComboDamageMults[stepIdx];
+            float[] m = { 0.95f, 1.15f, 1.40f, 1.65f, 2.65f };
+            return m[Mathf.Clamp(stepIdx, 0, m.Length - 1)];
+        }
+        if (isHolyArmor && holyArmorComboDamageMults != null && stepIdx < holyArmorComboDamageMults.Length)
+            return holyArmorComboDamageMults[stepIdx];
+        float[] legM = { 1.20f, 1.50f, 1.95f, 3.10f };
+        return legM[Mathf.Clamp(stepIdx, 0, legM.Length - 1)];
+    }
+
+    private float GetStyleLungeSpeed(int stepIdx)
+    {
+        if (skillTheme == SwordSkillTheme.BasicWhirlwind)
+        {
+            float[] l = { 1.6f, 2.2f, 6.4f };
+            return l[Mathf.Clamp(stepIdx, 0, l.Length - 1)];
+        }
+        if (skillTheme == SwordSkillTheme.EpicDarkFlame)
+        {
+            float[] l = { 2.6f, 2.2f, 7.6f, 3.0f, 4.4f };
+            return l[Mathf.Clamp(stepIdx, 0, l.Length - 1)];
+        }
+        float[] legL = { 2.4f, 3.2f, 4.5f, 5.2f };
+        return legL[Mathf.Clamp(stepIdx, 0, legL.Length - 1)];
+    }
+
+    private float GetStyleShake(int stepIdx)
+    {
+        if (skillTheme == SwordSkillTheme.BasicWhirlwind)
+        {
+            float[] s = { 0.0f, 0.12f, 0.72f };
+            return s[Mathf.Clamp(stepIdx, 0, s.Length - 1)];
+        }
+        if (skillTheme == SwordSkillTheme.EpicDarkFlame)
+        {
+            float[] s = { 0.08f, 0.12f, 0.32f, 0.48f, 1.05f };
+            return s[Mathf.Clamp(stepIdx, 0, s.Length - 1)];
+        }
+        float[] legS = { 0.18f, 0.28f, 0.65f, 1.30f };
+        return legS[Mathf.Clamp(stepIdx, 0, legS.Length - 1)];
+    }
+
     public float GetLastAttackCooldown()
     {
-        if (comboCooldowns == null || comboCooldowns.Length == 0)
-        {
-            return weaponInfo != null ? weaponInfo.weaponCooldown : 0.5f;
-        }
-        int idx = Mathf.Clamp(lastAttackStepIndex, 0, comboCooldowns.Length - 1);
-        return comboCooldowns[idx];
+        return GetStyleCooldown(lastAttackStepIndex);
     }
 
     public void Attack()
     {
-        if (Time.time - lastAttackTime > comboResetWindow)
+        int comboLen = GetComboLength();
+        if (Time.time - lastAttackTime > comboResetWindow || currentComboIndex >= comboLen)
         {
             currentComboIndex = 0;
         }
@@ -260,7 +342,7 @@ public class Sword : MonoBehaviour, IWeapon, ISkillWeapon
         int stepIdx = currentComboIndex;
         lastAttackStepIndex = stepIdx;
         lastAttackTime = Time.time;
-        currentComboIndex = (currentComboIndex + 1) % 5;
+        currentComboIndex = (currentComboIndex + 1) % comboLen;
 
         Vector2 attackDir = PlayerController.Instance != null
             ? PlayerController.Instance.GetAimDirection()
@@ -271,9 +353,7 @@ public class Sword : MonoBehaviour, IWeapon, ISkillWeapon
         int baseDamage = weaponInfo != null ? weaponInfo.weaponDamage : 20;
         bool isBlackFlameActive = blackFlameRemaining > 0f;
         bool isHolyArmorActive = holyArmorRemaining > 0f;
-        float dmgMult = stepIdx < comboDamageMultipliers.Length ? comboDamageMultipliers[stepIdx] : 1f;
-        if (isBlackFlameActive && stepIdx < blackFlameComboDamageMults.Length) dmgMult = blackFlameComboDamageMults[stepIdx];
-        else if (isHolyArmorActive && stepIdx < holyArmorComboDamageMults.Length) dmgMult = holyArmorComboDamageMults[stepIdx];
+        float dmgMult = GetStyleDamageMult(stepIdx, isBlackFlameActive, isHolyArmorActive);
 
         int stepDamage = Mathf.Max(1, Mathf.RoundToInt(baseDamage * dmgMult));
         damageSource?.SetDamage(stepDamage);
@@ -291,16 +371,18 @@ public class Sword : MonoBehaviour, IWeapon, ISkillWeapon
             damageSource?.ClearHitCallback();
         }
 
-        PlayerController.Instance?.TriggerAttackAnimation(stepIdx + 1, attackDir);
+        PlayerController.Instance?.TriggerAttackAnimation(GetAnimStepForCombo(stepIdx), attackDir);
 
         bool anyUltForm = isBlackFlameActive || isHolyArmorActive;
-        float lungeSpeed = (stepIdx < comboLungeSpeeds.Length ? comboLungeSpeeds[stepIdx] : 0f) + (anyUltForm ? 1.1f : 0f);
-        float lungeDur = stepIdx < comboLungeDurations.Length ? comboLungeDurations[stepIdx] : 0f;
+        float lungeSpeed = GetStyleLungeSpeed(stepIdx) + (anyUltForm ? 1.1f : 0f);
+        float lungeDur = stepIdx < comboLungeDurations.Length ? comboLungeDurations[stepIdx] : 0.11f;
         PlayerController.Instance?.ApplyAttackLunge(lungeSpeed, lungeDur, attackDir);
 
-        float delay = stepIdx < comboActiveDelays.Length ? comboActiveDelays[stepIdx] : 0.08f;
+        float delay = skillTheme == SwordSkillTheme.EpicDarkFlame
+            ? 0.055f
+            : (stepIdx < comboActiveDelays.Length ? comboActiveDelays[stepIdx] : 0.08f);
         float duration = stepIdx < comboActiveDurations.Length ? comboActiveDurations[stepIdx] : 0.18f;
-        float shakeForce = (stepIdx < comboShakeForces.Length ? comboShakeForces[stepIdx] : 0f) + (anyUltForm ? (0.2f + stepIdx * 0.12f) : 0f);
+        float shakeForce = GetStyleShake(stepIdx) + (anyUltForm ? (0.2f + stepIdx * 0.12f) : 0f);
 
         if (colliderRoutine != null) StopCoroutine(colliderRoutine);
         colliderRoutine = StartCoroutine(WeaponColliderWindowRoutine(delay, duration, shakeForce, stepIdx, attackDir, stepDamage, isBlackFlameActive, isHolyArmorActive));
@@ -522,6 +604,7 @@ public class Sword : MonoBehaviour, IWeapon, ISkillWeapon
             Vector2 faceDir = PlayerController.Instance != null ? PlayerController.Instance.GetAimDirection() : Vector2.right;
             PlayerController.Instance?.TriggerSkillQAnimation(faceDir);
             Vector3 p = PlayerController.Instance != null ? PlayerController.Instance.transform.position : transform.position;
+            SwordCombatVfx.PlaySkillQVfx(SwordSkillTheme.LegendaryHoly, p, faceDir, false);
             EmitHolyArmorParticles(p + new Vector3(0f, 0.15f, 0f), 32, true);
             if (ScreenShakeManager.Instance != null)
             {
@@ -597,6 +680,7 @@ public class Sword : MonoBehaviour, IWeapon, ISkillWeapon
                 PlayerController.Instance?.SetWeaponAnimatorOverride(holyArmorAnimatorOverride);
             }
             Vector3 p = PlayerController.Instance != null ? PlayerController.Instance.transform.position : transform.position;
+            SwordCombatVfx.PlaySkillEVfx(SwordSkillTheme.LegendaryHoly, p);
             EmitHolyArmorParticles(p + new Vector3(0f, 0.15f, 0f), 45, true);
             if (ScreenShakeManager.Instance != null)
             {
@@ -615,6 +699,7 @@ public class Sword : MonoBehaviour, IWeapon, ISkillWeapon
                 PlayerController.Instance?.SetWeaponAnimatorOverride(blackFlameAnimatorOverride);
             }
             Vector3 p = PlayerController.Instance != null ? PlayerController.Instance.transform.position : transform.position;
+            SwordCombatVfx.PlaySkillEVfx(SwordSkillTheme.EpicDarkFlame, p);
             EmitBlackFlameParticles(p + new Vector3(0f, 0.1f, 0f), 46, true);
             if (ScreenShakeManager.Instance != null)
             {
@@ -634,19 +719,20 @@ public class Sword : MonoBehaviour, IWeapon, ISkillWeapon
 
         weaponCollider.gameObject.SetActive(false);
         weaponCollider.gameObject.SetActive(true);
+        Vector3 pOrigin = PlayerController.Instance != null ? PlayerController.Instance.transform.position : transform.position;
         if (skillTheme == SwordSkillTheme.LegendaryHoly && holyArmorRemaining > 0.05f)
         {
-            SpawnHolyArmorAttackVfx(attackDir, 4);
+            SwordCombatVfx.PlaySkillQVfx(SwordSkillTheme.LegendaryHoly, pOrigin, attackDir, true);
             EmitHolyArmorParticles(transform.position + (Vector3)(attackDir.normalized * 1.15f), 48, true);
         }
         else if (skillTheme == SwordSkillTheme.EpicDarkFlame && blackFlameRemaining > 0.05f)
         {
-            SpawnBlackFlameAttackVfx(attackDir, 4);
+            SwordCombatVfx.PlaySkillQVfx(SwordSkillTheme.EpicDarkFlame, pOrigin, attackDir, true);
             EmitBlackFlameParticles(transform.position + (Vector3)(attackDir.normalized * 1.10f), 42, true);
         }
         else
         {
-            SpawnHeavySlashVfx(attackDir);
+            SwordCombatVfx.PlaySkillQVfx(skillTheme, pOrigin, attackDir, false);
             EmitSkillParticles(transform.position + (Vector3)(attackDir.normalized * 0.95f), heavySlashParticleCount, true);
         }
 
@@ -700,6 +786,7 @@ public class Sword : MonoBehaviour, IWeapon, ISkillWeapon
 
         float elapsed = 0f;
         float tickTimer = 0f;
+        int tickCount = 0;
         while (elapsed < whirlwindDuration)
         {
             float dt = Time.deltaTime;
@@ -716,6 +803,8 @@ public class Sword : MonoBehaviour, IWeapon, ISkillWeapon
                 tickTimer = whirlwindTickInterval;
                 DealWhirlwindTickDamage(tickDamage);
                 Vector3 center = PlayerController.Instance != null ? PlayerController.Instance.transform.position : transform.position;
+                if (tickCount % 2 == 0) SwordCombatVfx.PlayWhirlwindPulse(center);
+                tickCount++;
                 EmitSkillParticles(center, whirlwindTickParticleCount, false);
                 if (whirlwindTickShake > 0f && ScreenShakeManager.Instance != null)
                 {

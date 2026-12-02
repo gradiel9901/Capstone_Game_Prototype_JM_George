@@ -1,0 +1,3870 @@
+fileFormatVersion: 2
+guid: cf52e632e37be3a40a24aac4056475c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9079600819662198986
+    second: Staff_Leg_AbyssStrike_0
+  - first:
+      213: -3011455653311410453
+    second: Staff_Leg_AbyssStrike_1
+  - first:
+      213: -6123501384408381029
+    second: Staff_Leg_AbyssStrike_2
+  - first:
+      213: -4514235305207200332
+    second: Staff_Leg_AbyssStrike_3
+  - first:
+      213: 6351399841254715487
+    second: Staff_Leg_AbyssStrike_4
+  - first:
+      213: -1165376487462763816
+    second: Staff_Leg_AbyssStrike_5
+  - first:
+      213: -7308590182758128716
+    second: Staff_Leg_AbyssStrike_6
+  - first:
+      213: -5253039672241242185
+    second: Staff_Leg_AbyssStrike_7
+  - first:
+      213: 2141699547887256766
+    second: Staff_Leg_AbyssStrike_8
+  - first:
+      213: 811779059229746945
+    second: Staff_Leg_AbyssStrike_9
+  - first:
+      213: -6635370382798097380
+    second: Staff_Leg_AbyssStrike_10
+  - first:
+      213: -9150296608378675368
+    second: Staff_Leg_AbyssStrike_11
+  - first:
+      213: -6887621825500995368
+    second: Staff_Leg_AbyssStrike_12
+  - first:
+      213: -7355349487161855163
+    second: Staff_Leg_AbyssStrike_13
+  - first:
+      213: -3012323037223091007
+    second: Staff_Leg_AbyssStrike_14
+  - first:
+      213: 6783829838574768837
+    second: Staff_Leg_AbyssStrike_15
+  - first:
+      213: -5087526475130930474
+    second: Staff_Leg_AbyssStrike_16
+  - first:
+      213: -8689168709214944855
+    second: Staff_Leg_AbyssStrike_17
+  - first:
+      213: 6734190278940113605
+    second: Staff_Leg_AbyssStrike_18
+  - first:
+      213: -1674727788917767688
+    second: Staff_Leg_AbyssStrike_19
+  - first:
+      213: -3565306619692359123
+    second: Staff_Leg_AbyssStrike_20
+  - first:
+      213: -8545562125847990356
+    second: Staff_Leg_AbyssStrike_21
+  - first:
+      213: -159794018184428019
+    second: Staff_Leg_AbyssStrike_22
+  - first:
+      213: -2027389257215433700
+    second: Staff_Leg_AbyssStrike_23
+  - first:
+      213: 7662945259680130114
+    second: Staff_Leg_AbyssStrike_24
+  - first:
+      213: -5642248814331159731
+    second: Staff_Leg_AbyssStrike_25
+  - first:
+      213: -9066508535034228780
+    second: Staff_Leg_AbyssStrike_26
+  - first:
+      213: 5505895547710450463
+    second: Staff_Leg_AbyssStrike_27
+  - first:
+      213: -3264036397789627720
+    second: Staff_Leg_AbyssStrike_28
+  - first:
+      213: 197726614420373800
+    second: Staff_Leg_AbyssStrike_29
+  - first:
+      213: -6942123597191117545
+    second: Staff_Leg_AbyssStrike_30
+  - first:
+      213: -2930517972409652448
+    second: Staff_Leg_AbyssStrike_31
+  - first:
+      213: 3400270365517887710
+    second: Staff_Leg_AbyssStrike_32
+  - first:
+      213: -4401828425520249732
+    second: Staff_Leg_AbyssStrike_33
+  - first:
+      213: 2628416108042205028
+    second: Staff_Leg_AbyssStrike_34
+  - first:
+      213: -5029863665033206996
+    second: Staff_Leg_AbyssStrike_35
+  - first:
+      213: -8607362031448688631
+    second: Staff_Leg_AbyssStrike_36
+  - first:
+      213: 4093585316127731969
+    second: Staff_Leg_AbyssStrike_37
+  - first:
+      213: 108078272514223631
+    second: Staff_Leg_AbyssStrike_38
+  - first:
+      213: 9006989089737212901
+    second: Staff_Leg_AbyssStrike_39
+  - first:
+      213: -1293821980795018163
+    second: Staff_Leg_AbyssStrike_40
+  - first:
+      213: 1408745518911678275
+    second: Staff_Leg_AbyssStrike_41
+  - first:
+      213: 3302532066558088900
+    second: Staff_Leg_AbyssStrike_42
+  - first:
+      213: 5372247755130053820
+    second: Staff_Leg_AbyssStrike_43
+  - first:
+      213: -2535741992888953642
+    second: Staff_Leg_AbyssStrike_44
+  - first:
+      213: 6521699950704368275
+    second: Staff_Leg_AbyssStrike_45
+  - first:
+      213: 9076237098028073158
+    second: Staff_Leg_AbyssStrike_46
+  - first:
+      213: -1690124791731863135
+    second: Staff_Leg_AbyssStrike_47
+  - first:
+      213: -7103725474954582471
+    second: Staff_Leg_AbyssStrike_48
+  - first:
+      213: 6019480176617850591
+    second: Staff_Leg_AbyssStrike_49
+  - first:
+      213: -7702754593874849183
+    second: Staff_Leg_AbyssStrike_50
+  - first:
+      213: -6829596410235961270
+    second: Staff_Leg_AbyssStrike_51
+  - first:
+      213: -8762660925206658484
+    second: Staff_Leg_AbyssStrike_52
+  - first:
+      213: 2299399785457874273
+    second: Staff_Leg_AbyssStrike_53
+  - first:
+      213: 7756727630971186990
+    second: Staff_Leg_AbyssStrike_54
+  - first:
+      213: -7981422947730561921
+    second: Staff_Leg_AbyssStrike_55
+  - first:
+      213: -804515857095739895
+    second: Staff_Leg_AbyssStrike_56
+  - first:
+      213: 2954352433082275793
+    second: Staff_Leg_AbyssStrike_57
+  - first:
+      213: 6261927587874085573
+    second: Staff_Leg_AbyssStrike_58
+  - first:
+      213: -5114531324235657103
+    second: Staff_Leg_AbyssStrike_59
+  - first:
+      213: 5621204379139666924
+    second: Staff_Leg_AbyssStrike_60
+  - first:
+      213: -7952165192249775293
+    second: Staff_Leg_AbyssStrike_61
+  - first:
+      213: 2924792636513220303
+    second: Staff_Leg_AbyssStrike_62
+  - first:
+      213: -2796189327055669079
+    second: Staff_Leg_AbyssStrike_63
+  - first:
+      213: 978375607429445176
+    second: Staff_Leg_AbyssStrike_64
+  - first:
+      213: 1991299778985102822
+    second: Staff_Leg_AbyssStrike_65
+  - first:
+      213: -5614494235146726676
+    second: Staff_Leg_AbyssStrike_66
+  - first:
+      213: 5954873894759467974
+    second: Staff_Leg_AbyssStrike_67
+  - first:
+      213: 5405812553261014212
+    second: Staff_Leg_AbyssStrike_68
+  - first:
+      213: 4592219803730603525
+    second: Staff_Leg_AbyssStrike_69
+  - first:
+      213: -95047911307685187
+    second: Staff_Leg_AbyssStrike_70
+  - first:
+      213: 5621153398332431220
+    second: Staff_Leg_AbyssStrike_71
+  - first:
+      213: -1792462014230340977
+    second: Staff_Leg_AbyssStrike_72
+  - first:
+      213: 1304277926237287632
+    second: Staff_Leg_AbyssStrike_73
+  - first:
+      213: -7852683937400170844
+    second: Staff_Leg_AbyssStrike_74
+  - first:
+      213: -536480447243983041
+    second: Staff_Leg_AbyssStrike_75
+  - first:
+      213: 5181290263334634063
+    second: Staff_Leg_AbyssStrike_76
+  - first:
+      213: 7432967332914682751
+    second: Staff_Leg_AbyssStrike_77
+  - first:
+      213: -3428604627240821738
+    second: Staff_Leg_AbyssStrike_78
+  - first:
+      213: -8536947225945853593
+    second: Staff_Leg_AbyssStrike_79
+  - first:
+      213: -8338487566550275453
+    second: Staff_Leg_AbyssStrike_80
+  - first:
+      213: -3017969189521593739
+    second: Staff_Leg_AbyssStrike_81
+  - first:
+      213: -5053978847904815583
+    second: Staff_Leg_AbyssStrike_82
+  - first:
+      213: 5887372424107881926
+    second: Staff_Leg_AbyssStrike_83
+  - first:
+      213: 2734144952792695990
+    second: Staff_Leg_AbyssStrike_84
+  - first:
+      213: 3076780485762060360
+    second: Staff_Leg_AbyssStrike_85
+  - first:
+      213: 4599004949910488163
+    second: Staff_Leg_AbyssStrike_86
+  - first:
+      213: 1511993969559317810
+    second: Staff_Leg_AbyssStrike_87
+  - first:
+      213: 2189028824836098612
+    second: Staff_Leg_AbyssStrike_88
+  - first:
+      213: 1628580787495585124
+    second: Staff_Leg_AbyssStrike_89
+  - first:
+      213: -7474392078788530080
+    second: Staff_Leg_AbyssStrike_90
+  - first:
+      213: 5955852522554995069
+    second: Staff_Leg_AbyssStrike_91
+  - first:
+      213: 8231686120193015340
+    second: Staff_Leg_AbyssStrike_92
+  - first:
+      213: 5937423254673909601
+    second: Staff_Leg_AbyssStrike_93
+  - first:
+      213: 1321564116882355667
+    second: Staff_Leg_AbyssStrike_94
+  - first:
+      213: 8554590416484660200
+    second: Staff_Leg_AbyssStrike_95
+  - first:
+      213: 5236254158342322232
+    second: Staff_Leg_AbyssStrike_96
+  - first:
+      213: 266969370445879969
+    second: Staff_Leg_AbyssStrike_97
+  - first:
+      213: 5309361364720753888
+    second: Staff_Leg_AbyssStrike_98
+  - first:
+      213: -7627285828730434367
+    second: Staff_Leg_AbyssStrike_99
+  - first:
+      213: -7719152980684505401
+    second: Staff_Leg_AbyssStrike_100
+  - first:
+      213: 1509504199316725801
+    second: Staff_Leg_AbyssStrike_101
+  - first:
+      213: 6664294604441576999
+    second: Staff_Leg_AbyssStrike_102
+  - first:
+      213: 4101758006692651275
+    second: Staff_Leg_AbyssStrike_103
+  - first:
+      213: 5104345822607700119
+    second: Staff_Leg_AbyssStrike_104
+  - first:
+      213: -8413746836946812640
+    second: Staff_Leg_AbyssStrike_105
+  - first:
+      213: 6159072584939507466
+    second: Staff_Leg_AbyssStrike_106
+  - first:
+      213: 8617464576479808955
+    second: Staff_Leg_AbyssStrike_107
+  - first:
+      213: 2334145834284307446
+    second: Staff_Leg_AbyssStrike_108
+  - first:
+      213: 1368173715564670396
+    second: Staff_Leg_AbyssStrike_109
+  - first:
+      213: 5766408827047538713
+    second: Staff_Leg_AbyssStrike_110
+  - first:
+      213: -6282629043027884809
+    second: Staff_Leg_AbyssStrike_111
+  - first:
+      213: -7825509053701751719
+    second: Staff_Leg_AbyssStrike_112
+  - first:
+      213: 7500907226069497307
+    second: Staff_Leg_AbyssStrike_113
+  - first:
+      213: 6840434197297138679
+    second: Staff_Leg_AbyssStrike_114
+  - first:
+      213: -7212165078109073751
+    second: Staff_Leg_AbyssStrike_115
+  - first:
+      213: -5368143000439333665
+    second: Staff_Leg_AbyssStrike_116
+  - first:
+      213: -8958499745257848009
+    second: Staff_Leg_AbyssStrike_117
+  - first:
+      213: -7050476491099709785
+    second: Staff_Leg_AbyssStrike_118
+  - first:
+      213: -8714783588121456266
+    second: Staff_Leg_AbyssStrike_119
+  - first:
+      213: 8560730247382304108
+    second: Staff_Leg_AbyssStrike_120
+  - first:
+      213: -4327481226301663656
+    second: Staff_Leg_AbyssStrike_121
+  - first:
+      213: 1804273074328328364
+    second: Staff_Leg_AbyssStrike_122
+  - first:
+      213: 5302512370377682757
+    second: Staff_Leg_AbyssStrike_123
+  - first:
+      213: 9005284620233789223
+    second: Staff_Leg_AbyssStrike_124
+  - first:
+      213: -6114911167839094870
+    second: Staff_Leg_AbyssStrike_125
+  - first:
+      213: 2360034474368484952
+    second: Staff_Leg_AbyssStrike_126
+  - first:
+      213: -3299831086750912970
+    second: Staff_Leg_AbyssStrike_127
+  - first:
+      213: -3526952352550251699
+    second: Staff_Leg_AbyssStrike_128
+  - first:
+      213: 3114940613917864136
+    second: Staff_Leg_AbyssStrike_129
+  - first:
+      213: -3503530227842493477
+    second: Staff_Leg_AbyssStrike_130
+  - first:
+      213: -6789411314171365822
+    second: Staff_Leg_AbyssStrike_131
+  - first:
+      213: 4306942270806198043
+    second: Staff_Leg_AbyssStrike_132
+  - first:
+      213: 7205906583730148259
+    second: Staff_Leg_AbyssStrike_133
+  - first:
+      213: -4862883792893634454
+    second: Staff_Leg_AbyssStrike_134
+  - first:
+      213: -579448448020684068
+    second: Staff_Leg_AbyssStrike_135
+  - first:
+      213: 5773709571751624727
+    second: Staff_Leg_AbyssStrike_136
+  - first:
+      213: -5165452699942341085
+    second: Staff_Leg_AbyssStrike_137
+  - first:
+      213: -2927290213923559546
+    second: Staff_Leg_AbyssStrike_138
+  - first:
+      213: 2716756646448856331
+    second: Staff_Leg_AbyssStrike_139
+  - first:
+      213: -7909702459508891974
+    second: Staff_Leg_AbyssStrike_140
+  - first:
+      213: -7883225458964703277
+    second: Staff_Leg_AbyssStrike_141
+  - first:
+      213: -8769398455725865121
+    second: Staff_Leg_AbyssStrike_142
+  - first:
+      213: -205110967213497106
+    second: Staff_Leg_AbyssStrike_143
+  - first:
+      213: 4821967736688039695
+    second: Staff_Leg_AbyssStrike_144
+  - first:
+      213: 5847889725480286263
+    second: Staff_Leg_AbyssStrike_145
+  - first:
+      213: 4626040719731507592
+    second: Staff_Leg_AbyssStrike_146
+  - first:
+      213: -8040485378507174400
+    second: Staff_Leg_AbyssStrike_147
+  - first:
+      213: 8248637533407834065
+    second: Staff_Leg_AbyssStrike_148
+  - first:
+      213: -5417835493989421065
+    second: Staff_Leg_AbyssStrike_149
+  - first:
+      213: -2753219669826034160
+    second: Staff_Leg_AbyssStrike_150
+  - first:
+      213: 7358053438249675758
+    second: Staff_Leg_AbyssStrike_151
+  - first:
+      213: -1040203450030333366
+    second: Staff_Leg_AbyssStrike_152
+  - first:
+      213: 6089408812624398172
+    second: Staff_Leg_AbyssStrike_153
+  - first:
+      213: -4018016554070071898
+    second: Staff_Leg_AbyssStrike_154
+  - first:
+      213: -7913775377759881229
+    second: Staff_Leg_AbyssStrike_155
+  - first:
+      213: 5295164895460019044
+    second: Staff_Leg_AbyssStrike_156
+  - first:
+      213: 6827136783459944432
+    second: Staff_Leg_AbyssStrike_157
+  - first:
+      213: -8310833739515488452
+    second: Staff_Leg_AbyssStrike_158
+  - first:
+      213: 4311783587823785743
+    second: Staff_Leg_AbyssStrike_159
+  - first:
+      213: 6208876741360607164
+    second: Staff_Leg_AbyssStrike_160
+  - first:
+      213: 8368804368020401024
+    second: Staff_Leg_AbyssStrike_161
+  - first:
+      213: -7463034725506635716
+    second: Staff_Leg_AbyssStrike_162
+  - first:
+      213: 3942228251036206627
+    second: Staff_Leg_AbyssStrike_163
+  - first:
+      213: -8373707549595890416
+    second: Staff_Leg_AbyssStrike_164
+  - first:
+      213: 5040845282399138002
+    second: Staff_Leg_AbyssStrike_165
+  - first:
+      213: 1500924678071912403
+    second: Staff_Leg_AbyssStrike_166
+  - first:
+      213: -2102967670965916266
+    second: Staff_Leg_AbyssStrike_167
+  - first:
+      213: 4470805793662825937
+    second: Staff_Leg_AbyssStrike_168
+  - first:
+      213: -1146908020979888439
+    second: Staff_Leg_AbyssStrike_169
+  - first:
+      213: -3576348796426917339
+    second: Staff_Leg_AbyssStrike_170
+  - first:
+      213: 1994234107038759299
+    second: Staff_Leg_AbyssStrike_171
+  - first:
+      213: -6695919364763942816
+    second: Staff_Leg_AbyssStrike_172
+  - first:
+      213: 1161195525634201219
+    second: Staff_Leg_AbyssStrike_173
+  - first:
+      213: 3248783743081611364
+    second: Staff_Leg_AbyssStrike_174
+  - first:
+      213: -5867440918089239070
+    second: Staff_Leg_AbyssStrike_175
+  - first:
+      213: 8112350776087330177
+    second: Staff_Leg_AbyssStrike_176
+  - first:
+      213: -3092150326425385720
+    second: Staff_Leg_AbyssStrike_177
+  - first:
+      213: 3674900435724988439
+    second: Staff_Leg_AbyssStrike_178
+  - first:
+      213: 6016947718214547688
+    second: Staff_Leg_AbyssStrike_179
+  - first:
+      213: -7570359136352324905
+    second: Staff_Leg_AbyssStrike_180
+  - first:
+      213: -348636323157043926
+    second: Staff_Leg_AbyssStrike_181
+  - first:
+      213: 1410720141539412242
+    second: Staff_Leg_AbyssStrike_182
+  - first:
+      213: -5911889915426929984
+    second: Staff_Leg_AbyssStrike_183
+  - first:
+      213: 953744752272353824
+    second: Staff_Leg_AbyssStrike_184
+  - first:
+      213: -7905034766947724654
+    second: Staff_Leg_AbyssStrike_185
+  - first:
+      213: -517734388864151235
+    second: Staff_Leg_AbyssStrike_186
+  - first:
+      213: 8211771865201610604
+    second: Staff_Leg_AbyssStrike_187
+  - first:
+      213: -4079885175016466804
+    second: Staff_Leg_AbyssStrike_188
+  - first:
+      213: 3657468339073562412
+    second: Staff_Leg_AbyssStrike_189
+  - first:
+      213: -1760104991107078340
+    second: Staff_Leg_AbyssStrike_190
+  - first:
+      213: 3099165234649861895
+    second: Staff_Leg_AbyssStrike_191
+  - first:
+      213: -2753417269935529118
+    second: Staff_Leg_AbyssStrike_192
+  - first:
+      213: -1632963572755983971
+    second: Staff_Leg_AbyssStrike_193
+  - first:
+      213: -3142500014676098329
+    second: Staff_Leg_AbyssStrike_194
+  - first:
+      213: -7283763781954460687
+    second: Staff_Leg_AbyssStrike_195
+  - first:
+      213: 8186911714226384376
+    second: Staff_Leg_AbyssStrike_196
+  - first:
+      213: -3917046816395491983
+    second: Staff_Leg_AbyssStrike_197
+  - first:
+      213: 6686266894743581886
+    second: Staff_Leg_AbyssStrike_198
+  - first:
+      213: -9082885017825087425
+    second: Staff_Leg_AbyssStrike_199
+  - first:
+      213: -3475405590445599086
+    second: Staff_Leg_AbyssStrike_200
+  - first:
+      213: -5931229318917152488
+    second: Staff_Leg_AbyssStrike_201
+  - first:
+      213: 6863222744320834998
+    second: Staff_Leg_AbyssStrike_202
+  - first:
+      213: -3522502966478969121
+    second: Staff_Leg_AbyssStrike_203
+  - first:
+      213: 373130249153038924
+    second: Staff_Leg_AbyssStrike_204
+  - first:
+      213: -1572427412772593628
+    second: Staff_Leg_AbyssStrike_205
+  - first:
+      213: 5524765742698689179
+    second: Staff_Leg_AbyssStrike_206
+  - first:
+      213: -1595363187740383406
+    second: Staff_Leg_AbyssStrike_207
+  - first:
+      213: -3687463160391887847
+    second: Staff_Leg_AbyssStrike_208
+  - first:
+      213: -2662056164761059570
+    second: Staff_Leg_AbyssStrike_209
+  - first:
+      213: 4262212456347083731
+    second: Staff_Leg_AbyssStrike_210
+  - first:
+      213: 369539585138874713
+    second: Staff_Leg_AbyssStrike_211
+  - first:
+      213: -6984876697082005593
+    second: Staff_Leg_AbyssStrike_212
+  - first:
+      213: -4385897692637167338
+    second: Staff_Leg_AbyssStrike_213
+  - first:
+      213: -5250389384348176543
+    second: Staff_Leg_AbyssStrike_214
+  - first:
+      213: -3139972044672473685
+    second: Staff_Leg_AbyssStrike_215
+  - first:
+      213: -3256453277445319874
+    second: Staff_Leg_AbyssStrike_216
+  - first:
+      213: -5073362523917178335
+    second: Staff_Leg_AbyssStrike_217
+  - first:
+      213: 7761983156110581034
+    second: Staff_Leg_AbyssStrike_218
+  - first:
+      213: -4739805837538909223
+    second: Staff_Leg_AbyssStrike_219
+  - first:
+      213: -2941004575187437153
+    second: Staff_Leg_AbyssStrike_220
+  - first:
+      213: -2562883574643843047
+    second: Staff_Leg_AbyssStrike_221
+  - first:
+      213: -6080998429467614333
+    second: Staff_Leg_AbyssStrike_222
+  - first:
+      213: 3527406842484553247
+    second: Staff_Leg_AbyssStrike_223
+  - first:
+      213: 3506920762285869595
+    second: Staff_Leg_AbyssStrike_224
+  - first:
+      213: -4811041430715348697
+    second: Staff_Leg_AbyssStrike_225
+  - first:
+      213: -8798407045129801076
+    second: Staff_Leg_AbyssStrike_226
+  - first:
+      213: 3713252986786815460
+    second: Staff_Leg_AbyssStrike_227
+  - first:
+      213: 3019625723115349431
+    second: Staff_Leg_AbyssStrike_228
+  - first:
+      213: 684007422339739895
+    second: Staff_Leg_AbyssStrike_229
+  - first:
+      213: 5284725153760960094
+    second: Staff_Leg_AbyssStrike_230
+  - first:
+      213: 7666407032369966489
+    second: Staff_Leg_AbyssStrike_231
+  - first:
+      213: 5191604440390842709
+    second: Staff_Leg_AbyssStrike_232
+  - first:
+      213: -2644233503625645091
+    second: Staff_Leg_AbyssStrike_233
+  - first:
+      213: 8018591850377704162
+    second: Staff_Leg_AbyssStrike_234
+  - first:
+      213: 4986820225926097265
+    second: Staff_Leg_AbyssStrike_235
+  - first:
+      213: -1170847074652138990
+    second: Staff_Leg_AbyssStrike_236
+  - first:
+      213: 4527138177314133881
+    second: Staff_Leg_AbyssStrike_237
+  - first:
+      213: -3421682534180626633
+    second: Staff_Leg_AbyssStrike_238
+  - first:
+      213: 1403919005958862457
+    second: Staff_Leg_AbyssStrike_239
+  - first:
+      213: -2552622025292386763
+    second: Staff_Leg_AbyssStrike_240
+  - first:
+      213: -3626329098000933820
+    second: Staff_Leg_AbyssStrike_241
+  - first:
+      213: 3106012977666380527
+    second: Staff_Leg_AbyssStrike_242
+  - first:
+      213: -3822991927955693886
+    second: Staff_Leg_AbyssStrike_243
+  - first:
+      213: 3202187354634690584
+    second: Staff_Leg_AbyssStrike_244
+  - first:
+      213: 2331632306353069868
+    second: Staff_Leg_AbyssStrike_245
+  - first:
+      213: -8243989549801838311
+    second: Staff_Leg_AbyssStrike_246
+  - first:
+      213: -4133347609494403055
+    second: Staff_Leg_AbyssStrike_247
+  - first:
+      213: -7583908237507207904
+    second: Staff_Leg_AbyssStrike_248
+  - first:
+      213: -5088880793762622204
+    second: Staff_Leg_AbyssStrike_249
+  - first:
+      213: 3173361746386347320
+    second: Staff_Leg_AbyssStrike_250
+  - first:
+      213: 7033675548870147770
+    second: Staff_Leg_AbyssStrike_251
+  - first:
+      213: 5643820367965959319
+    second: Staff_Leg_AbyssStrike_252
+  - first:
+      213: 1654054973961843766
+    second: Staff_Leg_AbyssStrike_253
+  - first:
+      213: 390825726340797824
+    second: Staff_Leg_AbyssStrike_254
+  - first:
+      213: 2218794517411128583
+    second: Staff_Leg_AbyssStrike_255
+  - first:
+      213: -5030654784019097594
+    second: Staff_Leg_AbyssStrike_256
+  - first:
+      213: 7605634341861756068
+    second: Staff_Leg_AbyssStrike_257
+  - first:
+      213: -3114672655739882306
+    second: Staff_Leg_AbyssStrike_258
+  - first:
+      213: 6796641228726518313
+    second: Staff_Leg_AbyssStrike_259
+  - first:
+      213: -1692266246512551257
+    second: Staff_Leg_AbyssStrike_260
+  - first:
+      213: 3131234705026652266
+    second: Staff_Leg_AbyssStrike_261
+  - first:
+      213: -1904320966061420696
+    second: Staff_Leg_AbyssStrike_262
+  - first:
+      213: 8555311571563689404
+    second: Staff_Leg_AbyssStrike_263
+  - first:
+      213: 9181432442860059724
+    second: Staff_Leg_AbyssStrike_264
+  - first:
+      213: -8549863414387652459
+    second: Staff_Leg_AbyssStrike_265
+  - first:
+      213: -2981555666132633066
+    second: Staff_Leg_AbyssStrike_266
+  - first:
+      213: -9189642691633122662
+    second: Staff_Leg_AbyssStrike_267
+  - first:
+      213: 7737000270124543036
+    second: Staff_Leg_AbyssStrike_268
+  - first:
+      213: -726691246779719844
+    second: Staff_Leg_AbyssStrike_269
+  - first:
+      213: -7893623418543817001
+    second: Staff_Leg_AbyssStrike_270
+  - first:
+      213: -2744628982660892657
+    second: Staff_Leg_AbyssStrike_271
+  - first:
+      213: -8476307389003548699
+    second: Staff_Leg_AbyssStrike_272
+  - first:
+      213: 8371443461368721725
+    second: Staff_Leg_AbyssStrike_273
+  - first:
+      213: 8665589302517825002
+    second: Staff_Leg_AbyssStrike_274
+  - first:
+      213: -3531805464519437369
+    second: Staff_Leg_AbyssStrike_275
+  - first:
+      213: 4709120266135414609
+    second: Staff_Leg_AbyssStrike_276
+  - first:
+      213: 7566200818213969899
+    second: Staff_Leg_AbyssStrike_277
+  - first:
+      213: -5597123900167049731
+    second: Staff_Leg_AbyssStrike_278
+  - first:
+      213: -6382325065340982795
+    second: Staff_Leg_AbyssStrike_279
+  - first:
+      213: 6862247691508840401
+    second: Staff_Leg_AbyssStrike_280
+  - first:
+      213: 7350768611076345018
+    second: Staff_Leg_AbyssStrike_281
+  - first:
+      213: 7115436320013539114
+    second: Staff_Leg_AbyssStrike_282
+  - first:
+      213: 148015662070708893
+    second: Staff_Leg_AbyssStrike_283
+  - first:
+      213: -5465568667269168084
+    second: Staff_Leg_AbyssStrike_284
+  - first:
+      213: -9213968358240892242
+    second: Staff_Leg_AbyssStrike_285
+  - first:
+      213: -1550753555322712301
+    second: Staff_Leg_AbyssStrike_286
+  - first:
+      213: -7743180034086649951
+    second: Staff_Leg_AbyssStrike_287
+  - first:
+      213: -7587001620002143249
+    second: Staff_Leg_AbyssStrike_288
+  - first:
+      213: -806852758344001122
+    second: Staff_Leg_AbyssStrike_289
+  - first:
+      213: 5408118296051147709
+    second: Staff_Leg_AbyssStrike_290
+  - first:
+      213: 8006659519749693060
+    second: Staff_Leg_AbyssStrike_291
+  - first:
+      213: 8648545581285655388
+    second: Staff_Leg_AbyssStrike_292
+  - first:
+      213: 7015669532685548476
+    second: Staff_Leg_AbyssStrike_293
+  - first:
+      213: -7267475142024357150
+    second: Staff_Leg_AbyssStrike_294
+  - first:
+      213: -4494595522624134374
+    second: Staff_Leg_AbyssStrike_295
+  - first:
+      213: -7314470988094736825
+    second: Staff_Leg_AbyssStrike_296
+  - first:
+      213: 6168267514060001592
+    second: Staff_Leg_AbyssStrike_297
+  - first:
+      213: 7910549257170010843
+    second: Staff_Leg_AbyssStrike_298
+  - first:
+      213: -6763503368954625616
+    second: Staff_Leg_AbyssStrike_299
+  - first:
+      213: -85466107059374561
+    second: Staff_Leg_AbyssStrike_300
+  - first:
+      213: -8811252268055350496
+    second: Staff_Leg_AbyssStrike_301
+  - first:
+      213: -8734280750092875652
+    second: Staff_Leg_AbyssStrike_302
+  - first:
+      213: 8188327136272634569
+    second: Staff_Leg_AbyssStrike_303
+  - first:
+      213: -2484671693966369107
+    second: Staff_Leg_AbyssStrike_304
+  - first:
+      213: 8984648088625645436
+    second: Staff_Leg_AbyssStrike_305
+  - first:
+      213: -2285732678588111252
+    second: Staff_Leg_AbyssStrike_306
+  - first:
+      213: 7166997404803779208
+    second: Staff_Leg_AbyssStrike_307
+  - first:
+      213: 3823513891512158806
+    second: Staff_Leg_AbyssStrike_308
+  - first:
+      213: -6787544020024062115
+    second: Staff_Leg_AbyssStrike_309
+  - first:
+      213: 4514076252742238636
+    second: Staff_Leg_AbyssStrike_310
+  - first:
+      213: 4648806706022557837
+    second: Staff_Leg_AbyssStrike_311
+  - first:
+      213: 8577111765309997055
+    second: Staff_Leg_AbyssStrike_312
+  - first:
+      213: -3989608776692436395
+    second: Staff_Leg_AbyssStrike_313
+  - first:
+      213: 8220554021364263680
+    second: Staff_Leg_AbyssStrike_314
+  - first:
+      213: 1824273551765643926
+    second: Staff_Leg_AbyssStrike_315
+  - first:
+      213: 5786751453434350795
+    second: Staff_Leg_AbyssStrike_316
+  - first:
+      213: -710346995854102939
+    second: Staff_Leg_AbyssStrike_317
+  - first:
+      213: -3517916953143307944
+    second: Staff_Leg_AbyssStrike_318
+  - first:
+      213: 1780446297018688172
+    second: Staff_Leg_AbyssStrike_319
+  - first:
+      213: 1308654775802052733
+    second: Staff_Leg_AbyssStrike_320
+  - first:
+      213: 2099101697427147182
+    second: Staff_Leg_AbyssStrike_321
+  - first:
+      213: 5205686997782057142
+    second: Staff_Leg_AbyssStrike_322
+  - first:
+      213: -3730466281080224165
+    second: Staff_Leg_AbyssStrike_323
+  - first:
+      213: 1362934339310338587
+    second: Staff_Leg_AbyssStrike_324
+  - first:
+      213: 1581240799690598385
+    second: Staff_Leg_AbyssStrike_325
+  - first:
+      213: 7734957452469759940
+    second: Staff_Leg_AbyssStrike_326
+  - first:
+      213: -8375444113590848509
+    second: Staff_Leg_AbyssStrike_327
+  - first:
+      213: -7298326767484134505
+    second: Staff_Leg_AbyssStrike_328
+  - first:
+      213: 2180772091360766557
+    second: Staff_Leg_AbyssStrike_329
+  - first:
+      213: -1957259070150599089
+    second: Staff_Leg_AbyssStrike_330
+  - first:
+      213: -6556948197322054031
+    second: Staff_Leg_AbyssStrike_331
+  - first:
+      213: -3532304440413434309
+    second: Staff_Leg_AbyssStrike_332
+  - first:
+      213: 4441981423766028644
+    second: Staff_Leg_AbyssStrike_333
+  - first:
+      213: -4993643208794647520
+    second: Staff_Leg_AbyssStrike_334
+  - first:
+      213: 5209695135579576214
+    second: Staff_Leg_AbyssStrike_335
+  - first:
+      213: -8652895357341577543
+    second: Staff_Leg_AbyssStrike_336
+  - first:
+      213: -4631517885014466997
+    second: Staff_Leg_AbyssStrike_337
+  - first:
+      213: -2823938505181767233
+    second: Staff_Leg_AbyssStrike_338
+  - first:
+      213: 1033243691198036387
+    second: Staff_Leg_AbyssStrike_339
+  - first:
+      213: -8665062372513030337
+    second: Staff_Leg_AbyssStrike_340
+  - first:
+      213: -845498418189432648
+    second: Staff_Leg_AbyssStrike_341
+  - first:
+      213: 2295783454334168932
+    second: Staff_Leg_AbyssStrike_342
+  - first:
+      213: -465985919581295811
+    second: Staff_Leg_AbyssStrike_343
+  - first:
+      213: 9058537753390021988
+    second: Staff_Leg_AbyssStrike_344
+  - first:
+      213: 8690737977400729079
+    second: Staff_Leg_AbyssStrike_345
+  - first:
+      213: -2253039206834436509
+    second: Staff_Leg_AbyssStrike_346
+  - first:
+      213: 2585619269598340880
+    second: Staff_Leg_AbyssStrike_347
+  - first:
+      213: 2040616896578911680
+    second: Staff_Leg_AbyssStrike_348
+  - first:
+      213: 2874186081924492571
+    second: Staff_Leg_AbyssStrike_349
+  - first:
+      213: -8892682115265310073
+    second: Staff_Leg_AbyssStrike_350
+  - first:
+      213: -9090567445798240979
+    second: Staff_Leg_AbyssStrike_351
+  - first:
+      213: -7636576272738237610
+    second: Staff_Leg_AbyssStrike_352
+  - first:
+      213: 5449786194166577426
+    second: Staff_Leg_AbyssStrike_353
+  - first:
+      213: -4034625156104979624
+    second: Staff_Leg_AbyssStrike_354
+  - first:
+      213: -1563371818373619719
+    second: Staff_Leg_AbyssStrike_355
+  - first:
+      213: -6785046760828099498
+    second: Staff_Leg_AbyssStrike_356
+  - first:
+      213: -6227198701783680991
+    second: Staff_Leg_AbyssStrike_357
+  - first:
+      213: -1869160689217259123
+    second: Staff_Leg_AbyssStrike_358
+  - first:
+      213: -5856513157552937233
+    second: Staff_Leg_AbyssStrike_359
+  - first:
+      213: 2341139326129986272
+    second: Staff_Leg_AbyssStrike_360
+  - first:
+      213: 42113340416364970
+    second: Staff_Leg_AbyssStrike_361
+  - first:
+      213: -3159293957405170504
+    second: Staff_Leg_AbyssStrike_362
+  - first:
+      213: 1357440381440867014
+    second: Staff_Leg_AbyssStrike_363
+  - first:
+      213: 8121298268233706085
+    second: Staff_Leg_AbyssStrike_364
+  - first:
+      213: 3361802478170607578
+    second: Staff_Leg_AbyssStrike_365
+  - first:
+      213: 1730478733897224252
+    second: Staff_Leg_AbyssStrike_366
+  - first:
+      213: -6417945098293629038
+    second: Staff_Leg_AbyssStrike_367
+  - first:
+      213: 4261200225888597801
+    second: Staff_Leg_AbyssStrike_368
+  - first:
+      213: 1105762847414353005
+    second: Staff_Leg_AbyssStrike_369
+  - first:
+      213: -302628267918209858
+    second: Staff_Leg_AbyssStrike_370
+  - first:
+      213: -4738375687451116316
+    second: Staff_Leg_AbyssStrike_371
+  - first:
+      213: -2912918573925807836
+    second: Staff_Leg_AbyssStrike_372
+  - first:
+      213: 6910398865070188484
+    second: Staff_Leg_AbyssStrike_373
+  - first:
+      213: 7907546322619779312
+    second: Staff_Leg_AbyssStrike_374
+  - first:
+      213: -8942207977694119561
+    second: Staff_Leg_AbyssStrike_375
+  - first:
+      213: -3471068458901723370
+    second: Staff_Leg_AbyssStrike_376
+  - first:
+      213: 5957318213985858124
+    second: Staff_Leg_AbyssStrike_377
+  - first:
+      213: 7536154222788136657
+    second: Staff_Leg_AbyssStrike_378
+  - first:
+      213: -1060469756744566616
+    second: Staff_Leg_AbyssStrike_379
+  - first:
+      213: 3979382095114788334
+    second: Staff_Leg_AbyssStrike_380
+  - first:
+      213: -5058153905064878014
+    second: Staff_Leg_AbyssStrike_381
+  - first:
+      213: -5551915374322884247
+    second: Staff_Leg_AbyssStrike_382
+  - first:
+      213: 4840663819781165755
+    second: Staff_Leg_AbyssStrike_383
+  - first:
+      213: -5296167360121792596
+    second: Staff_Leg_AbyssStrike_384
+  - first:
+      213: 3721266567516886368
+    second: Staff_Leg_AbyssStrike_385
+  - first:
+      213: 5186382158047013021
+    second: Staff_Leg_AbyssStrike_386
+  - first:
+      213: -714737012374067328
+    second: Staff_Leg_AbyssStrike_387
+  - first:
+      213: -5166698549179261348
+    second: Staff_Leg_AbyssStrike_388
+  - first:
+      213: 7032895958394407882
+    second: Staff_Leg_AbyssStrike_389
+  - first:
+      213: -1063453278561448254
+    second: Staff_Leg_AbyssStrike_390
+  - first:
+      213: 961924497699523573
+    second: Staff_Leg_AbyssStrike_391
+  - first:
+      213: 576727803273934540
+    second: Staff_Leg_AbyssStrike_392
+  - first:
+      213: -8191106218202815790
+    second: Staff_Leg_AbyssStrike_393
+  - first:
+      213: -7006221316160312791
+    second: Staff_Leg_AbyssStrike_394
+  - first:
+      213: 7379058833662190389
+    second: Staff_Leg_AbyssStrike_395
+  - first:
+      213: 6051661758753546478
+    second: Staff_Leg_AbyssStrike_396
+  - first:
+      213: 6672074982997407349
+    second: Staff_Leg_AbyssStrike_397
+  - first:
+      213: -6084734165971694246
+    second: Staff_Leg_AbyssStrike_398
+  - first:
+      213: -1284377477694476683
+    second: Staff_Leg_AbyssStrike_399
+  - first:
+      213: -5237928017772946670
+    second: Staff_Leg_AbyssStrike_400
+  - first:
+      213: -6637395386262960961
+    second: Staff_Leg_AbyssStrike_401
+  - first:
+      213: 6027306690299119757
+    second: Staff_Leg_AbyssStrike_402
+  - first:
+      213: 6655926840188327107
+    second: Staff_Leg_AbyssStrike_403
+  - first:
+      213: -4907556153844731622
+    second: Staff_Leg_AbyssStrike_404
+  - first:
+      213: -757586167648348125
+    second: Staff_Leg_AbyssStrike_405
+  - first:
+      213: -1616173085824848229
+    second: Staff_Leg_AbyssStrike_406
+  - first:
+      213: -8959880606451562001
+    second: Staff_Leg_AbyssStrike_407
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca7f94447d1e78545a81117de8ccb033
+      internalID: 1595212620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_001
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21dfe973134a67e4684a53426b7e7abe
+      internalID: 975414899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_002
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2baecd0a83e74c848a8ee725382f912f
+      internalID: -1633476807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_003
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc0dd604dac92b24e8c7228ba5e4b1b9
+      internalID: -1894684994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_004
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6723f085a4a6e2c4d831bf15d5797f59
+      internalID: -1215316152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_005
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03b7553540dd2394388636023ac49f52
+      internalID: 745143832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_006
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 069fb42f102f57f43a58301eb57f4c28
+      internalID: -1102235219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_007
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cac7d4063e1ea44b8d0532db03499f1
+      internalID: -1572694890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_008
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b41ed587191a782428828a9d3c9a5b72
+      internalID: -815909321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_009
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59f2cd3a8cf3db4428e3f959c28f88e0
+      internalID: 1111361015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_010
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 2112
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27382fa8f5b2ed54a96859cac3c4c4e7
+      internalID: 1811301555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56585c4c316285445b6cc598f68bfb3d
+      internalID: -1806794404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_012
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d79ca6579aca2d047b07029ab38bd073
+      internalID: 962508256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_013
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eef39e4be1d71ff4fb22b7de5ad0efab
+      internalID: 616196558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_014
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58570329377effd46b8a0b96f465d04e
+      internalID: -124866493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_015
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd90c51e614859a47b70b25160e7eafd
+      internalID: -234878500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_016
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33e659389baaa414ca756ce6270bc41c
+      internalID: 2002249792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_017
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5234f9fc2eeef54f9f26e308458ae2d
+      internalID: 500014893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_018
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71a7a7eb21b8839438881ad2fb19badb
+      internalID: 1789135761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_019
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6eda5ba265bcb1543af70786d3eb44eb
+      internalID: -1791965630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_020
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8046719f16fb07a44aed929da22b0019
+      internalID: 1060917687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_021
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1848
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08c2912658716724486258b2be8d99bd
+      internalID: 1038469610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f8c46a81dc3a394e82b1b7fe0f906e4
+      internalID: -1644652013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_023
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b96906f03b3a486498fe69cc416a29e0
+      internalID: -1213359003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_024
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0acd24b4d6bb0de4c95f1a97738a7ae2
+      internalID: -768784698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_025
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01cc102fbecf08e42b3e564009719696
+      internalID: -76854663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_026
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3147182a7b7af94f85e8dcd3184dd6e
+      internalID: -2069910533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_027
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd7e641d1563480458eb3563b1586ea0
+      internalID: -1822307320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_028
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87a201efc15dac84b9a40cdb7c589188
+      internalID: -409597532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_029
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f9b85d4c08cd064a85b32b1ca1240aa
+      internalID: -1330108776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_030
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f996db736b46ed45bdaae6d1546a8b4
+      internalID: -1141541491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_031
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b0c0aa3a912a26418af880637b7f484
+      internalID: -998718348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_032
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1584
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f61fc9640aa13545b46184c405ea464
+      internalID: -1428418589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_033
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b2b3cd7e2665004aaf74ee1fbbd016c
+      internalID: -948576964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_034
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a6c4e92756827042b0406a1c4c709fe
+      internalID: 538233732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_035
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05ef0913a5bf3d54d95847644ff807f8
+      internalID: -409169241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_036
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d24ee68fc47d8342864c6e2d9f7cba0
+      internalID: 388907648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_037
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93069ff1e702c78468d3a171a6b043e7
+      internalID: 17841519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_038
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 408ec8272956bbb489003e6f73ba8f37
+      internalID: -299874743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_039
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fca77312de70be439e1e889f4266839
+      internalID: 113887057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_040
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7918ac510481aa842b575f831646e3aa
+      internalID: 2092125528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_041
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 007f87d48239f3f418c62e075d5066fb
+      internalID: 715826080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_042
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b1d60e4203d48242b67878ccaf23340
+      internalID: 2072358410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_043
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1320
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d356268364a7b084c84dc13a97bd3265
+      internalID: -207728086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0f06eedd3a97de42b077c69a0d4faca
+      internalID: 1165623577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_045
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c6b63fdd4cebde4faa46e7988d2f3f5
+      internalID: 246527550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_046
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b5a70b70eafe1542a000459e6df5905
+      internalID: -422347013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_047
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da3b9974c47497347ab7f6fd048880b3
+      internalID: 188184174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_048
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b5aedb96eaebef4aad1af34271531d1
+      internalID: 95605334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_049
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3145f9b0e17bd84eb06cf41e2373cf0
+      internalID: 1597621098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_050
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ddc974185e1a5347965174c4fb28acf
+      internalID: -1533834846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_051
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c93453c9b380bbd4dbcc729d57f57a9e
+      internalID: -896862293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_052
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b2140d67e356bb4588ac1986259c617
+      internalID: 1624924710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_053
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64371822769773d4c85c88518bc4eacb
+      internalID: 512924221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_054
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1056
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 681e10629cd034f4189005f7d1595917
+      internalID: -873311089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff2facc49f46ed0489d3340b0175c08f
+      internalID: -1514941502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_056
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b10d3d3baad5bac4faed2332290c6c2f
+      internalID: -1462287404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_057
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd89964142e919d469748ceb1ebcc37c
+      internalID: -1956221630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_058
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffc5ceddb2f5e8e469283647793a171a
+      internalID: -1442236287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_059
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6bb20ac55974a241a978d8f21c117a1
+      internalID: 694436929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_060
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30b5f2f36d598bb4697fc20f5d686207
+      internalID: -2070290950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_061
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c384235c40ae2ba418cd8ffc4b9866c3
+      internalID: 2102086113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_062
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1053e56b6ca9cb6489c9a1957fdd7815
+      internalID: 192409756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_063
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 733ef1664255d09459c55167e3049a28
+      internalID: 1079980800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_064
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e639090d4822e14b9271d139a745368
+      internalID: -1113996241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_065
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 792
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fe38bc8bcd00a141842ff2e62fea7b0
+      internalID: -185580196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c425958c935d17e4a9c114ebfd4fa643
+      internalID: -2109246944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_067
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23cb18a09bf82874db08bd80e21d4c42
+      internalID: -28442228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_068
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d797da773c47bd41bb382e5b06accad
+      internalID: 687720485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_069
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 894bd27e5095ffc418b3a4aaddc95efb
+      internalID: -934682779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_070
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14c758c7065d1124e919642c341576a8
+      internalID: -446035928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_071
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92f4982ae17bdc6418a433645d4d4fb5
+      internalID: -1658913949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_072
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 051f4c6b56f7eba4686dd973a342c49a
+      internalID: 770225201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_073
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e15642dc3f33b5b43aebb99932385d2e
+      internalID: 1568570249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_074
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecce97b4af444c447adf8dc53473c298
+      internalID: 752495036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_075
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eadcdda92b8e1a048ac99c35b9440fcd
+      internalID: -2090174441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_076
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 528
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00cc8e413b348aa47bce84f49d3df6e2
+      internalID: 1837037177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cb7c1599bb0ddc4ab440f4807cf4396
+      internalID: 1022615966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_078
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e423e02e6c06b7a4ab659994cb553aa0
+      internalID: 681867006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_079
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c3c90048fd8022489c3dba5a8c5d805
+      internalID: -1659849794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_080
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ca959fd03425cd4f959c4c01e0094ba
+      internalID: -941639294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_081
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f81496c65fe9334bac0cf4f266951fa
+      internalID: -138790388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_082
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02b848c4e6225ce498eaeebdad9e59ff
+      internalID: 1202839465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_083
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 293d96a555eb4264e93f15db0159b6c9
+      internalID: -518046247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_084
+      rect:
+        serializedVersion: 2
+        x: 1680
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f0eb3f04d3a3d141879e862130cf9d8
+      internalID: -534632330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_085
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f130b97075aea04593c6817b0e8a587
+      internalID: 1852174898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_086
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b0222cba0fc8df44b9712c2c0913098
+      internalID: 338449782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_087
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 264
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62716c796ce34e043ac785191f302916
+      internalID: -1504397858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 455ded97fb1bf4347a7d70bbf8d47465
+      internalID: -1733083593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_089
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb0970c81331714eaaeac990ad65967
+      internalID: 1753116679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_AbyssStrike_090
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 240
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5, y: 0.13636364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bb3b4769ccc15e4ba08eb74e23ee377
+      internalID: 2049506599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d81c69130b116ea4cba2d14e09368ad2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Leg_AbyssStrike_0: -9079600819662198986
+      Staff_Leg_AbyssStrike_000: 1595212620
+      Staff_Leg_AbyssStrike_001: 975414899
+      Staff_Leg_AbyssStrike_002: -1633476807
+      Staff_Leg_AbyssStrike_003: -1894684994
+      Staff_Leg_AbyssStrike_004: -1215316152
+      Staff_Leg_AbyssStrike_005: 745143832
+      Staff_Leg_AbyssStrike_006: -1102235219
+      Staff_Leg_AbyssStrike_007: -1572694890
+      Staff_Leg_AbyssStrike_008: -815909321
+      Staff_Leg_AbyssStrike_009: 1111361015
+      Staff_Leg_AbyssStrike_010: 1811301555
+      Staff_Leg_AbyssStrike_011: -1806794404
+      Staff_Leg_AbyssStrike_012: 962508256
+      Staff_Leg_AbyssStrike_013: 616196558
+      Staff_Leg_AbyssStrike_014: -124866493
+      Staff_Leg_AbyssStrike_015: -234878500
+      Staff_Leg_AbyssStrike_016: 2002249792
+      Staff_Leg_AbyssStrike_017: 500014893
+      Staff_Leg_AbyssStrike_018: 1789135761
+      Staff_Leg_AbyssStrike_019: -1791965630
+      Staff_Leg_AbyssStrike_020: 1060917687
+      Staff_Leg_AbyssStrike_021: 1038469610
+      Staff_Leg_AbyssStrike_022: -1644652013
+      Staff_Leg_AbyssStrike_023: -1213359003
+      Staff_Leg_AbyssStrike_024: -768784698
+      Staff_Leg_AbyssStrike_025: -76854663
+      Staff_Leg_AbyssStrike_026: -2069910533
+      Staff_Leg_AbyssStrike_027: -1822307320
+      Staff_Leg_AbyssStrike_028: -409597532
+      Staff_Leg_AbyssStrike_029: -1330108776
+      Staff_Leg_AbyssStrike_030: -1141541491
+      Staff_Leg_AbyssStrike_031: -998718348
+      Staff_Leg_AbyssStrike_032: -1428418589
+      Staff_Leg_AbyssStrike_033: -948576964
+      Staff_Leg_AbyssStrike_034: 538233732
+      Staff_Leg_AbyssStrike_035: -409169241
+      Staff_Leg_AbyssStrike_036: 388907648
+      Staff_Leg_AbyssStrike_037: 17841519
+      Staff_Leg_AbyssStrike_038: -299874743
+      Staff_Leg_AbyssStrike_039: 113887057
+      Staff_Leg_AbyssStrike_040: 2092125528
+      Staff_Leg_AbyssStrike_041: 715826080
+      Staff_Leg_AbyssStrike_042: 2072358410
+      Staff_Leg_AbyssStrike_043: -207728086
+      Staff_Leg_AbyssStrike_044: 1165623577
+      Staff_Leg_AbyssStrike_045: 246527550
+      Staff_Leg_AbyssStrike_046: -422347013
+      Staff_Leg_AbyssStrike_047: 188184174
+      Staff_Leg_AbyssStrike_048: 95605334
+      Staff_Leg_AbyssStrike_049: 1597621098
+      Staff_Leg_AbyssStrike_050: -1533834846
+      Staff_Leg_AbyssStrike_051: -896862293
+      Staff_Leg_AbyssStrike_052: 1624924710
+      Staff_Leg_AbyssStrike_053: 512924221
+      Staff_Leg_AbyssStrike_054: -873311089
+      Staff_Leg_AbyssStrike_055: -1514941502
+      Staff_Leg_AbyssStrike_056: -1462287404
+      Staff_Leg_AbyssStrike_057: -1956221630
+      Staff_Leg_AbyssStrike_058: -1442236287
+      Staff_Leg_AbyssStrike_059: 694436929
+      Staff_Leg_AbyssStrike_060: -2070290950
+      Staff_Leg_AbyssStrike_061: 2102086113
+      Staff_Leg_AbyssStrike_062: 192409756
+      Staff_Leg_AbyssStrike_063: 1079980800
+      Staff_Leg_AbyssStrike_064: -1113996241
+      Staff_Leg_AbyssStrike_065: -185580196
+      Staff_Leg_AbyssStrike_066: -2109246944
+      Staff_Leg_AbyssStrike_067: -28442228
+      Staff_Leg_AbyssStrike_068: 687720485
+      Staff_Leg_AbyssStrike_069: -934682779
+      Staff_Leg_AbyssStrike_070: -446035928
+      Staff_Leg_AbyssStrike_071: -1658913949
+      Staff_Leg_AbyssStrike_072: 770225201
+      Staff_Leg_AbyssStrike_073: 1568570249
+      Staff_Leg_AbyssStrike_074: 752495036
+      Staff_Leg_AbyssStrike_075: -2090174441
+      Staff_Leg_AbyssStrike_076: 1837037177
+      Staff_Leg_AbyssStrike_077: 1022615966
+      Staff_Leg_AbyssStrike_078: 681867006
+      Staff_Leg_AbyssStrike_079: -1659849794
+      Staff_Leg_AbyssStrike_080: -941639294
+      Staff_Leg_AbyssStrike_081: -138790388
+      Staff_Leg_AbyssStrike_082: 1202839465
+      Staff_Leg_AbyssStrike_083: -518046247
+      Staff_Leg_AbyssStrike_084: -534632330
+      Staff_Leg_AbyssStrike_085: 1852174898
+      Staff_Leg_AbyssStrike_086: 338449782
+      Staff_Leg_AbyssStrike_087: -1504397858
+      Staff_Leg_AbyssStrike_088: -1733083593
+      Staff_Leg_AbyssStrike_089: 1753116679
+      Staff_Leg_AbyssStrike_090: 2049506599
+      Staff_Leg_AbyssStrike_1: -3011455653311410453
+      Staff_Leg_AbyssStrike_10: -6635370382798097380
+      Staff_Leg_AbyssStrike_100: -7719152980684505401
+      Staff_Leg_AbyssStrike_101: 1509504199316725801
+      Staff_Leg_AbyssStrike_102: 6664294604441576999
+      Staff_Leg_AbyssStrike_103: 4101758006692651275
+      Staff_Leg_AbyssStrike_104: 5104345822607700119
+      Staff_Leg_AbyssStrike_105: -8413746836946812640
+      Staff_Leg_AbyssStrike_106: 6159072584939507466
+      Staff_Leg_AbyssStrike_107: 8617464576479808955
+      Staff_Leg_AbyssStrike_108: 2334145834284307446
+      Staff_Leg_AbyssStrike_109: 1368173715564670396
+      Staff_Leg_AbyssStrike_11: -9150296608378675368
+      Staff_Leg_AbyssStrike_110: 5766408827047538713
+      Staff_Leg_AbyssStrike_111: -6282629043027884809
+      Staff_Leg_AbyssStrike_112: -7825509053701751719
+      Staff_Leg_AbyssStrike_113: 7500907226069497307
+      Staff_Leg_AbyssStrike_114: 6840434197297138679
+      Staff_Leg_AbyssStrike_115: -7212165078109073751
+      Staff_Leg_AbyssStrike_116: -5368143000439333665
+      Staff_Leg_AbyssStrike_117: -8958499745257848009
+      Staff_Leg_AbyssStrike_118: -7050476491099709785
+      Staff_Leg_AbyssStrike_119: -8714783588121456266
+      Staff_Leg_AbyssStrike_12: -6887621825500995368
+      Staff_Leg_AbyssStrike_120: 8560730247382304108
+      Staff_Leg_AbyssStrike_121: -4327481226301663656
+      Staff_Leg_AbyssStrike_122: 1804273074328328364
+      Staff_Leg_AbyssStrike_123: 5302512370377682757
+      Staff_Leg_AbyssStrike_124: 9005284620233789223
+      Staff_Leg_AbyssStrike_125: -6114911167839094870
+      Staff_Leg_AbyssStrike_126: 2360034474368484952
+      Staff_Leg_AbyssStrike_127: -3299831086750912970
+      Staff_Leg_AbyssStrike_128: -3526952352550251699
+      Staff_Leg_AbyssStrike_129: 3114940613917864136
+      Staff_Leg_AbyssStrike_13: -7355349487161855163
+      Staff_Leg_AbyssStrike_130: -3503530227842493477
+      Staff_Leg_AbyssStrike_131: -6789411314171365822
+      Staff_Leg_AbyssStrike_132: 4306942270806198043
+      Staff_Leg_AbyssStrike_133: 7205906583730148259
+      Staff_Leg_AbyssStrike_134: -4862883792893634454
+      Staff_Leg_AbyssStrike_135: -579448448020684068
+      Staff_Leg_AbyssStrike_136: 5773709571751624727
+      Staff_Leg_AbyssStrike_137: -5165452699942341085
+      Staff_Leg_AbyssStrike_138: -2927290213923559546
+      Staff_Leg_AbyssStrike_139: 2716756646448856331
+      Staff_Leg_AbyssStrike_14: -3012323037223091007
+      Staff_Leg_AbyssStrike_140: -7909702459508891974
+      Staff_Leg_AbyssStrike_141: -7883225458964703277
+      Staff_Leg_AbyssStrike_142: -8769398455725865121
+      Staff_Leg_AbyssStrike_143: -205110967213497106
+      Staff_Leg_AbyssStrike_144: 4821967736688039695
+      Staff_Leg_AbyssStrike_145: 5847889725480286263
+      Staff_Leg_AbyssStrike_146: 4626040719731507592
+      Staff_Leg_AbyssStrike_147: -8040485378507174400
+      Staff_Leg_AbyssStrike_148: 8248637533407834065
+      Staff_Leg_AbyssStrike_149: -5417835493989421065
+      Staff_Leg_AbyssStrike_15: 6783829838574768837
+      Staff_Leg_AbyssStrike_150: -2753219669826034160
+      Staff_Leg_AbyssStrike_151: 7358053438249675758
+      Staff_Leg_AbyssStrike_152: -1040203450030333366
+      Staff_Leg_AbyssStrike_153: 6089408812624398172
+      Staff_Leg_AbyssStrike_154: -4018016554070071898
+      Staff_Leg_AbyssStrike_155: -7913775377759881229
+      Staff_Leg_AbyssStrike_156: 5295164895460019044
+      Staff_Leg_AbyssStrike_157: 6827136783459944432
+      Staff_Leg_AbyssStrike_158: -8310833739515488452
+      Staff_Leg_AbyssStrike_159: 4311783587823785743
+      Staff_Leg_AbyssStrike_16: -5087526475130930474
+      Staff_Leg_AbyssStrike_160: 6208876741360607164
+      Staff_Leg_AbyssStrike_161: 8368804368020401024
+      Staff_Leg_AbyssStrike_162: -7463034725506635716
+      Staff_Leg_AbyssStrike_163: 3942228251036206627
+      Staff_Leg_AbyssStrike_164: -8373707549595890416
+      Staff_Leg_AbyssStrike_165: 5040845282399138002
+      Staff_Leg_AbyssStrike_166: 1500924678071912403
+      Staff_Leg_AbyssStrike_167: -2102967670965916266
+      Staff_Leg_AbyssStrike_168: 4470805793662825937
+      Staff_Leg_AbyssStrike_169: -1146908020979888439
+      Staff_Leg_AbyssStrike_17: -8689168709214944855
+      Staff_Leg_AbyssStrike_170: -3576348796426917339
+      Staff_Leg_AbyssStrike_171: 1994234107038759299
+      Staff_Leg_AbyssStrike_172: -6695919364763942816
+      Staff_Leg_AbyssStrike_173: 1161195525634201219
+      Staff_Leg_AbyssStrike_174: 3248783743081611364
+      Staff_Leg_AbyssStrike_175: -5867440918089239070
+      Staff_Leg_AbyssStrike_176: 8112350776087330177
+      Staff_Leg_AbyssStrike_177: -3092150326425385720
+      Staff_Leg_AbyssStrike_178: 3674900435724988439
+      Staff_Leg_AbyssStrike_179: 6016947718214547688
+      Staff_Leg_AbyssStrike_18: 6734190278940113605
+      Staff_Leg_AbyssStrike_180: -7570359136352324905
+      Staff_Leg_AbyssStrike_181: -348636323157043926
+      Staff_Leg_AbyssStrike_182: 1410720141539412242
+      Staff_Leg_AbyssStrike_183: -5911889915426929984
+      Staff_Leg_AbyssStrike_184: 953744752272353824
+      Staff_Leg_AbyssStrike_185: -7905034766947724654
+      Staff_Leg_AbyssStrike_186: -517734388864151235
+      Staff_Leg_AbyssStrike_187: 8211771865201610604
+      Staff_Leg_AbyssStrike_188: -4079885175016466804
+      Staff_Leg_AbyssStrike_189: 3657468339073562412
+      Staff_Leg_AbyssStrike_19: -1674727788917767688
+      Staff_Leg_AbyssStrike_190: -1760104991107078340
+      Staff_Leg_AbyssStrike_191: 3099165234649861895
+      Staff_Leg_AbyssStrike_192: -2753417269935529118
+      Staff_Leg_AbyssStrike_193: -1632963572755983971
+      Staff_Leg_AbyssStrike_194: -3142500014676098329
+      Staff_Leg_AbyssStrike_195: -7283763781954460687
+      Staff_Leg_AbyssStrike_196: 8186911714226384376
+      Staff_Leg_AbyssStrike_197: -3917046816395491983
+      Staff_Leg_AbyssStrike_198: 6686266894743581886
+      Staff_Leg_AbyssStrike_199: -9082885017825087425
+      Staff_Leg_AbyssStrike_2: -6123501384408381029
+      Staff_Leg_AbyssStrike_20: -3565306619692359123
+      Staff_Leg_AbyssStrike_200: -3475405590445599086
+      Staff_Leg_AbyssStrike_201: -5931229318917152488
+      Staff_Leg_AbyssStrike_202: 6863222744320834998
+      Staff_Leg_AbyssStrike_203: -3522502966478969121
+      Staff_Leg_AbyssStrike_204: 373130249153038924
+      Staff_Leg_AbyssStrike_205: -1572427412772593628
+      Staff_Leg_AbyssStrike_206: 5524765742698689179
+      Staff_Leg_AbyssStrike_207: -1595363187740383406
+      Staff_Leg_AbyssStrike_208: -3687463160391887847
+      Staff_Leg_AbyssStrike_209: -2662056164761059570
+      Staff_Leg_AbyssStrike_21: -8545562125847990356
+      Staff_Leg_AbyssStrike_210: 4262212456347083731
+      Staff_Leg_AbyssStrike_211: 369539585138874713
+      Staff_Leg_AbyssStrike_212: -6984876697082005593
+      Staff_Leg_AbyssStrike_213: -4385897692637167338
+      Staff_Leg_AbyssStrike_214: -5250389384348176543
+      Staff_Leg_AbyssStrike_215: -3139972044672473685
+      Staff_Leg_AbyssStrike_216: -3256453277445319874
+      Staff_Leg_AbyssStrike_217: -5073362523917178335
+      Staff_Leg_AbyssStrike_218: 7761983156110581034
+      Staff_Leg_AbyssStrike_219: -4739805837538909223
+      Staff_Leg_AbyssStrike_22: -159794018184428019
+      Staff_Leg_AbyssStrike_220: -2941004575187437153
+      Staff_Leg_AbyssStrike_221: -2562883574643843047
+      Staff_Leg_AbyssStrike_222: -6080998429467614333
+      Staff_Leg_AbyssStrike_223: 3527406842484553247
+      Staff_Leg_AbyssStrike_224: 3506920762285869595
+      Staff_Leg_AbyssStrike_225: -4811041430715348697
+      Staff_Leg_AbyssStrike_226: -8798407045129801076
+      Staff_Leg_AbyssStrike_227: 3713252986786815460
+      Staff_Leg_AbyssStrike_228: 3019625723115349431
+      Staff_Leg_AbyssStrike_229: 684007422339739895
+      Staff_Leg_AbyssStrike_23: -2027389257215433700
+      Staff_Leg_AbyssStrike_230: 5284725153760960094
+      Staff_Leg_AbyssStrike_231: 7666407032369966489
+      Staff_Leg_AbyssStrike_232: 5191604440390842709
+      Staff_Leg_AbyssStrike_233: -2644233503625645091
+      Staff_Leg_AbyssStrike_234: 8018591850377704162
+      Staff_Leg_AbyssStrike_235: 4986820225926097265
+      Staff_Leg_AbyssStrike_236: -1170847074652138990
+      Staff_Leg_AbyssStrike_237: 4527138177314133881
+      Staff_Leg_AbyssStrike_238: -3421682534180626633
+      Staff_Leg_AbyssStrike_239: 1403919005958862457
+      Staff_Leg_AbyssStrike_24: 7662945259680130114
+      Staff_Leg_AbyssStrike_240: -2552622025292386763
+      Staff_Leg_AbyssStrike_241: -3626329098000933820
+      Staff_Leg_AbyssStrike_242: 3106012977666380527
+      Staff_Leg_AbyssStrike_243: -3822991927955693886
+      Staff_Leg_AbyssStrike_244: 3202187354634690584
+      Staff_Leg_AbyssStrike_245: 2331632306353069868
+      Staff_Leg_AbyssStrike_246: -8243989549801838311
+      Staff_Leg_AbyssStrike_247: -4133347609494403055
+      Staff_Leg_AbyssStrike_248: -7583908237507207904
+      Staff_Leg_AbyssStrike_249: -5088880793762622204
+      Staff_Leg_AbyssStrike_25: -5642248814331159731
+      Staff_Leg_AbyssStrike_250: 3173361746386347320
+      Staff_Leg_AbyssStrike_251: 7033675548870147770
+      Staff_Leg_AbyssStrike_252: 5643820367965959319
+      Staff_Leg_AbyssStrike_253: 1654054973961843766
+      Staff_Leg_AbyssStrike_254: 390825726340797824
+      Staff_Leg_AbyssStrike_255: 2218794517411128583
+      Staff_Leg_AbyssStrike_256: -5030654784019097594
+      Staff_Leg_AbyssStrike_257: 7605634341861756068
+      Staff_Leg_AbyssStrike_258: -3114672655739882306
+      Staff_Leg_AbyssStrike_259: 6796641228726518313
+      Staff_Leg_AbyssStrike_26: -9066508535034228780
+      Staff_Leg_AbyssStrike_260: -1692266246512551257
+      Staff_Leg_AbyssStrike_261: 3131234705026652266
+      Staff_Leg_AbyssStrike_262: -1904320966061420696
+      Staff_Leg_AbyssStrike_263: 8555311571563689404
+      Staff_Leg_AbyssStrike_264: 9181432442860059724
+      Staff_Leg_AbyssStrike_265: -8549863414387652459
+      Staff_Leg_AbyssStrike_266: -2981555666132633066
+      Staff_Leg_AbyssStrike_267: -9189642691633122662
+      Staff_Leg_AbyssStrike_268: 7737000270124543036
+      Staff_Leg_AbyssStrike_269: -726691246779719844
+      Staff_Leg_AbyssStrike_27: 5505895547710450463
+      Staff_Leg_AbyssStrike_270: -7893623418543817001
+      Staff_Leg_AbyssStrike_271: -2744628982660892657
+      Staff_Leg_AbyssStrike_272: -8476307389003548699
+      Staff_Leg_AbyssStrike_273: 8371443461368721725
+      Staff_Leg_AbyssStrike_274: 8665589302517825002
+      Staff_Leg_AbyssStrike_275: -3531805464519437369
+      Staff_Leg_AbyssStrike_276: 4709120266135414609
+      Staff_Leg_AbyssStrike_277: 7566200818213969899
+      Staff_Leg_AbyssStrike_278: -5597123900167049731
+      Staff_Leg_AbyssStrike_279: -6382325065340982795
+      Staff_Leg_AbyssStrike_28: -3264036397789627720
+      Staff_Leg_AbyssStrike_280: 6862247691508840401
+      Staff_Leg_AbyssStrike_281: 7350768611076345018
+      Staff_Leg_AbyssStrike_282: 7115436320013539114
+      Staff_Leg_AbyssStrike_283: 148015662070708893
+      Staff_Leg_AbyssStrike_284: -5465568667269168084
+      Staff_Leg_AbyssStrike_285: -9213968358240892242
+      Staff_Leg_AbyssStrike_286: -1550753555322712301
+      Staff_Leg_AbyssStrike_287: -7743180034086649951
+      Staff_Leg_AbyssStrike_288: -7587001620002143249
+      Staff_Leg_AbyssStrike_289: -806852758344001122
+      Staff_Leg_AbyssStrike_29: 197726614420373800
+      Staff_Leg_AbyssStrike_290: 5408118296051147709
+      Staff_Leg_AbyssStrike_291: 8006659519749693060
+      Staff_Leg_AbyssStrike_292: 8648545581285655388
+      Staff_Leg_AbyssStrike_293: 7015669532685548476
+      Staff_Leg_AbyssStrike_294: -7267475142024357150
+      Staff_Leg_AbyssStrike_295: -4494595522624134374
+      Staff_Leg_AbyssStrike_296: -7314470988094736825
+      Staff_Leg_AbyssStrike_297: 6168267514060001592
+      Staff_Leg_AbyssStrike_298: 7910549257170010843
+      Staff_Leg_AbyssStrike_299: -6763503368954625616
+      Staff_Leg_AbyssStrike_3: -4514235305207200332
+      Staff_Leg_AbyssStrike_30: -6942123597191117545
+      Staff_Leg_AbyssStrike_300: -85466107059374561
+      Staff_Leg_AbyssStrike_301: -8811252268055350496
+      Staff_Leg_AbyssStrike_302: -8734280750092875652
+      Staff_Leg_AbyssStrike_303: 8188327136272634569
+      Staff_Leg_AbyssStrike_304: -2484671693966369107
+      Staff_Leg_AbyssStrike_305: 8984648088625645436
+      Staff_Leg_AbyssStrike_306: -2285732678588111252
+      Staff_Leg_AbyssStrike_307: 7166997404803779208
+      Staff_Leg_AbyssStrike_308: 3823513891512158806
+      Staff_Leg_AbyssStrike_309: -6787544020024062115
+      Staff_Leg_AbyssStrike_31: -2930517972409652448
+      Staff_Leg_AbyssStrike_310: 4514076252742238636
+      Staff_Leg_AbyssStrike_311: 4648806706022557837
+      Staff_Leg_AbyssStrike_312: 8577111765309997055
+      Staff_Leg_AbyssStrike_313: -3989608776692436395
+      Staff_Leg_AbyssStrike_314: 8220554021364263680
+      Staff_Leg_AbyssStrike_315: 1824273551765643926
+      Staff_Leg_AbyssStrike_316: 5786751453434350795
+      Staff_Leg_AbyssStrike_317: -710346995854102939
+      Staff_Leg_AbyssStrike_318: -3517916953143307944
+      Staff_Leg_AbyssStrike_319: 1780446297018688172
+      Staff_Leg_AbyssStrike_32: 3400270365517887710
+      Staff_Leg_AbyssStrike_320: 1308654775802052733
+      Staff_Leg_AbyssStrike_321: 2099101697427147182
+      Staff_Leg_AbyssStrike_322: 5205686997782057142
+      Staff_Leg_AbyssStrike_323: -3730466281080224165
+      Staff_Leg_AbyssStrike_324: 1362934339310338587
+      Staff_Leg_AbyssStrike_325: 1581240799690598385
+      Staff_Leg_AbyssStrike_326: 7734957452469759940
+      Staff_Leg_AbyssStrike_327: -8375444113590848509
+      Staff_Leg_AbyssStrike_328: -7298326767484134505
+      Staff_Leg_AbyssStrike_329: 2180772091360766557
+      Staff_Leg_AbyssStrike_33: -4401828425520249732
+      Staff_Leg_AbyssStrike_330: -1957259070150599089
+      Staff_Leg_AbyssStrike_331: -6556948197322054031
+      Staff_Leg_AbyssStrike_332: -3532304440413434309
+      Staff_Leg_AbyssStrike_333: 4441981423766028644
+      Staff_Leg_AbyssStrike_334: -4993643208794647520
+      Staff_Leg_AbyssStrike_335: 5209695135579576214
+      Staff_Leg_AbyssStrike_336: -8652895357341577543
+      Staff_Leg_AbyssStrike_337: -4631517885014466997
+      Staff_Leg_AbyssStrike_338: -2823938505181767233
+      Staff_Leg_AbyssStrike_339: 1033243691198036387
+      Staff_Leg_AbyssStrike_34: 2628416108042205028
+      Staff_Leg_AbyssStrike_340: -8665062372513030337
+      Staff_Leg_AbyssStrike_341: -845498418189432648
+      Staff_Leg_AbyssStrike_342: 2295783454334168932
+      Staff_Leg_AbyssStrike_343: -465985919581295811
+      Staff_Leg_AbyssStrike_344: 9058537753390021988
+      Staff_Leg_AbyssStrike_345: 8690737977400729079
+      Staff_Leg_AbyssStrike_346: -2253039206834436509
+      Staff_Leg_AbyssStrike_347: 2585619269598340880
+      Staff_Leg_AbyssStrike_348: 2040616896578911680
+      Staff_Leg_AbyssStrike_349: 2874186081924492571
+      Staff_Leg_AbyssStrike_35: -5029863665033206996
+      Staff_Leg_AbyssStrike_350: -8892682115265310073
+      Staff_Leg_AbyssStrike_351: -9090567445798240979
+      Staff_Leg_AbyssStrike_352: -7636576272738237610
+      Staff_Leg_AbyssStrike_353: 5449786194166577426
+      Staff_Leg_AbyssStrike_354: -4034625156104979624
+      Staff_Leg_AbyssStrike_355: -1563371818373619719
+      Staff_Leg_AbyssStrike_356: -6785046760828099498
+      Staff_Leg_AbyssStrike_357: -6227198701783680991
+      Staff_Leg_AbyssStrike_358: -1869160689217259123
+      Staff_Leg_AbyssStrike_359: -5856513157552937233
+      Staff_Leg_AbyssStrike_36: -8607362031448688631
+      Staff_Leg_AbyssStrike_360: 2341139326129986272
+      Staff_Leg_AbyssStrike_361: 42113340416364970
+      Staff_Leg_AbyssStrike_362: -3159293957405170504
+      Staff_Leg_AbyssStrike_363: 1357440381440867014
+      Staff_Leg_AbyssStrike_364: 8121298268233706085
+      Staff_Leg_AbyssStrike_365: 3361802478170607578
+      Staff_Leg_AbyssStrike_366: 1730478733897224252
+      Staff_Leg_AbyssStrike_367: -6417945098293629038
+      Staff_Leg_AbyssStrike_368: 4261200225888597801
+      Staff_Leg_AbyssStrike_369: 1105762847414353005
+      Staff_Leg_AbyssStrike_37: 4093585316127731969
+      Staff_Leg_AbyssStrike_370: -302628267918209858
+      Staff_Leg_AbyssStrike_371: -4738375687451116316
+      Staff_Leg_AbyssStrike_372: -2912918573925807836
+      Staff_Leg_AbyssStrike_373: 6910398865070188484
+      Staff_Leg_AbyssStrike_374: 7907546322619779312
+      Staff_Leg_AbyssStrike_375: -8942207977694119561
+      Staff_Leg_AbyssStrike_376: -3471068458901723370
+      Staff_Leg_AbyssStrike_377: 5957318213985858124
+      Staff_Leg_AbyssStrike_378: 7536154222788136657
+      Staff_Leg_AbyssStrike_379: -1060469756744566616
+      Staff_Leg_AbyssStrike_38: 108078272514223631
+      Staff_Leg_AbyssStrike_380: 3979382095114788334
+      Staff_Leg_AbyssStrike_381: -5058153905064878014
+      Staff_Leg_AbyssStrike_382: -5551915374322884247
+      Staff_Leg_AbyssStrike_383: 4840663819781165755
+      Staff_Leg_AbyssStrike_384: -5296167360121792596
+      Staff_Leg_AbyssStrike_385: 3721266567516886368
+      Staff_Leg_AbyssStrike_386: 5186382158047013021
+      Staff_Leg_AbyssStrike_387: -714737012374067328
+      Staff_Leg_AbyssStrike_388: -5166698549179261348
+      Staff_Leg_AbyssStrike_389: 7032895958394407882
+      Staff_Leg_AbyssStrike_39: 9006989089737212901
+      Staff_Leg_AbyssStrike_390: -1063453278561448254
+      Staff_Leg_AbyssStrike_391: 961924497699523573
+      Staff_Leg_AbyssStrike_392: 576727803273934540
+      Staff_Leg_AbyssStrike_393: -8191106218202815790
+      Staff_Leg_AbyssStrike_394: -7006221316160312791
+      Staff_Leg_AbyssStrike_395: 7379058833662190389
+      Staff_Leg_AbyssStrike_396: 6051661758753546478
+      Staff_Leg_AbyssStrike_397: 6672074982997407349
+      Staff_Leg_AbyssStrike_398: -6084734165971694246
+      Staff_Leg_AbyssStrike_399: -1284377477694476683
+      Staff_Leg_AbyssStrike_4: 6351399841254715487
+      Staff_Leg_AbyssStrike_40: -1293821980795018163
+      Staff_Leg_AbyssStrike_400: -5237928017772946670
+      Staff_Leg_AbyssStrike_401: -6637395386262960961
+      Staff_Leg_AbyssStrike_402: 6027306690299119757
+      Staff_Leg_AbyssStrike_403: 6655926840188327107
+      Staff_Leg_AbyssStrike_404: -4907556153844731622
+      Staff_Leg_AbyssStrike_405: -757586167648348125
+      Staff_Leg_AbyssStrike_406: -1616173085824848229
+      Staff_Leg_AbyssStrike_407: -8959880606451562001
+      Staff_Leg_AbyssStrike_41: 1408745518911678275
+      Staff_Leg_AbyssStrike_42: 3302532066558088900
+      Staff_Leg_AbyssStrike_43: 5372247755130053820
+      Staff_Leg_AbyssStrike_44: -2535741992888953642
+      Staff_Leg_AbyssStrike_45: 6521699950704368275
+      Staff_Leg_AbyssStrike_46: 9076237098028073158
+      Staff_Leg_AbyssStrike_47: -1690124791731863135
+      Staff_Leg_AbyssStrike_48: -7103725474954582471
+      Staff_Leg_AbyssStrike_49: 6019480176617850591
+      Staff_Leg_AbyssStrike_5: -1165376487462763816
+      Staff_Leg_AbyssStrike_50: -7702754593874849183
+      Staff_Leg_AbyssStrike_51: -6829596410235961270
+      Staff_Leg_AbyssStrike_52: -8762660925206658484
+      Staff_Leg_AbyssStrike_53: 2299399785457874273
+      Staff_Leg_AbyssStrike_54: 7756727630971186990
+      Staff_Leg_AbyssStrike_55: -7981422947730561921
+      Staff_Leg_AbyssStrike_56: -804515857095739895
+      Staff_Leg_AbyssStrike_57: 2954352433082275793
+      Staff_Leg_AbyssStrike_58: 6261927587874085573
+      Staff_Leg_AbyssStrike_59: -5114531324235657103
+      Staff_Leg_AbyssStrike_6: -7308590182758128716
+      Staff_Leg_AbyssStrike_60: 5621204379139666924
+      Staff_Leg_AbyssStrike_61: -7952165192249775293
+      Staff_Leg_AbyssStrike_62: 2924792636513220303
+      Staff_Leg_AbyssStrike_63: -2796189327055669079
+      Staff_Leg_AbyssStrike_64: 978375607429445176
+      Staff_Leg_AbyssStrike_65: 1991299778985102822
+      Staff_Leg_AbyssStrike_66: -5614494235146726676
+      Staff_Leg_AbyssStrike_67: 5954873894759467974
+      Staff_Leg_AbyssStrike_68: 5405812553261014212
+      Staff_Leg_AbyssStrike_69: 4592219803730603525
+      Staff_Leg_AbyssStrike_7: -5253039672241242185
+      Staff_Leg_AbyssStrike_70: -95047911307685187
+      Staff_Leg_AbyssStrike_71: 5621153398332431220
+      Staff_Leg_AbyssStrike_72: -1792462014230340977
+      Staff_Leg_AbyssStrike_73: 1304277926237287632
+      Staff_Leg_AbyssStrike_74: -7852683937400170844
+      Staff_Leg_AbyssStrike_75: -536480447243983041
+      Staff_Leg_AbyssStrike_76: 5181290263334634063
+      Staff_Leg_AbyssStrike_77: 7432967332914682751
+      Staff_Leg_AbyssStrike_78: -3428604627240821738
+      Staff_Leg_AbyssStrike_79: -8536947225945853593
+      Staff_Leg_AbyssStrike_8: 2141699547887256766
+      Staff_Leg_AbyssStrike_80: -8338487566550275453
+      Staff_Leg_AbyssStrike_81: -3017969189521593739
+      Staff_Leg_AbyssStrike_82: -5053978847904815583
+      Staff_Leg_AbyssStrike_83: 5887372424107881926
+      Staff_Leg_AbyssStrike_84: 2734144952792695990
+      Staff_Leg_AbyssStrike_85: 3076780485762060360
+      Staff_Leg_AbyssStrike_86: 4599004949910488163
+      Staff_Leg_AbyssStrike_87: 1511993969559317810
+      Staff_Leg_AbyssStrike_88: 2189028824836098612
+      Staff_Leg_AbyssStrike_89: 1628580787495585124
+      Staff_Leg_AbyssStrike_9: 811779059229746945
+      Staff_Leg_AbyssStrike_90: -7474392078788530080
+      Staff_Leg_AbyssStrike_91: 5955852522554995069
+      Staff_Leg_AbyssStrike_92: 8231686120193015340
+      Staff_Leg_AbyssStrike_93: 5937423254673909601
+      Staff_Leg_AbyssStrike_94: 1321564116882355667
+      Staff_Leg_AbyssStrike_95: 8554590416484660200
+      Staff_Leg_AbyssStrike_96: 5236254158342322232
+      Staff_Leg_AbyssStrike_97: 266969370445879969
+      Staff_Leg_AbyssStrike_98: 5309361364720753888
+      Staff_Leg_AbyssStrike_99: -7627285828730434367
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

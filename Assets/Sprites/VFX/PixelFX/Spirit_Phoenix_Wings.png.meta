@@ -1,0 +1,4089 @@
+fileFormatVersion: 2
+guid: 628617320dc0aec4fb8cd7f4445b49b5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3741568344153787378
+    second: Spirit_Phoenix_Wings_0
+  - first:
+      213: 7383544468205418923
+    second: Spirit_Phoenix_Wings_1
+  - first:
+      213: -2632881310870768257
+    second: Spirit_Phoenix_Wings_2
+  - first:
+      213: -1136719520270348152
+    second: Spirit_Phoenix_Wings_3
+  - first:
+      213: -1221233000558313320
+    second: Spirit_Phoenix_Wings_4
+  - first:
+      213: 3106260881463050874
+    second: Spirit_Phoenix_Wings_5
+  - first:
+      213: -8310947467479640013
+    second: Spirit_Phoenix_Wings_6
+  - first:
+      213: -5771240588068589557
+    second: Spirit_Phoenix_Wings_7
+  - first:
+      213: 8936502873981787474
+    second: Spirit_Phoenix_Wings_8
+  - first:
+      213: -8006822114967467435
+    second: Spirit_Phoenix_Wings_9
+  - first:
+      213: -6473911353004607770
+    second: Spirit_Phoenix_Wings_10
+  - first:
+      213: 5153082424911501831
+    second: Spirit_Phoenix_Wings_11
+  - first:
+      213: -394368059267559898
+    second: Spirit_Phoenix_Wings_12
+  - first:
+      213: -160979650473189940
+    second: Spirit_Phoenix_Wings_13
+  - first:
+      213: 4327029055834352709
+    second: Spirit_Phoenix_Wings_14
+  - first:
+      213: -6134899508116995671
+    second: Spirit_Phoenix_Wings_15
+  - first:
+      213: 3904715344935361658
+    second: Spirit_Phoenix_Wings_16
+  - first:
+      213: 6232560920621364174
+    second: Spirit_Phoenix_Wings_17
+  - first:
+      213: -5444663975264825229
+    second: Spirit_Phoenix_Wings_18
+  - first:
+      213: -978673276955168170
+    second: Spirit_Phoenix_Wings_19
+  - first:
+      213: 7478479684932749465
+    second: Spirit_Phoenix_Wings_20
+  - first:
+      213: -3969694386434047057
+    second: Spirit_Phoenix_Wings_21
+  - first:
+      213: 5948212491326481118
+    second: Spirit_Phoenix_Wings_22
+  - first:
+      213: -6342027606895128393
+    second: Spirit_Phoenix_Wings_23
+  - first:
+      213: -378981270362132656
+    second: Spirit_Phoenix_Wings_24
+  - first:
+      213: -4945948521308517061
+    second: Spirit_Phoenix_Wings_25
+  - first:
+      213: -4584001892145281086
+    second: Spirit_Phoenix_Wings_26
+  - first:
+      213: -661451201789425134
+    second: Spirit_Phoenix_Wings_27
+  - first:
+      213: 1677119560698489440
+    second: Spirit_Phoenix_Wings_28
+  - first:
+      213: -8944910582898344356
+    second: Spirit_Phoenix_Wings_29
+  - first:
+      213: -7330457991613074076
+    second: Spirit_Phoenix_Wings_30
+  - first:
+      213: -3753905674825920851
+    second: Spirit_Phoenix_Wings_31
+  - first:
+      213: -1505438761149735842
+    second: Spirit_Phoenix_Wings_32
+  - first:
+      213: -5339506009887932410
+    second: Spirit_Phoenix_Wings_33
+  - first:
+      213: -2898929935230769096
+    second: Spirit_Phoenix_Wings_34
+  - first:
+      213: -7470736792879764668
+    second: Spirit_Phoenix_Wings_35
+  - first:
+      213: -8719371853469570423
+    second: Spirit_Phoenix_Wings_36
+  - first:
+      213: -2947297172320090893
+    second: Spirit_Phoenix_Wings_37
+  - first:
+      213: -1763274476656267986
+    second: Spirit_Phoenix_Wings_38
+  - first:
+      213: -5828276742131004773
+    second: Spirit_Phoenix_Wings_39
+  - first:
+      213: 9181739308139271655
+    second: Spirit_Phoenix_Wings_40
+  - first:
+      213: -1951252275894596095
+    second: Spirit_Phoenix_Wings_41
+  - first:
+      213: 2481031679917603155
+    second: Spirit_Phoenix_Wings_42
+  - first:
+      213: 4004360931948176535
+    second: Spirit_Phoenix_Wings_43
+  - first:
+      213: -7449510002451720063
+    second: Spirit_Phoenix_Wings_44
+  - first:
+      213: 5605329311659458635
+    second: Spirit_Phoenix_Wings_45
+  - first:
+      213: -8002728879343646529
+    second: Spirit_Phoenix_Wings_46
+  - first:
+      213: -556716496452491900
+    second: Spirit_Phoenix_Wings_47
+  - first:
+      213: -2766216787881979574
+    second: Spirit_Phoenix_Wings_48
+  - first:
+      213: 7786752370754298871
+    second: Spirit_Phoenix_Wings_49
+  - first:
+      213: 8970764072267534101
+    second: Spirit_Phoenix_Wings_50
+  - first:
+      213: 8897610009799734398
+    second: Spirit_Phoenix_Wings_51
+  - first:
+      213: -7931168093770320258
+    second: Spirit_Phoenix_Wings_52
+  - first:
+      213: -1341657121141631211
+    second: Spirit_Phoenix_Wings_53
+  - first:
+      213: 2736460909121017270
+    second: Spirit_Phoenix_Wings_54
+  - first:
+      213: -5672032989436781894
+    second: Spirit_Phoenix_Wings_55
+  - first:
+      213: -8457520681825443121
+    second: Spirit_Phoenix_Wings_56
+  - first:
+      213: -848457367153633580
+    second: Spirit_Phoenix_Wings_57
+  - first:
+      213: -3198191846546678634
+    second: Spirit_Phoenix_Wings_58
+  - first:
+      213: 4729934088841207009
+    second: Spirit_Phoenix_Wings_59
+  - first:
+      213: 5611643563726712797
+    second: Spirit_Phoenix_Wings_60
+  - first:
+      213: 4985281697807328662
+    second: Spirit_Phoenix_Wings_61
+  - first:
+      213: 557230215926898618
+    second: Spirit_Phoenix_Wings_62
+  - first:
+      213: 8143446794200594398
+    second: Spirit_Phoenix_Wings_63
+  - first:
+      213: 2909069675852969600
+    second: Spirit_Phoenix_Wings_64
+  - first:
+      213: 8251202564756898224
+    second: Spirit_Phoenix_Wings_65
+  - first:
+      213: 2301585428649888422
+    second: Spirit_Phoenix_Wings_66
+  - first:
+      213: 1839566797103985513
+    second: Spirit_Phoenix_Wings_67
+  - first:
+      213: -3656011099346316974
+    second: Spirit_Phoenix_Wings_68
+  - first:
+      213: -1397500195587300401
+    second: Spirit_Phoenix_Wings_69
+  - first:
+      213: 8251722729981337433
+    second: Spirit_Phoenix_Wings_70
+  - first:
+      213: -9029217322843124477
+    second: Spirit_Phoenix_Wings_71
+  - first:
+      213: 5218001020036697040
+    second: Spirit_Phoenix_Wings_72
+  - first:
+      213: 4804498187536588300
+    second: Spirit_Phoenix_Wings_73
+  - first:
+      213: -8089417905652173930
+    second: Spirit_Phoenix_Wings_74
+  - first:
+      213: 8958021461960694398
+    second: Spirit_Phoenix_Wings_75
+  - first:
+      213: 719013119298615085
+    second: Spirit_Phoenix_Wings_76
+  - first:
+      213: 7691265029919994630
+    second: Spirit_Phoenix_Wings_77
+  - first:
+      213: 467132153145351685
+    second: Spirit_Phoenix_Wings_78
+  - first:
+      213: 8924638269342811796
+    second: Spirit_Phoenix_Wings_79
+  - first:
+      213: -6922453636510012947
+    second: Spirit_Phoenix_Wings_80
+  - first:
+      213: -9154590904890520736
+    second: Spirit_Phoenix_Wings_81
+  - first:
+      213: -6518816805888776040
+    second: Spirit_Phoenix_Wings_82
+  - first:
+      213: 146180571102565479
+    second: Spirit_Phoenix_Wings_83
+  - first:
+      213: -662246784936599028
+    second: Spirit_Phoenix_Wings_84
+  - first:
+      213: -578800927021747751
+    second: Spirit_Phoenix_Wings_85
+  - first:
+      213: 5497550953686229649
+    second: Spirit_Phoenix_Wings_86
+  - first:
+      213: 6986749386022255927
+    second: Spirit_Phoenix_Wings_87
+  - first:
+      213: 1656593611147200149
+    second: Spirit_Phoenix_Wings_88
+  - first:
+      213: -5251443674253337121
+    second: Spirit_Phoenix_Wings_89
+  - first:
+      213: -3828639851160463429
+    second: Spirit_Phoenix_Wings_90
+  - first:
+      213: -6895814534318568853
+    second: Spirit_Phoenix_Wings_91
+  - first:
+      213: 4703271419524459308
+    second: Spirit_Phoenix_Wings_92
+  - first:
+      213: 6384616601316007032
+    second: Spirit_Phoenix_Wings_93
+  - first:
+      213: 2158029522233453567
+    second: Spirit_Phoenix_Wings_94
+  - first:
+      213: 2857590357632595498
+    second: Spirit_Phoenix_Wings_95
+  - first:
+      213: 8030598945030114691
+    second: Spirit_Phoenix_Wings_96
+  - first:
+      213: -6089435141551107113
+    second: Spirit_Phoenix_Wings_97
+  - first:
+      213: 7689326559992044412
+    second: Spirit_Phoenix_Wings_98
+  - first:
+      213: 8371299875228746537
+    second: Spirit_Phoenix_Wings_99
+  - first:
+      213: 5776651147412415303
+    second: Spirit_Phoenix_Wings_100
+  - first:
+      213: 4412469415010140989
+    second: Spirit_Phoenix_Wings_101
+  - first:
+      213: -87827137775189876
+    second: Spirit_Phoenix_Wings_102
+  - first:
+      213: -2572914508580840113
+    second: Spirit_Phoenix_Wings_103
+  - first:
+      213: -7379358678106291704
+    second: Spirit_Phoenix_Wings_104
+  - first:
+      213: 5776406502774474166
+    second: Spirit_Phoenix_Wings_105
+  - first:
+      213: 5157777818392301276
+    second: Spirit_Phoenix_Wings_106
+  - first:
+      213: -2336448204722354259
+    second: Spirit_Phoenix_Wings_107
+  - first:
+      213: -4635132297035021041
+    second: Spirit_Phoenix_Wings_108
+  - first:
+      213: -5663087152904446522
+    second: Spirit_Phoenix_Wings_109
+  - first:
+      213: 7523788394233545196
+    second: Spirit_Phoenix_Wings_110
+  - first:
+      213: -1578957368226203199
+    second: Spirit_Phoenix_Wings_111
+  - first:
+      213: 3471666450795788357
+    second: Spirit_Phoenix_Wings_112
+  - first:
+      213: -4048752369711474602
+    second: Spirit_Phoenix_Wings_113
+  - first:
+      213: 5974606661349634030
+    second: Spirit_Phoenix_Wings_114
+  - first:
+      213: -9169568909979341881
+    second: Spirit_Phoenix_Wings_115
+  - first:
+      213: 5855669391608516181
+    second: Spirit_Phoenix_Wings_116
+  - first:
+      213: -5570625826372095508
+    second: Spirit_Phoenix_Wings_117
+  - first:
+      213: -822559193955067670
+    second: Spirit_Phoenix_Wings_118
+  - first:
+      213: 3115390786977682670
+    second: Spirit_Phoenix_Wings_119
+  - first:
+      213: -5864976154390533078
+    second: Spirit_Phoenix_Wings_120
+  - first:
+      213: 2183346741060168222
+    second: Spirit_Phoenix_Wings_121
+  - first:
+      213: -1288066068043475904
+    second: Spirit_Phoenix_Wings_122
+  - first:
+      213: -2036916214298640506
+    second: Spirit_Phoenix_Wings_123
+  - first:
+      213: 3223735596754925974
+    second: Spirit_Phoenix_Wings_124
+  - first:
+      213: 6334932520755943203
+    second: Spirit_Phoenix_Wings_125
+  - first:
+      213: -5299589346251712128
+    second: Spirit_Phoenix_Wings_126
+  - first:
+      213: 3296391269538409520
+    second: Spirit_Phoenix_Wings_127
+  - first:
+      213: 4954117534177579904
+    second: Spirit_Phoenix_Wings_128
+  - first:
+      213: -187484906251228222
+    second: Spirit_Phoenix_Wings_129
+  - first:
+      213: 2519552373398032676
+    second: Spirit_Phoenix_Wings_130
+  - first:
+      213: 8908354230949297104
+    second: Spirit_Phoenix_Wings_131
+  - first:
+      213: 7624379613128796105
+    second: Spirit_Phoenix_Wings_132
+  - first:
+      213: 3131538066354284409
+    second: Spirit_Phoenix_Wings_133
+  - first:
+      213: 7963623835917632411
+    second: Spirit_Phoenix_Wings_134
+  - first:
+      213: -5888678886618730294
+    second: Spirit_Phoenix_Wings_135
+  - first:
+      213: 8964736940718319006
+    second: Spirit_Phoenix_Wings_136
+  - first:
+      213: -5675936004430425205
+    second: Spirit_Phoenix_Wings_137
+  - first:
+      213: 1475587027674156868
+    second: Spirit_Phoenix_Wings_138
+  - first:
+      213: 2325886541006697530
+    second: Spirit_Phoenix_Wings_139
+  - first:
+      213: 1376485193089381695
+    second: Spirit_Phoenix_Wings_140
+  - first:
+      213: -7080143433272515834
+    second: Spirit_Phoenix_Wings_141
+  - first:
+      213: -5072836267009947825
+    second: Spirit_Phoenix_Wings_142
+  - first:
+      213: 2111094321808338789
+    second: Spirit_Phoenix_Wings_143
+  - first:
+      213: 5289095695434854727
+    second: Spirit_Phoenix_Wings_144
+  - first:
+      213: -3395531081953670899
+    second: Spirit_Phoenix_Wings_145
+  - first:
+      213: 4788498058988799098
+    second: Spirit_Phoenix_Wings_146
+  - first:
+      213: -742554453837431581
+    second: Spirit_Phoenix_Wings_147
+  - first:
+      213: -3222635813160229631
+    second: Spirit_Phoenix_Wings_148
+  - first:
+      213: -932106496790983523
+    second: Spirit_Phoenix_Wings_149
+  - first:
+      213: 7117965191813679578
+    second: Spirit_Phoenix_Wings_150
+  - first:
+      213: -7060450085095581429
+    second: Spirit_Phoenix_Wings_151
+  - first:
+      213: 272220461481862188
+    second: Spirit_Phoenix_Wings_152
+  - first:
+      213: -3456206318314850570
+    second: Spirit_Phoenix_Wings_153
+  - first:
+      213: -2933285997405505228
+    second: Spirit_Phoenix_Wings_154
+  - first:
+      213: 7164341770197261275
+    second: Spirit_Phoenix_Wings_155
+  - first:
+      213: 3674476951754669332
+    second: Spirit_Phoenix_Wings_156
+  - first:
+      213: 3891324007429760466
+    second: Spirit_Phoenix_Wings_157
+  - first:
+      213: 7303348957136227215
+    second: Spirit_Phoenix_Wings_158
+  - first:
+      213: 6228690808788478755
+    second: Spirit_Phoenix_Wings_159
+  - first:
+      213: 6557966054963211627
+    second: Spirit_Phoenix_Wings_160
+  - first:
+      213: 3143965591722909491
+    second: Spirit_Phoenix_Wings_161
+  - first:
+      213: -7660637722238880680
+    second: Spirit_Phoenix_Wings_162
+  - first:
+      213: -3993642972713713593
+    second: Spirit_Phoenix_Wings_163
+  - first:
+      213: 3394033251149677619
+    second: Spirit_Phoenix_Wings_164
+  - first:
+      213: -1225241448133587545
+    second: Spirit_Phoenix_Wings_165
+  - first:
+      213: -8994766905097537559
+    second: Spirit_Phoenix_Wings_166
+  - first:
+      213: 5556464491555677385
+    second: Spirit_Phoenix_Wings_167
+  - first:
+      213: -78228114067261282
+    second: Spirit_Phoenix_Wings_168
+  - first:
+      213: -1476107928127501529
+    second: Spirit_Phoenix_Wings_169
+  - first:
+      213: -6843210100557923277
+    second: Spirit_Phoenix_Wings_170
+  - first:
+      213: 7399707534750511307
+    second: Spirit_Phoenix_Wings_171
+  - first:
+      213: -3375828847056300355
+    second: Spirit_Phoenix_Wings_172
+  - first:
+      213: 5280683669801150284
+    second: Spirit_Phoenix_Wings_173
+  - first:
+      213: 6116171491547775567
+    second: Spirit_Phoenix_Wings_174
+  - first:
+      213: 8575556116118897066
+    second: Spirit_Phoenix_Wings_175
+  - first:
+      213: 3882362763927171651
+    second: Spirit_Phoenix_Wings_176
+  - first:
+      213: -2098270779736457477
+    second: Spirit_Phoenix_Wings_177
+  - first:
+      213: 321874345623268016
+    second: Spirit_Phoenix_Wings_178
+  - first:
+      213: 571005448181308987
+    second: Spirit_Phoenix_Wings_179
+  - first:
+      213: -4331363552717116445
+    second: Spirit_Phoenix_Wings_180
+  - first:
+      213: -4036968973258676597
+    second: Spirit_Phoenix_Wings_181
+  - first:
+      213: -5263162930244950457
+    second: Spirit_Phoenix_Wings_182
+  - first:
+      213: -8726650680130760219
+    second: Spirit_Phoenix_Wings_183
+  - first:
+      213: 1512542725293498892
+    second: Spirit_Phoenix_Wings_184
+  - first:
+      213: -5400382700033867151
+    second: Spirit_Phoenix_Wings_185
+  - first:
+      213: 1114264027864950950
+    second: Spirit_Phoenix_Wings_186
+  - first:
+      213: -4982221025817209634
+    second: Spirit_Phoenix_Wings_187
+  - first:
+      213: 8757077456498197709
+    second: Spirit_Phoenix_Wings_188
+  - first:
+      213: 3744649454750241495
+    second: Spirit_Phoenix_Wings_189
+  - first:
+      213: 7636531557436069777
+    second: Spirit_Phoenix_Wings_190
+  - first:
+      213: -3170425587877941508
+    second: Spirit_Phoenix_Wings_191
+  - first:
+      213: 8780009936475106314
+    second: Spirit_Phoenix_Wings_192
+  - first:
+      213: -384645443895634833
+    second: Spirit_Phoenix_Wings_193
+  - first:
+      213: -6437216188041958934
+    second: Spirit_Phoenix_Wings_194
+  - first:
+      213: 2370045552164902203
+    second: Spirit_Phoenix_Wings_195
+  - first:
+      213: -8496459065529960220
+    second: Spirit_Phoenix_Wings_196
+  - first:
+      213: -7759108547082312415
+    second: Spirit_Phoenix_Wings_197
+  - first:
+      213: -7357315792121837314
+    second: Spirit_Phoenix_Wings_198
+  - first:
+      213: 1435937548086120378
+    second: Spirit_Phoenix_Wings_199
+  - first:
+      213: -7192849620303690688
+    second: Spirit_Phoenix_Wings_200
+  - first:
+      213: -3038158927403638223
+    second: Spirit_Phoenix_Wings_201
+  - first:
+      213: 8188837163096802020
+    second: Spirit_Phoenix_Wings_202
+  - first:
+      213: -1971370252956959327
+    second: Spirit_Phoenix_Wings_203
+  - first:
+      213: 3297436644242431106
+    second: Spirit_Phoenix_Wings_204
+  - first:
+      213: -5258400419160900226
+    second: Spirit_Phoenix_Wings_205
+  - first:
+      213: -4124517877881877241
+    second: Spirit_Phoenix_Wings_206
+  - first:
+      213: 1460093258165715594
+    second: Spirit_Phoenix_Wings_207
+  - first:
+      213: -994082571685531286
+    second: Spirit_Phoenix_Wings_208
+  - first:
+      213: 6110403075894114232
+    second: Spirit_Phoenix_Wings_209
+  - first:
+      213: -7903667299274030982
+    second: Spirit_Phoenix_Wings_210
+  - first:
+      213: -3580663243630910095
+    second: Spirit_Phoenix_Wings_211
+  - first:
+      213: 1850826438408190469
+    second: Spirit_Phoenix_Wings_212
+  - first:
+      213: -6576066168169290501
+    second: Spirit_Phoenix_Wings_213
+  - first:
+      213: -2404701446358955365
+    second: Spirit_Phoenix_Wings_214
+  - first:
+      213: -8878097861349055787
+    second: Spirit_Phoenix_Wings_215
+  - first:
+      213: 4851201400368558170
+    second: Spirit_Phoenix_Wings_216
+  - first:
+      213: -7471752609907880143
+    second: Spirit_Phoenix_Wings_217
+  - first:
+      213: -7656469520938472504
+    second: Spirit_Phoenix_Wings_218
+  - first:
+      213: 7040564728743276707
+    second: Spirit_Phoenix_Wings_219
+  - first:
+      213: -1756536948169967605
+    second: Spirit_Phoenix_Wings_220
+  - first:
+      213: 1865760800475160444
+    second: Spirit_Phoenix_Wings_221
+  - first:
+      213: -9024647864126598693
+    second: Spirit_Phoenix_Wings_222
+  - first:
+      213: -6065335725664455041
+    second: Spirit_Phoenix_Wings_223
+  - first:
+      213: 6991033291294366989
+    second: Spirit_Phoenix_Wings_224
+  - first:
+      213: 2423748827894093343
+    second: Spirit_Phoenix_Wings_225
+  - first:
+      213: -2752601809328714983
+    second: Spirit_Phoenix_Wings_226
+  - first:
+      213: -2338166292676156248
+    second: Spirit_Phoenix_Wings_227
+  - first:
+      213: -2215064870095684863
+    second: Spirit_Phoenix_Wings_228
+  - first:
+      213: -6123856828621906262
+    second: Spirit_Phoenix_Wings_229
+  - first:
+      213: 5794927894099379360
+    second: Spirit_Phoenix_Wings_230
+  - first:
+      213: -6814311437124995611
+    second: Spirit_Phoenix_Wings_231
+  - first:
+      213: 8036293376605171207
+    second: Spirit_Phoenix_Wings_232
+  - first:
+      213: 5313654666610536353
+    second: Spirit_Phoenix_Wings_233
+  - first:
+      213: -5307535419440587230
+    second: Spirit_Phoenix_Wings_234
+  - first:
+      213: -8484166739066652979
+    second: Spirit_Phoenix_Wings_235
+  - first:
+      213: 8730335473352213840
+    second: Spirit_Phoenix_Wings_236
+  - first:
+      213: -6464474537431920111
+    second: Spirit_Phoenix_Wings_237
+  - first:
+      213: -2296605281828938869
+    second: Spirit_Phoenix_Wings_238
+  - first:
+      213: 3503624939931018136
+    second: Spirit_Phoenix_Wings_239
+  - first:
+      213: 3878778340052912780
+    second: Spirit_Phoenix_Wings_240
+  - first:
+      213: -1287175033290569226
+    second: Spirit_Phoenix_Wings_241
+  - first:
+      213: 8112493887224281922
+    second: Spirit_Phoenix_Wings_242
+  - first:
+      213: -2665137753770975129
+    second: Spirit_Phoenix_Wings_243
+  - first:
+      213: 3550914081565561394
+    second: Spirit_Phoenix_Wings_244
+  - first:
+      213: -510863248491148749
+    second: Spirit_Phoenix_Wings_245
+  - first:
+      213: -8786543280527001760
+    second: Spirit_Phoenix_Wings_246
+  - first:
+      213: 46465211841752239
+    second: Spirit_Phoenix_Wings_247
+  - first:
+      213: -6922453368538917526
+    second: Spirit_Phoenix_Wings_248
+  - first:
+      213: -7993223232296799116
+    second: Spirit_Phoenix_Wings_249
+  - first:
+      213: 1362532392694733612
+    second: Spirit_Phoenix_Wings_250
+  - first:
+      213: -52155352595728898
+    second: Spirit_Phoenix_Wings_251
+  - first:
+      213: 3336154396976849643
+    second: Spirit_Phoenix_Wings_252
+  - first:
+      213: 4679287948616191192
+    second: Spirit_Phoenix_Wings_253
+  - first:
+      213: -5401784950794608639
+    second: Spirit_Phoenix_Wings_254
+  - first:
+      213: 3225613363626823701
+    second: Spirit_Phoenix_Wings_255
+  - first:
+      213: -6966860445513422677
+    second: Spirit_Phoenix_Wings_256
+  - first:
+      213: -7597345401932164794
+    second: Spirit_Phoenix_Wings_257
+  - first:
+      213: 9205807388054493655
+    second: Spirit_Phoenix_Wings_258
+  - first:
+      213: 5030545470055988842
+    second: Spirit_Phoenix_Wings_259
+  - first:
+      213: 1203763341812226974
+    second: Spirit_Phoenix_Wings_260
+  - first:
+      213: 967942776280012420
+    second: Spirit_Phoenix_Wings_261
+  - first:
+      213: -3391070595695544579
+    second: Spirit_Phoenix_Wings_262
+  - first:
+      213: -1657929516604453725
+    second: Spirit_Phoenix_Wings_263
+  - first:
+      213: 6839833597550170392
+    second: Spirit_Phoenix_Wings_264
+  - first:
+      213: -6235918086541821314
+    second: Spirit_Phoenix_Wings_265
+  - first:
+      213: 7110749483247404856
+    second: Spirit_Phoenix_Wings_266
+  - first:
+      213: -2635646676280290402
+    second: Spirit_Phoenix_Wings_267
+  - first:
+      213: -8953135053017604392
+    second: Spirit_Phoenix_Wings_268
+  - first:
+      213: 3316371536732927765
+    second: Spirit_Phoenix_Wings_269
+  - first:
+      213: 7806919443252138040
+    second: Spirit_Phoenix_Wings_270
+  - first:
+      213: -3532831568276371963
+    second: Spirit_Phoenix_Wings_271
+  - first:
+      213: 2998557466049903473
+    second: Spirit_Phoenix_Wings_272
+  - first:
+      213: 4453073782916105765
+    second: Spirit_Phoenix_Wings_273
+  - first:
+      213: -5638853916347235501
+    second: Spirit_Phoenix_Wings_274
+  - first:
+      213: -2639803518058982665
+    second: Spirit_Phoenix_Wings_275
+  - first:
+      213: 6582729341416877468
+    second: Spirit_Phoenix_Wings_276
+  - first:
+      213: -4861791602875894728
+    second: Spirit_Phoenix_Wings_277
+  - first:
+      213: 6738926039539038871
+    second: Spirit_Phoenix_Wings_278
+  - first:
+      213: -4485662578661626920
+    second: Spirit_Phoenix_Wings_279
+  - first:
+      213: -1979536468229740084
+    second: Spirit_Phoenix_Wings_280
+  - first:
+      213: 7343511355934463467
+    second: Spirit_Phoenix_Wings_281
+  - first:
+      213: 7908709338275803351
+    second: Spirit_Phoenix_Wings_282
+  - first:
+      213: -8250274198848424400
+    second: Spirit_Phoenix_Wings_283
+  - first:
+      213: 6486233010287142799
+    second: Spirit_Phoenix_Wings_284
+  - first:
+      213: -2781343901242406509
+    second: Spirit_Phoenix_Wings_285
+  - first:
+      213: 6024210786993277980
+    second: Spirit_Phoenix_Wings_286
+  - first:
+      213: -1609824854964354254
+    second: Spirit_Phoenix_Wings_287
+  - first:
+      213: 409974621953657566
+    second: Spirit_Phoenix_Wings_288
+  - first:
+      213: -6983808532364153816
+    second: Spirit_Phoenix_Wings_289
+  - first:
+      213: 8671848893942735159
+    second: Spirit_Phoenix_Wings_290
+  - first:
+      213: -1924382463650121480
+    second: Spirit_Phoenix_Wings_291
+  - first:
+      213: 4794394591914485491
+    second: Spirit_Phoenix_Wings_292
+  - first:
+      213: -3061332147525759210
+    second: Spirit_Phoenix_Wings_293
+  - first:
+      213: 7413885652322520680
+    second: Spirit_Phoenix_Wings_294
+  - first:
+      213: -4917611170842202719
+    second: Spirit_Phoenix_Wings_295
+  - first:
+      213: -2693807740022696612
+    second: Spirit_Phoenix_Wings_296
+  - first:
+      213: 8200278034587544933
+    second: Spirit_Phoenix_Wings_297
+  - first:
+      213: -8546376938828114192
+    second: Spirit_Phoenix_Wings_298
+  - first:
+      213: 3304125595468213432
+    second: Spirit_Phoenix_Wings_299
+  - first:
+      213: 4773649714599783240
+    second: Spirit_Phoenix_Wings_300
+  - first:
+      213: -7460996748326964041
+    second: Spirit_Phoenix_Wings_301
+  - first:
+      213: 4631427456081018614
+    second: Spirit_Phoenix_Wings_302
+  - first:
+      213: 1126508968315169472
+    second: Spirit_Phoenix_Wings_303
+  - first:
+      213: 8811827549710570958
+    second: Spirit_Phoenix_Wings_304
+  - first:
+      213: -4408973042373288108
+    second: Spirit_Phoenix_Wings_305
+  - first:
+      213: 1596300410086975616
+    second: Spirit_Phoenix_Wings_306
+  - first:
+      213: -7811252313624586204
+    second: Spirit_Phoenix_Wings_307
+  - first:
+      213: -7455959803749554517
+    second: Spirit_Phoenix_Wings_308
+  - first:
+      213: -3935322021240522259
+    second: Spirit_Phoenix_Wings_309
+  - first:
+      213: 4276002833756251014
+    second: Spirit_Phoenix_Wings_310
+  - first:
+      213: -7108371418504780742
+    second: Spirit_Phoenix_Wings_311
+  - first:
+      213: 8687190618913838776
+    second: Spirit_Phoenix_Wings_312
+  - first:
+      213: 7027259003022142017
+    second: Spirit_Phoenix_Wings_313
+  - first:
+      213: -7756625644972345792
+    second: Spirit_Phoenix_Wings_314
+  - first:
+      213: 8778809870811351483
+    second: Spirit_Phoenix_Wings_315
+  - first:
+      213: -5829019755574132178
+    second: Spirit_Phoenix_Wings_316
+  - first:
+      213: 6576985845366030416
+    second: Spirit_Phoenix_Wings_317
+  - first:
+      213: -850629224643965521
+    second: Spirit_Phoenix_Wings_318
+  - first:
+      213: 2332438378703300648
+    second: Spirit_Phoenix_Wings_319
+  - first:
+      213: 3046707596630807192
+    second: Spirit_Phoenix_Wings_320
+  - first:
+      213: 5385914280329898781
+    second: Spirit_Phoenix_Wings_321
+  - first:
+      213: -5780626322456686781
+    second: Spirit_Phoenix_Wings_322
+  - first:
+      213: 5991732683818063757
+    second: Spirit_Phoenix_Wings_323
+  - first:
+      213: 257446700605217395
+    second: Spirit_Phoenix_Wings_324
+  - first:
+      213: -4157209791474916016
+    second: Spirit_Phoenix_Wings_325
+  - first:
+      213: -5944378057134175945
+    second: Spirit_Phoenix_Wings_326
+  - first:
+      213: -8242596513937316982
+    second: Spirit_Phoenix_Wings_327
+  - first:
+      213: -8863118447672284915
+    second: Spirit_Phoenix_Wings_328
+  - first:
+      213: -4991678821772379948
+    second: Spirit_Phoenix_Wings_329
+  - first:
+      213: -1547739690255903943
+    second: Spirit_Phoenix_Wings_330
+  - first:
+      213: -2124021148885080958
+    second: Spirit_Phoenix_Wings_331
+  - first:
+      213: 1665016832147386905
+    second: Spirit_Phoenix_Wings_332
+  - first:
+      213: -5537464574179916654
+    second: Spirit_Phoenix_Wings_333
+  - first:
+      213: -4545575676611241466
+    second: Spirit_Phoenix_Wings_334
+  - first:
+      213: -1721229173182205591
+    second: Spirit_Phoenix_Wings_335
+  - first:
+      213: -320940294692713527
+    second: Spirit_Phoenix_Wings_336
+  - first:
+      213: -929280347889980595
+    second: Spirit_Phoenix_Wings_337
+  - first:
+      213: 5421630303264812724
+    second: Spirit_Phoenix_Wings_338
+  - first:
+      213: -8899702711483276669
+    second: Spirit_Phoenix_Wings_339
+  - first:
+      213: 6053438681721294270
+    second: Spirit_Phoenix_Wings_340
+  - first:
+      213: 3820014247738156016
+    second: Spirit_Phoenix_Wings_341
+  - first:
+      213: 6574608127294006603
+    second: Spirit_Phoenix_Wings_342
+  - first:
+      213: -5500349533188714815
+    second: Spirit_Phoenix_Wings_343
+  - first:
+      213: 5253692286007496938
+    second: Spirit_Phoenix_Wings_344
+  - first:
+      213: -1135619094046554917
+    second: Spirit_Phoenix_Wings_345
+  - first:
+      213: 287069252834978019
+    second: Spirit_Phoenix_Wings_346
+  - first:
+      213: 784542939613517197
+    second: Spirit_Phoenix_Wings_347
+  - first:
+      213: -4642108887219853196
+    second: Spirit_Phoenix_Wings_348
+  - first:
+      213: -2485762560892054375
+    second: Spirit_Phoenix_Wings_349
+  - first:
+      213: 92382754365073301
+    second: Spirit_Phoenix_Wings_350
+  - first:
+      213: 5803570521075234344
+    second: Spirit_Phoenix_Wings_351
+  - first:
+      213: 5928016166806884489
+    second: Spirit_Phoenix_Wings_352
+  - first:
+      213: -4964177632219266196
+    second: Spirit_Phoenix_Wings_353
+  - first:
+      213: 6462349808307742490
+    second: Spirit_Phoenix_Wings_354
+  - first:
+      213: -1954630005587021186
+    second: Spirit_Phoenix_Wings_355
+  - first:
+      213: -6644721606054724965
+    second: Spirit_Phoenix_Wings_356
+  - first:
+      213: 748487848664809743
+    second: Spirit_Phoenix_Wings_357
+  - first:
+      213: 3136719777362914262
+    second: Spirit_Phoenix_Wings_358
+  - first:
+      213: 7759978048696970552
+    second: Spirit_Phoenix_Wings_359
+  - first:
+      213: -3205193204951787273
+    second: Spirit_Phoenix_Wings_360
+  - first:
+      213: 4232979437076091864
+    second: Spirit_Phoenix_Wings_361
+  - first:
+      213: 4098220754101481032
+    second: Spirit_Phoenix_Wings_362
+  - first:
+      213: -1897775263895709030
+    second: Spirit_Phoenix_Wings_363
+  - first:
+      213: -1688620735714147809
+    second: Spirit_Phoenix_Wings_364
+  - first:
+      213: 7872947337560188750
+    second: Spirit_Phoenix_Wings_365
+  - first:
+      213: -1587168813751424125
+    second: Spirit_Phoenix_Wings_366
+  - first:
+      213: -4202020402918842006
+    second: Spirit_Phoenix_Wings_367
+  - first:
+      213: 5365762897792862260
+    second: Spirit_Phoenix_Wings_368
+  - first:
+      213: 6118006856088523467
+    second: Spirit_Phoenix_Wings_369
+  - first:
+      213: -125517881542634073
+    second: Spirit_Phoenix_Wings_370
+  - first:
+      213: 344700589803178638
+    second: Spirit_Phoenix_Wings_371
+  - first:
+      213: 1232487920310922451
+    second: Spirit_Phoenix_Wings_372
+  - first:
+      213: -2172866874506821991
+    second: Spirit_Phoenix_Wings_373
+  - first:
+      213: -7979574232696035167
+    second: Spirit_Phoenix_Wings_374
+  - first:
+      213: 960959201678966556
+    second: Spirit_Phoenix_Wings_375
+  - first:
+      213: -214751130030883000
+    second: Spirit_Phoenix_Wings_376
+  - first:
+      213: -7872041750136177587
+    second: Spirit_Phoenix_Wings_377
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 44
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac4f65131a2d4b1409c4d28fe0e1ff4d
+      internalID: -1706448099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_001
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b75d2af9905cdd4ab3e9cdbc2881f20
+      internalID: 595994432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_002
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d1802e85c15a50428859e4a3adc545f
+      internalID: -2042467685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_003
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a2985683c1b7384386619e8b60d71d6
+      internalID: -1976774286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_004
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3741d58e7e6761b4d9727ab9fd1907a1
+      internalID: -1070838359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_005
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e06f4ba75393354bb8cd75fce6a7ef6
+      internalID: -1067874931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_006
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5a0dab381f9b6b47825fb0f78f4c2ae
+      internalID: 899327139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_007
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccce855a2a5024045add5714cdc21061
+      internalID: -2079548338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_008
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d9fc3f7ebb03994298d146fbb44d515
+      internalID: 57189791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_009
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a765dd44eb09a1c439a7c530c0f0660b
+      internalID: -1852266212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_010
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 127468c9fcdd45e4a9993fbcc9209667
+      internalID: 777648356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_011
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 1856
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b73d8c8ec4b43e84db3832e3f2939dec
+      internalID: 449301482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c582b93ed9450e84b9fd3e66887cbf5f
+      internalID: 1983426107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_013
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a38ef0070815bf498bc6db02af81be2
+      internalID: 1901677319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_014
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b98d8aac871859c4b88c231330496542
+      internalID: -424119355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_015
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fc4daaab39d3654e82797ef2c0ee750
+      internalID: -1089525874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_016
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9523f04542ded854d972438e273e4f67
+      internalID: 421183579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_017
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f9a67431271374cbd768d6a0db0c70
+      internalID: -288765264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_018
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8dd44e966a095b4d8eb334a2d2d8b03
+      internalID: 377441493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_019
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ce9597590147f4fb59f58285bf9ff3
+      internalID: -1250495549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_020
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c75ef7ebd79cad14482e4ffdd3924d8d
+      internalID: 269330169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_021
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f1a59a6b0463a443b20d89f452564aa
+      internalID: 1218959417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_022
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 968eeedf809a7e44484d61aca8d2f8b4
+      internalID: 196894670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_023
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 1624
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3dec33f318191849a6b0495eaa89afe
+      internalID: -1586634521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e867fbb2dad33145ae28d72bb42e66f
+      internalID: 888997961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_025
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc5dd18bcafe9c041b5c4ab212dae435
+      internalID: 1730462205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_026
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1daa672ad3b9d864ebb026f43521651e
+      internalID: -101103360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_027
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0e67c45ec79a384f95795aa0bd63bfb
+      internalID: -1497347422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_028
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0a6c811e6e8b854c963fe67cd8985a8
+      internalID: -36214792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_029
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e32decb4d5aca954caaa76aba67494b4
+      internalID: 1775303686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_030
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 087fa843ccf71da48bc218404363880b
+      internalID: -343881811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_031
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 249d17fc26ba48f4499bcd351ae356ad
+      internalID: 1531264696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_032
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02503be170639754691b28aa9f12e701
+      internalID: -268847024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_033
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 489de497d4098b6419eec288a8200f71
+      internalID: -1071090194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_034
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 656ae61a867c67b41afbd07b5073de4c
+      internalID: 573844974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_035
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 1392
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2576a36c77f89bb469cee3aa0bb79060
+      internalID: -1531489461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_036
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f98b77522f93cb4458cd492a171e531f
+      internalID: 290886827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_037
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4524a24b751e4d64ebba22ff0583c61c
+      internalID: -1873867486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_038
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ff03e46a40d98945a7f2b0ae24c2adf
+      internalID: -325089734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_039
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ea5d98974bea814999c6492c22e442a
+      internalID: 973350918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_040
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5867a124820456249bc801139cfbd9ff
+      internalID: -1505382691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_041
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00ae697cbcbe0f94fb0cdcafa0c35b92
+      internalID: -541476334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_042
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c6994e129788234a93cccbf3e06f47f
+      internalID: -587079364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_043
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69e21a7a831d2f24d8920b0419baeb9a
+      internalID: -840089864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_044
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fde873551c0fff42a1095d1635a42a1
+      internalID: 1390841456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_045
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9903372c5398cee4da00f23386d7c42c
+      internalID: -1458361764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_046
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41d8ccbfb6fa5074689d20bbeac67692
+      internalID: -178039261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_047
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 1160
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c67780a38e3e5d6489f5bed912dbf1f4
+      internalID: 1002402932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7448561855369140966cf8054463142
+      internalID: -1291025057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_049
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45fdafbb43aa53343a8c7fbe4c8adf84
+      internalID: -249862106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_050
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17fa8788f565c9146a01a078c5853269
+      internalID: -94824001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_051
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5ad1f748f0720642912df41324d06ea
+      internalID: -1190401228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_052
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c843732c491803c4099d2003a49012c2
+      internalID: 1355136287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_053
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23622264004430d459d0eb33b5fbc394
+      internalID: -1537065507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_054
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd09ed5d98a9c44e989599ba95e0f3a
+      internalID: -1526452053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_055
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63720646ec6ac96428ce2253e938779f
+      internalID: -187565669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_056
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 266ffd8d3e9ddcc45a2889d92af86904
+      internalID: 1495136824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_057
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cef273d5493959c4d894390d8672b6ac
+      internalID: -29646414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_058
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a581c52a7a8278f43b705878a53839be
+      internalID: -994622779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_059
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 928
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1119e5749962a2459dcd34d5e7a6fac
+      internalID: -2005371143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_060
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab8f447e197be844994427b31769e38c
+      internalID: 901964172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_061
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e214298794441fd46bd656109ed95cf4
+      internalID: -1906106468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_062
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8235473c9b387b944866e18158a316d2
+      internalID: -1850916754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_063
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ebf8115bf090d8408faada600e81479
+      internalID: -1765189046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_064
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77851fdbb870dd04e9f2f42cc393475e
+      internalID: -892016306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_065
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7611e7205c52cf540b7c3ee5286ad5e3
+      internalID: -876695150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_066
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4444ff4daa6b18409d63c53c38d4589
+      internalID: 1812998437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_067
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e925cb7d6def5f44b4484dea9e326d0
+      internalID: -2110706043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_068
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4779d07734cbf184c8c58d32d7c762f7
+      internalID: 453378086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_069
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07fcf14a44a270d4b8ee8cd3c8b4ee4b
+      internalID: 1508893524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_070
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b804bc915a0da9142a3a01eda7614ce3
+      internalID: 2031560281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_071
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 696
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfd87868a61f6274ebefb2464efc6193
+      internalID: 57175934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8805f2fed6b1f4942aaf26e372d22e1e
+      internalID: -2145373459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_073
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab911da4bf715624ab9a0c8adff79f69
+      internalID: -1901000055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_074
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb0c178fffc35ef4fbc6f50504feda71
+      internalID: 2020999566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_075
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 966138e971928464bab760eae1246696
+      internalID: -1471276379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_076
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc23decd768cc744e810b5bee6aab8f7
+      internalID: 1749119947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_077
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aec32ab34a3eaad4384879577f444326
+      internalID: -1359279250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_078
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a857d549b0f14241a41b214c9811fa2
+      internalID: 134290152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_079
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb03c18d983d2ed4c82cdb397460d0aa
+      internalID: 2085437967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_080
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24f26ebafd2b67542beb6679e5998545
+      internalID: -1143915466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_081
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3219a585f964c9b45ae6c2483591d387
+      internalID: 251447401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_082
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d384154a0ef75c64db2ada69f4b37fb7
+      internalID: -263541878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_083
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 464
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5190be7bd97ec8944bd224e7b390dfb8
+      internalID: 756704800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_084
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49d8dde240129d0489fa23880f828545
+      internalID: -949248756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_085
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64e2015301b04524aa202c35b1cbbff5
+      internalID: -1044351045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_086
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd2fbc7c61d9a1e42b4338c233cbda79
+      internalID: -959655204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_087
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 191eaa849f157b844a777a553accb1d5
+      internalID: -668199040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_088
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d395bdf0631cc14a894c041a95fcca1
+      internalID: -556926049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_089
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 219cb3b738c0a3f47a827bd2d006a9e9
+      internalID: -1089836780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_090
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0191af4ef5864574581aa7e291e940dd
+      internalID: -1191275014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_091
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2e55feafded29144a9373beec763361
+      internalID: 998266448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_092
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7de463ad3119a96469baa309ff749c48
+      internalID: 2146788950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_093
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4309a4a818d5e234b83f67251c2e8755
+      internalID: 2072890732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_094
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52cc89ca2e1dac744bbf4032b57822aa
+      internalID: -932820227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_095
+      rect:
+        serializedVersion: 2
+        x: 2112
+        y: 232
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0289b98960f63514e9ee65992e341e4d
+      internalID: 2060196335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_096
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a04106aa4400714e9dc71f237eb833c
+      internalID: -1823408129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_097
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3e111453a810e64e88967723a71578b
+      internalID: 811820498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_098
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 633313884bd659d4c9cdd23ee38a50cb
+      internalID: -1960693088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_099
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3bdb2cdab90df648a674892776f197a
+      internalID: 1173003484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_100
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 143f6e25e174a7448a3b766026eba060
+      internalID: 5776651147412415303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_101
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 053b72ecf6827f8418b2aada12b0e546
+      internalID: 4412469415010140989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_102
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a071537bcc560048a0de7249bf055b2
+      internalID: -87827137775189876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_103
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddb480b4c1a66dd49b0cb18798cee0a2
+      internalID: -2572914508580840113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_104
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62bd50b2965778f48ba4219d71544e3e
+      internalID: -7379358678106291704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Phoenix_Wings_105
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 0
+        width: 192
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.12068965}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99339b9488aab5a4ab0ce65604deb70c
+      internalID: 5776406502774474166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 27608d0095b905d4f8f5d79a1f8574b4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spirit_Phoenix_Wings_0: 3741568344153787378
+      Spirit_Phoenix_Wings_000: -1706448099
+      Spirit_Phoenix_Wings_001: 595994432
+      Spirit_Phoenix_Wings_002: -2042467685
+      Spirit_Phoenix_Wings_003: -1976774286
+      Spirit_Phoenix_Wings_004: -1070838359
+      Spirit_Phoenix_Wings_005: -1067874931
+      Spirit_Phoenix_Wings_006: 899327139
+      Spirit_Phoenix_Wings_007: -2079548338
+      Spirit_Phoenix_Wings_008: 57189791
+      Spirit_Phoenix_Wings_009: -1852266212
+      Spirit_Phoenix_Wings_010: 777648356
+      Spirit_Phoenix_Wings_011: 449301482
+      Spirit_Phoenix_Wings_012: 1983426107
+      Spirit_Phoenix_Wings_013: 1901677319
+      Spirit_Phoenix_Wings_014: -424119355
+      Spirit_Phoenix_Wings_015: -1089525874
+      Spirit_Phoenix_Wings_016: 421183579
+      Spirit_Phoenix_Wings_017: -288765264
+      Spirit_Phoenix_Wings_018: 377441493
+      Spirit_Phoenix_Wings_019: -1250495549
+      Spirit_Phoenix_Wings_020: 269330169
+      Spirit_Phoenix_Wings_021: 1218959417
+      Spirit_Phoenix_Wings_022: 196894670
+      Spirit_Phoenix_Wings_023: -1586634521
+      Spirit_Phoenix_Wings_024: 888997961
+      Spirit_Phoenix_Wings_025: 1730462205
+      Spirit_Phoenix_Wings_026: -101103360
+      Spirit_Phoenix_Wings_027: -1497347422
+      Spirit_Phoenix_Wings_028: -36214792
+      Spirit_Phoenix_Wings_029: 1775303686
+      Spirit_Phoenix_Wings_030: -343881811
+      Spirit_Phoenix_Wings_031: 1531264696
+      Spirit_Phoenix_Wings_032: -268847024
+      Spirit_Phoenix_Wings_033: -1071090194
+      Spirit_Phoenix_Wings_034: 573844974
+      Spirit_Phoenix_Wings_035: -1531489461
+      Spirit_Phoenix_Wings_036: 290886827
+      Spirit_Phoenix_Wings_037: -1873867486
+      Spirit_Phoenix_Wings_038: -325089734
+      Spirit_Phoenix_Wings_039: 973350918
+      Spirit_Phoenix_Wings_040: -1505382691
+      Spirit_Phoenix_Wings_041: -541476334
+      Spirit_Phoenix_Wings_042: -587079364
+      Spirit_Phoenix_Wings_043: -840089864
+      Spirit_Phoenix_Wings_044: 1390841456
+      Spirit_Phoenix_Wings_045: -1458361764
+      Spirit_Phoenix_Wings_046: -178039261
+      Spirit_Phoenix_Wings_047: 1002402932
+      Spirit_Phoenix_Wings_048: -1291025057
+      Spirit_Phoenix_Wings_049: -249862106
+      Spirit_Phoenix_Wings_050: -94824001
+      Spirit_Phoenix_Wings_051: -1190401228
+      Spirit_Phoenix_Wings_052: 1355136287
+      Spirit_Phoenix_Wings_053: -1537065507
+      Spirit_Phoenix_Wings_054: -1526452053
+      Spirit_Phoenix_Wings_055: -187565669
+      Spirit_Phoenix_Wings_056: 1495136824
+      Spirit_Phoenix_Wings_057: -29646414
+      Spirit_Phoenix_Wings_058: -994622779
+      Spirit_Phoenix_Wings_059: -2005371143
+      Spirit_Phoenix_Wings_060: 901964172
+      Spirit_Phoenix_Wings_061: -1906106468
+      Spirit_Phoenix_Wings_062: -1850916754
+      Spirit_Phoenix_Wings_063: -1765189046
+      Spirit_Phoenix_Wings_064: -892016306
+      Spirit_Phoenix_Wings_065: -876695150
+      Spirit_Phoenix_Wings_066: 1812998437
+      Spirit_Phoenix_Wings_067: -2110706043
+      Spirit_Phoenix_Wings_068: 453378086
+      Spirit_Phoenix_Wings_069: 1508893524
+      Spirit_Phoenix_Wings_070: 2031560281
+      Spirit_Phoenix_Wings_071: 57175934
+      Spirit_Phoenix_Wings_072: -2145373459
+      Spirit_Phoenix_Wings_073: -1901000055
+      Spirit_Phoenix_Wings_074: 2020999566
+      Spirit_Phoenix_Wings_075: -1471276379
+      Spirit_Phoenix_Wings_076: 1749119947
+      Spirit_Phoenix_Wings_077: -1359279250
+      Spirit_Phoenix_Wings_078: 134290152
+      Spirit_Phoenix_Wings_079: 2085437967
+      Spirit_Phoenix_Wings_080: -1143915466
+      Spirit_Phoenix_Wings_081: 251447401
+      Spirit_Phoenix_Wings_082: -263541878
+      Spirit_Phoenix_Wings_083: 756704800
+      Spirit_Phoenix_Wings_084: -949248756
+      Spirit_Phoenix_Wings_085: -1044351045
+      Spirit_Phoenix_Wings_086: -959655204
+      Spirit_Phoenix_Wings_087: -668199040
+      Spirit_Phoenix_Wings_088: -556926049
+      Spirit_Phoenix_Wings_089: -1089836780
+      Spirit_Phoenix_Wings_090: -1191275014
+      Spirit_Phoenix_Wings_091: 998266448
+      Spirit_Phoenix_Wings_092: 2146788950
+      Spirit_Phoenix_Wings_093: 2072890732
+      Spirit_Phoenix_Wings_094: -932820227
+      Spirit_Phoenix_Wings_095: 2060196335
+      Spirit_Phoenix_Wings_096: -1823408129
+      Spirit_Phoenix_Wings_097: 811820498
+      Spirit_Phoenix_Wings_098: -1960693088
+      Spirit_Phoenix_Wings_099: 1173003484
+      Spirit_Phoenix_Wings_1: 7383544468205418923
+      Spirit_Phoenix_Wings_10: -6473911353004607770
+      Spirit_Phoenix_Wings_100: 5776651147412415303
+      Spirit_Phoenix_Wings_101: 4412469415010140989
+      Spirit_Phoenix_Wings_102: -87827137775189876
+      Spirit_Phoenix_Wings_103: -2572914508580840113
+      Spirit_Phoenix_Wings_104: -7379358678106291704
+      Spirit_Phoenix_Wings_105: 5776406502774474166
+      Spirit_Phoenix_Wings_106: 5157777818392301276
+      Spirit_Phoenix_Wings_107: -2336448204722354259
+      Spirit_Phoenix_Wings_108: -4635132297035021041
+      Spirit_Phoenix_Wings_109: -5663087152904446522
+      Spirit_Phoenix_Wings_11: 5153082424911501831
+      Spirit_Phoenix_Wings_110: 7523788394233545196
+      Spirit_Phoenix_Wings_111: -1578957368226203199
+      Spirit_Phoenix_Wings_112: 3471666450795788357
+      Spirit_Phoenix_Wings_113: -4048752369711474602
+      Spirit_Phoenix_Wings_114: 5974606661349634030
+      Spirit_Phoenix_Wings_115: -9169568909979341881
+      Spirit_Phoenix_Wings_116: 5855669391608516181
+      Spirit_Phoenix_Wings_117: -5570625826372095508
+      Spirit_Phoenix_Wings_118: -822559193955067670
+      Spirit_Phoenix_Wings_119: 3115390786977682670
+      Spirit_Phoenix_Wings_12: -394368059267559898
+      Spirit_Phoenix_Wings_120: -5864976154390533078
+      Spirit_Phoenix_Wings_121: 2183346741060168222
+      Spirit_Phoenix_Wings_122: -1288066068043475904
+      Spirit_Phoenix_Wings_123: -2036916214298640506
+      Spirit_Phoenix_Wings_124: 3223735596754925974
+      Spirit_Phoenix_Wings_125: 6334932520755943203
+      Spirit_Phoenix_Wings_126: -5299589346251712128
+      Spirit_Phoenix_Wings_127: 3296391269538409520
+      Spirit_Phoenix_Wings_128: 4954117534177579904
+      Spirit_Phoenix_Wings_129: -187484906251228222
+      Spirit_Phoenix_Wings_13: -160979650473189940
+      Spirit_Phoenix_Wings_130: 2519552373398032676
+      Spirit_Phoenix_Wings_131: 8908354230949297104
+      Spirit_Phoenix_Wings_132: 7624379613128796105
+      Spirit_Phoenix_Wings_133: 3131538066354284409
+      Spirit_Phoenix_Wings_134: 7963623835917632411
+      Spirit_Phoenix_Wings_135: -5888678886618730294
+      Spirit_Phoenix_Wings_136: 8964736940718319006
+      Spirit_Phoenix_Wings_137: -5675936004430425205
+      Spirit_Phoenix_Wings_138: 1475587027674156868
+      Spirit_Phoenix_Wings_139: 2325886541006697530
+      Spirit_Phoenix_Wings_14: 4327029055834352709
+      Spirit_Phoenix_Wings_140: 1376485193089381695
+      Spirit_Phoenix_Wings_141: -7080143433272515834
+      Spirit_Phoenix_Wings_142: -5072836267009947825
+      Spirit_Phoenix_Wings_143: 2111094321808338789
+      Spirit_Phoenix_Wings_144: 5289095695434854727
+      Spirit_Phoenix_Wings_145: -3395531081953670899
+      Spirit_Phoenix_Wings_146: 4788498058988799098
+      Spirit_Phoenix_Wings_147: -742554453837431581
+      Spirit_Phoenix_Wings_148: -3222635813160229631
+      Spirit_Phoenix_Wings_149: -932106496790983523
+      Spirit_Phoenix_Wings_15: -6134899508116995671
+      Spirit_Phoenix_Wings_150: 7117965191813679578
+      Spirit_Phoenix_Wings_151: -7060450085095581429
+      Spirit_Phoenix_Wings_152: 272220461481862188
+      Spirit_Phoenix_Wings_153: -3456206318314850570
+      Spirit_Phoenix_Wings_154: -2933285997405505228
+      Spirit_Phoenix_Wings_155: 7164341770197261275
+      Spirit_Phoenix_Wings_156: 3674476951754669332
+      Spirit_Phoenix_Wings_157: 3891324007429760466
+      Spirit_Phoenix_Wings_158: 7303348957136227215
+      Spirit_Phoenix_Wings_159: 6228690808788478755
+      Spirit_Phoenix_Wings_16: 3904715344935361658
+      Spirit_Phoenix_Wings_160: 6557966054963211627
+      Spirit_Phoenix_Wings_161: 3143965591722909491
+      Spirit_Phoenix_Wings_162: -7660637722238880680
+      Spirit_Phoenix_Wings_163: -3993642972713713593
+      Spirit_Phoenix_Wings_164: 3394033251149677619
+      Spirit_Phoenix_Wings_165: -1225241448133587545
+      Spirit_Phoenix_Wings_166: -8994766905097537559
+      Spirit_Phoenix_Wings_167: 5556464491555677385
+      Spirit_Phoenix_Wings_168: -78228114067261282
+      Spirit_Phoenix_Wings_169: -1476107928127501529
+      Spirit_Phoenix_Wings_17: 6232560920621364174
+      Spirit_Phoenix_Wings_170: -6843210100557923277
+      Spirit_Phoenix_Wings_171: 7399707534750511307
+      Spirit_Phoenix_Wings_172: -3375828847056300355
+      Spirit_Phoenix_Wings_173: 5280683669801150284
+      Spirit_Phoenix_Wings_174: 6116171491547775567
+      Spirit_Phoenix_Wings_175: 8575556116118897066
+      Spirit_Phoenix_Wings_176: 3882362763927171651
+      Spirit_Phoenix_Wings_177: -2098270779736457477
+      Spirit_Phoenix_Wings_178: 321874345623268016
+      Spirit_Phoenix_Wings_179: 571005448181308987
+      Spirit_Phoenix_Wings_18: -5444663975264825229
+      Spirit_Phoenix_Wings_180: -4331363552717116445
+      Spirit_Phoenix_Wings_181: -4036968973258676597
+      Spirit_Phoenix_Wings_182: -5263162930244950457
+      Spirit_Phoenix_Wings_183: -8726650680130760219
+      Spirit_Phoenix_Wings_184: 1512542725293498892
+      Spirit_Phoenix_Wings_185: -5400382700033867151
+      Spirit_Phoenix_Wings_186: 1114264027864950950
+      Spirit_Phoenix_Wings_187: -4982221025817209634
+      Spirit_Phoenix_Wings_188: 8757077456498197709
+      Spirit_Phoenix_Wings_189: 3744649454750241495
+      Spirit_Phoenix_Wings_19: -978673276955168170
+      Spirit_Phoenix_Wings_190: 7636531557436069777
+      Spirit_Phoenix_Wings_191: -3170425587877941508
+      Spirit_Phoenix_Wings_192: 8780009936475106314
+      Spirit_Phoenix_Wings_193: -384645443895634833
+      Spirit_Phoenix_Wings_194: -6437216188041958934
+      Spirit_Phoenix_Wings_195: 2370045552164902203
+      Spirit_Phoenix_Wings_196: -8496459065529960220
+      Spirit_Phoenix_Wings_197: -7759108547082312415
+      Spirit_Phoenix_Wings_198: -7357315792121837314
+      Spirit_Phoenix_Wings_199: 1435937548086120378
+      Spirit_Phoenix_Wings_2: -2632881310870768257
+      Spirit_Phoenix_Wings_20: 7478479684932749465
+      Spirit_Phoenix_Wings_200: -7192849620303690688
+      Spirit_Phoenix_Wings_201: -3038158927403638223
+      Spirit_Phoenix_Wings_202: 8188837163096802020
+      Spirit_Phoenix_Wings_203: -1971370252956959327
+      Spirit_Phoenix_Wings_204: 3297436644242431106
+      Spirit_Phoenix_Wings_205: -5258400419160900226
+      Spirit_Phoenix_Wings_206: -4124517877881877241
+      Spirit_Phoenix_Wings_207: 1460093258165715594
+      Spirit_Phoenix_Wings_208: -994082571685531286
+      Spirit_Phoenix_Wings_209: 6110403075894114232
+      Spirit_Phoenix_Wings_21: -3969694386434047057
+      Spirit_Phoenix_Wings_210: -7903667299274030982
+      Spirit_Phoenix_Wings_211: -3580663243630910095
+      Spirit_Phoenix_Wings_212: 1850826438408190469
+      Spirit_Phoenix_Wings_213: -6576066168169290501
+      Spirit_Phoenix_Wings_214: -2404701446358955365
+      Spirit_Phoenix_Wings_215: -8878097861349055787
+      Spirit_Phoenix_Wings_216: 4851201400368558170
+      Spirit_Phoenix_Wings_217: -7471752609907880143
+      Spirit_Phoenix_Wings_218: -7656469520938472504
+      Spirit_Phoenix_Wings_219: 7040564728743276707
+      Spirit_Phoenix_Wings_22: 5948212491326481118
+      Spirit_Phoenix_Wings_220: -1756536948169967605
+      Spirit_Phoenix_Wings_221: 1865760800475160444
+      Spirit_Phoenix_Wings_222: -9024647864126598693
+      Spirit_Phoenix_Wings_223: -6065335725664455041
+      Spirit_Phoenix_Wings_224: 6991033291294366989
+      Spirit_Phoenix_Wings_225: 2423748827894093343
+      Spirit_Phoenix_Wings_226: -2752601809328714983
+      Spirit_Phoenix_Wings_227: -2338166292676156248
+      Spirit_Phoenix_Wings_228: -2215064870095684863
+      Spirit_Phoenix_Wings_229: -6123856828621906262
+      Spirit_Phoenix_Wings_23: -6342027606895128393
+      Spirit_Phoenix_Wings_230: 5794927894099379360
+      Spirit_Phoenix_Wings_231: -6814311437124995611
+      Spirit_Phoenix_Wings_232: 8036293376605171207
+      Spirit_Phoenix_Wings_233: 5313654666610536353
+      Spirit_Phoenix_Wings_234: -5307535419440587230
+      Spirit_Phoenix_Wings_235: -8484166739066652979
+      Spirit_Phoenix_Wings_236: 8730335473352213840
+      Spirit_Phoenix_Wings_237: -6464474537431920111
+      Spirit_Phoenix_Wings_238: -2296605281828938869
+      Spirit_Phoenix_Wings_239: 3503624939931018136
+      Spirit_Phoenix_Wings_24: -378981270362132656
+      Spirit_Phoenix_Wings_240: 3878778340052912780
+      Spirit_Phoenix_Wings_241: -1287175033290569226
+      Spirit_Phoenix_Wings_242: 8112493887224281922
+      Spirit_Phoenix_Wings_243: -2665137753770975129
+      Spirit_Phoenix_Wings_244: 3550914081565561394
+      Spirit_Phoenix_Wings_245: -510863248491148749
+      Spirit_Phoenix_Wings_246: -8786543280527001760
+      Spirit_Phoenix_Wings_247: 46465211841752239
+      Spirit_Phoenix_Wings_248: -6922453368538917526
+      Spirit_Phoenix_Wings_249: -7993223232296799116
+      Spirit_Phoenix_Wings_25: -4945948521308517061
+      Spirit_Phoenix_Wings_250: 1362532392694733612
+      Spirit_Phoenix_Wings_251: -52155352595728898
+      Spirit_Phoenix_Wings_252: 3336154396976849643
+      Spirit_Phoenix_Wings_253: 4679287948616191192
+      Spirit_Phoenix_Wings_254: -5401784950794608639
+      Spirit_Phoenix_Wings_255: 3225613363626823701
+      Spirit_Phoenix_Wings_256: -6966860445513422677
+      Spirit_Phoenix_Wings_257: -7597345401932164794
+      Spirit_Phoenix_Wings_258: 9205807388054493655
+      Spirit_Phoenix_Wings_259: 5030545470055988842
+      Spirit_Phoenix_Wings_26: -4584001892145281086
+      Spirit_Phoenix_Wings_260: 1203763341812226974
+      Spirit_Phoenix_Wings_261: 967942776280012420
+      Spirit_Phoenix_Wings_262: -3391070595695544579
+      Spirit_Phoenix_Wings_263: -1657929516604453725
+      Spirit_Phoenix_Wings_264: 6839833597550170392
+      Spirit_Phoenix_Wings_265: -6235918086541821314
+      Spirit_Phoenix_Wings_266: 7110749483247404856
+      Spirit_Phoenix_Wings_267: -2635646676280290402
+      Spirit_Phoenix_Wings_268: -8953135053017604392
+      Spirit_Phoenix_Wings_269: 3316371536732927765
+      Spirit_Phoenix_Wings_27: -661451201789425134
+      Spirit_Phoenix_Wings_270: 7806919443252138040
+      Spirit_Phoenix_Wings_271: -3532831568276371963
+      Spirit_Phoenix_Wings_272: 2998557466049903473
+      Spirit_Phoenix_Wings_273: 4453073782916105765
+      Spirit_Phoenix_Wings_274: -5638853916347235501
+      Spirit_Phoenix_Wings_275: -2639803518058982665
+      Spirit_Phoenix_Wings_276: 6582729341416877468
+      Spirit_Phoenix_Wings_277: -4861791602875894728
+      Spirit_Phoenix_Wings_278: 6738926039539038871
+      Spirit_Phoenix_Wings_279: -4485662578661626920
+      Spirit_Phoenix_Wings_28: 1677119560698489440
+      Spirit_Phoenix_Wings_280: -1979536468229740084
+      Spirit_Phoenix_Wings_281: 7343511355934463467
+      Spirit_Phoenix_Wings_282: 7908709338275803351
+      Spirit_Phoenix_Wings_283: -8250274198848424400
+      Spirit_Phoenix_Wings_284: 6486233010287142799
+      Spirit_Phoenix_Wings_285: -2781343901242406509
+      Spirit_Phoenix_Wings_286: 6024210786993277980
+      Spirit_Phoenix_Wings_287: -1609824854964354254
+      Spirit_Phoenix_Wings_288: 409974621953657566
+      Spirit_Phoenix_Wings_289: -6983808532364153816
+      Spirit_Phoenix_Wings_29: -8944910582898344356
+      Spirit_Phoenix_Wings_290: 8671848893942735159
+      Spirit_Phoenix_Wings_291: -1924382463650121480
+      Spirit_Phoenix_Wings_292: 4794394591914485491
+      Spirit_Phoenix_Wings_293: -3061332147525759210
+      Spirit_Phoenix_Wings_294: 7413885652322520680
+      Spirit_Phoenix_Wings_295: -4917611170842202719
+      Spirit_Phoenix_Wings_296: -2693807740022696612
+      Spirit_Phoenix_Wings_297: 8200278034587544933
+      Spirit_Phoenix_Wings_298: -8546376938828114192
+      Spirit_Phoenix_Wings_299: 3304125595468213432
+      Spirit_Phoenix_Wings_3: -1136719520270348152
+      Spirit_Phoenix_Wings_30: -7330457991613074076
+      Spirit_Phoenix_Wings_300: 4773649714599783240
+      Spirit_Phoenix_Wings_301: -7460996748326964041
+      Spirit_Phoenix_Wings_302: 4631427456081018614
+      Spirit_Phoenix_Wings_303: 1126508968315169472
+      Spirit_Phoenix_Wings_304: 8811827549710570958
+      Spirit_Phoenix_Wings_305: -4408973042373288108
+      Spirit_Phoenix_Wings_306: 1596300410086975616
+      Spirit_Phoenix_Wings_307: -7811252313624586204
+      Spirit_Phoenix_Wings_308: -7455959803749554517
+      Spirit_Phoenix_Wings_309: -3935322021240522259
+      Spirit_Phoenix_Wings_31: -3753905674825920851
+      Spirit_Phoenix_Wings_310: 4276002833756251014
+      Spirit_Phoenix_Wings_311: -7108371418504780742
+      Spirit_Phoenix_Wings_312: 8687190618913838776
+      Spirit_Phoenix_Wings_313: 7027259003022142017
+      Spirit_Phoenix_Wings_314: -7756625644972345792
+      Spirit_Phoenix_Wings_315: 8778809870811351483
+      Spirit_Phoenix_Wings_316: -5829019755574132178
+      Spirit_Phoenix_Wings_317: 6576985845366030416
+      Spirit_Phoenix_Wings_318: -850629224643965521
+      Spirit_Phoenix_Wings_319: 2332438378703300648
+      Spirit_Phoenix_Wings_32: -1505438761149735842
+      Spirit_Phoenix_Wings_320: 3046707596630807192
+      Spirit_Phoenix_Wings_321: 5385914280329898781
+      Spirit_Phoenix_Wings_322: -5780626322456686781
+      Spirit_Phoenix_Wings_323: 5991732683818063757
+      Spirit_Phoenix_Wings_324: 257446700605217395
+      Spirit_Phoenix_Wings_325: -4157209791474916016
+      Spirit_Phoenix_Wings_326: -5944378057134175945
+      Spirit_Phoenix_Wings_327: -8242596513937316982
+      Spirit_Phoenix_Wings_328: -8863118447672284915
+      Spirit_Phoenix_Wings_329: -4991678821772379948
+      Spirit_Phoenix_Wings_33: -5339506009887932410
+      Spirit_Phoenix_Wings_330: -1547739690255903943
+      Spirit_Phoenix_Wings_331: -2124021148885080958
+      Spirit_Phoenix_Wings_332: 1665016832147386905
+      Spirit_Phoenix_Wings_333: -5537464574179916654
+      Spirit_Phoenix_Wings_334: -4545575676611241466
+      Spirit_Phoenix_Wings_335: -1721229173182205591
+      Spirit_Phoenix_Wings_336: -320940294692713527
+      Spirit_Phoenix_Wings_337: -929280347889980595
+      Spirit_Phoenix_Wings_338: 5421630303264812724
+      Spirit_Phoenix_Wings_339: -8899702711483276669
+      Spirit_Phoenix_Wings_34: -2898929935230769096
+      Spirit_Phoenix_Wings_340: 6053438681721294270
+      Spirit_Phoenix_Wings_341: 3820014247738156016
+      Spirit_Phoenix_Wings_342: 6574608127294006603
+      Spirit_Phoenix_Wings_343: -5500349533188714815
+      Spirit_Phoenix_Wings_344: 5253692286007496938
+      Spirit_Phoenix_Wings_345: -1135619094046554917
+      Spirit_Phoenix_Wings_346: 287069252834978019
+      Spirit_Phoenix_Wings_347: 784542939613517197
+      Spirit_Phoenix_Wings_348: -4642108887219853196
+      Spirit_Phoenix_Wings_349: -2485762560892054375
+      Spirit_Phoenix_Wings_35: -7470736792879764668
+      Spirit_Phoenix_Wings_350: 92382754365073301
+      Spirit_Phoenix_Wings_351: 5803570521075234344
+      Spirit_Phoenix_Wings_352: 5928016166806884489
+      Spirit_Phoenix_Wings_353: -4964177632219266196
+      Spirit_Phoenix_Wings_354: 6462349808307742490
+      Spirit_Phoenix_Wings_355: -1954630005587021186
+      Spirit_Phoenix_Wings_356: -6644721606054724965
+      Spirit_Phoenix_Wings_357: 748487848664809743
+      Spirit_Phoenix_Wings_358: 3136719777362914262
+      Spirit_Phoenix_Wings_359: 7759978048696970552
+      Spirit_Phoenix_Wings_36: -8719371853469570423
+      Spirit_Phoenix_Wings_360: -3205193204951787273
+      Spirit_Phoenix_Wings_361: 4232979437076091864
+      Spirit_Phoenix_Wings_362: 4098220754101481032
+      Spirit_Phoenix_Wings_363: -1897775263895709030
+      Spirit_Phoenix_Wings_364: -1688620735714147809
+      Spirit_Phoenix_Wings_365: 7872947337560188750
+      Spirit_Phoenix_Wings_366: -1587168813751424125
+      Spirit_Phoenix_Wings_367: -4202020402918842006
+      Spirit_Phoenix_Wings_368: 5365762897792862260
+      Spirit_Phoenix_Wings_369: 6118006856088523467
+      Spirit_Phoenix_Wings_37: -2947297172320090893
+      Spirit_Phoenix_Wings_370: -125517881542634073
+      Spirit_Phoenix_Wings_371: 344700589803178638
+      Spirit_Phoenix_Wings_372: 1232487920310922451
+      Spirit_Phoenix_Wings_373: -2172866874506821991
+      Spirit_Phoenix_Wings_374: -7979574232696035167
+      Spirit_Phoenix_Wings_375: 960959201678966556
+      Spirit_Phoenix_Wings_376: -214751130030883000
+      Spirit_Phoenix_Wings_377: -7872041750136177587
+      Spirit_Phoenix_Wings_38: -1763274476656267986
+      Spirit_Phoenix_Wings_39: -5828276742131004773
+      Spirit_Phoenix_Wings_4: -1221233000558313320
+      Spirit_Phoenix_Wings_40: 9181739308139271655
+      Spirit_Phoenix_Wings_41: -1951252275894596095
+      Spirit_Phoenix_Wings_42: 2481031679917603155
+      Spirit_Phoenix_Wings_43: 4004360931948176535
+      Spirit_Phoenix_Wings_44: -7449510002451720063
+      Spirit_Phoenix_Wings_45: 5605329311659458635
+      Spirit_Phoenix_Wings_46: -8002728879343646529
+      Spirit_Phoenix_Wings_47: -556716496452491900
+      Spirit_Phoenix_Wings_48: -2766216787881979574
+      Spirit_Phoenix_Wings_49: 7786752370754298871
+      Spirit_Phoenix_Wings_5: 3106260881463050874
+      Spirit_Phoenix_Wings_50: 8970764072267534101
+      Spirit_Phoenix_Wings_51: 8897610009799734398
+      Spirit_Phoenix_Wings_52: -7931168093770320258
+      Spirit_Phoenix_Wings_53: -1341657121141631211
+      Spirit_Phoenix_Wings_54: 2736460909121017270
+      Spirit_Phoenix_Wings_55: -5672032989436781894
+      Spirit_Phoenix_Wings_56: -8457520681825443121
+      Spirit_Phoenix_Wings_57: -848457367153633580
+      Spirit_Phoenix_Wings_58: -3198191846546678634
+      Spirit_Phoenix_Wings_59: 4729934088841207009
+      Spirit_Phoenix_Wings_6: -8310947467479640013
+      Spirit_Phoenix_Wings_60: 5611643563726712797
+      Spirit_Phoenix_Wings_61: 4985281697807328662
+      Spirit_Phoenix_Wings_62: 557230215926898618
+      Spirit_Phoenix_Wings_63: 8143446794200594398
+      Spirit_Phoenix_Wings_64: 2909069675852969600
+      Spirit_Phoenix_Wings_65: 8251202564756898224
+      Spirit_Phoenix_Wings_66: 2301585428649888422
+      Spirit_Phoenix_Wings_67: 1839566797103985513
+      Spirit_Phoenix_Wings_68: -3656011099346316974
+      Spirit_Phoenix_Wings_69: -1397500195587300401
+      Spirit_Phoenix_Wings_7: -5771240588068589557
+      Spirit_Phoenix_Wings_70: 8251722729981337433
+      Spirit_Phoenix_Wings_71: -9029217322843124477
+      Spirit_Phoenix_Wings_72: 5218001020036697040
+      Spirit_Phoenix_Wings_73: 4804498187536588300
+      Spirit_Phoenix_Wings_74: -8089417905652173930
+      Spirit_Phoenix_Wings_75: 8958021461960694398
+      Spirit_Phoenix_Wings_76: 719013119298615085
+      Spirit_Phoenix_Wings_77: 7691265029919994630
+      Spirit_Phoenix_Wings_78: 467132153145351685
+      Spirit_Phoenix_Wings_79: 8924638269342811796
+      Spirit_Phoenix_Wings_8: 8936502873981787474
+      Spirit_Phoenix_Wings_80: -6922453636510012947
+      Spirit_Phoenix_Wings_81: -9154590904890520736
+      Spirit_Phoenix_Wings_82: -6518816805888776040
+      Spirit_Phoenix_Wings_83: 146180571102565479
+      Spirit_Phoenix_Wings_84: -662246784936599028
+      Spirit_Phoenix_Wings_85: -578800927021747751
+      Spirit_Phoenix_Wings_86: 5497550953686229649
+      Spirit_Phoenix_Wings_87: 6986749386022255927
+      Spirit_Phoenix_Wings_88: 1656593611147200149
+      Spirit_Phoenix_Wings_89: -5251443674253337121
+      Spirit_Phoenix_Wings_9: -8006822114967467435
+      Spirit_Phoenix_Wings_90: -3828639851160463429
+      Spirit_Phoenix_Wings_91: -6895814534318568853
+      Spirit_Phoenix_Wings_92: 4703271419524459308
+      Spirit_Phoenix_Wings_93: 6384616601316007032
+      Spirit_Phoenix_Wings_94: 2158029522233453567
+      Spirit_Phoenix_Wings_95: 2857590357632595498
+      Spirit_Phoenix_Wings_96: 8030598945030114691
+      Spirit_Phoenix_Wings_97: -6089435141551107113
+      Spirit_Phoenix_Wings_98: 7689326559992044412
+      Spirit_Phoenix_Wings_99: 8371299875228746537
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

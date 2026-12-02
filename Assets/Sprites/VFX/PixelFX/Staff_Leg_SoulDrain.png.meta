@@ -1,0 +1,5025 @@
+fileFormatVersion: 2
+guid: 183c7945503ff1847a8a966e3c686113
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8008645174271456428
+    second: Staff_Leg_SoulDrain_0
+  - first:
+      213: 5491538472194532066
+    second: Staff_Leg_SoulDrain_1
+  - first:
+      213: 4091194516955360554
+    second: Staff_Leg_SoulDrain_2
+  - first:
+      213: 877085344297686957
+    second: Staff_Leg_SoulDrain_3
+  - first:
+      213: -6090423628929605899
+    second: Staff_Leg_SoulDrain_4
+  - first:
+      213: 8366936784522419634
+    second: Staff_Leg_SoulDrain_5
+  - first:
+      213: 2832487967889727827
+    second: Staff_Leg_SoulDrain_6
+  - first:
+      213: 585003505979568918
+    second: Staff_Leg_SoulDrain_7
+  - first:
+      213: 1720756622597030442
+    second: Staff_Leg_SoulDrain_8
+  - first:
+      213: 4658681110579504747
+    second: Staff_Leg_SoulDrain_9
+  - first:
+      213: -5962108995165747138
+    second: Staff_Leg_SoulDrain_10
+  - first:
+      213: 4587841672253434499
+    second: Staff_Leg_SoulDrain_11
+  - first:
+      213: -5347483852302437761
+    second: Staff_Leg_SoulDrain_12
+  - first:
+      213: 726730426287975427
+    second: Staff_Leg_SoulDrain_13
+  - first:
+      213: 7391934962466484315
+    second: Staff_Leg_SoulDrain_14
+  - first:
+      213: 5847556818416250660
+    second: Staff_Leg_SoulDrain_15
+  - first:
+      213: -7364102508761517758
+    second: Staff_Leg_SoulDrain_16
+  - first:
+      213: -7310799047494747166
+    second: Staff_Leg_SoulDrain_17
+  - first:
+      213: -2821116897148868425
+    second: Staff_Leg_SoulDrain_18
+  - first:
+      213: 1615683743448688690
+    second: Staff_Leg_SoulDrain_19
+  - first:
+      213: -8188621360916474614
+    second: Staff_Leg_SoulDrain_20
+  - first:
+      213: 1505606276189721507
+    second: Staff_Leg_SoulDrain_21
+  - first:
+      213: -3808456023443564484
+    second: Staff_Leg_SoulDrain_22
+  - first:
+      213: 4792672210533769718
+    second: Staff_Leg_SoulDrain_23
+  - first:
+      213: -7388260378401552608
+    second: Staff_Leg_SoulDrain_24
+  - first:
+      213: -4316287877931948290
+    second: Staff_Leg_SoulDrain_25
+  - first:
+      213: 8086322094487117383
+    second: Staff_Leg_SoulDrain_26
+  - first:
+      213: -7579556381435005127
+    second: Staff_Leg_SoulDrain_27
+  - first:
+      213: -6062012166392710446
+    second: Staff_Leg_SoulDrain_28
+  - first:
+      213: 8771204294523625811
+    second: Staff_Leg_SoulDrain_29
+  - first:
+      213: 2454437426537573357
+    second: Staff_Leg_SoulDrain_30
+  - first:
+      213: 6062327493963962085
+    second: Staff_Leg_SoulDrain_31
+  - first:
+      213: 8262726540697933281
+    second: Staff_Leg_SoulDrain_32
+  - first:
+      213: -2455262846329914306
+    second: Staff_Leg_SoulDrain_33
+  - first:
+      213: -4718999695071882947
+    second: Staff_Leg_SoulDrain_34
+  - first:
+      213: -9149496546676114098
+    second: Staff_Leg_SoulDrain_35
+  - first:
+      213: -2275336842414857512
+    second: Staff_Leg_SoulDrain_36
+  - first:
+      213: -4828757979969218651
+    second: Staff_Leg_SoulDrain_37
+  - first:
+      213: 5836096517920056207
+    second: Staff_Leg_SoulDrain_38
+  - first:
+      213: -8093368230217541440
+    second: Staff_Leg_SoulDrain_39
+  - first:
+      213: -3290034618680775009
+    second: Staff_Leg_SoulDrain_40
+  - first:
+      213: 8991527599659010775
+    second: Staff_Leg_SoulDrain_41
+  - first:
+      213: 5900395533002255635
+    second: Staff_Leg_SoulDrain_42
+  - first:
+      213: -1154243311996819474
+    second: Staff_Leg_SoulDrain_43
+  - first:
+      213: -7380996070495609894
+    second: Staff_Leg_SoulDrain_44
+  - first:
+      213: 4126854361427322762
+    second: Staff_Leg_SoulDrain_45
+  - first:
+      213: -1945844758073474185
+    second: Staff_Leg_SoulDrain_46
+  - first:
+      213: 2547842899802643638
+    second: Staff_Leg_SoulDrain_47
+  - first:
+      213: 7547330935324381021
+    second: Staff_Leg_SoulDrain_48
+  - first:
+      213: -3083781135447122216
+    second: Staff_Leg_SoulDrain_49
+  - first:
+      213: 3185940060395775631
+    second: Staff_Leg_SoulDrain_50
+  - first:
+      213: 1935642031033314797
+    second: Staff_Leg_SoulDrain_51
+  - first:
+      213: -3329541424961844587
+    second: Staff_Leg_SoulDrain_52
+  - first:
+      213: -7428793549064681233
+    second: Staff_Leg_SoulDrain_53
+  - first:
+      213: 786391893617031081
+    second: Staff_Leg_SoulDrain_54
+  - first:
+      213: 3321482478063553636
+    second: Staff_Leg_SoulDrain_55
+  - first:
+      213: -6907014999648050701
+    second: Staff_Leg_SoulDrain_56
+  - first:
+      213: 4398279493414851143
+    second: Staff_Leg_SoulDrain_57
+  - first:
+      213: 2282467040024993169
+    second: Staff_Leg_SoulDrain_58
+  - first:
+      213: -3691046411730251651
+    second: Staff_Leg_SoulDrain_59
+  - first:
+      213: 3748329005009177004
+    second: Staff_Leg_SoulDrain_60
+  - first:
+      213: -6019392359944654300
+    second: Staff_Leg_SoulDrain_61
+  - first:
+      213: 7776427393260602566
+    second: Staff_Leg_SoulDrain_62
+  - first:
+      213: 5550161199833406103
+    second: Staff_Leg_SoulDrain_63
+  - first:
+      213: -3922417780051980052
+    second: Staff_Leg_SoulDrain_64
+  - first:
+      213: -120808692214689822
+    second: Staff_Leg_SoulDrain_65
+  - first:
+      213: -3252320630875149761
+    second: Staff_Leg_SoulDrain_66
+  - first:
+      213: -541923128548574790
+    second: Staff_Leg_SoulDrain_67
+  - first:
+      213: 7291833663679750442
+    second: Staff_Leg_SoulDrain_68
+  - first:
+      213: 5036091191480529099
+    second: Staff_Leg_SoulDrain_69
+  - first:
+      213: -8154148624424451812
+    second: Staff_Leg_SoulDrain_70
+  - first:
+      213: 5239981479395770176
+    second: Staff_Leg_SoulDrain_71
+  - first:
+      213: 7763303730520212936
+    second: Staff_Leg_SoulDrain_72
+  - first:
+      213: -1854589218927214980
+    second: Staff_Leg_SoulDrain_73
+  - first:
+      213: 2881728324142366786
+    second: Staff_Leg_SoulDrain_74
+  - first:
+      213: 3795818846685943753
+    second: Staff_Leg_SoulDrain_75
+  - first:
+      213: -5040353280158641419
+    second: Staff_Leg_SoulDrain_76
+  - first:
+      213: 1739223405362904698
+    second: Staff_Leg_SoulDrain_77
+  - first:
+      213: -642338338641193681
+    second: Staff_Leg_SoulDrain_78
+  - first:
+      213: 1313840714585539586
+    second: Staff_Leg_SoulDrain_79
+  - first:
+      213: 1512982034630960050
+    second: Staff_Leg_SoulDrain_80
+  - first:
+      213: -8965654063572063395
+    second: Staff_Leg_SoulDrain_81
+  - first:
+      213: -1952917481992219242
+    second: Staff_Leg_SoulDrain_82
+  - first:
+      213: -8142409072562654554
+    second: Staff_Leg_SoulDrain_83
+  - first:
+      213: -4808962368749472167
+    second: Staff_Leg_SoulDrain_84
+  - first:
+      213: 8941563810763111017
+    second: Staff_Leg_SoulDrain_85
+  - first:
+      213: 7518489726734204256
+    second: Staff_Leg_SoulDrain_86
+  - first:
+      213: 303718195997577350
+    second: Staff_Leg_SoulDrain_87
+  - first:
+      213: 4573528759338431652
+    second: Staff_Leg_SoulDrain_88
+  - first:
+      213: -6622336608791210875
+    second: Staff_Leg_SoulDrain_89
+  - first:
+      213: 593195844159917625
+    second: Staff_Leg_SoulDrain_90
+  - first:
+      213: 1583168952425557093
+    second: Staff_Leg_SoulDrain_91
+  - first:
+      213: 187534315919680143
+    second: Staff_Leg_SoulDrain_92
+  - first:
+      213: 7332987485146079971
+    second: Staff_Leg_SoulDrain_93
+  - first:
+      213: -8466994296132722642
+    second: Staff_Leg_SoulDrain_94
+  - first:
+      213: -3025730252626676097
+    second: Staff_Leg_SoulDrain_95
+  - first:
+      213: -833998724850148757
+    second: Staff_Leg_SoulDrain_96
+  - first:
+      213: -7043818890187363658
+    second: Staff_Leg_SoulDrain_97
+  - first:
+      213: 4808766870967947112
+    second: Staff_Leg_SoulDrain_98
+  - first:
+      213: -4750834495094562184
+    second: Staff_Leg_SoulDrain_99
+  - first:
+      213: 7131440015930924714
+    second: Staff_Leg_SoulDrain_100
+  - first:
+      213: 4347283656585920625
+    second: Staff_Leg_SoulDrain_101
+  - first:
+      213: -1131907375424790585
+    second: Staff_Leg_SoulDrain_102
+  - first:
+      213: -8735249829642027988
+    second: Staff_Leg_SoulDrain_103
+  - first:
+      213: 4213240985414319293
+    second: Staff_Leg_SoulDrain_104
+  - first:
+      213: -1190386572063835793
+    second: Staff_Leg_SoulDrain_105
+  - first:
+      213: -4226793970924213585
+    second: Staff_Leg_SoulDrain_106
+  - first:
+      213: -2430250697554594977
+    second: Staff_Leg_SoulDrain_107
+  - first:
+      213: 6527695892449854437
+    second: Staff_Leg_SoulDrain_108
+  - first:
+      213: 8394944200092585669
+    second: Staff_Leg_SoulDrain_109
+  - first:
+      213: 138807810349054289
+    second: Staff_Leg_SoulDrain_110
+  - first:
+      213: -5517514675920696493
+    second: Staff_Leg_SoulDrain_111
+  - first:
+      213: -6633391171847676039
+    second: Staff_Leg_SoulDrain_112
+  - first:
+      213: 6143462775263413040
+    second: Staff_Leg_SoulDrain_113
+  - first:
+      213: -143470933879425301
+    second: Staff_Leg_SoulDrain_114
+  - first:
+      213: 4320618515501713028
+    second: Staff_Leg_SoulDrain_115
+  - first:
+      213: 3122633927863320822
+    second: Staff_Leg_SoulDrain_116
+  - first:
+      213: 2794003028210491006
+    second: Staff_Leg_SoulDrain_117
+  - first:
+      213: 2040248782416830403
+    second: Staff_Leg_SoulDrain_118
+  - first:
+      213: 2871572506817402880
+    second: Staff_Leg_SoulDrain_119
+  - first:
+      213: 7685969028385161772
+    second: Staff_Leg_SoulDrain_120
+  - first:
+      213: 7244289916052052301
+    second: Staff_Leg_SoulDrain_121
+  - first:
+      213: -2389406092023803168
+    second: Staff_Leg_SoulDrain_122
+  - first:
+      213: 1636556624415399925
+    second: Staff_Leg_SoulDrain_123
+  - first:
+      213: 826126025675133811
+    second: Staff_Leg_SoulDrain_124
+  - first:
+      213: 2289869731243735411
+    second: Staff_Leg_SoulDrain_125
+  - first:
+      213: 8561295744078201855
+    second: Staff_Leg_SoulDrain_126
+  - first:
+      213: 1051593829599654192
+    second: Staff_Leg_SoulDrain_127
+  - first:
+      213: 743526587354133751
+    second: Staff_Leg_SoulDrain_128
+  - first:
+      213: -2100497964879904321
+    second: Staff_Leg_SoulDrain_129
+  - first:
+      213: -8960348722057645359
+    second: Staff_Leg_SoulDrain_130
+  - first:
+      213: -1068317506649791202
+    second: Staff_Leg_SoulDrain_131
+  - first:
+      213: -2731417706073476538
+    second: Staff_Leg_SoulDrain_132
+  - first:
+      213: 7793347010636776623
+    second: Staff_Leg_SoulDrain_133
+  - first:
+      213: 2909699535071663539
+    second: Staff_Leg_SoulDrain_134
+  - first:
+      213: -3665861651237583358
+    second: Staff_Leg_SoulDrain_135
+  - first:
+      213: 6632516589197359009
+    second: Staff_Leg_SoulDrain_136
+  - first:
+      213: -6023975913729169521
+    second: Staff_Leg_SoulDrain_137
+  - first:
+      213: -4670421713944142654
+    second: Staff_Leg_SoulDrain_138
+  - first:
+      213: 1229507534094985473
+    second: Staff_Leg_SoulDrain_139
+  - first:
+      213: -4018198087332714781
+    second: Staff_Leg_SoulDrain_140
+  - first:
+      213: -6980603582221418599
+    second: Staff_Leg_SoulDrain_141
+  - first:
+      213: -6684638535609440296
+    second: Staff_Leg_SoulDrain_142
+  - first:
+      213: -3771585254877916237
+    second: Staff_Leg_SoulDrain_143
+  - first:
+      213: -3223669734121436451
+    second: Staff_Leg_SoulDrain_144
+  - first:
+      213: 4226722225609256533
+    second: Staff_Leg_SoulDrain_145
+  - first:
+      213: -5113291900987200552
+    second: Staff_Leg_SoulDrain_146
+  - first:
+      213: 3652175802830473957
+    second: Staff_Leg_SoulDrain_147
+  - first:
+      213: -6312482697696544796
+    second: Staff_Leg_SoulDrain_148
+  - first:
+      213: -2409006032329057264
+    second: Staff_Leg_SoulDrain_149
+  - first:
+      213: -8128464776828354785
+    second: Staff_Leg_SoulDrain_150
+  - first:
+      213: 1558265102793856914
+    second: Staff_Leg_SoulDrain_151
+  - first:
+      213: -5192248945217329814
+    second: Staff_Leg_SoulDrain_152
+  - first:
+      213: -505324565646728009
+    second: Staff_Leg_SoulDrain_153
+  - first:
+      213: -7071808311825471066
+    second: Staff_Leg_SoulDrain_154
+  - first:
+      213: 2689671861947309328
+    second: Staff_Leg_SoulDrain_155
+  - first:
+      213: -4001650473749284665
+    second: Staff_Leg_SoulDrain_156
+  - first:
+      213: -610557362133900633
+    second: Staff_Leg_SoulDrain_157
+  - first:
+      213: 6991596031941520492
+    second: Staff_Leg_SoulDrain_158
+  - first:
+      213: -6998600382759453909
+    second: Staff_Leg_SoulDrain_159
+  - first:
+      213: 7731505649813047015
+    second: Staff_Leg_SoulDrain_160
+  - first:
+      213: 8715281391430551039
+    second: Staff_Leg_SoulDrain_161
+  - first:
+      213: -9199062860984247317
+    second: Staff_Leg_SoulDrain_162
+  - first:
+      213: 2921818967462151728
+    second: Staff_Leg_SoulDrain_163
+  - first:
+      213: 8766271726270080605
+    second: Staff_Leg_SoulDrain_164
+  - first:
+      213: -2809329535660224644
+    second: Staff_Leg_SoulDrain_165
+  - first:
+      213: -4123271913721895980
+    second: Staff_Leg_SoulDrain_166
+  - first:
+      213: 5378812979973377388
+    second: Staff_Leg_SoulDrain_167
+  - first:
+      213: -502243737143360918
+    second: Staff_Leg_SoulDrain_168
+  - first:
+      213: 2096115049901376405
+    second: Staff_Leg_SoulDrain_169
+  - first:
+      213: -4326196318594163594
+    second: Staff_Leg_SoulDrain_170
+  - first:
+      213: -8643773098741427139
+    second: Staff_Leg_SoulDrain_171
+  - first:
+      213: -470952095966013330
+    second: Staff_Leg_SoulDrain_172
+  - first:
+      213: 6520628614147691141
+    second: Staff_Leg_SoulDrain_173
+  - first:
+      213: -4749832350589542053
+    second: Staff_Leg_SoulDrain_174
+  - first:
+      213: -3514745407576297450
+    second: Staff_Leg_SoulDrain_175
+  - first:
+      213: 7026538779594715134
+    second: Staff_Leg_SoulDrain_176
+  - first:
+      213: 8634249380640236658
+    second: Staff_Leg_SoulDrain_177
+  - first:
+      213: 3641709642825914481
+    second: Staff_Leg_SoulDrain_178
+  - first:
+      213: -7551583023257600667
+    second: Staff_Leg_SoulDrain_179
+  - first:
+      213: 5006386085136435150
+    second: Staff_Leg_SoulDrain_180
+  - first:
+      213: 7108165678102467460
+    second: Staff_Leg_SoulDrain_181
+  - first:
+      213: -8641054529901966721
+    second: Staff_Leg_SoulDrain_182
+  - first:
+      213: -4684731505061988962
+    second: Staff_Leg_SoulDrain_183
+  - first:
+      213: 8702956604326086643
+    second: Staff_Leg_SoulDrain_184
+  - first:
+      213: -5647205898686946612
+    second: Staff_Leg_SoulDrain_185
+  - first:
+      213: 6593365389886445595
+    second: Staff_Leg_SoulDrain_186
+  - first:
+      213: -5418999632243115774
+    second: Staff_Leg_SoulDrain_187
+  - first:
+      213: 1216681592629619394
+    second: Staff_Leg_SoulDrain_188
+  - first:
+      213: 6531998823855584297
+    second: Staff_Leg_SoulDrain_189
+  - first:
+      213: 6660684693895551143
+    second: Staff_Leg_SoulDrain_190
+  - first:
+      213: 1568396310204259978
+    second: Staff_Leg_SoulDrain_191
+  - first:
+      213: -8778438319624964563
+    second: Staff_Leg_SoulDrain_192
+  - first:
+      213: -1614824535413654364
+    second: Staff_Leg_SoulDrain_193
+  - first:
+      213: -1464148841804013454
+    second: Staff_Leg_SoulDrain_194
+  - first:
+      213: 7509200411657699507
+    second: Staff_Leg_SoulDrain_195
+  - first:
+      213: -2603092461261379656
+    second: Staff_Leg_SoulDrain_196
+  - first:
+      213: -8016460598846695305
+    second: Staff_Leg_SoulDrain_197
+  - first:
+      213: -5756729419576169797
+    second: Staff_Leg_SoulDrain_198
+  - first:
+      213: -2869472378335578177
+    second: Staff_Leg_SoulDrain_199
+  - first:
+      213: 4567456267568957421
+    second: Staff_Leg_SoulDrain_200
+  - first:
+      213: -3642768054847396374
+    second: Staff_Leg_SoulDrain_201
+  - first:
+      213: -149623560281368954
+    second: Staff_Leg_SoulDrain_202
+  - first:
+      213: -6390576141658649802
+    second: Staff_Leg_SoulDrain_203
+  - first:
+      213: 1572549785875588406
+    second: Staff_Leg_SoulDrain_204
+  - first:
+      213: -7765578595564463840
+    second: Staff_Leg_SoulDrain_205
+  - first:
+      213: 2362476264170366092
+    second: Staff_Leg_SoulDrain_206
+  - first:
+      213: 7196574282417921238
+    second: Staff_Leg_SoulDrain_207
+  - first:
+      213: -105436261809597750
+    second: Staff_Leg_SoulDrain_208
+  - first:
+      213: 3867349602376540743
+    second: Staff_Leg_SoulDrain_209
+  - first:
+      213: -5275793025212035167
+    second: Staff_Leg_SoulDrain_210
+  - first:
+      213: 8680742930377706475
+    second: Staff_Leg_SoulDrain_211
+  - first:
+      213: -309288740446886069
+    second: Staff_Leg_SoulDrain_212
+  - first:
+      213: -1707139679178266823
+    second: Staff_Leg_SoulDrain_213
+  - first:
+      213: -5360970362409629915
+    second: Staff_Leg_SoulDrain_214
+  - first:
+      213: 4173064699101650841
+    second: Staff_Leg_SoulDrain_215
+  - first:
+      213: -4764603454048881974
+    second: Staff_Leg_SoulDrain_216
+  - first:
+      213: 5448014258807833831
+    second: Staff_Leg_SoulDrain_217
+  - first:
+      213: 6680130039878219711
+    second: Staff_Leg_SoulDrain_218
+  - first:
+      213: 2571343924231077400
+    second: Staff_Leg_SoulDrain_219
+  - first:
+      213: 4176297966995354382
+    second: Staff_Leg_SoulDrain_220
+  - first:
+      213: -434726886984269976
+    second: Staff_Leg_SoulDrain_221
+  - first:
+      213: 5962495045094976766
+    second: Staff_Leg_SoulDrain_222
+  - first:
+      213: -7236190630934935899
+    second: Staff_Leg_SoulDrain_223
+  - first:
+      213: -2424440859735379537
+    second: Staff_Leg_SoulDrain_224
+  - first:
+      213: 7029294978347292735
+    second: Staff_Leg_SoulDrain_225
+  - first:
+      213: 5876939660345716723
+    second: Staff_Leg_SoulDrain_226
+  - first:
+      213: -8263731605996524415
+    second: Staff_Leg_SoulDrain_227
+  - first:
+      213: 2174243487475066356
+    second: Staff_Leg_SoulDrain_228
+  - first:
+      213: -1612044090239886176
+    second: Staff_Leg_SoulDrain_229
+  - first:
+      213: -7955945768600327715
+    second: Staff_Leg_SoulDrain_230
+  - first:
+      213: -6480939018082720178
+    second: Staff_Leg_SoulDrain_231
+  - first:
+      213: -5613463181349046709
+    second: Staff_Leg_SoulDrain_232
+  - first:
+      213: 2838736999777475903
+    second: Staff_Leg_SoulDrain_233
+  - first:
+      213: -3373239701422387972
+    second: Staff_Leg_SoulDrain_234
+  - first:
+      213: 4118450524953658167
+    second: Staff_Leg_SoulDrain_235
+  - first:
+      213: 6123272785590880299
+    second: Staff_Leg_SoulDrain_236
+  - first:
+      213: -6212453270447424560
+    second: Staff_Leg_SoulDrain_237
+  - first:
+      213: -842895479332805316
+    second: Staff_Leg_SoulDrain_238
+  - first:
+      213: -5479504445007026851
+    second: Staff_Leg_SoulDrain_239
+  - first:
+      213: 7447355426301714269
+    second: Staff_Leg_SoulDrain_240
+  - first:
+      213: 7857091132607823011
+    second: Staff_Leg_SoulDrain_241
+  - first:
+      213: 3192591660142275562
+    second: Staff_Leg_SoulDrain_242
+  - first:
+      213: -9174669524448895789
+    second: Staff_Leg_SoulDrain_243
+  - first:
+      213: -2268591209862387600
+    second: Staff_Leg_SoulDrain_244
+  - first:
+      213: 8433730310179808061
+    second: Staff_Leg_SoulDrain_245
+  - first:
+      213: 8680544141055625451
+    second: Staff_Leg_SoulDrain_246
+  - first:
+      213: 5465929846037997014
+    second: Staff_Leg_SoulDrain_247
+  - first:
+      213: 1464036628472509573
+    second: Staff_Leg_SoulDrain_248
+  - first:
+      213: 6340097799352798009
+    second: Staff_Leg_SoulDrain_249
+  - first:
+      213: 695401418560052977
+    second: Staff_Leg_SoulDrain_250
+  - first:
+      213: 7956495424818091120
+    second: Staff_Leg_SoulDrain_251
+  - first:
+      213: -757192199040470902
+    second: Staff_Leg_SoulDrain_252
+  - first:
+      213: 6358377086960876522
+    second: Staff_Leg_SoulDrain_253
+  - first:
+      213: 3767614277249208960
+    second: Staff_Leg_SoulDrain_254
+  - first:
+      213: -2307776487168868506
+    second: Staff_Leg_SoulDrain_255
+  - first:
+      213: -227423545385513779
+    second: Staff_Leg_SoulDrain_256
+  - first:
+      213: 8869308238417176728
+    second: Staff_Leg_SoulDrain_257
+  - first:
+      213: -1247127172120755561
+    second: Staff_Leg_SoulDrain_258
+  - first:
+      213: -2120442822873500838
+    second: Staff_Leg_SoulDrain_259
+  - first:
+      213: 7498215918628057849
+    second: Staff_Leg_SoulDrain_260
+  - first:
+      213: -259937216004973482
+    second: Staff_Leg_SoulDrain_261
+  - first:
+      213: -8438900510419813359
+    second: Staff_Leg_SoulDrain_262
+  - first:
+      213: 7146344302799316325
+    second: Staff_Leg_SoulDrain_263
+  - first:
+      213: -3683914234490460284
+    second: Staff_Leg_SoulDrain_264
+  - first:
+      213: -8313841817058322765
+    second: Staff_Leg_SoulDrain_265
+  - first:
+      213: -2485958779503201946
+    second: Staff_Leg_SoulDrain_266
+  - first:
+      213: -2060850109044589295
+    second: Staff_Leg_SoulDrain_267
+  - first:
+      213: -3514423198683166412
+    second: Staff_Leg_SoulDrain_268
+  - first:
+      213: 8238395793455295238
+    second: Staff_Leg_SoulDrain_269
+  - first:
+      213: -573032627516668725
+    second: Staff_Leg_SoulDrain_270
+  - first:
+      213: -4573163915005549695
+    second: Staff_Leg_SoulDrain_271
+  - first:
+      213: 346275724422500996
+    second: Staff_Leg_SoulDrain_272
+  - first:
+      213: 3844746472074314466
+    second: Staff_Leg_SoulDrain_273
+  - first:
+      213: 5771194853101136891
+    second: Staff_Leg_SoulDrain_274
+  - first:
+      213: -4216119513226051684
+    second: Staff_Leg_SoulDrain_275
+  - first:
+      213: 5748092047797981813
+    second: Staff_Leg_SoulDrain_276
+  - first:
+      213: -5276414411267235210
+    second: Staff_Leg_SoulDrain_277
+  - first:
+      213: 3185933396806091459
+    second: Staff_Leg_SoulDrain_278
+  - first:
+      213: 6492793779514551548
+    second: Staff_Leg_SoulDrain_279
+  - first:
+      213: 7331431218657301358
+    second: Staff_Leg_SoulDrain_280
+  - first:
+      213: -3741052972399954819
+    second: Staff_Leg_SoulDrain_281
+  - first:
+      213: -3006638898416095107
+    second: Staff_Leg_SoulDrain_282
+  - first:
+      213: -5279904224315547290
+    second: Staff_Leg_SoulDrain_283
+  - first:
+      213: 6383966900493149599
+    second: Staff_Leg_SoulDrain_284
+  - first:
+      213: -5748414759577043380
+    second: Staff_Leg_SoulDrain_285
+  - first:
+      213: 202698668280085523
+    second: Staff_Leg_SoulDrain_286
+  - first:
+      213: 7032252145304343021
+    second: Staff_Leg_SoulDrain_287
+  - first:
+      213: -8503728206097386586
+    second: Staff_Leg_SoulDrain_288
+  - first:
+      213: -9180345628901158368
+    second: Staff_Leg_SoulDrain_289
+  - first:
+      213: 8640565787061685598
+    second: Staff_Leg_SoulDrain_290
+  - first:
+      213: -6085285883716558420
+    second: Staff_Leg_SoulDrain_291
+  - first:
+      213: -3054572770100720204
+    second: Staff_Leg_SoulDrain_292
+  - first:
+      213: 1944128526700706877
+    second: Staff_Leg_SoulDrain_293
+  - first:
+      213: 1285396197284282660
+    second: Staff_Leg_SoulDrain_294
+  - first:
+      213: -7869725904520893578
+    second: Staff_Leg_SoulDrain_295
+  - first:
+      213: -885096658289981621
+    second: Staff_Leg_SoulDrain_296
+  - first:
+      213: 1192090247036068957
+    second: Staff_Leg_SoulDrain_297
+  - first:
+      213: -8205993554713574011
+    second: Staff_Leg_SoulDrain_298
+  - first:
+      213: 5657837480204425061
+    second: Staff_Leg_SoulDrain_299
+  - first:
+      213: 2235275576129062727
+    second: Staff_Leg_SoulDrain_300
+  - first:
+      213: 8158886381054734235
+    second: Staff_Leg_SoulDrain_301
+  - first:
+      213: 8858020443330353563
+    second: Staff_Leg_SoulDrain_302
+  - first:
+      213: -283797256133639579
+    second: Staff_Leg_SoulDrain_303
+  - first:
+      213: 4156282149293903898
+    second: Staff_Leg_SoulDrain_304
+  - first:
+      213: 7655951006450977076
+    second: Staff_Leg_SoulDrain_305
+  - first:
+      213: 2863868376680835458
+    second: Staff_Leg_SoulDrain_306
+  - first:
+      213: -6717518413503564140
+    second: Staff_Leg_SoulDrain_307
+  - first:
+      213: -3864105668179774684
+    second: Staff_Leg_SoulDrain_308
+  - first:
+      213: -9093005741840566747
+    second: Staff_Leg_SoulDrain_309
+  - first:
+      213: -8455614634370852943
+    second: Staff_Leg_SoulDrain_310
+  - first:
+      213: 3645414774433903356
+    second: Staff_Leg_SoulDrain_311
+  - first:
+      213: -8460919021692858875
+    second: Staff_Leg_SoulDrain_312
+  - first:
+      213: -7518561506457756176
+    second: Staff_Leg_SoulDrain_313
+  - first:
+      213: 7592306308979715867
+    second: Staff_Leg_SoulDrain_314
+  - first:
+      213: -1658742277516334195
+    second: Staff_Leg_SoulDrain_315
+  - first:
+      213: 1699951505542815126
+    second: Staff_Leg_SoulDrain_316
+  - first:
+      213: 118177963603523462
+    second: Staff_Leg_SoulDrain_317
+  - first:
+      213: 3606581152306642091
+    second: Staff_Leg_SoulDrain_318
+  - first:
+      213: 3659714369474624730
+    second: Staff_Leg_SoulDrain_319
+  - first:
+      213: 744341587023479533
+    second: Staff_Leg_SoulDrain_320
+  - first:
+      213: -2667713054505036066
+    second: Staff_Leg_SoulDrain_321
+  - first:
+      213: 488888267447482197
+    second: Staff_Leg_SoulDrain_322
+  - first:
+      213: 936686029792864298
+    second: Staff_Leg_SoulDrain_323
+  - first:
+      213: 5138826085852551990
+    second: Staff_Leg_SoulDrain_324
+  - first:
+      213: -4305428145063359022
+    second: Staff_Leg_SoulDrain_325
+  - first:
+      213: 6229020080089049475
+    second: Staff_Leg_SoulDrain_326
+  - first:
+      213: 6814538488022730125
+    second: Staff_Leg_SoulDrain_327
+  - first:
+      213: -329820543144280173
+    second: Staff_Leg_SoulDrain_328
+  - first:
+      213: 1737886409501456949
+    second: Staff_Leg_SoulDrain_329
+  - first:
+      213: 8525925625430814863
+    second: Staff_Leg_SoulDrain_330
+  - first:
+      213: -7123468412422336952
+    second: Staff_Leg_SoulDrain_331
+  - first:
+      213: -6155799107442820514
+    second: Staff_Leg_SoulDrain_332
+  - first:
+      213: 8455639346982222699
+    second: Staff_Leg_SoulDrain_333
+  - first:
+      213: -8497070423870709583
+    second: Staff_Leg_SoulDrain_334
+  - first:
+      213: -440068437133743756
+    second: Staff_Leg_SoulDrain_335
+  - first:
+      213: 1740577916593052456
+    second: Staff_Leg_SoulDrain_336
+  - first:
+      213: 347218485367966594
+    second: Staff_Leg_SoulDrain_337
+  - first:
+      213: -7242564271966897964
+    second: Staff_Leg_SoulDrain_338
+  - first:
+      213: 5324273350211274615
+    second: Staff_Leg_SoulDrain_339
+  - first:
+      213: 4001096780149001386
+    second: Staff_Leg_SoulDrain_340
+  - first:
+      213: 6711785122358058725
+    second: Staff_Leg_SoulDrain_341
+  - first:
+      213: 6439285657480218304
+    second: Staff_Leg_SoulDrain_342
+  - first:
+      213: -4046081194610956690
+    second: Staff_Leg_SoulDrain_343
+  - first:
+      213: 6570838690301960894
+    second: Staff_Leg_SoulDrain_344
+  - first:
+      213: -9059731811216624500
+    second: Staff_Leg_SoulDrain_345
+  - first:
+      213: 4655680855123118253
+    second: Staff_Leg_SoulDrain_346
+  - first:
+      213: -8804502806583837746
+    second: Staff_Leg_SoulDrain_347
+  - first:
+      213: -3573968798277831387
+    second: Staff_Leg_SoulDrain_348
+  - first:
+      213: 3428006954465042506
+    second: Staff_Leg_SoulDrain_349
+  - first:
+      213: -1293036832005262760
+    second: Staff_Leg_SoulDrain_350
+  - first:
+      213: -7803572311715515208
+    second: Staff_Leg_SoulDrain_351
+  - first:
+      213: -5388664637937975797
+    second: Staff_Leg_SoulDrain_352
+  - first:
+      213: 6547603379921775991
+    second: Staff_Leg_SoulDrain_353
+  - first:
+      213: -2867771477938773852
+    second: Staff_Leg_SoulDrain_354
+  - first:
+      213: -8626497678849194844
+    second: Staff_Leg_SoulDrain_355
+  - first:
+      213: -8066973095824100256
+    second: Staff_Leg_SoulDrain_356
+  - first:
+      213: 5833391533684224687
+    second: Staff_Leg_SoulDrain_357
+  - first:
+      213: -7623510350250692868
+    second: Staff_Leg_SoulDrain_358
+  - first:
+      213: 5308181123130074925
+    second: Staff_Leg_SoulDrain_359
+  - first:
+      213: -4037269211150533076
+    second: Staff_Leg_SoulDrain_360
+  - first:
+      213: 8185248874267442568
+    second: Staff_Leg_SoulDrain_361
+  - first:
+      213: 2998449998146884257
+    second: Staff_Leg_SoulDrain_362
+  - first:
+      213: -2183440620189854561
+    second: Staff_Leg_SoulDrain_363
+  - first:
+      213: 6138194248879091409
+    second: Staff_Leg_SoulDrain_364
+  - first:
+      213: -1231524142290798668
+    second: Staff_Leg_SoulDrain_365
+  - first:
+      213: 1340907717287673270
+    second: Staff_Leg_SoulDrain_366
+  - first:
+      213: -7724262480371808912
+    second: Staff_Leg_SoulDrain_367
+  - first:
+      213: 589524434626116216
+    second: Staff_Leg_SoulDrain_368
+  - first:
+      213: -3634018184553344578
+    second: Staff_Leg_SoulDrain_369
+  - first:
+      213: 5846165923199798436
+    second: Staff_Leg_SoulDrain_370
+  - first:
+      213: -7633005753601652496
+    second: Staff_Leg_SoulDrain_371
+  - first:
+      213: -6634139199909583346
+    second: Staff_Leg_SoulDrain_372
+  - first:
+      213: -506786068254053230
+    second: Staff_Leg_SoulDrain_373
+  - first:
+      213: -9030862430568779144
+    second: Staff_Leg_SoulDrain_374
+  - first:
+      213: -6915535201734311060
+    second: Staff_Leg_SoulDrain_375
+  - first:
+      213: 2953190540810137577
+    second: Staff_Leg_SoulDrain_376
+  - first:
+      213: -7586997622695742796
+    second: Staff_Leg_SoulDrain_377
+  - first:
+      213: -465390367769351081
+    second: Staff_Leg_SoulDrain_378
+  - first:
+      213: 8334628798013308137
+    second: Staff_Leg_SoulDrain_379
+  - first:
+      213: 4059328511039137282
+    second: Staff_Leg_SoulDrain_380
+  - first:
+      213: 2593252942804268119
+    second: Staff_Leg_SoulDrain_381
+  - first:
+      213: -7550170590952368071
+    second: Staff_Leg_SoulDrain_382
+  - first:
+      213: -1965936373179630839
+    second: Staff_Leg_SoulDrain_383
+  - first:
+      213: -1256986750183466865
+    second: Staff_Leg_SoulDrain_384
+  - first:
+      213: -3392469574904984948
+    second: Staff_Leg_SoulDrain_385
+  - first:
+      213: -8588510805521253822
+    second: Staff_Leg_SoulDrain_386
+  - first:
+      213: 861070249370272182
+    second: Staff_Leg_SoulDrain_387
+  - first:
+      213: 1470716484798644059
+    second: Staff_Leg_SoulDrain_388
+  - first:
+      213: -2283256738798128780
+    second: Staff_Leg_SoulDrain_389
+  - first:
+      213: -4895603776133494134
+    second: Staff_Leg_SoulDrain_390
+  - first:
+      213: 7446479607680230787
+    second: Staff_Leg_SoulDrain_391
+  - first:
+      213: -7328066366634284603
+    second: Staff_Leg_SoulDrain_392
+  - first:
+      213: -269967170722109918
+    second: Staff_Leg_SoulDrain_393
+  - first:
+      213: 4304446013043857506
+    second: Staff_Leg_SoulDrain_394
+  - first:
+      213: 381240112509551725
+    second: Staff_Leg_SoulDrain_395
+  - first:
+      213: -619287778108366405
+    second: Staff_Leg_SoulDrain_396
+  - first:
+      213: 6347210103789983738
+    second: Staff_Leg_SoulDrain_397
+  - first:
+      213: 592195875262105952
+    second: Staff_Leg_SoulDrain_398
+  - first:
+      213: -2672460559535143704
+    second: Staff_Leg_SoulDrain_399
+  - first:
+      213: -4692083372145138717
+    second: Staff_Leg_SoulDrain_400
+  - first:
+      213: -3551750470971574530
+    second: Staff_Leg_SoulDrain_401
+  - first:
+      213: 8229864441334807231
+    second: Staff_Leg_SoulDrain_402
+  - first:
+      213: 8027242775486761808
+    second: Staff_Leg_SoulDrain_403
+  - first:
+      213: 6980336051026383272
+    second: Staff_Leg_SoulDrain_404
+  - first:
+      213: 1850132549795955377
+    second: Staff_Leg_SoulDrain_405
+  - first:
+      213: 6422576783980295203
+    second: Staff_Leg_SoulDrain_406
+  - first:
+      213: 7471889971202930958
+    second: Staff_Leg_SoulDrain_407
+  - first:
+      213: 4227355200231566339
+    second: Staff_Leg_SoulDrain_408
+  - first:
+      213: 4668188032681251722
+    second: Staff_Leg_SoulDrain_409
+  - first:
+      213: -9072964014576781852
+    second: Staff_Leg_SoulDrain_410
+  - first:
+      213: -4679945144081170691
+    second: Staff_Leg_SoulDrain_411
+  - first:
+      213: 2036477659611571055
+    second: Staff_Leg_SoulDrain_412
+  - first:
+      213: 3389204826265431836
+    second: Staff_Leg_SoulDrain_413
+  - first:
+      213: -265069079612417661
+    second: Staff_Leg_SoulDrain_414
+  - first:
+      213: 2437465138996356062
+    second: Staff_Leg_SoulDrain_415
+  - first:
+      213: -1467906511995356043
+    second: Staff_Leg_SoulDrain_416
+  - first:
+      213: 637494375590197314
+    second: Staff_Leg_SoulDrain_417
+  - first:
+      213: 1984364544925282654
+    second: Staff_Leg_SoulDrain_418
+  - first:
+      213: 920801301972785115
+    second: Staff_Leg_SoulDrain_419
+  - first:
+      213: 7255848196904931450
+    second: Staff_Leg_SoulDrain_420
+  - first:
+      213: -6724764510706750447
+    second: Staff_Leg_SoulDrain_421
+  - first:
+      213: 3691523705918518397
+    second: Staff_Leg_SoulDrain_422
+  - first:
+      213: -6457318641728347048
+    second: Staff_Leg_SoulDrain_423
+  - first:
+      213: -8891342103298418217
+    second: Staff_Leg_SoulDrain_424
+  - first:
+      213: 2404535338529634738
+    second: Staff_Leg_SoulDrain_425
+  - first:
+      213: -5762313945831066339
+    second: Staff_Leg_SoulDrain_426
+  - first:
+      213: 4213069457787914701
+    second: Staff_Leg_SoulDrain_427
+  - first:
+      213: 317699024649176055
+    second: Staff_Leg_SoulDrain_428
+  - first:
+      213: 1130327530186934308
+    second: Staff_Leg_SoulDrain_429
+  - first:
+      213: 2529235044437611814
+    second: Staff_Leg_SoulDrain_430
+  - first:
+      213: 1962006344036515831
+    second: Staff_Leg_SoulDrain_431
+  - first:
+      213: 8127145283822097745
+    second: Staff_Leg_SoulDrain_432
+  - first:
+      213: 4150781775821730431
+    second: Staff_Leg_SoulDrain_433
+  - first:
+      213: -1417101465885543217
+    second: Staff_Leg_SoulDrain_434
+  - first:
+      213: -7792658152827023395
+    second: Staff_Leg_SoulDrain_435
+  - first:
+      213: -2403402805098465384
+    second: Staff_Leg_SoulDrain_436
+  - first:
+      213: 5802376929831409989
+    second: Staff_Leg_SoulDrain_437
+  - first:
+      213: 9198306126042070175
+    second: Staff_Leg_SoulDrain_438
+  - first:
+      213: -583962048986042062
+    second: Staff_Leg_SoulDrain_439
+  - first:
+      213: -5773732485254542248
+    second: Staff_Leg_SoulDrain_440
+  - first:
+      213: -1941095415638467037
+    second: Staff_Leg_SoulDrain_441
+  - first:
+      213: -8225272185962690563
+    second: Staff_Leg_SoulDrain_442
+  - first:
+      213: -2782316415760712685
+    second: Staff_Leg_SoulDrain_443
+  - first:
+      213: -6495195052029729612
+    second: Staff_Leg_SoulDrain_444
+  - first:
+      213: 3637002163991571186
+    second: Staff_Leg_SoulDrain_445
+  - first:
+      213: -3706266093908037839
+    second: Staff_Leg_SoulDrain_446
+  - first:
+      213: -1761212920033811956
+    second: Staff_Leg_SoulDrain_447
+  - first:
+      213: 3576954597898123406
+    second: Staff_Leg_SoulDrain_448
+  - first:
+      213: 1964360757146473478
+    second: Staff_Leg_SoulDrain_449
+  - first:
+      213: -690416863687097792
+    second: Staff_Leg_SoulDrain_450
+  - first:
+      213: 816685934630234207
+    second: Staff_Leg_SoulDrain_451
+  - first:
+      213: 1974326569810716076
+    second: Staff_Leg_SoulDrain_452
+  - first:
+      213: 2427990985770755057
+    second: Staff_Leg_SoulDrain_453
+  - first:
+      213: -5099614335939370123
+    second: Staff_Leg_SoulDrain_454
+  - first:
+      213: -1589818363747482422
+    second: Staff_Leg_SoulDrain_455
+  - first:
+      213: -1078652094206651579
+    second: Staff_Leg_SoulDrain_456
+  - first:
+      213: -8115059950845869161
+    second: Staff_Leg_SoulDrain_457
+  - first:
+      213: -8813404398310853093
+    second: Staff_Leg_SoulDrain_458
+  - first:
+      213: 1659830597894658074
+    second: Staff_Leg_SoulDrain_459
+  - first:
+      213: -4970059018483664673
+    second: Staff_Leg_SoulDrain_460
+  - first:
+      213: 1319159701875380735
+    second: Staff_Leg_SoulDrain_461
+  - first:
+      213: 3819714641903554788
+    second: Staff_Leg_SoulDrain_462
+  - first:
+      213: -2177431429631154783
+    second: Staff_Leg_SoulDrain_463
+  - first:
+      213: 805072898816698824
+    second: Staff_Leg_SoulDrain_464
+  - first:
+      213: -5856827238585849245
+    second: Staff_Leg_SoulDrain_465
+  - first:
+      213: -7178376048449696335
+    second: Staff_Leg_SoulDrain_466
+  - first:
+      213: 1200675884053413096
+    second: Staff_Leg_SoulDrain_467
+  - first:
+      213: 7460150892454204131
+    second: Staff_Leg_SoulDrain_468
+  - first:
+      213: 1174341502109701124
+    second: Staff_Leg_SoulDrain_469
+  - first:
+      213: 3314682703129197195
+    second: Staff_Leg_SoulDrain_470
+  - first:
+      213: 1403195305593080793
+    second: Staff_Leg_SoulDrain_471
+  - first:
+      213: 7772800694501284610
+    second: Staff_Leg_SoulDrain_472
+  - first:
+      213: -1317738786916436212
+    second: Staff_Leg_SoulDrain_473
+  - first:
+      213: -6001984648623321134
+    second: Staff_Leg_SoulDrain_474
+  - first:
+      213: 6847032446876692388
+    second: Staff_Leg_SoulDrain_475
+  - first:
+      213: 2041774099653128971
+    second: Staff_Leg_SoulDrain_476
+  - first:
+      213: -4965109896928240250
+    second: Staff_Leg_SoulDrain_477
+  - first:
+      213: 7309744132782494465
+    second: Staff_Leg_SoulDrain_478
+  - first:
+      213: 5420283925464158718
+    second: Staff_Leg_SoulDrain_479
+  - first:
+      213: -1240390725044131818
+    second: Staff_Leg_SoulDrain_480
+  - first:
+      213: -2648684079072090582
+    second: Staff_Leg_SoulDrain_481
+  - first:
+      213: 6105480039131227873
+    second: Staff_Leg_SoulDrain_482
+  - first:
+      213: 4432402263814712564
+    second: Staff_Leg_SoulDrain_483
+  - first:
+      213: 2503388939307456853
+    second: Staff_Leg_SoulDrain_484
+  - first:
+      213: -7440658261236155185
+    second: Staff_Leg_SoulDrain_485
+  - first:
+      213: 8277303077888974961
+    second: Staff_Leg_SoulDrain_486
+  - first:
+      213: 9080561724036883998
+    second: Staff_Leg_SoulDrain_487
+  - first:
+      213: 6850666206323165279
+    second: Staff_Leg_SoulDrain_488
+  - first:
+      213: -3314382037877459656
+    second: Staff_Leg_SoulDrain_489
+  - first:
+      213: 5581941481526605597
+    second: Staff_Leg_SoulDrain_490
+  - first:
+      213: 4029062018611780584
+    second: Staff_Leg_SoulDrain_491
+  - first:
+      213: 768641744593107956
+    second: Staff_Leg_SoulDrain_492
+  - first:
+      213: 6918218792085616558
+    second: Staff_Leg_SoulDrain_493
+  - first:
+      213: -6719788477057527735
+    second: Staff_Leg_SoulDrain_494
+  - first:
+      213: 7965993264202572286
+    second: Staff_Leg_SoulDrain_495
+  - first:
+      213: -2472759093954010222
+    second: Staff_Leg_SoulDrain_496
+  - first:
+      213: 7706940422872499627
+    second: Staff_Leg_SoulDrain_497
+  - first:
+      213: 5173701427036140042
+    second: Staff_Leg_SoulDrain_498
+  - first:
+      213: -673208240316221562
+    second: Staff_Leg_SoulDrain_499
+  - first:
+      213: 4638368665228924718
+    second: Staff_Leg_SoulDrain_500
+  - first:
+      213: 323131094158308657
+    second: Staff_Leg_SoulDrain_501
+  - first:
+      213: 5789380018569960378
+    second: Staff_Leg_SoulDrain_502
+  - first:
+      213: -8165707536693367466
+    second: Staff_Leg_SoulDrain_503
+  - first:
+      213: -4961944014005411331
+    second: Staff_Leg_SoulDrain_504
+  - first:
+      213: -4081772738550980199
+    second: Staff_Leg_SoulDrain_505
+  - first:
+      213: -1284779054112783831
+    second: Staff_Leg_SoulDrain_506
+  - first:
+      213: 2288506314987858753
+    second: Staff_Leg_SoulDrain_507
+  - first:
+      213: 6473981003022955735
+    second: Staff_Leg_SoulDrain_508
+  - first:
+      213: 6121438027188478353
+    second: Staff_Leg_SoulDrain_509
+  - first:
+      213: -5034615102795433317
+    second: Staff_Leg_SoulDrain_510
+  - first:
+      213: 6058785089975623347
+    second: Staff_Leg_SoulDrain_511
+  - first:
+      213: -2138479618974573416
+    second: Staff_Leg_SoulDrain_512
+  - first:
+      213: 6377551313223758541
+    second: Staff_Leg_SoulDrain_513
+  - first:
+      213: 5913151177227669451
+    second: Staff_Leg_SoulDrain_514
+  - first:
+      213: -5545721865722805474
+    second: Staff_Leg_SoulDrain_515
+  - first:
+      213: 4915576059176288623
+    second: Staff_Leg_SoulDrain_516
+  - first:
+      213: -8799299813464997059
+    second: Staff_Leg_SoulDrain_517
+  - first:
+      213: -7544147624017837763
+    second: Staff_Leg_SoulDrain_518
+  - first:
+      213: 2589682865185828858
+    second: Staff_Leg_SoulDrain_519
+  - first:
+      213: -6749139346443050873
+    second: Staff_Leg_SoulDrain_520
+  - first:
+      213: 6482113367538755546
+    second: Staff_Leg_SoulDrain_521
+  - first:
+      213: -540997010067085420
+    second: Staff_Leg_SoulDrain_522
+  - first:
+      213: -8318839253847050777
+    second: Staff_Leg_SoulDrain_523
+  - first:
+      213: -5566678116253951029
+    second: Staff_Leg_SoulDrain_524
+  - first:
+      213: -5333777566934673515
+    second: Staff_Leg_SoulDrain_525
+  - first:
+      213: 4429725677321082820
+    second: Staff_Leg_SoulDrain_526
+  - first:
+      213: 5282627168532932008
+    second: Staff_Leg_SoulDrain_527
+  - first:
+      213: -3532018673972464267
+    second: Staff_Leg_SoulDrain_528
+  - first:
+      213: -3781552444633619166
+    second: Staff_Leg_SoulDrain_529
+  - first:
+      213: -5105033927556065205
+    second: Staff_Leg_SoulDrain_530
+  - first:
+      213: -4831654268010883140
+    second: Staff_Leg_SoulDrain_531
+  - first:
+      213: -5997323461295963873
+    second: Staff_Leg_SoulDrain_532
+  - first:
+      213: -7614211487137227031
+    second: Staff_Leg_SoulDrain_533
+  - first:
+      213: -2789221935039087758
+    second: Staff_Leg_SoulDrain_534
+  - first:
+      213: 4715979346207669826
+    second: Staff_Leg_SoulDrain_535
+  - first:
+      213: 2531209721746406711
+    second: Staff_Leg_SoulDrain_536
+  - first:
+      213: -9183097257753414115
+    second: Staff_Leg_SoulDrain_537
+  - first:
+      213: 3730820929751727589
+    second: Staff_Leg_SoulDrain_538
+  - first:
+      213: 8617616017495326950
+    second: Staff_Leg_SoulDrain_539
+  - first:
+      213: 5584000625284605236
+    second: Staff_Leg_SoulDrain_540
+  - first:
+      213: 5207672993544792987
+    second: Staff_Leg_SoulDrain_541
+  - first:
+      213: -1016846706492677773
+    second: Staff_Leg_SoulDrain_542
+  - first:
+      213: -8322498593748677818
+    second: Staff_Leg_SoulDrain_543
+  - first:
+      213: 8193856770125469130
+    second: Staff_Leg_SoulDrain_544
+  - first:
+      213: -1246025503923979386
+    second: Staff_Leg_SoulDrain_545
+  - first:
+      213: -6158706549825581167
+    second: Staff_Leg_SoulDrain_546
+  - first:
+      213: -6250475964088609528
+    second: Staff_Leg_SoulDrain_547
+  - first:
+      213: 8735650577196233520
+    second: Staff_Leg_SoulDrain_548
+  - first:
+      213: 7486092809292654310
+    second: Staff_Leg_SoulDrain_549
+  - first:
+      213: -4797994977728604814
+    second: Staff_Leg_SoulDrain_550
+  - first:
+      213: -1183755278434419278
+    second: Staff_Leg_SoulDrain_551
+  - first:
+      213: 3289678258541507663
+    second: Staff_Leg_SoulDrain_552
+  - first:
+      213: 901178757550097151
+    second: Staff_Leg_SoulDrain_553
+  - first:
+      213: 1392823467419401314
+    second: Staff_Leg_SoulDrain_554
+  - first:
+      213: 3478548198323867754
+    second: Staff_Leg_SoulDrain_555
+  - first:
+      213: 943193292898443790
+    second: Staff_Leg_SoulDrain_556
+  - first:
+      213: -5127282754887209331
+    second: Staff_Leg_SoulDrain_557
+  - first:
+      213: 1265195610795343788
+    second: Staff_Leg_SoulDrain_558
+  - first:
+      213: 1546159495742183411
+    second: Staff_Leg_SoulDrain_559
+  - first:
+      213: 5274667794131041849
+    second: Staff_Leg_SoulDrain_560
+  - first:
+      213: -2090227598377169632
+    second: Staff_Leg_SoulDrain_561
+  - first:
+      213: 8091798661187046973
+    second: Staff_Leg_SoulDrain_562
+  - first:
+      213: -1131488273284254079
+    second: Staff_Leg_SoulDrain_563
+  - first:
+      213: -3056529847357309184
+    second: Staff_Leg_SoulDrain_564
+  - first:
+      213: -2872141645000285743
+    second: Staff_Leg_SoulDrain_565
+  - first:
+      213: -8701109067509176312
+    second: Staff_Leg_SoulDrain_566
+  - first:
+      213: 3386186792700300016
+    second: Staff_Leg_SoulDrain_567
+  - first:
+      213: -5331097455382566429
+    second: Staff_Leg_SoulDrain_568
+  - first:
+      213: -5114849734071999364
+    second: Staff_Leg_SoulDrain_569
+  - first:
+      213: -5636246058926509025
+    second: Staff_Leg_SoulDrain_570
+  - first:
+      213: -5971926547707829694
+    second: Staff_Leg_SoulDrain_571
+  - first:
+      213: 958027807500523829
+    second: Staff_Leg_SoulDrain_572
+  - first:
+      213: 5690993714252685306
+    second: Staff_Leg_SoulDrain_573
+  - first:
+      213: -2853862744583426347
+    second: Staff_Leg_SoulDrain_574
+  - first:
+      213: 2357772602126028193
+    second: Staff_Leg_SoulDrain_575
+  - first:
+      213: 7371611389152411485
+    second: Staff_Leg_SoulDrain_576
+  - first:
+      213: -6146663825260415169
+    second: Staff_Leg_SoulDrain_577
+  - first:
+      213: -5715972655745853147
+    second: Staff_Leg_SoulDrain_578
+  - first:
+      213: -7182828882949759665
+    second: Staff_Leg_SoulDrain_579
+  - first:
+      213: -9180609505570931280
+    second: Staff_Leg_SoulDrain_580
+  - first:
+      213: 6553973279647199880
+    second: Staff_Leg_SoulDrain_581
+  - first:
+      213: -5250821189529129864
+    second: Staff_Leg_SoulDrain_582
+  - first:
+      213: -7871480891288741183
+    second: Staff_Leg_SoulDrain_583
+  - first:
+      213: -2180247289377141375
+    second: Staff_Leg_SoulDrain_584
+  - first:
+      213: -7770343631637618357
+    second: Staff_Leg_SoulDrain_585
+  - first:
+      213: 119244753316252886
+    second: Staff_Leg_SoulDrain_586
+  - first:
+      213: -1797742042163693482
+    second: Staff_Leg_SoulDrain_587
+  - first:
+      213: 3011765761672380595
+    second: Staff_Leg_SoulDrain_588
+  - first:
+      213: -7467088580860612668
+    second: Staff_Leg_SoulDrain_589
+  - first:
+      213: 1850902234931506394
+    second: Staff_Leg_SoulDrain_590
+  - first:
+      213: 6517419455066544822
+    second: Staff_Leg_SoulDrain_591
+  - first:
+      213: 847194140519857076
+    second: Staff_Leg_SoulDrain_592
+  - first:
+      213: -2235080723306450382
+    second: Staff_Leg_SoulDrain_593
+  - first:
+      213: 6097477340337911862
+    second: Staff_Leg_SoulDrain_594
+  - first:
+      213: 575072981009341105
+    second: Staff_Leg_SoulDrain_595
+  - first:
+      213: -5954246101649900995
+    second: Staff_Leg_SoulDrain_596
+  - first:
+      213: 2109085841719842286
+    second: Staff_Leg_SoulDrain_597
+  - first:
+      213: -2101584892578925452
+    second: Staff_Leg_SoulDrain_598
+  - first:
+      213: 5834769365541316496
+    second: Staff_Leg_SoulDrain_599
+  - first:
+      213: 2441758364178921266
+    second: Staff_Leg_SoulDrain_600
+  - first:
+      213: -4927139228629572647
+    second: Staff_Leg_SoulDrain_601
+  - first:
+      213: 6290769237499126466
+    second: Staff_Leg_SoulDrain_602
+  - first:
+      213: -8339934304382113694
+    second: Staff_Leg_SoulDrain_603
+  - first:
+      213: -6125600234846082899
+    second: Staff_Leg_SoulDrain_604
+  - first:
+      213: -1613590135398980774
+    second: Staff_Leg_SoulDrain_605
+  - first:
+      213: -7720283715963925368
+    second: Staff_Leg_SoulDrain_606
+  - first:
+      213: 253428540208576296
+    second: Staff_Leg_SoulDrain_607
+  - first:
+      213: 3082572727434989037
+    second: Staff_Leg_SoulDrain_608
+  - first:
+      213: -90481426703783745
+    second: Staff_Leg_SoulDrain_609
+  - first:
+      213: 5424113842607293052
+    second: Staff_Leg_SoulDrain_610
+  - first:
+      213: -5961951356188183871
+    second: Staff_Leg_SoulDrain_611
+  - first:
+      213: -5403482610953957227
+    second: Staff_Leg_SoulDrain_612
+  - first:
+      213: -6798380328106505144
+    second: Staff_Leg_SoulDrain_613
+  - first:
+      213: -8099035782751610283
+    second: Staff_Leg_SoulDrain_614
+  - first:
+      213: -1930084207771803622
+    second: Staff_Leg_SoulDrain_615
+  - first:
+      213: 2691521477025948319
+    second: Staff_Leg_SoulDrain_616
+  - first:
+      213: -6231545246342192273
+    second: Staff_Leg_SoulDrain_617
+  - first:
+      213: -9167265884248266799
+    second: Staff_Leg_SoulDrain_618
+  - first:
+      213: -458246567439016715
+    second: Staff_Leg_SoulDrain_619
+  - first:
+      213: 5310419586739984812
+    second: Staff_Leg_SoulDrain_620
+  - first:
+      213: 3487196135463586094
+    second: Staff_Leg_SoulDrain_621
+  - first:
+      213: -7509052076919348872
+    second: Staff_Leg_SoulDrain_622
+  - first:
+      213: 2341572992002969269
+    second: Staff_Leg_SoulDrain_623
+  - first:
+      213: -5863294206936051199
+    second: Staff_Leg_SoulDrain_624
+  - first:
+      213: 5167892431554445552
+    second: Staff_Leg_SoulDrain_625
+  - first:
+      213: -991495907258125695
+    second: Staff_Leg_SoulDrain_626
+  - first:
+      213: 2946966008177077272
+    second: Staff_Leg_SoulDrain_627
+  - first:
+      213: -3170985154713088690
+    second: Staff_Leg_SoulDrain_628
+  - first:
+      213: 8272291196493739841
+    second: Staff_Leg_SoulDrain_629
+  - first:
+      213: 5114984892736666400
+    second: Staff_Leg_SoulDrain_630
+  - first:
+      213: 9131760440597368611
+    second: Staff_Leg_SoulDrain_631
+  - first:
+      213: -3601194272921259234
+    second: Staff_Leg_SoulDrain_632
+  - first:
+      213: 666290103647726577
+    second: Staff_Leg_SoulDrain_633
+  - first:
+      213: -3000608562931792430
+    second: Staff_Leg_SoulDrain_634
+  - first:
+      213: -4835550734077331047
+    second: Staff_Leg_SoulDrain_635
+  - first:
+      213: 6502967543122454588
+    second: Staff_Leg_SoulDrain_636
+  - first:
+      213: -8684293349735715271
+    second: Staff_Leg_SoulDrain_637
+  - first:
+      213: -7599913207450335520
+    second: Staff_Leg_SoulDrain_638
+  - first:
+      213: 3262861553640868218
+    second: Staff_Leg_SoulDrain_639
+  - first:
+      213: 3609589301667269458
+    second: Staff_Leg_SoulDrain_640
+  - first:
+      213: -3632262808403930492
+    second: Staff_Leg_SoulDrain_641
+  - first:
+      213: 6311712191059845098
+    second: Staff_Leg_SoulDrain_642
+  - first:
+      213: 7793528898412584330
+    second: Staff_Leg_SoulDrain_643
+  - first:
+      213: -8459135897772801777
+    second: Staff_Leg_SoulDrain_644
+  - first:
+      213: -3562342918059041597
+    second: Staff_Leg_SoulDrain_645
+  - first:
+      213: 5783023509249715842
+    second: Staff_Leg_SoulDrain_646
+  - first:
+      213: -2713548553016427465
+    second: Staff_Leg_SoulDrain_647
+  - first:
+      213: 8308862722699117824
+    second: Staff_Leg_SoulDrain_648
+  - first:
+      213: -7283202014867063536
+    second: Staff_Leg_SoulDrain_649
+  - first:
+      213: -1631324631931675485
+    second: Staff_Leg_SoulDrain_650
+  - first:
+      213: 7282862064407913171
+    second: Staff_Leg_SoulDrain_651
+  - first:
+      213: -6909198164308267197
+    second: Staff_Leg_SoulDrain_652
+  - first:
+      213: -5218364102226499690
+    second: Staff_Leg_SoulDrain_653
+  - first:
+      213: 1780486852705307433
+    second: Staff_Leg_SoulDrain_654
+  - first:
+      213: -9133603850348352877
+    second: Staff_Leg_SoulDrain_655
+  - first:
+      213: -6661718071156000936
+    second: Staff_Leg_SoulDrain_656
+  - first:
+      213: -5756240089447156461
+    second: Staff_Leg_SoulDrain_657
+  - first:
+      213: -2271096876609857446
+    second: Staff_Leg_SoulDrain_658
+  - first:
+      213: -5653995315814676950
+    second: Staff_Leg_SoulDrain_659
+  - first:
+      213: 1684931688806086212
+    second: Staff_Leg_SoulDrain_660
+  - first:
+      213: 4414360088978760433
+    second: Staff_Leg_SoulDrain_661
+  - first:
+      213: 5574615657828818277
+    second: Staff_Leg_SoulDrain_662
+  - first:
+      213: -7304860682653914336
+    second: Staff_Leg_SoulDrain_663
+  - first:
+      213: 7777263621364746132
+    second: Staff_Leg_SoulDrain_664
+  - first:
+      213: 6735132054473168072
+    second: Staff_Leg_SoulDrain_665
+  - first:
+      213: 3433876918628776694
+    second: Staff_Leg_SoulDrain_666
+  - first:
+      213: 5379954862216385574
+    second: Staff_Leg_SoulDrain_667
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1320
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b014771d4b5635847bce33ba37d2796a
+      internalID: 398452443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_001
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1320
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcc7fabcfa63f294895e369660535f5d
+      internalID: 948638238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_002
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1320
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e578267702994a344a132789b9d0cff3
+      internalID: 829206041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_003
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1320
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6f33b5bfc281a7489f94eb5f929138e
+      internalID: -969993252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_004
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1320
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdd4a93f564c77d4f823a73eff5c12dc
+      internalID: -1556334451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_005
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1320
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a96eba565d8174391bc5f8ee539159
+      internalID: -408199333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_006
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1320
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06187ea8b0f362e42adf538b19558c99
+      internalID: 1477531000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_007
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1320
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9705599caceee5a44a962502c299895f
+      internalID: 41581687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1200
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 169626f172f29734582389df7a90924e
+      internalID: -2050802756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_009
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1200
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd40d12a12cb7b54ebb5674438b44a18
+      internalID: 1753432251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_010
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1200
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 623db70158062b949a7fd7ab29358e16
+      internalID: 876482076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_011
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1200
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4188f53198fc9a4aa483c48fe8aa61d
+      internalID: 109399730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_012
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1200
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 824d7701a7b20bb45b32090c6a693cb5
+      internalID: -1169071019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_013
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1200
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 782620cdff0e5464eb9592c49722f071
+      internalID: -835064677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_014
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1200
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 969aee26fa9a99144baca20b1fc9c9a9
+      internalID: -1644439489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_015
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1200
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba28ba3255dfa6f45b669773c0254c2e
+      internalID: -682123177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_016
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1080
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31b306ee9a0596544ae069a7fdda710f
+      internalID: -2100724315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_017
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1080
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d879ca4b2365fd2469c6523c8c093935
+      internalID: 2002491005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_018
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1080
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 006619a3a64fcc84eae741c6cca79b79
+      internalID: 1217732240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_019
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 1080
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45be2e8742e43af4099c1284a4d1d4df
+      internalID: 1429438202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_020
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1080
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e37c9b88868cbe04a82afe06699fae2c
+      internalID: 1756262618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_021
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 1080
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e752c6f8f4c0f4409975817744920cf
+      internalID: -1136141263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_022
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 1080
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba78f27b81a846448b7f437914e49c15
+      internalID: -1431557482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_023
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 1080
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba842b9f69fe82a448def5cb96993522
+      internalID: -532278780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_024
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe99a5dd7b9525142aa8e8a6914765e7
+      internalID: 996950135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_025
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 960
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73098aabfdb49ef48b016e19c2c12285
+      internalID: 1645989920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_026
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 960
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b32abe194ed5b7409a7514a79827fdc
+      internalID: -2115485697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_027
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 960
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b4f4f39f21bba34d846d220ed02a6a6
+      internalID: 650909464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_028
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 960
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df2b333f6095b8244ae403acfe89064f
+      internalID: -655154204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_029
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 960
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ab6abb39e97f094995eb3519bd6fe12
+      internalID: -1188668624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_030
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 960
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0c15d45998a29949afb7785b6123327
+      internalID: 193897582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_031
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 960
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 761aed7c8c1a43e4092dc8b07391fd84
+      internalID: -994209620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_032
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 840
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2341bb85c70baa94696a9f58c2c77657
+      internalID: 1956364260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_033
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 840
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96050700b95031942b0f70af341a5565
+      internalID: -1536450249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_034
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 840
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad984329ef4c4fa4abda9c5334e03867
+      internalID: -1345429555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_035
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 840
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2725d8a54871cf64d9bfff824d759499
+      internalID: 1057038395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_036
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 840
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 830beb23f657bb34795ac9920d79deef
+      internalID: -512283012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_037
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 840
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f849816a29f50144afc4a846c7af4de
+      internalID: 940108984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_038
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 840
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 195d3df214ab3d74b8e9d38f611210c3
+      internalID: -1244265299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_039
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 840
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 395b1f56dbdaf0b40b11667e0bab8a09
+      internalID: -1835400070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_040
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 720
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1034007d9eb97d74db547d28d495d298
+      internalID: 815827032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_041
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 720
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b31d59d4738234543afdfa19da6421ea
+      internalID: -1338280030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_042
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 720
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4dced3b4ca4b9b24ca6ed9aa363f34af
+      internalID: -1617862665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_043
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 720
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c51912ef2e0f9704cb7cb12c11740c66
+      internalID: 1866008019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_044
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 720
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5be50d791d8aa004ab9556309153fc37
+      internalID: 226652043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_045
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 720
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b5a6c4743b6f844fa06e8483267bfd3
+      internalID: -174027030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_046
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 720
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b94e42e3da59b147a8537b20b6ebe4a
+      internalID: 1436708108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_047
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 720
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2929e915d841934990c7cf5d2613b2a
+      internalID: 861281393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_048
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ead951a2f857ce49a24a0fcfc333a35
+      internalID: -1093011288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_049
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ace793320abadfc45bc4644c93893127
+      internalID: -73814214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_050
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: def0281474c79c3439d2c52a8dfae4d0
+      internalID: 184202489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_051
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c43c3adc8e9c5d4c835d8cbb9359a42
+      internalID: -1127274397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_052
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 953660ad8f885cf409e20672815f194d
+      internalID: 1130220461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_053
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 367b2da7505f2184ab8d30c3242b47e7
+      internalID: 1027941858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_054
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 911cd6df9d618324a844ef2bb4da6535
+      internalID: 246735333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_055
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 600
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a70af12234518d24298c4b88e499ec07
+      internalID: -780616915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_056
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d51a96d8a0da55248a0e0362f347fa26
+      internalID: -1921224948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_057
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8810442b6cc9b8419f59b87c8cb72c5
+      internalID: -209005820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_058
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9f5864490fea624080880edc4ba99ce
+      internalID: -2002850209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_059
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e48dc4ce119834a80c71ff813bbb3e
+      internalID: -728466731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_060
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 586c8a8b08c04194bbd500af5900f288
+      internalID: -1862587413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_061
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 661a60576a4e79a40a67ecc195868938
+      internalID: 380190449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_062
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8369c2fb026dab418e65396c4ceaffb
+      internalID: 339642996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_063
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 480
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77cd31e76a4401e4b886327dbe87a70d
+      internalID: 1570109361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_064
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69161dfc6444a9147bfbcb512f470acb
+      internalID: 44567153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_065
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 750ed1b3aa9852a458249299166b1b1e
+      internalID: 1614825161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_066
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32da373f5e31d8341986ae50c5246344
+      internalID: -1924964749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_067
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cea7fe7c0db2904c9bbb0c7ce23a3f3
+      internalID: 363032541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_068
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bf6035f2ed545f4286f14bb54573acb
+      internalID: -1985026322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_069
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98e9ad39829ec4e42a783283888c0618
+      internalID: -198485801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_070
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f99fff868b4148b4aab557a5429890a5
+      internalID: -237648667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_071
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 360
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e58326a51606c044991654d613aa025a
+      internalID: -165437493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_072
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6576c9984f6a6714e83893fb5870c20c
+      internalID: 1669727673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_073
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee81c4dc3cb33b74989e948a2dc24d96
+      internalID: 787655466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_074
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1447fd7680cb3334caf9d45ee1f20da2
+      internalID: 376039639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_075
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd46322a335ede48871aa6bc677f89e
+      internalID: -384815241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_076
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7612494007076ef4fbf636f04c1910c5
+      internalID: 1866552180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_077
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08f83615bded0434f9e2b3f7549f1df2
+      internalID: 1852628421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_078
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13b201595f372044a9646ec74a583334
+      internalID: -576481298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_079
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 240
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6f8f97956457924cbce2c1b1e2dbfd8
+      internalID: 343667233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_080
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 110ce9dc4eef9694db59e94a81a0469e
+      internalID: -1233368736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_081
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb0d8fb849292004da91eace6c9108c7
+      internalID: -1011611752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_082
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18e4378060b746c4f945780a2ab5a579
+      internalID: -1282951438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_083
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6134c9326568e1b43b51052750ec916f
+      internalID: 24472282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_084
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b204ed483fd7cb488ee557783b68a20
+      internalID: -987925407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_085
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 264f368c2c868ab47851e5420173e7e8
+      internalID: -872793021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_086
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b7ad823f2e86cc4bbe42e1a274f414f
+      internalID: -1580577184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_087
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 120
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ffbcf659125ff4479e895fb7c457478
+      internalID: -1721303587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb2609ec412e6a4fa9c21ac1fb07250
+      internalID: -1812931338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_089
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3344678ee864ab74aa309b8a5f084084
+      internalID: -280970410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_090
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a11921091965d9d429a800a32c6fd1c8
+      internalID: -828544973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_091
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 941364c4c8ded8240a296da18305fcbe
+      internalID: -445282759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_092
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 319fac553841ad14587a44e62e864cbd
+      internalID: -659937521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_093
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 327153d8bd84f374bb1088aeb254f0b0
+      internalID: -1333910336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_094
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce8a2360847bac54092d1f54225ec099
+      internalID: 105790214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Staff_Leg_SoulDrain_095
+      rect:
+        serializedVersion: 2
+        x: 1456
+        y: 0
+        width: 208
+        height: 120
+      alignment: 9
+      pivot: {x: 0.1923077, y: 0.083333336}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8405f8cc64f2f34468160616f7559983
+      internalID: 835480111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 60a45e2cdfdffd14eb6e40771690d8d4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Staff_Leg_SoulDrain_0: -8008645174271456428
+      Staff_Leg_SoulDrain_000: 398452443
+      Staff_Leg_SoulDrain_001: 948638238
+      Staff_Leg_SoulDrain_002: 829206041
+      Staff_Leg_SoulDrain_003: -969993252
+      Staff_Leg_SoulDrain_004: -1556334451
+      Staff_Leg_SoulDrain_005: -408199333
+      Staff_Leg_SoulDrain_006: 1477531000
+      Staff_Leg_SoulDrain_007: 41581687
+      Staff_Leg_SoulDrain_008: -2050802756
+      Staff_Leg_SoulDrain_009: 1753432251
+      Staff_Leg_SoulDrain_010: 876482076
+      Staff_Leg_SoulDrain_011: 109399730
+      Staff_Leg_SoulDrain_012: -1169071019
+      Staff_Leg_SoulDrain_013: -835064677
+      Staff_Leg_SoulDrain_014: -1644439489
+      Staff_Leg_SoulDrain_015: -682123177
+      Staff_Leg_SoulDrain_016: -2100724315
+      Staff_Leg_SoulDrain_017: 2002491005
+      Staff_Leg_SoulDrain_018: 1217732240
+      Staff_Leg_SoulDrain_019: 1429438202
+      Staff_Leg_SoulDrain_020: 1756262618
+      Staff_Leg_SoulDrain_021: -1136141263
+      Staff_Leg_SoulDrain_022: -1431557482
+      Staff_Leg_SoulDrain_023: -532278780
+      Staff_Leg_SoulDrain_024: 996950135
+      Staff_Leg_SoulDrain_025: 1645989920
+      Staff_Leg_SoulDrain_026: -2115485697
+      Staff_Leg_SoulDrain_027: 650909464
+      Staff_Leg_SoulDrain_028: -655154204
+      Staff_Leg_SoulDrain_029: -1188668624
+      Staff_Leg_SoulDrain_030: 193897582
+      Staff_Leg_SoulDrain_031: -994209620
+      Staff_Leg_SoulDrain_032: 1956364260
+      Staff_Leg_SoulDrain_033: -1536450249
+      Staff_Leg_SoulDrain_034: -1345429555
+      Staff_Leg_SoulDrain_035: 1057038395
+      Staff_Leg_SoulDrain_036: -512283012
+      Staff_Leg_SoulDrain_037: 940108984
+      Staff_Leg_SoulDrain_038: -1244265299
+      Staff_Leg_SoulDrain_039: -1835400070
+      Staff_Leg_SoulDrain_040: 815827032
+      Staff_Leg_SoulDrain_041: -1338280030
+      Staff_Leg_SoulDrain_042: -1617862665
+      Staff_Leg_SoulDrain_043: 1866008019
+      Staff_Leg_SoulDrain_044: 226652043
+      Staff_Leg_SoulDrain_045: -174027030
+      Staff_Leg_SoulDrain_046: 1436708108
+      Staff_Leg_SoulDrain_047: 861281393
+      Staff_Leg_SoulDrain_048: -1093011288
+      Staff_Leg_SoulDrain_049: -73814214
+      Staff_Leg_SoulDrain_050: 184202489
+      Staff_Leg_SoulDrain_051: -1127274397
+      Staff_Leg_SoulDrain_052: 1130220461
+      Staff_Leg_SoulDrain_053: 1027941858
+      Staff_Leg_SoulDrain_054: 246735333
+      Staff_Leg_SoulDrain_055: -780616915
+      Staff_Leg_SoulDrain_056: -1921224948
+      Staff_Leg_SoulDrain_057: -209005820
+      Staff_Leg_SoulDrain_058: -2002850209
+      Staff_Leg_SoulDrain_059: -728466731
+      Staff_Leg_SoulDrain_060: -1862587413
+      Staff_Leg_SoulDrain_061: 380190449
+      Staff_Leg_SoulDrain_062: 339642996
+      Staff_Leg_SoulDrain_063: 1570109361
+      Staff_Leg_SoulDrain_064: 44567153
+      Staff_Leg_SoulDrain_065: 1614825161
+      Staff_Leg_SoulDrain_066: -1924964749
+      Staff_Leg_SoulDrain_067: 363032541
+      Staff_Leg_SoulDrain_068: -1985026322
+      Staff_Leg_SoulDrain_069: -198485801
+      Staff_Leg_SoulDrain_070: -237648667
+      Staff_Leg_SoulDrain_071: -165437493
+      Staff_Leg_SoulDrain_072: 1669727673
+      Staff_Leg_SoulDrain_073: 787655466
+      Staff_Leg_SoulDrain_074: 376039639
+      Staff_Leg_SoulDrain_075: -384815241
+      Staff_Leg_SoulDrain_076: 1866552180
+      Staff_Leg_SoulDrain_077: 1852628421
+      Staff_Leg_SoulDrain_078: -576481298
+      Staff_Leg_SoulDrain_079: 343667233
+      Staff_Leg_SoulDrain_080: -1233368736
+      Staff_Leg_SoulDrain_081: -1011611752
+      Staff_Leg_SoulDrain_082: -1282951438
+      Staff_Leg_SoulDrain_083: 24472282
+      Staff_Leg_SoulDrain_084: -987925407
+      Staff_Leg_SoulDrain_085: -872793021
+      Staff_Leg_SoulDrain_086: -1580577184
+      Staff_Leg_SoulDrain_087: -1721303587
+      Staff_Leg_SoulDrain_088: -1812931338
+      Staff_Leg_SoulDrain_089: -280970410
+      Staff_Leg_SoulDrain_090: -828544973
+      Staff_Leg_SoulDrain_091: -445282759
+      Staff_Leg_SoulDrain_092: -659937521
+      Staff_Leg_SoulDrain_093: -1333910336
+      Staff_Leg_SoulDrain_094: 105790214
+      Staff_Leg_SoulDrain_095: 835480111
+      Staff_Leg_SoulDrain_1: 5491538472194532066
+      Staff_Leg_SoulDrain_10: -5962108995165747138
+      Staff_Leg_SoulDrain_100: 7131440015930924714
+      Staff_Leg_SoulDrain_101: 4347283656585920625
+      Staff_Leg_SoulDrain_102: -1131907375424790585
+      Staff_Leg_SoulDrain_103: -8735249829642027988
+      Staff_Leg_SoulDrain_104: 4213240985414319293
+      Staff_Leg_SoulDrain_105: -1190386572063835793
+      Staff_Leg_SoulDrain_106: -4226793970924213585
+      Staff_Leg_SoulDrain_107: -2430250697554594977
+      Staff_Leg_SoulDrain_108: 6527695892449854437
+      Staff_Leg_SoulDrain_109: 8394944200092585669
+      Staff_Leg_SoulDrain_11: 4587841672253434499
+      Staff_Leg_SoulDrain_110: 138807810349054289
+      Staff_Leg_SoulDrain_111: -5517514675920696493
+      Staff_Leg_SoulDrain_112: -6633391171847676039
+      Staff_Leg_SoulDrain_113: 6143462775263413040
+      Staff_Leg_SoulDrain_114: -143470933879425301
+      Staff_Leg_SoulDrain_115: 4320618515501713028
+      Staff_Leg_SoulDrain_116: 3122633927863320822
+      Staff_Leg_SoulDrain_117: 2794003028210491006
+      Staff_Leg_SoulDrain_118: 2040248782416830403
+      Staff_Leg_SoulDrain_119: 2871572506817402880
+      Staff_Leg_SoulDrain_12: -5347483852302437761
+      Staff_Leg_SoulDrain_120: 7685969028385161772
+      Staff_Leg_SoulDrain_121: 7244289916052052301
+      Staff_Leg_SoulDrain_122: -2389406092023803168
+      Staff_Leg_SoulDrain_123: 1636556624415399925
+      Staff_Leg_SoulDrain_124: 826126025675133811
+      Staff_Leg_SoulDrain_125: 2289869731243735411
+      Staff_Leg_SoulDrain_126: 8561295744078201855
+      Staff_Leg_SoulDrain_127: 1051593829599654192
+      Staff_Leg_SoulDrain_128: 743526587354133751
+      Staff_Leg_SoulDrain_129: -2100497964879904321
+      Staff_Leg_SoulDrain_13: 726730426287975427
+      Staff_Leg_SoulDrain_130: -8960348722057645359
+      Staff_Leg_SoulDrain_131: -1068317506649791202
+      Staff_Leg_SoulDrain_132: -2731417706073476538
+      Staff_Leg_SoulDrain_133: 7793347010636776623
+      Staff_Leg_SoulDrain_134: 2909699535071663539
+      Staff_Leg_SoulDrain_135: -3665861651237583358
+      Staff_Leg_SoulDrain_136: 6632516589197359009
+      Staff_Leg_SoulDrain_137: -6023975913729169521
+      Staff_Leg_SoulDrain_138: -4670421713944142654
+      Staff_Leg_SoulDrain_139: 1229507534094985473
+      Staff_Leg_SoulDrain_14: 7391934962466484315
+      Staff_Leg_SoulDrain_140: -4018198087332714781
+      Staff_Leg_SoulDrain_141: -6980603582221418599
+      Staff_Leg_SoulDrain_142: -6684638535609440296
+      Staff_Leg_SoulDrain_143: -3771585254877916237
+      Staff_Leg_SoulDrain_144: -3223669734121436451
+      Staff_Leg_SoulDrain_145: 4226722225609256533
+      Staff_Leg_SoulDrain_146: -5113291900987200552
+      Staff_Leg_SoulDrain_147: 3652175802830473957
+      Staff_Leg_SoulDrain_148: -6312482697696544796
+      Staff_Leg_SoulDrain_149: -2409006032329057264
+      Staff_Leg_SoulDrain_15: 5847556818416250660
+      Staff_Leg_SoulDrain_150: -8128464776828354785
+      Staff_Leg_SoulDrain_151: 1558265102793856914
+      Staff_Leg_SoulDrain_152: -5192248945217329814
+      Staff_Leg_SoulDrain_153: -505324565646728009
+      Staff_Leg_SoulDrain_154: -7071808311825471066
+      Staff_Leg_SoulDrain_155: 2689671861947309328
+      Staff_Leg_SoulDrain_156: -4001650473749284665
+      Staff_Leg_SoulDrain_157: -610557362133900633
+      Staff_Leg_SoulDrain_158: 6991596031941520492
+      Staff_Leg_SoulDrain_159: -6998600382759453909
+      Staff_Leg_SoulDrain_16: -7364102508761517758
+      Staff_Leg_SoulDrain_160: 7731505649813047015
+      Staff_Leg_SoulDrain_161: 8715281391430551039
+      Staff_Leg_SoulDrain_162: -9199062860984247317
+      Staff_Leg_SoulDrain_163: 2921818967462151728
+      Staff_Leg_SoulDrain_164: 8766271726270080605
+      Staff_Leg_SoulDrain_165: -2809329535660224644
+      Staff_Leg_SoulDrain_166: -4123271913721895980
+      Staff_Leg_SoulDrain_167: 5378812979973377388
+      Staff_Leg_SoulDrain_168: -502243737143360918
+      Staff_Leg_SoulDrain_169: 2096115049901376405
+      Staff_Leg_SoulDrain_17: -7310799047494747166
+      Staff_Leg_SoulDrain_170: -4326196318594163594
+      Staff_Leg_SoulDrain_171: -8643773098741427139
+      Staff_Leg_SoulDrain_172: -470952095966013330
+      Staff_Leg_SoulDrain_173: 6520628614147691141
+      Staff_Leg_SoulDrain_174: -4749832350589542053
+      Staff_Leg_SoulDrain_175: -3514745407576297450
+      Staff_Leg_SoulDrain_176: 7026538779594715134
+      Staff_Leg_SoulDrain_177: 8634249380640236658
+      Staff_Leg_SoulDrain_178: 3641709642825914481
+      Staff_Leg_SoulDrain_179: -7551583023257600667
+      Staff_Leg_SoulDrain_18: -2821116897148868425
+      Staff_Leg_SoulDrain_180: 5006386085136435150
+      Staff_Leg_SoulDrain_181: 7108165678102467460
+      Staff_Leg_SoulDrain_182: -8641054529901966721
+      Staff_Leg_SoulDrain_183: -4684731505061988962
+      Staff_Leg_SoulDrain_184: 8702956604326086643
+      Staff_Leg_SoulDrain_185: -5647205898686946612
+      Staff_Leg_SoulDrain_186: 6593365389886445595
+      Staff_Leg_SoulDrain_187: -5418999632243115774
+      Staff_Leg_SoulDrain_188: 1216681592629619394
+      Staff_Leg_SoulDrain_189: 6531998823855584297
+      Staff_Leg_SoulDrain_19: 1615683743448688690
+      Staff_Leg_SoulDrain_190: 6660684693895551143
+      Staff_Leg_SoulDrain_191: 1568396310204259978
+      Staff_Leg_SoulDrain_192: -8778438319624964563
+      Staff_Leg_SoulDrain_193: -1614824535413654364
+      Staff_Leg_SoulDrain_194: -1464148841804013454
+      Staff_Leg_SoulDrain_195: 7509200411657699507
+      Staff_Leg_SoulDrain_196: -2603092461261379656
+      Staff_Leg_SoulDrain_197: -8016460598846695305
+      Staff_Leg_SoulDrain_198: -5756729419576169797
+      Staff_Leg_SoulDrain_199: -2869472378335578177
+      Staff_Leg_SoulDrain_2: 4091194516955360554
+      Staff_Leg_SoulDrain_20: -8188621360916474614
+      Staff_Leg_SoulDrain_200: 4567456267568957421
+      Staff_Leg_SoulDrain_201: -3642768054847396374
+      Staff_Leg_SoulDrain_202: -149623560281368954
+      Staff_Leg_SoulDrain_203: -6390576141658649802
+      Staff_Leg_SoulDrain_204: 1572549785875588406
+      Staff_Leg_SoulDrain_205: -7765578595564463840
+      Staff_Leg_SoulDrain_206: 2362476264170366092
+      Staff_Leg_SoulDrain_207: 7196574282417921238
+      Staff_Leg_SoulDrain_208: -105436261809597750
+      Staff_Leg_SoulDrain_209: 3867349602376540743
+      Staff_Leg_SoulDrain_21: 1505606276189721507
+      Staff_Leg_SoulDrain_210: -5275793025212035167
+      Staff_Leg_SoulDrain_211: 8680742930377706475
+      Staff_Leg_SoulDrain_212: -309288740446886069
+      Staff_Leg_SoulDrain_213: -1707139679178266823
+      Staff_Leg_SoulDrain_214: -5360970362409629915
+      Staff_Leg_SoulDrain_215: 4173064699101650841
+      Staff_Leg_SoulDrain_216: -4764603454048881974
+      Staff_Leg_SoulDrain_217: 5448014258807833831
+      Staff_Leg_SoulDrain_218: 6680130039878219711
+      Staff_Leg_SoulDrain_219: 2571343924231077400
+      Staff_Leg_SoulDrain_22: -3808456023443564484
+      Staff_Leg_SoulDrain_220: 4176297966995354382
+      Staff_Leg_SoulDrain_221: -434726886984269976
+      Staff_Leg_SoulDrain_222: 5962495045094976766
+      Staff_Leg_SoulDrain_223: -7236190630934935899
+      Staff_Leg_SoulDrain_224: -2424440859735379537
+      Staff_Leg_SoulDrain_225: 7029294978347292735
+      Staff_Leg_SoulDrain_226: 5876939660345716723
+      Staff_Leg_SoulDrain_227: -8263731605996524415
+      Staff_Leg_SoulDrain_228: 2174243487475066356
+      Staff_Leg_SoulDrain_229: -1612044090239886176
+      Staff_Leg_SoulDrain_23: 4792672210533769718
+      Staff_Leg_SoulDrain_230: -7955945768600327715
+      Staff_Leg_SoulDrain_231: -6480939018082720178
+      Staff_Leg_SoulDrain_232: -5613463181349046709
+      Staff_Leg_SoulDrain_233: 2838736999777475903
+      Staff_Leg_SoulDrain_234: -3373239701422387972
+      Staff_Leg_SoulDrain_235: 4118450524953658167
+      Staff_Leg_SoulDrain_236: 6123272785590880299
+      Staff_Leg_SoulDrain_237: -6212453270447424560
+      Staff_Leg_SoulDrain_238: -842895479332805316
+      Staff_Leg_SoulDrain_239: -5479504445007026851
+      Staff_Leg_SoulDrain_24: -7388260378401552608
+      Staff_Leg_SoulDrain_240: 7447355426301714269
+      Staff_Leg_SoulDrain_241: 7857091132607823011
+      Staff_Leg_SoulDrain_242: 3192591660142275562
+      Staff_Leg_SoulDrain_243: -9174669524448895789
+      Staff_Leg_SoulDrain_244: -2268591209862387600
+      Staff_Leg_SoulDrain_245: 8433730310179808061
+      Staff_Leg_SoulDrain_246: 8680544141055625451
+      Staff_Leg_SoulDrain_247: 5465929846037997014
+      Staff_Leg_SoulDrain_248: 1464036628472509573
+      Staff_Leg_SoulDrain_249: 6340097799352798009
+      Staff_Leg_SoulDrain_25: -4316287877931948290
+      Staff_Leg_SoulDrain_250: 695401418560052977
+      Staff_Leg_SoulDrain_251: 7956495424818091120
+      Staff_Leg_SoulDrain_252: -757192199040470902
+      Staff_Leg_SoulDrain_253: 6358377086960876522
+      Staff_Leg_SoulDrain_254: 3767614277249208960
+      Staff_Leg_SoulDrain_255: -2307776487168868506
+      Staff_Leg_SoulDrain_256: -227423545385513779
+      Staff_Leg_SoulDrain_257: 8869308238417176728
+      Staff_Leg_SoulDrain_258: -1247127172120755561
+      Staff_Leg_SoulDrain_259: -2120442822873500838
+      Staff_Leg_SoulDrain_26: 8086322094487117383
+      Staff_Leg_SoulDrain_260: 7498215918628057849
+      Staff_Leg_SoulDrain_261: -259937216004973482
+      Staff_Leg_SoulDrain_262: -8438900510419813359
+      Staff_Leg_SoulDrain_263: 7146344302799316325
+      Staff_Leg_SoulDrain_264: -3683914234490460284
+      Staff_Leg_SoulDrain_265: -8313841817058322765
+      Staff_Leg_SoulDrain_266: -2485958779503201946
+      Staff_Leg_SoulDrain_267: -2060850109044589295
+      Staff_Leg_SoulDrain_268: -3514423198683166412
+      Staff_Leg_SoulDrain_269: 8238395793455295238
+      Staff_Leg_SoulDrain_27: -7579556381435005127
+      Staff_Leg_SoulDrain_270: -573032627516668725
+      Staff_Leg_SoulDrain_271: -4573163915005549695
+      Staff_Leg_SoulDrain_272: 346275724422500996
+      Staff_Leg_SoulDrain_273: 3844746472074314466
+      Staff_Leg_SoulDrain_274: 5771194853101136891
+      Staff_Leg_SoulDrain_275: -4216119513226051684
+      Staff_Leg_SoulDrain_276: 5748092047797981813
+      Staff_Leg_SoulDrain_277: -5276414411267235210
+      Staff_Leg_SoulDrain_278: 3185933396806091459
+      Staff_Leg_SoulDrain_279: 6492793779514551548
+      Staff_Leg_SoulDrain_28: -6062012166392710446
+      Staff_Leg_SoulDrain_280: 7331431218657301358
+      Staff_Leg_SoulDrain_281: -3741052972399954819
+      Staff_Leg_SoulDrain_282: -3006638898416095107
+      Staff_Leg_SoulDrain_283: -5279904224315547290
+      Staff_Leg_SoulDrain_284: 6383966900493149599
+      Staff_Leg_SoulDrain_285: -5748414759577043380
+      Staff_Leg_SoulDrain_286: 202698668280085523
+      Staff_Leg_SoulDrain_287: 7032252145304343021
+      Staff_Leg_SoulDrain_288: -8503728206097386586
+      Staff_Leg_SoulDrain_289: -9180345628901158368
+      Staff_Leg_SoulDrain_29: 8771204294523625811
+      Staff_Leg_SoulDrain_290: 8640565787061685598
+      Staff_Leg_SoulDrain_291: -6085285883716558420
+      Staff_Leg_SoulDrain_292: -3054572770100720204
+      Staff_Leg_SoulDrain_293: 1944128526700706877
+      Staff_Leg_SoulDrain_294: 1285396197284282660
+      Staff_Leg_SoulDrain_295: -7869725904520893578
+      Staff_Leg_SoulDrain_296: -885096658289981621
+      Staff_Leg_SoulDrain_297: 1192090247036068957
+      Staff_Leg_SoulDrain_298: -8205993554713574011
+      Staff_Leg_SoulDrain_299: 5657837480204425061
+      Staff_Leg_SoulDrain_3: 877085344297686957
+      Staff_Leg_SoulDrain_30: 2454437426537573357
+      Staff_Leg_SoulDrain_300: 2235275576129062727
+      Staff_Leg_SoulDrain_301: 8158886381054734235
+      Staff_Leg_SoulDrain_302: 8858020443330353563
+      Staff_Leg_SoulDrain_303: -283797256133639579
+      Staff_Leg_SoulDrain_304: 4156282149293903898
+      Staff_Leg_SoulDrain_305: 7655951006450977076
+      Staff_Leg_SoulDrain_306: 2863868376680835458
+      Staff_Leg_SoulDrain_307: -6717518413503564140
+      Staff_Leg_SoulDrain_308: -3864105668179774684
+      Staff_Leg_SoulDrain_309: -9093005741840566747
+      Staff_Leg_SoulDrain_31: 6062327493963962085
+      Staff_Leg_SoulDrain_310: -8455614634370852943
+      Staff_Leg_SoulDrain_311: 3645414774433903356
+      Staff_Leg_SoulDrain_312: -8460919021692858875
+      Staff_Leg_SoulDrain_313: -7518561506457756176
+      Staff_Leg_SoulDrain_314: 7592306308979715867
+      Staff_Leg_SoulDrain_315: -1658742277516334195
+      Staff_Leg_SoulDrain_316: 1699951505542815126
+      Staff_Leg_SoulDrain_317: 118177963603523462
+      Staff_Leg_SoulDrain_318: 3606581152306642091
+      Staff_Leg_SoulDrain_319: 3659714369474624730
+      Staff_Leg_SoulDrain_32: 8262726540697933281
+      Staff_Leg_SoulDrain_320: 744341587023479533
+      Staff_Leg_SoulDrain_321: -2667713054505036066
+      Staff_Leg_SoulDrain_322: 488888267447482197
+      Staff_Leg_SoulDrain_323: 936686029792864298
+      Staff_Leg_SoulDrain_324: 5138826085852551990
+      Staff_Leg_SoulDrain_325: -4305428145063359022
+      Staff_Leg_SoulDrain_326: 6229020080089049475
+      Staff_Leg_SoulDrain_327: 6814538488022730125
+      Staff_Leg_SoulDrain_328: -329820543144280173
+      Staff_Leg_SoulDrain_329: 1737886409501456949
+      Staff_Leg_SoulDrain_33: -2455262846329914306
+      Staff_Leg_SoulDrain_330: 8525925625430814863
+      Staff_Leg_SoulDrain_331: -7123468412422336952
+      Staff_Leg_SoulDrain_332: -6155799107442820514
+      Staff_Leg_SoulDrain_333: 8455639346982222699
+      Staff_Leg_SoulDrain_334: -8497070423870709583
+      Staff_Leg_SoulDrain_335: -440068437133743756
+      Staff_Leg_SoulDrain_336: 1740577916593052456
+      Staff_Leg_SoulDrain_337: 347218485367966594
+      Staff_Leg_SoulDrain_338: -7242564271966897964
+      Staff_Leg_SoulDrain_339: 5324273350211274615
+      Staff_Leg_SoulDrain_34: -4718999695071882947
+      Staff_Leg_SoulDrain_340: 4001096780149001386
+      Staff_Leg_SoulDrain_341: 6711785122358058725
+      Staff_Leg_SoulDrain_342: 6439285657480218304
+      Staff_Leg_SoulDrain_343: -4046081194610956690
+      Staff_Leg_SoulDrain_344: 6570838690301960894
+      Staff_Leg_SoulDrain_345: -9059731811216624500
+      Staff_Leg_SoulDrain_346: 4655680855123118253
+      Staff_Leg_SoulDrain_347: -8804502806583837746
+      Staff_Leg_SoulDrain_348: -3573968798277831387
+      Staff_Leg_SoulDrain_349: 3428006954465042506
+      Staff_Leg_SoulDrain_35: -9149496546676114098
+      Staff_Leg_SoulDrain_350: -1293036832005262760
+      Staff_Leg_SoulDrain_351: -7803572311715515208
+      Staff_Leg_SoulDrain_352: -5388664637937975797
+      Staff_Leg_SoulDrain_353: 6547603379921775991
+      Staff_Leg_SoulDrain_354: -2867771477938773852
+      Staff_Leg_SoulDrain_355: -8626497678849194844
+      Staff_Leg_SoulDrain_356: -8066973095824100256
+      Staff_Leg_SoulDrain_357: 5833391533684224687
+      Staff_Leg_SoulDrain_358: -7623510350250692868
+      Staff_Leg_SoulDrain_359: 5308181123130074925
+      Staff_Leg_SoulDrain_36: -2275336842414857512
+      Staff_Leg_SoulDrain_360: -4037269211150533076
+      Staff_Leg_SoulDrain_361: 8185248874267442568
+      Staff_Leg_SoulDrain_362: 2998449998146884257
+      Staff_Leg_SoulDrain_363: -2183440620189854561
+      Staff_Leg_SoulDrain_364: 6138194248879091409
+      Staff_Leg_SoulDrain_365: -1231524142290798668
+      Staff_Leg_SoulDrain_366: 1340907717287673270
+      Staff_Leg_SoulDrain_367: -7724262480371808912
+      Staff_Leg_SoulDrain_368: 589524434626116216
+      Staff_Leg_SoulDrain_369: -3634018184553344578
+      Staff_Leg_SoulDrain_37: -4828757979969218651
+      Staff_Leg_SoulDrain_370: 5846165923199798436
+      Staff_Leg_SoulDrain_371: -7633005753601652496
+      Staff_Leg_SoulDrain_372: -6634139199909583346
+      Staff_Leg_SoulDrain_373: -506786068254053230
+      Staff_Leg_SoulDrain_374: -9030862430568779144
+      Staff_Leg_SoulDrain_375: -6915535201734311060
+      Staff_Leg_SoulDrain_376: 2953190540810137577
+      Staff_Leg_SoulDrain_377: -7586997622695742796
+      Staff_Leg_SoulDrain_378: -465390367769351081
+      Staff_Leg_SoulDrain_379: 8334628798013308137
+      Staff_Leg_SoulDrain_38: 5836096517920056207
+      Staff_Leg_SoulDrain_380: 4059328511039137282
+      Staff_Leg_SoulDrain_381: 2593252942804268119
+      Staff_Leg_SoulDrain_382: -7550170590952368071
+      Staff_Leg_SoulDrain_383: -1965936373179630839
+      Staff_Leg_SoulDrain_384: -1256986750183466865
+      Staff_Leg_SoulDrain_385: -3392469574904984948
+      Staff_Leg_SoulDrain_386: -8588510805521253822
+      Staff_Leg_SoulDrain_387: 861070249370272182
+      Staff_Leg_SoulDrain_388: 1470716484798644059
+      Staff_Leg_SoulDrain_389: -2283256738798128780
+      Staff_Leg_SoulDrain_39: -8093368230217541440
+      Staff_Leg_SoulDrain_390: -4895603776133494134
+      Staff_Leg_SoulDrain_391: 7446479607680230787
+      Staff_Leg_SoulDrain_392: -7328066366634284603
+      Staff_Leg_SoulDrain_393: -269967170722109918
+      Staff_Leg_SoulDrain_394: 4304446013043857506
+      Staff_Leg_SoulDrain_395: 381240112509551725
+      Staff_Leg_SoulDrain_396: -619287778108366405
+      Staff_Leg_SoulDrain_397: 6347210103789983738
+      Staff_Leg_SoulDrain_398: 592195875262105952
+      Staff_Leg_SoulDrain_399: -2672460559535143704
+      Staff_Leg_SoulDrain_4: -6090423628929605899
+      Staff_Leg_SoulDrain_40: -3290034618680775009
+      Staff_Leg_SoulDrain_400: -4692083372145138717
+      Staff_Leg_SoulDrain_401: -3551750470971574530
+      Staff_Leg_SoulDrain_402: 8229864441334807231
+      Staff_Leg_SoulDrain_403: 8027242775486761808
+      Staff_Leg_SoulDrain_404: 6980336051026383272
+      Staff_Leg_SoulDrain_405: 1850132549795955377
+      Staff_Leg_SoulDrain_406: 6422576783980295203
+      Staff_Leg_SoulDrain_407: 7471889971202930958
+      Staff_Leg_SoulDrain_408: 4227355200231566339
+      Staff_Leg_SoulDrain_409: 4668188032681251722
+      Staff_Leg_SoulDrain_41: 8991527599659010775
+      Staff_Leg_SoulDrain_410: -9072964014576781852
+      Staff_Leg_SoulDrain_411: -4679945144081170691
+      Staff_Leg_SoulDrain_412: 2036477659611571055
+      Staff_Leg_SoulDrain_413: 3389204826265431836
+      Staff_Leg_SoulDrain_414: -265069079612417661
+      Staff_Leg_SoulDrain_415: 2437465138996356062
+      Staff_Leg_SoulDrain_416: -1467906511995356043
+      Staff_Leg_SoulDrain_417: 637494375590197314
+      Staff_Leg_SoulDrain_418: 1984364544925282654
+      Staff_Leg_SoulDrain_419: 920801301972785115
+      Staff_Leg_SoulDrain_42: 5900395533002255635
+      Staff_Leg_SoulDrain_420: 7255848196904931450
+      Staff_Leg_SoulDrain_421: -6724764510706750447
+      Staff_Leg_SoulDrain_422: 3691523705918518397
+      Staff_Leg_SoulDrain_423: -6457318641728347048
+      Staff_Leg_SoulDrain_424: -8891342103298418217
+      Staff_Leg_SoulDrain_425: 2404535338529634738
+      Staff_Leg_SoulDrain_426: -5762313945831066339
+      Staff_Leg_SoulDrain_427: 4213069457787914701
+      Staff_Leg_SoulDrain_428: 317699024649176055
+      Staff_Leg_SoulDrain_429: 1130327530186934308
+      Staff_Leg_SoulDrain_43: -1154243311996819474
+      Staff_Leg_SoulDrain_430: 2529235044437611814
+      Staff_Leg_SoulDrain_431: 1962006344036515831
+      Staff_Leg_SoulDrain_432: 8127145283822097745
+      Staff_Leg_SoulDrain_433: 4150781775821730431
+      Staff_Leg_SoulDrain_434: -1417101465885543217
+      Staff_Leg_SoulDrain_435: -7792658152827023395
+      Staff_Leg_SoulDrain_436: -2403402805098465384
+      Staff_Leg_SoulDrain_437: 5802376929831409989
+      Staff_Leg_SoulDrain_438: 9198306126042070175
+      Staff_Leg_SoulDrain_439: -583962048986042062
+      Staff_Leg_SoulDrain_44: -7380996070495609894
+      Staff_Leg_SoulDrain_440: -5773732485254542248
+      Staff_Leg_SoulDrain_441: -1941095415638467037
+      Staff_Leg_SoulDrain_442: -8225272185962690563
+      Staff_Leg_SoulDrain_443: -2782316415760712685
+      Staff_Leg_SoulDrain_444: -6495195052029729612
+      Staff_Leg_SoulDrain_445: 3637002163991571186
+      Staff_Leg_SoulDrain_446: -3706266093908037839
+      Staff_Leg_SoulDrain_447: -1761212920033811956
+      Staff_Leg_SoulDrain_448: 3576954597898123406
+      Staff_Leg_SoulDrain_449: 1964360757146473478
+      Staff_Leg_SoulDrain_45: 4126854361427322762
+      Staff_Leg_SoulDrain_450: -690416863687097792
+      Staff_Leg_SoulDrain_451: 816685934630234207
+      Staff_Leg_SoulDrain_452: 1974326569810716076
+      Staff_Leg_SoulDrain_453: 2427990985770755057
+      Staff_Leg_SoulDrain_454: -5099614335939370123
+      Staff_Leg_SoulDrain_455: -1589818363747482422
+      Staff_Leg_SoulDrain_456: -1078652094206651579
+      Staff_Leg_SoulDrain_457: -8115059950845869161
+      Staff_Leg_SoulDrain_458: -8813404398310853093
+      Staff_Leg_SoulDrain_459: 1659830597894658074
+      Staff_Leg_SoulDrain_46: -1945844758073474185
+      Staff_Leg_SoulDrain_460: -4970059018483664673
+      Staff_Leg_SoulDrain_461: 1319159701875380735
+      Staff_Leg_SoulDrain_462: 3819714641903554788
+      Staff_Leg_SoulDrain_463: -2177431429631154783
+      Staff_Leg_SoulDrain_464: 805072898816698824
+      Staff_Leg_SoulDrain_465: -5856827238585849245
+      Staff_Leg_SoulDrain_466: -7178376048449696335
+      Staff_Leg_SoulDrain_467: 1200675884053413096
+      Staff_Leg_SoulDrain_468: 7460150892454204131
+      Staff_Leg_SoulDrain_469: 1174341502109701124
+      Staff_Leg_SoulDrain_47: 2547842899802643638
+      Staff_Leg_SoulDrain_470: 3314682703129197195
+      Staff_Leg_SoulDrain_471: 1403195305593080793
+      Staff_Leg_SoulDrain_472: 7772800694501284610
+      Staff_Leg_SoulDrain_473: -1317738786916436212
+      Staff_Leg_SoulDrain_474: -6001984648623321134
+      Staff_Leg_SoulDrain_475: 6847032446876692388
+      Staff_Leg_SoulDrain_476: 2041774099653128971
+      Staff_Leg_SoulDrain_477: -4965109896928240250
+      Staff_Leg_SoulDrain_478: 7309744132782494465
+      Staff_Leg_SoulDrain_479: 5420283925464158718
+      Staff_Leg_SoulDrain_48: 7547330935324381021
+      Staff_Leg_SoulDrain_480: -1240390725044131818
+      Staff_Leg_SoulDrain_481: -2648684079072090582
+      Staff_Leg_SoulDrain_482: 6105480039131227873
+      Staff_Leg_SoulDrain_483: 4432402263814712564
+      Staff_Leg_SoulDrain_484: 2503388939307456853
+      Staff_Leg_SoulDrain_485: -7440658261236155185
+      Staff_Leg_SoulDrain_486: 8277303077888974961
+      Staff_Leg_SoulDrain_487: 9080561724036883998
+      Staff_Leg_SoulDrain_488: 6850666206323165279
+      Staff_Leg_SoulDrain_489: -3314382037877459656
+      Staff_Leg_SoulDrain_49: -3083781135447122216
+      Staff_Leg_SoulDrain_490: 5581941481526605597
+      Staff_Leg_SoulDrain_491: 4029062018611780584
+      Staff_Leg_SoulDrain_492: 768641744593107956
+      Staff_Leg_SoulDrain_493: 6918218792085616558
+      Staff_Leg_SoulDrain_494: -6719788477057527735
+      Staff_Leg_SoulDrain_495: 7965993264202572286
+      Staff_Leg_SoulDrain_496: -2472759093954010222
+      Staff_Leg_SoulDrain_497: 7706940422872499627
+      Staff_Leg_SoulDrain_498: 5173701427036140042
+      Staff_Leg_SoulDrain_499: -673208240316221562
+      Staff_Leg_SoulDrain_5: 8366936784522419634
+      Staff_Leg_SoulDrain_50: 3185940060395775631
+      Staff_Leg_SoulDrain_500: 4638368665228924718
+      Staff_Leg_SoulDrain_501: 323131094158308657
+      Staff_Leg_SoulDrain_502: 5789380018569960378
+      Staff_Leg_SoulDrain_503: -8165707536693367466
+      Staff_Leg_SoulDrain_504: -4961944014005411331
+      Staff_Leg_SoulDrain_505: -4081772738550980199
+      Staff_Leg_SoulDrain_506: -1284779054112783831
+      Staff_Leg_SoulDrain_507: 2288506314987858753
+      Staff_Leg_SoulDrain_508: 6473981003022955735
+      Staff_Leg_SoulDrain_509: 6121438027188478353
+      Staff_Leg_SoulDrain_51: 1935642031033314797
+      Staff_Leg_SoulDrain_510: -5034615102795433317
+      Staff_Leg_SoulDrain_511: 6058785089975623347
+      Staff_Leg_SoulDrain_512: -2138479618974573416
+      Staff_Leg_SoulDrain_513: 6377551313223758541
+      Staff_Leg_SoulDrain_514: 5913151177227669451
+      Staff_Leg_SoulDrain_515: -5545721865722805474
+      Staff_Leg_SoulDrain_516: 4915576059176288623
+      Staff_Leg_SoulDrain_517: -8799299813464997059
+      Staff_Leg_SoulDrain_518: -7544147624017837763
+      Staff_Leg_SoulDrain_519: 2589682865185828858
+      Staff_Leg_SoulDrain_52: -3329541424961844587
+      Staff_Leg_SoulDrain_520: -6749139346443050873
+      Staff_Leg_SoulDrain_521: 6482113367538755546
+      Staff_Leg_SoulDrain_522: -540997010067085420
+      Staff_Leg_SoulDrain_523: -8318839253847050777
+      Staff_Leg_SoulDrain_524: -5566678116253951029
+      Staff_Leg_SoulDrain_525: -5333777566934673515
+      Staff_Leg_SoulDrain_526: 4429725677321082820
+      Staff_Leg_SoulDrain_527: 5282627168532932008
+      Staff_Leg_SoulDrain_528: -3532018673972464267
+      Staff_Leg_SoulDrain_529: -3781552444633619166
+      Staff_Leg_SoulDrain_53: -7428793549064681233
+      Staff_Leg_SoulDrain_530: -5105033927556065205
+      Staff_Leg_SoulDrain_531: -4831654268010883140
+      Staff_Leg_SoulDrain_532: -5997323461295963873
+      Staff_Leg_SoulDrain_533: -7614211487137227031
+      Staff_Leg_SoulDrain_534: -2789221935039087758
+      Staff_Leg_SoulDrain_535: 4715979346207669826
+      Staff_Leg_SoulDrain_536: 2531209721746406711
+      Staff_Leg_SoulDrain_537: -9183097257753414115
+      Staff_Leg_SoulDrain_538: 3730820929751727589
+      Staff_Leg_SoulDrain_539: 8617616017495326950
+      Staff_Leg_SoulDrain_54: 786391893617031081
+      Staff_Leg_SoulDrain_540: 5584000625284605236
+      Staff_Leg_SoulDrain_541: 5207672993544792987
+      Staff_Leg_SoulDrain_542: -1016846706492677773
+      Staff_Leg_SoulDrain_543: -8322498593748677818
+      Staff_Leg_SoulDrain_544: 8193856770125469130
+      Staff_Leg_SoulDrain_545: -1246025503923979386
+      Staff_Leg_SoulDrain_546: -6158706549825581167
+      Staff_Leg_SoulDrain_547: -6250475964088609528
+      Staff_Leg_SoulDrain_548: 8735650577196233520
+      Staff_Leg_SoulDrain_549: 7486092809292654310
+      Staff_Leg_SoulDrain_55: 3321482478063553636
+      Staff_Leg_SoulDrain_550: -4797994977728604814
+      Staff_Leg_SoulDrain_551: -1183755278434419278
+      Staff_Leg_SoulDrain_552: 3289678258541507663
+      Staff_Leg_SoulDrain_553: 901178757550097151
+      Staff_Leg_SoulDrain_554: 1392823467419401314
+      Staff_Leg_SoulDrain_555: 3478548198323867754
+      Staff_Leg_SoulDrain_556: 943193292898443790
+      Staff_Leg_SoulDrain_557: -5127282754887209331
+      Staff_Leg_SoulDrain_558: 1265195610795343788
+      Staff_Leg_SoulDrain_559: 1546159495742183411
+      Staff_Leg_SoulDrain_56: -6907014999648050701
+      Staff_Leg_SoulDrain_560: 5274667794131041849
+      Staff_Leg_SoulDrain_561: -2090227598377169632
+      Staff_Leg_SoulDrain_562: 8091798661187046973
+      Staff_Leg_SoulDrain_563: -1131488273284254079
+      Staff_Leg_SoulDrain_564: -3056529847357309184
+      Staff_Leg_SoulDrain_565: -2872141645000285743
+      Staff_Leg_SoulDrain_566: -8701109067509176312
+      Staff_Leg_SoulDrain_567: 3386186792700300016
+      Staff_Leg_SoulDrain_568: -5331097455382566429
+      Staff_Leg_SoulDrain_569: -5114849734071999364
+      Staff_Leg_SoulDrain_57: 4398279493414851143
+      Staff_Leg_SoulDrain_570: -5636246058926509025
+      Staff_Leg_SoulDrain_571: -5971926547707829694
+      Staff_Leg_SoulDrain_572: 958027807500523829
+      Staff_Leg_SoulDrain_573: 5690993714252685306
+      Staff_Leg_SoulDrain_574: -2853862744583426347
+      Staff_Leg_SoulDrain_575: 2357772602126028193
+      Staff_Leg_SoulDrain_576: 7371611389152411485
+      Staff_Leg_SoulDrain_577: -6146663825260415169
+      Staff_Leg_SoulDrain_578: -5715972655745853147
+      Staff_Leg_SoulDrain_579: -7182828882949759665
+      Staff_Leg_SoulDrain_58: 2282467040024993169
+      Staff_Leg_SoulDrain_580: -9180609505570931280
+      Staff_Leg_SoulDrain_581: 6553973279647199880
+      Staff_Leg_SoulDrain_582: -5250821189529129864
+      Staff_Leg_SoulDrain_583: -7871480891288741183
+      Staff_Leg_SoulDrain_584: -2180247289377141375
+      Staff_Leg_SoulDrain_585: -7770343631637618357
+      Staff_Leg_SoulDrain_586: 119244753316252886
+      Staff_Leg_SoulDrain_587: -1797742042163693482
+      Staff_Leg_SoulDrain_588: 3011765761672380595
+      Staff_Leg_SoulDrain_589: -7467088580860612668
+      Staff_Leg_SoulDrain_59: -3691046411730251651
+      Staff_Leg_SoulDrain_590: 1850902234931506394
+      Staff_Leg_SoulDrain_591: 6517419455066544822
+      Staff_Leg_SoulDrain_592: 847194140519857076
+      Staff_Leg_SoulDrain_593: -2235080723306450382
+      Staff_Leg_SoulDrain_594: 6097477340337911862
+      Staff_Leg_SoulDrain_595: 575072981009341105
+      Staff_Leg_SoulDrain_596: -5954246101649900995
+      Staff_Leg_SoulDrain_597: 2109085841719842286
+      Staff_Leg_SoulDrain_598: -2101584892578925452
+      Staff_Leg_SoulDrain_599: 5834769365541316496
+      Staff_Leg_SoulDrain_6: 2832487967889727827
+      Staff_Leg_SoulDrain_60: 3748329005009177004
+      Staff_Leg_SoulDrain_600: 2441758364178921266
+      Staff_Leg_SoulDrain_601: -4927139228629572647
+      Staff_Leg_SoulDrain_602: 6290769237499126466
+      Staff_Leg_SoulDrain_603: -8339934304382113694
+      Staff_Leg_SoulDrain_604: -6125600234846082899
+      Staff_Leg_SoulDrain_605: -1613590135398980774
+      Staff_Leg_SoulDrain_606: -7720283715963925368
+      Staff_Leg_SoulDrain_607: 253428540208576296
+      Staff_Leg_SoulDrain_608: 3082572727434989037
+      Staff_Leg_SoulDrain_609: -90481426703783745
+      Staff_Leg_SoulDrain_61: -6019392359944654300
+      Staff_Leg_SoulDrain_610: 5424113842607293052
+      Staff_Leg_SoulDrain_611: -5961951356188183871
+      Staff_Leg_SoulDrain_612: -5403482610953957227
+      Staff_Leg_SoulDrain_613: -6798380328106505144
+      Staff_Leg_SoulDrain_614: -8099035782751610283
+      Staff_Leg_SoulDrain_615: -1930084207771803622
+      Staff_Leg_SoulDrain_616: 2691521477025948319
+      Staff_Leg_SoulDrain_617: -6231545246342192273
+      Staff_Leg_SoulDrain_618: -9167265884248266799
+      Staff_Leg_SoulDrain_619: -458246567439016715
+      Staff_Leg_SoulDrain_62: 7776427393260602566
+      Staff_Leg_SoulDrain_620: 5310419586739984812
+      Staff_Leg_SoulDrain_621: 3487196135463586094
+      Staff_Leg_SoulDrain_622: -7509052076919348872
+      Staff_Leg_SoulDrain_623: 2341572992002969269
+      Staff_Leg_SoulDrain_624: -5863294206936051199
+      Staff_Leg_SoulDrain_625: 5167892431554445552
+      Staff_Leg_SoulDrain_626: -991495907258125695
+      Staff_Leg_SoulDrain_627: 2946966008177077272
+      Staff_Leg_SoulDrain_628: -3170985154713088690
+      Staff_Leg_SoulDrain_629: 8272291196493739841
+      Staff_Leg_SoulDrain_63: 5550161199833406103
+      Staff_Leg_SoulDrain_630: 5114984892736666400
+      Staff_Leg_SoulDrain_631: 9131760440597368611
+      Staff_Leg_SoulDrain_632: -3601194272921259234
+      Staff_Leg_SoulDrain_633: 666290103647726577
+      Staff_Leg_SoulDrain_634: -3000608562931792430
+      Staff_Leg_SoulDrain_635: -4835550734077331047
+      Staff_Leg_SoulDrain_636: 6502967543122454588
+      Staff_Leg_SoulDrain_637: -8684293349735715271
+      Staff_Leg_SoulDrain_638: -7599913207450335520
+      Staff_Leg_SoulDrain_639: 3262861553640868218
+      Staff_Leg_SoulDrain_64: -3922417780051980052
+      Staff_Leg_SoulDrain_640: 3609589301667269458
+      Staff_Leg_SoulDrain_641: -3632262808403930492
+      Staff_Leg_SoulDrain_642: 6311712191059845098
+      Staff_Leg_SoulDrain_643: 7793528898412584330
+      Staff_Leg_SoulDrain_644: -8459135897772801777
+      Staff_Leg_SoulDrain_645: -3562342918059041597
+      Staff_Leg_SoulDrain_646: 5783023509249715842
+      Staff_Leg_SoulDrain_647: -2713548553016427465
+      Staff_Leg_SoulDrain_648: 8308862722699117824
+      Staff_Leg_SoulDrain_649: -7283202014867063536
+      Staff_Leg_SoulDrain_65: -120808692214689822
+      Staff_Leg_SoulDrain_650: -1631324631931675485
+      Staff_Leg_SoulDrain_651: 7282862064407913171
+      Staff_Leg_SoulDrain_652: -6909198164308267197
+      Staff_Leg_SoulDrain_653: -5218364102226499690
+      Staff_Leg_SoulDrain_654: 1780486852705307433
+      Staff_Leg_SoulDrain_655: -9133603850348352877
+      Staff_Leg_SoulDrain_656: -6661718071156000936
+      Staff_Leg_SoulDrain_657: -5756240089447156461
+      Staff_Leg_SoulDrain_658: -2271096876609857446
+      Staff_Leg_SoulDrain_659: -5653995315814676950
+      Staff_Leg_SoulDrain_66: -3252320630875149761
+      Staff_Leg_SoulDrain_660: 1684931688806086212
+      Staff_Leg_SoulDrain_661: 4414360088978760433
+      Staff_Leg_SoulDrain_662: 5574615657828818277
+      Staff_Leg_SoulDrain_663: -7304860682653914336
+      Staff_Leg_SoulDrain_664: 7777263621364746132
+      Staff_Leg_SoulDrain_665: 6735132054473168072
+      Staff_Leg_SoulDrain_666: 3433876918628776694
+      Staff_Leg_SoulDrain_667: 5379954862216385574
+      Staff_Leg_SoulDrain_67: -541923128548574790
+      Staff_Leg_SoulDrain_68: 7291833663679750442
+      Staff_Leg_SoulDrain_69: 5036091191480529099
+      Staff_Leg_SoulDrain_7: 585003505979568918
+      Staff_Leg_SoulDrain_70: -8154148624424451812
+      Staff_Leg_SoulDrain_71: 5239981479395770176
+      Staff_Leg_SoulDrain_72: 7763303730520212936
+      Staff_Leg_SoulDrain_73: -1854589218927214980
+      Staff_Leg_SoulDrain_74: 2881728324142366786
+      Staff_Leg_SoulDrain_75: 3795818846685943753
+      Staff_Leg_SoulDrain_76: -5040353280158641419
+      Staff_Leg_SoulDrain_77: 1739223405362904698
+      Staff_Leg_SoulDrain_78: -642338338641193681
+      Staff_Leg_SoulDrain_79: 1313840714585539586
+      Staff_Leg_SoulDrain_8: 1720756622597030442
+      Staff_Leg_SoulDrain_80: 1512982034630960050
+      Staff_Leg_SoulDrain_81: -8965654063572063395
+      Staff_Leg_SoulDrain_82: -1952917481992219242
+      Staff_Leg_SoulDrain_83: -8142409072562654554
+      Staff_Leg_SoulDrain_84: -4808962368749472167
+      Staff_Leg_SoulDrain_85: 8941563810763111017
+      Staff_Leg_SoulDrain_86: 7518489726734204256
+      Staff_Leg_SoulDrain_87: 303718195997577350
+      Staff_Leg_SoulDrain_88: 4573528759338431652
+      Staff_Leg_SoulDrain_89: -6622336608791210875
+      Staff_Leg_SoulDrain_9: 4658681110579504747
+      Staff_Leg_SoulDrain_90: 593195844159917625
+      Staff_Leg_SoulDrain_91: 1583168952425557093
+      Staff_Leg_SoulDrain_92: 187534315919680143
+      Staff_Leg_SoulDrain_93: 7332987485146079971
+      Staff_Leg_SoulDrain_94: -8466994296132722642
+      Staff_Leg_SoulDrain_95: -3025730252626676097
+      Staff_Leg_SoulDrain_96: -833998724850148757
+      Staff_Leg_SoulDrain_97: -7043818890187363658
+      Staff_Leg_SoulDrain_98: 4808766870967947112
+      Staff_Leg_SoulDrain_99: -4750834495094562184
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

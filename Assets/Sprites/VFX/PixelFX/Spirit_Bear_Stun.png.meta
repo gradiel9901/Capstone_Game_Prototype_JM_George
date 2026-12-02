@@ -1,0 +1,1061 @@
+fileFormatVersion: 2
+guid: 8f5ee99f6327108438e71c9dbd832d06
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6783827933743980228
+    second: Spirit_Bear_Stun_0
+  - first:
+      213: 5217541091577032519
+    second: Spirit_Bear_Stun_1
+  - first:
+      213: -476483368930390853
+    second: Spirit_Bear_Stun_2
+  - first:
+      213: -467764342019437487
+    second: Spirit_Bear_Stun_3
+  - first:
+      213: 401873771756611535
+    second: Spirit_Bear_Stun_4
+  - first:
+      213: 7912119331172521973
+    second: Spirit_Bear_Stun_5
+  - first:
+      213: 5171821996629237964
+    second: Spirit_Bear_Stun_6
+  - first:
+      213: -3907563919559747760
+    second: Spirit_Bear_Stun_7
+  - first:
+      213: -160712400877611935
+    second: Spirit_Bear_Stun_8
+  - first:
+      213: -7960227978222128346
+    second: Spirit_Bear_Stun_9
+  - first:
+      213: -7915738958300766259
+    second: Spirit_Bear_Stun_10
+  - first:
+      213: 4824503843823695852
+    second: Spirit_Bear_Stun_11
+  - first:
+      213: 4467377173886164084
+    second: Spirit_Bear_Stun_12
+  - first:
+      213: -2826392362872745846
+    second: Spirit_Bear_Stun_13
+  - first:
+      213: -1769905170693878958
+    second: Spirit_Bear_Stun_14
+  - first:
+      213: 5948429711749967224
+    second: Spirit_Bear_Stun_15
+  - first:
+      213: 5251860182799170774
+    second: Spirit_Bear_Stun_16
+  - first:
+      213: 2616589605307755581
+    second: Spirit_Bear_Stun_17
+  - first:
+      213: 4052707614028703886
+    second: Spirit_Bear_Stun_18
+  - first:
+      213: -2057090406713570303
+    second: Spirit_Bear_Stun_19
+  - first:
+      213: -8159702977436195732
+    second: Spirit_Bear_Stun_20
+  - first:
+      213: -4937160659326992735
+    second: Spirit_Bear_Stun_21
+  - first:
+      213: 1102081222403206036
+    second: Spirit_Bear_Stun_22
+  - first:
+      213: -6785248688724422877
+    second: Spirit_Bear_Stun_23
+  - first:
+      213: -3070178663114676141
+    second: Spirit_Bear_Stun_24
+  - first:
+      213: 7115177023994609785
+    second: Spirit_Bear_Stun_25
+  - first:
+      213: -2801591635282979867
+    second: Spirit_Bear_Stun_26
+  - first:
+      213: 7099979153056526428
+    second: Spirit_Bear_Stun_27
+  - first:
+      213: 2805013528593828030
+    second: Spirit_Bear_Stun_28
+  - first:
+      213: 7867652749257579932
+    second: Spirit_Bear_Stun_29
+  - first:
+      213: 6553090697543281494
+    second: Spirit_Bear_Stun_30
+  - first:
+      213: 8151859323548116926
+    second: Spirit_Bear_Stun_31
+  - first:
+      213: 2943019069937186907
+    second: Spirit_Bear_Stun_32
+  - first:
+      213: -117972029307601148
+    second: Spirit_Bear_Stun_33
+  - first:
+      213: -3358782277059450587
+    second: Spirit_Bear_Stun_34
+  - first:
+      213: 5796118084806297204
+    second: Spirit_Bear_Stun_35
+  - first:
+      213: -3555823725062976414
+    second: Spirit_Bear_Stun_36
+  - first:
+      213: 7067996937042742165
+    second: Spirit_Bear_Stun_37
+  - first:
+      213: 8406981240133731832
+    second: Spirit_Bear_Stun_38
+  - first:
+      213: 2155857521639768474
+    second: Spirit_Bear_Stun_39
+  - first:
+      213: -9110054149387183319
+    second: Spirit_Bear_Stun_40
+  - first:
+      213: 4420322131119385058
+    second: Spirit_Bear_Stun_41
+  - first:
+      213: 7524128946205306712
+    second: Spirit_Bear_Stun_42
+  - first:
+      213: 5228611333545236775
+    second: Spirit_Bear_Stun_43
+  - first:
+      213: -4852932682512534489
+    second: Spirit_Bear_Stun_44
+  - first:
+      213: -3752239509986761723
+    second: Spirit_Bear_Stun_45
+  - first:
+      213: -6790420716789450913
+    second: Spirit_Bear_Stun_46
+  - first:
+      213: 1906407447939823912
+    second: Spirit_Bear_Stun_47
+  - first:
+      213: -7995329601884297991
+    second: Spirit_Bear_Stun_48
+  - first:
+      213: -3901060807158772146
+    second: Spirit_Bear_Stun_49
+  - first:
+      213: -6444226899893916613
+    second: Spirit_Bear_Stun_50
+  - first:
+      213: 6764301528502499474
+    second: Spirit_Bear_Stun_51
+  - first:
+      213: -3169258090247659238
+    second: Spirit_Bear_Stun_52
+  - first:
+      213: -8150688637310950160
+    second: Spirit_Bear_Stun_53
+  - first:
+      213: 8619730475192049737
+    second: Spirit_Bear_Stun_54
+  - first:
+      213: -2727820951388127251
+    second: Spirit_Bear_Stun_55
+  - first:
+      213: -2872260161962689142
+    second: Spirit_Bear_Stun_56
+  - first:
+      213: 8552265811047631390
+    second: Spirit_Bear_Stun_57
+  - first:
+      213: 7755066032014702102
+    second: Spirit_Bear_Stun_58
+  - first:
+      213: -3957347512329551045
+    second: Spirit_Bear_Stun_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 54
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 680
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c9f2f5b073e6044aa6a763cf8cd5890
+      internalID: 1019823577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_001
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 680
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55ca4f5af591c3547833f0acf0dc7606
+      internalID: -537319251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_002
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 680
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b6fe2da8ba68714a941ae8cc81e01c1
+      internalID: 713132026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_003
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 680
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ac2d4a4d79fc5d4dbdf52e7531bf2ad
+      internalID: 1135998887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_004
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 680
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b52a1e9a0b9ce743b8d35710103178a
+      internalID: 396384244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 544
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05dd984e634dbd84dbf63e13d7c8d22a
+      internalID: -2003696885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_006
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 544
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf6400a8abc5329448f75126f8817807
+      internalID: 971295039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_007
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 544
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f37e15619a49fba49aa35435d215f025
+      internalID: -1321424263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_008
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 544
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbf825ddd1b01cb4e81f7735feb4d7c1
+      internalID: -187331271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_009
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 544
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cb94eb2cbee76a4a863d4bd7fc94bc4
+      internalID: 431994842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 408
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acdd6e888a6560a4894301a20e1795d9
+      internalID: -968817291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_011
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 408
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40fdc022976b952428f2a1c483c35b7c
+      internalID: -205266398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_012
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 408
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a001b45f5dcb1394fbc5afc32ab98284
+      internalID: -440226258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_013
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 408
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38916907777006342ace202f473e4084
+      internalID: 1903800920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_014
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 408
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ecb556b97b69e24db1c204dd6c9a625
+      internalID: -812380174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_015
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 272
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfa2b3b0b0cb3e74a9c3792c2184a28f
+      internalID: -1367065947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_016
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 272
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c25e2b249471a044f93638a5229d3897
+      internalID: 1300544820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_017
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 272
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7564dfb5f2ad7524ea0309a99141381e
+      internalID: -1151692675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_018
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 272
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0951d8b6b5e3364d8a50086e7c44f50
+      internalID: -1910338421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_019
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 272
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c966eefa1909e48438c78f5bd592ebb0
+      internalID: 2138896774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_020
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 451d3cb98cb66774b9797bb498a4037d
+      internalID: -470157352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_021
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 136
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0d3999c714eb0c4b821a80916d6d6c8
+      internalID: -135983219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_022
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 136
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4af6aa9217372d4b89755c0ccdc3599
+      internalID: -634386740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_023
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 136
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c2635cc293e1441802b1c7c432db23
+      internalID: 1643741035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_024
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 136
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39f9f84825a0f6f40886208fd1ff12cc
+      internalID: 1064418479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_025
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d32cfc9ba99bab1418168c19aa79ec6d
+      internalID: -14131813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_026
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 0
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4276b8a3c3bf9044c9227d2ea03a6e20
+      internalID: -1923954860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spirit_Bear_Stun_027
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 216
+        height: 136
+      alignment: 9
+      pivot: {x: 0.3888889, y: 0.22058824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f419220309ff69243a3aa67703adcdc4
+      internalID: -421947635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 515b9e1f43ae1ce45ae978248cbff1eb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spirit_Bear_Stun_0: 6783827933743980228
+      Spirit_Bear_Stun_000: 1019823577
+      Spirit_Bear_Stun_001: -537319251
+      Spirit_Bear_Stun_002: 713132026
+      Spirit_Bear_Stun_003: 1135998887
+      Spirit_Bear_Stun_004: 396384244
+      Spirit_Bear_Stun_005: -2003696885
+      Spirit_Bear_Stun_006: 971295039
+      Spirit_Bear_Stun_007: -1321424263
+      Spirit_Bear_Stun_008: -187331271
+      Spirit_Bear_Stun_009: 431994842
+      Spirit_Bear_Stun_010: -968817291
+      Spirit_Bear_Stun_011: -205266398
+      Spirit_Bear_Stun_012: -440226258
+      Spirit_Bear_Stun_013: 1903800920
+      Spirit_Bear_Stun_014: -812380174
+      Spirit_Bear_Stun_015: -1367065947
+      Spirit_Bear_Stun_016: 1300544820
+      Spirit_Bear_Stun_017: -1151692675
+      Spirit_Bear_Stun_018: -1910338421
+      Spirit_Bear_Stun_019: 2138896774
+      Spirit_Bear_Stun_020: -470157352
+      Spirit_Bear_Stun_021: -135983219
+      Spirit_Bear_Stun_022: -634386740
+      Spirit_Bear_Stun_023: 1643741035
+      Spirit_Bear_Stun_024: 1064418479
+      Spirit_Bear_Stun_025: -14131813
+      Spirit_Bear_Stun_026: -1923954860
+      Spirit_Bear_Stun_027: -421947635
+      Spirit_Bear_Stun_028: 256572927
+      Spirit_Bear_Stun_029: 1056060464
+      Spirit_Bear_Stun_030: -1582642350
+      Spirit_Bear_Stun_031: -544727669
+      Spirit_Bear_Stun_032: 568455722
+      Spirit_Bear_Stun_033: -1156123220
+      Spirit_Bear_Stun_034: -1726097124
+      Spirit_Bear_Stun_035: -599784215
+      Spirit_Bear_Stun_036: 626636858
+      Spirit_Bear_Stun_037: -1189825316
+      Spirit_Bear_Stun_038: -1088644348
+      Spirit_Bear_Stun_039: 1118084615
+      Spirit_Bear_Stun_040: -1846072802
+      Spirit_Bear_Stun_041: 948313095
+      Spirit_Bear_Stun_042: 658453760
+      Spirit_Bear_Stun_043: -264835785
+      Spirit_Bear_Stun_044: -962410394
+      Spirit_Bear_Stun_045: -1198754542
+      Spirit_Bear_Stun_046: -1414373514
+      Spirit_Bear_Stun_047: 200185082
+      Spirit_Bear_Stun_048: 1053500102
+      Spirit_Bear_Stun_049: -2041280148
+      Spirit_Bear_Stun_050: -337906095
+      Spirit_Bear_Stun_051: -1722120023
+      Spirit_Bear_Stun_052: 1982005668
+      Spirit_Bear_Stun_053: -714875962
+      Spirit_Bear_Stun_054: -904327207
+      Spirit_Bear_Stun_055: 1247496258
+      Spirit_Bear_Stun_056: 1503763872
+      Spirit_Bear_Stun_057: 680911745
+      Spirit_Bear_Stun_058: -2006597131
+      Spirit_Bear_Stun_059: 154990446
+      Spirit_Bear_Stun_1: 5217541091577032519
+      Spirit_Bear_Stun_10: -7915738958300766259
+      Spirit_Bear_Stun_11: 4824503843823695852
+      Spirit_Bear_Stun_12: 4467377173886164084
+      Spirit_Bear_Stun_13: -2826392362872745846
+      Spirit_Bear_Stun_14: -1769905170693878958
+      Spirit_Bear_Stun_15: 5948429711749967224
+      Spirit_Bear_Stun_16: 5251860182799170774
+      Spirit_Bear_Stun_17: 2616589605307755581
+      Spirit_Bear_Stun_18: 4052707614028703886
+      Spirit_Bear_Stun_19: -2057090406713570303
+      Spirit_Bear_Stun_2: -476483368930390853
+      Spirit_Bear_Stun_20: -8159702977436195732
+      Spirit_Bear_Stun_21: -4937160659326992735
+      Spirit_Bear_Stun_22: 1102081222403206036
+      Spirit_Bear_Stun_23: -6785248688724422877
+      Spirit_Bear_Stun_24: -3070178663114676141
+      Spirit_Bear_Stun_25: 7115177023994609785
+      Spirit_Bear_Stun_26: -2801591635282979867
+      Spirit_Bear_Stun_27: 7099979153056526428
+      Spirit_Bear_Stun_28: 2805013528593828030
+      Spirit_Bear_Stun_29: 7867652749257579932
+      Spirit_Bear_Stun_3: -467764342019437487
+      Spirit_Bear_Stun_30: 6553090697543281494
+      Spirit_Bear_Stun_31: 8151859323548116926
+      Spirit_Bear_Stun_32: 2943019069937186907
+      Spirit_Bear_Stun_33: -117972029307601148
+      Spirit_Bear_Stun_34: -3358782277059450587
+      Spirit_Bear_Stun_35: 5796118084806297204
+      Spirit_Bear_Stun_36: -3555823725062976414
+      Spirit_Bear_Stun_37: 7067996937042742165
+      Spirit_Bear_Stun_38: 8406981240133731832
+      Spirit_Bear_Stun_39: 2155857521639768474
+      Spirit_Bear_Stun_4: 401873771756611535
+      Spirit_Bear_Stun_40: -9110054149387183319
+      Spirit_Bear_Stun_41: 4420322131119385058
+      Spirit_Bear_Stun_42: 7524128946205306712
+      Spirit_Bear_Stun_43: 5228611333545236775
+      Spirit_Bear_Stun_44: -4852932682512534489
+      Spirit_Bear_Stun_45: -3752239509986761723
+      Spirit_Bear_Stun_46: -6790420716789450913
+      Spirit_Bear_Stun_47: 1906407447939823912
+      Spirit_Bear_Stun_48: -7995329601884297991
+      Spirit_Bear_Stun_49: -3901060807158772146
+      Spirit_Bear_Stun_5: 7912119331172521973
+      Spirit_Bear_Stun_50: -6444226899893916613
+      Spirit_Bear_Stun_51: 6764301528502499474
+      Spirit_Bear_Stun_52: -3169258090247659238
+      Spirit_Bear_Stun_53: -8150688637310950160
+      Spirit_Bear_Stun_54: 8619730475192049737
+      Spirit_Bear_Stun_55: -2727820951388127251
+      Spirit_Bear_Stun_56: -2872260161962689142
+      Spirit_Bear_Stun_57: 8552265811047631390
+      Spirit_Bear_Stun_58: 7755066032014702102
+      Spirit_Bear_Stun_59: -3957347512329551045
+      Spirit_Bear_Stun_6: 5171821996629237964
+      Spirit_Bear_Stun_7: -3907563919559747760
+      Spirit_Bear_Stun_8: -160712400877611935
+      Spirit_Bear_Stun_9: -7960227978222128346
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
